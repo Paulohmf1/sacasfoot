@@ -1,7 +1,7 @@
 {
   "name": "sacasfoot",
   "productName": "Sacasfoot",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "description": "Sacasfoot · manager de futebol do Tá de Sacas",
   "author": "Tá de Sacas",
   "main": "main.js",
