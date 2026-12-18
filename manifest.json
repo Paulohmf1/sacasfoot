@@ -1,7 +1,7 @@
 {
- "version": "0.21.0",
+ "version": "0.22.0",
  "file": "game.html",
- "sha256": "4febbcce577dc335d04c1f50c41f44066f91f7df77b60ea637d8a4372e7f6543",
- "size": 2903574,
- "notes": "Avatares sem bug, escudos em alta, menu recolhível, atualizações pelo launcher"
+ "sha256": "c4e35cb73f799f86e60840115e73591bb127ee3648c3b844df2849e893a9e3e2",
+ "size": 2918793,
+ "notes": "Qualidades estilo FIFA, overall recalibrado, funções e bola parada"
 }
