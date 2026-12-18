@@ -1,7 +1,7 @@
 {
- "version": "0.25.0",
+ "version": "0.26.0",
  "file": "game.html",
- "sha256": "2048681935424f80e19aebaf0ad584cae3c4cfa2e1e7a3bce7a454103186e34e",
- "size": 2983015,
- "notes": "Gestão do clube: estádio, ingresso, obras, patrocínio master, balanço, diretoria, demissão e propostas"
+ "sha256": "8fb8d1168ef78bd3c51db7d9d8febca3e21daccfda98fc85075d321a729293b8",
+ "size": 3003177,
+ "notes": "Contratos com salário, luvas e bônus; idade, aposentadoria e reposição pela base; correção da tela no celular"
 }
