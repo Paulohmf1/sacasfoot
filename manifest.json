@@ -1,7 +1,7 @@
 {
- "version": "0.26.0",
+ "version": "0.27.0",
  "file": "game.html",
- "sha256": "8fb8d1168ef78bd3c51db7d9d8febca3e21daccfda98fc85075d321a729293b8",
- "size": 3003177,
- "notes": "Contratos com salário, luvas e bônus; idade, aposentadoria e reposição pela base; correção da tela no celular"
+ "sha256": "5455941981d8782f6d41a41934a10887801180ffe0b9bcc221d218273a7c0ecb",
+ "size": 3054217,
+ "notes": "Libertadores, Sul-Americana e Mundial; editor de times com patch; telas com sub-abas; valores em reais; propostas pelos seus jogadores"
 }
