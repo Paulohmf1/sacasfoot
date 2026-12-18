@@ -13,3 +13,11 @@ Manager de futebol do Tá de Sacas para Windows, com atualização automática.
 Só releases publicados chegam aos jogadores: cada Sacasfoot instalado procura a versão nova ao abrir, baixa sozinho e pergunta se pode reiniciar. Os saves ficam no computador e continuam depois da atualização.
 
 O instalador não tem assinatura digital, então o Windows pode mostrar "Editor desconhecido" na primeira instalação (Mais informações → Executar assim mesmo).
+
+## Atualizar sem reinstalar
+
+O launcher troca o jogo e os elencos sem reinstalar nem reiniciar o app:
+
+- **Jogo**: o ramo `game-beta` é o canal de testes. Para liberar para todos, abra a aba Actions → “Publicar versão do jogo para todos” → “Run workflow” (copia `game-beta` para `game`).
+- **Elencos das ligas**: o robô “Atualizar dados das ligas” roda todo dia e grava no ramo `data` os clubes, números, posições, idades e fotos da ESPN.
+- No jogo instalado, o menu **Atualizações** mostra as versões, troca o canal (Estável/Testes) e aplica na hora.
