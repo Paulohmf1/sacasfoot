@@ -1,0 +1,32 @@
+name: Publicar tudo (instalador e jogo)
+
+on:
+  push:
+    branches: [publish-run]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: game-beta
+          fetch-depth: 1
+      - name: Publicar o rascunho mais novo do instalador
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          id=$(gh api "repos/${GITHUB_REPOSITORY}/releases" --jq '[.[] | select(.draft)] | sort_by(.created_at) | last | .id // empty')
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/releases/$id" -F draft=false -f make_latest=true --jq '"Publicado: " + .tag_name'
+          else
+            echo "Nenhum rascunho para publicar"
+          fi
+      - name: Liberar o jogo do canal de testes para todos
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/game
