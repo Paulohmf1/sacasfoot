@@ -1,0 +1,15 @@
+# Sacasfoot
+
+Manager de futebol do Tá de Sacas para Windows, com atualização automática.
+
+## Como sai uma versão nova
+
+1. Troque `app/index.html` pelo novo `SACAS-Futebol-x.y.z.html`.
+2. Mude `"version"` no `package.json` para `x.y.z`.
+3. Crie a tag `vx.y.z` e envie (`git tag vx.y.z && git push --tags`).
+4. O GitHub monta o instalador num Windows e cria um **rascunho** de release com ele.
+5. Baixe o instalador do rascunho, teste e clique em **Publish release**.
+
+Só releases publicados chegam aos jogadores: cada Sacasfoot instalado procura a versão nova ao abrir, baixa sozinho e pergunta se pode reiniciar. Os saves ficam no computador e continuam depois da atualização.
+
+O instalador não tem assinatura digital, então o Windows pode mostrar "Editor desconhecido" na primeira instalação (Mais informações → Executar assim mesmo).
