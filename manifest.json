@@ -1,7 +1,7 @@
 {
- "version": "0.22.0",
+ "version": "0.23.0",
  "file": "game.html",
- "sha256": "c4e35cb73f799f86e60840115e73591bb127ee3648c3b844df2849e893a9e3e2",
- "size": 2918793,
- "notes": "Qualidades estilo FIFA, overall recalibrado, funções e bola parada"
+ "sha256": "5303ade81bfa8ecd78a4aa02dc9d57e97eaaab483409fd54a6eb9e78cba4f476",
+ "size": 2937588,
+ "notes": "Ligas do mundo no modo carreira, funções em cartões"
 }
