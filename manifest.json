@@ -1,7 +1,7 @@
 {
- "version": "0.23.0",
+ "version": "0.24.0",
  "file": "game.html",
- "sha256": "5303ade81bfa8ecd78a4aa02dc9d57e97eaaab483409fd54a6eb9e78cba4f476",
- "size": 2937588,
- "notes": "Ligas do mundo no modo carreira, funções em cartões"
+ "sha256": "5b14be333e0f03b38a8caeb47edc03c51187ee9e2187e72feeb7ca9656125ce3",
+ "size": 2949209,
+ "notes": "13 formações, estamina ao vivo, funções para qualquer jogador, plano de jogo visual"
 }
