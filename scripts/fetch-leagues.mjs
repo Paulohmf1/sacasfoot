@@ -66,6 +66,13 @@ for (const [code, name, country, continent, tier] of LEAGUES) {
       color: t.color ? '#' + t.color : null, alt: t.alternateColor ? '#' + t.alternateColor : null,
       logo: t.logos?.[0]?.href || null, players };
   });
+  const st = await get(`https://site.api.espn.com/apis/v2/sports/soccer/${code}/standings`);
+  const table = {};
+  for (const grp of (st?.children || (st?.standings ? [st] : []))) for (const e of (grp.standings?.entries || [])) {
+    const v = n => e.stats?.find(x => x.name === n || x.type === n)?.value;
+    table[String(e.team?.id)] = { rank: v('rank') ?? null, gp: v('gamesPlayed') ?? null, pts: v('points') ?? null, gd: v('pointDifferential') ?? null };
+  }
+  for (const t of full) Object.assign(t, table[t.id] || {});
   leagues.push({ code, name, espnName: L.name, country, continent, tier, season: L.season?.displayName || null, teams: full });
   console.log(code, full.length, 'clubes', full.reduce((s, t) => s + t.players.length, 0), 'jogadores');
 }
