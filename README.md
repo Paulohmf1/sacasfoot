@@ -6,7 +6,7 @@ Manager de futebol do Tá de Sacas para Windows, com atualização automática.
 
 1. Troque `app/index.html` pelo novo `SACAS-Futebol-x.y.z.html`.
 2. Mude `"version"` no `package.json` para `x.y.z`.
-3. Crie a tag `vx.y.z` e envie (`git tag vx.y.z && git push --tags`).
+3. Envie para o ramo `release` (ou, na aba Actions, abra “Gerar instalador do Sacasfoot” e clique em “Run workflow”).
 4. O GitHub monta o instalador num Windows e cria um **rascunho** de release com ele.
 5. Baixe o instalador do rascunho, teste e clique em **Publish release**.
 
