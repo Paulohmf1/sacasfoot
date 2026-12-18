@@ -1,7 +1,7 @@
 {
- "version": "0.27.0",
+ "version": "0.28.0",
  "file": "game.html",
- "sha256": "5455941981d8782f6d41a41934a10887801180ffe0b9bcc221d218273a7c0ecb",
- "size": 3054217,
- "notes": "Libertadores, Sul-Americana e Mundial; editor de times com patch; telas com sub-abas; valores em reais; propostas pelos seus jogadores"
+ "sha256": "0f3d8e30d0f4a72d7e8ac894648a89c48088b7a26e9d2d4cf911ade0130a9ab0",
+ "size": 3077147,
+ "notes": "Mesmo Sacasfoot da 0.27; versão do pacote com CS2 Manager renovado"
 }
