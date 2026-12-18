@@ -1,7 +1,7 @@
 {
- "version": "0.24.0",
+ "version": "0.25.0",
  "file": "game.html",
- "sha256": "5b14be333e0f03b38a8caeb47edc03c51187ee9e2187e72feeb7ca9656125ce3",
- "size": 2949209,
- "notes": "13 formações, estamina ao vivo, funções para qualquer jogador, plano de jogo visual"
+ "sha256": "2048681935424f80e19aebaf0ad584cae3c4cfa2e1e7a3bce7a454103186e34e",
+ "size": 2983015,
+ "notes": "Gestão do clube: estádio, ingresso, obras, patrocínio master, balanço, diretoria, demissão e propostas"
 }
