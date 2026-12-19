@@ -1,7 +1,7 @@
 {
- "version": "0.28.0",
+ "version": "0.29.0",
  "file": "game.html",
- "sha256": "0f3d8e30d0f4a72d7e8ac894648a89c48088b7a26e9d2d4cf911ade0130a9ab0",
- "size": 3077147,
- "notes": "Mesmo Sacasfoot da 0.27; versão do pacote com CS2 Manager renovado"
+ "sha256": "0a233049cecdcfc8ed5c94d913980f64d1397848817c4e0be2575b649d1e31db",
+ "size": 3094501,
+ "notes": "Festa de fim de temporada, seleção do campeonato, carreira do técnico e torcida em campo"
 }
