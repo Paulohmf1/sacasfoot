@@ -1,7 +1,7 @@
 {
- "version": "0.34.0",
+ "version": "0.34.1",
  "file": "game.html",
- "sha256": "aef312abd984596fcabb6ee3b410807792b412701e1232a2883c8049cfaa8db8",
- "size": 3420932,
- "notes": "Escolha de clube padronizada, economia real no mundo, mapas fiéis do CS2"
+ "sha256": "3350fe19fc969e081dea2a12718e2e15f4be3d6e5427a11daa999ad5090c3c5c",
+ "size": 3426930,
+ "notes": "Botão Atualizações dentro do jogo também na versão web"
 }
