@@ -1,7 +1,7 @@
 {
- "version": "0.31.0",
+ "version": "0.32.0",
  "file": "game.html",
- "sha256": "1cf961f0b96620533216c0fd97453ec87dc91022c4854082c44558584dc354bb",
- "size": 3135926,
- "notes": "Sacasfoot igual à 0.30; pacote com CS2 Manager revisado"
+ "sha256": "fcfdf3da6ca6bac29dc6fd3c7eabccd66710d52b4388284dc15aa35d88db2889",
+ "size": 3191875,
+ "notes": "Economia real, confiança com efeito, mensagens do elenco, calendário, comissão técnica, base nova, formações reais, uniforme, fotos"
 }
