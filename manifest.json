@@ -1,7 +1,7 @@
 {
- "version": "0.30.0",
+ "version": "0.31.0",
  "file": "game.html",
- "sha256": "213314d83aaf2f1cd4eabfe909a779bf51ff5189f65fb118f378da1175c431a4",
- "size": 3128309,
- "notes": "Prancheta tática (arrastar e soltar), substituição livre, escalação mantida entre rodadas, elencos e notas das Séries A e B revisados"
+ "sha256": "1cf961f0b96620533216c0fd97453ec87dc91022c4854082c44558584dc354bb",
+ "size": 3135926,
+ "notes": "Sacasfoot igual à 0.30; pacote com CS2 Manager revisado"
 }
