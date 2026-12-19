@@ -1,7 +1,7 @@
 {
- "version": "0.35.0",
+ "version": "0.36.0",
  "file": "game.html",
- "sha256": "47af24e2732dee927d730394d72696ec495850cc01aebf9f45b97feba300d2a0",
- "size": 3465036,
- "notes": "CS2 cadenciado, IA nova e interface sem rolagem; fotos só do clube atual"
+ "sha256": "26383044097dca4d500d8290e7214c9b816f63e36bc6cf4dda5a53a532bf0c3c",
+ "size": 3485346,
+ "notes": "Desafios do dia: Dado de Craques, Impostor, Mais ou Menos e Conecte"
 }
