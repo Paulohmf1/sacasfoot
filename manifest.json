@@ -1,7 +1,7 @@
 {
- "version": "0.34.1",
+ "version": "0.35.0",
  "file": "game.html",
- "sha256": "3350fe19fc969e081dea2a12718e2e15f4be3d6e5427a11daa999ad5090c3c5c",
- "size": 3426930,
- "notes": "Botão Atualizações dentro do jogo também na versão web"
+ "sha256": "47af24e2732dee927d730394d72696ec495850cc01aebf9f45b97feba300d2a0",
+ "size": 3465036,
+ "notes": "CS2 cadenciado, IA nova e interface sem rolagem; fotos só do clube atual"
 }
