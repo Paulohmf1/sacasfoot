@@ -1,7 +1,7 @@
 {
- "version": "0.29.0",
+ "version": "0.30.0",
  "file": "game.html",
- "sha256": "0a233049cecdcfc8ed5c94d913980f64d1397848817c4e0be2575b649d1e31db",
- "size": 3094501,
- "notes": "Festa de fim de temporada, seleção do campeonato, carreira do técnico e torcida em campo"
+ "sha256": "213314d83aaf2f1cd4eabfe909a779bf51ff5189f65fb118f378da1175c431a4",
+ "size": 3128309,
+ "notes": "Prancheta tática (arrastar e soltar), substituição livre, escalação mantida entre rodadas, elencos e notas das Séries A e B revisados"
 }
