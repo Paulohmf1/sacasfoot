@@ -1,7 +1,7 @@
 {
- "version": "0.33.0",
+ "version": "0.34.0",
  "file": "game.html",
- "sha256": "2e2183ec7a381f9b99c2a9460f436007f717d040d0f374d3f621b19607608cc4",
- "size": 3234441,
- "notes": "CS2: mapas com planta e callouts, animações, nova Central e tela de partida, dinheiro real das organizações"
+ "sha256": "aef312abd984596fcabb6ee3b410807792b412701e1232a2883c8049cfaa8db8",
+ "size": 3420932,
+ "notes": "Escolha de clube padronizada, economia real no mundo, mapas fiéis do CS2"
 }
