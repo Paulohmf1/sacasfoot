@@ -81,6 +81,7 @@ async function commonsMeta(files) {
 function current(rec, md, toks) {
   if (!md) return false;
   if (toks.some(k => md.text.includes(k))) return true;
+  if (/\b(national|selecao|seleccion|nationalmannschaft|world cup|copa do mundo|copa america|olympic|olimpic|u ?20|u ?23| v [a-z]+ \d|nt)\b/.test(md.text)) return false;
   if (rec.start && md.date && md.date >= rec.start.slice(0, md.date.length)) return true;
   return false;
 }
