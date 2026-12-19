@@ -1,7 +1,7 @@
 {
- "version": "0.32.0",
+ "version": "0.33.0",
  "file": "game.html",
- "sha256": "fcfdf3da6ca6bac29dc6fd3c7eabccd66710d52b4388284dc15aa35d88db2889",
- "size": 3191875,
- "notes": "Economia real, confiança com efeito, mensagens do elenco, calendário, comissão técnica, base nova, formações reais, uniforme, fotos"
+ "sha256": "2e2183ec7a381f9b99c2a9460f436007f717d040d0f374d3f621b19607608cc4",
+ "size": 3234441,
+ "notes": "CS2: mapas com planta e callouts, animações, nova Central e tela de partida, dinheiro real das organizações"
 }
