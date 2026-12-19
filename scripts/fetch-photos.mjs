@@ -1,5 +1,5 @@
 // Robô de fotos do Sacasfoot: procura fotos de licença livre dos jogadores.
-// Futebol: Wikidata (propriedade P18, arquivos do Wikimedia Commons) para os elencos atuais de cada clube.
+// Futebol: retrato atual da ESPN; senão, foto do Wikimedia Commons tirada no clube atual (data após a chegada ou clube citado no arquivo).
 // E-sports: Liquipedia (imagem principal da página do jogador) e Wikidata como reserva.
 // Grava out/data/photos.json. Roda depois do robô de ligas no GitHub Actions.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -37,14 +37,16 @@ async function clubQid(name) {
   return null;
 }
 async function clubPlayers(qid) {
-  const q = `SELECT ?p ?label ?alt ?img WHERE { ?p p:P54 ?st. ?st ps:P54 wd:${qid}. FILTER NOT EXISTS { ?st pq:P582 ?end } ?p wdt:P18 ?img.
-    OPTIONAL { ?p rdfs:label ?label FILTER(lang(?label) IN ("pt","en","es")) } OPTIONAL { ?p skos:altLabel ?alt FILTER(lang(?alt) IN ("pt","en","es")) } }`;
+  // membros atuais do clube com foto, data de chegada (P580) e o arquivo da foto
+  const q = `SELECT ?p ?label ?alt ?img ?start WHERE { ?p p:P54 ?st. ?st ps:P54 wd:${qid}. FILTER NOT EXISTS { ?st pq:P582 ?end } ?p wdt:P18 ?img.
+    OPTIONAL { ?st pq:P580 ?start } OPTIONAL { ?p rdfs:label ?label FILTER(lang(?label) IN ("pt","en","es")) } OPTIONAL { ?p skos:altLabel ?alt FILTER(lang(?alt) IN ("pt","en","es")) } }`;
   const j = await getJson('https://query.wikidata.org/sparql?format=json&query=' + encodeURIComponent(q));
   await sleep(1000);
   const out = new Map();
   for (const b of j?.results?.bindings || []) {
-    const url = fileUrl(b.img?.value); if (!url) continue;
-    for (const n of [b.label?.value, b.alt?.value]) if (n) out.set(norm(n), url);
+    const file = decodeURIComponent(String(b.img?.value || '').split('/Special:FilePath/')[1] || ''); if (!file) continue;
+    const rec = { file, start: b.start?.value ? b.start.value.slice(0, 10) : null };
+    for (const n of [b.label?.value, b.alt?.value]) if (n) out.set(norm(n), rec);
   }
   return out;
 }
@@ -54,21 +56,67 @@ function matchName(name, map) {
   if (parts.length > 1) { for (const [k, v] of map) { const kp = k.split(' '); if (kp[0] === parts[0] && kp.at(-1) === parts.at(-1)) return v; } }
   return null;
 }
+const thumb = f => 'https://commons.wikimedia.org/wiki/Special:FilePath/' + encodeURIComponent(f) + '?width=240';
+const clubTokens = t => [...new Set([t.name, t.short, t.abbr].filter(Boolean).map(norm).flatMap(x => [x, ...x.split(' ').filter(w => w.length >= 4 && !['club', 'clube', 'esporte', 'sport', 'futebol', 'football', 'united', 'city', 'real', 'atletico', 'athletic', 'sporting', 'deportivo', 'calcio'].includes(w))]))];
+// metadados do Commons: data da foto, categorias e descrição, em lotes de 40 arquivos
+async function commonsMeta(files) {
+  const meta = new Map();
+  for (let i = 0; i < files.length; i += 40) {
+    const batch = files.slice(i, i + 40).map(f => 'File:' + f);
+    const j = await getJson('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo|categories&iiprop=extmetadata|timestamp&iiextmetadatafilter=DateTimeOriginal|ImageDescription&cllimit=max&clshow=!hidden&titles=' + encodeURIComponent(batch.join('|')));
+    await sleep(400);
+    const back = new Map(); for (const r of j?.query?.normalized || []) back.set(r.to, r.from);
+    for (const pg of Object.values(j?.query?.pages || {})) {
+      const ii = pg.imageinfo?.[0] || {}, md = ii.extmetadata || {};
+      const raw = String(md.DateTimeOriginal?.value || '').replace(/<[^>]+>/g, ' ');
+      const m = raw.match(/(19|20)\d\d(-\d\d)?(-\d\d)?/);
+      const date = m ? m[0] : null;
+      const text = norm([pg.title, String(md.ImageDescription?.value || '').replace(/<[^>]+>/g, ' '), ...(pg.categories || []).map(c => c.title)].join(' '));
+      meta.set((back.get(pg.title) || pg.title).replace(/^File:/, ''), { date, text });
+    }
+  }
+  return meta;
+}
+// foto vale se foi tirada depois da chegada ao clube ou se o próprio arquivo cita o clube atual
+function current(rec, md, toks) {
+  if (!md) return false;
+  if (toks.some(k => md.text.includes(k))) return true;
+  if (rec.start && md.date && md.date >= rec.start.slice(0, md.date.length)) return true;
+  return false;
+}
+async function espnHead(id) {
+  if (!id) return null;
+  const url = `https://a.espncdn.com/i/headshots/soccer/players/full/${id}.png`;
+  try { const r = await fetch(url, { method: 'HEAD', headers: { 'User-Agent': UA } }); return r.ok && /image/.test(r.headers.get('content-type') || '') ? url : null } catch { return null }
+}
+async function pool(items, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; await fn(items[k], k) } })) }
 
 const leagues = JSON.parse(await readFile('out/data/leagues.json', 'utf8')).leagues;
-const foot = {}; let fFound = 0, fTotal = 0;
+const foot = {}; let fFound = 0, fTotal = 0, fEspn = 0, fCommons = 0, fRejected = 0;
+const T0 = Date.now();
 for (const code of FOOT_LEAGUES) {
   const L = leagues.find(l => l.code === code); if (!L) continue;
   foot[code] = {};
   for (const t of L.teams) {
-    const qid = await clubQid(t.name);
-    const map = qid ? await clubPlayers(qid) : new Map();
     const got = {};
-    for (const p of t.players) { fTotal++; const u = matchName(p.name, map); if (u) { got[p.name] = u; fFound++; } }
+    // 1) retrato oficial atual da ESPN, quando existe
+    await pool(t.players, 12, async p => { const u = p.photo || await espnHead(p.id); if (u) { got[p.name] = u; fEspn++; } });
+    // 2) Wikimedia Commons, só com foto tirada no clube atual
+    const missing = t.players.filter(p => !got[p.name]);
+    if (missing.length && Date.now() - T0 < 30 * 60e3) {
+      const qid = await clubQid(t.name);
+      const map = qid ? await clubPlayers(qid) : new Map();
+      const cand = missing.map(p => [p, matchName(p.name, map)]).filter(x => x[1]);
+      const meta = await commonsMeta([...new Set(cand.map(x => x[1].file))]);
+      const toks = clubTokens(t);
+      for (const [p, rec] of cand) { if (current(rec, meta.get(rec.file), toks)) { got[p.name] = thumb(rec.file); fCommons++; } else fRejected++; }
+    }
+    fTotal += t.players.length; fFound += Object.keys(got).length;
     foot[code][t.name] = got;
-    console.log(code, t.name, qid, Object.keys(got).length + '/' + t.players.length);
+    console.log(code, t.name, Object.keys(got).length + '/' + t.players.length);
   }
 }
+console.log('ESPN', fEspn, '· Commons no clube atual', fCommons, '· descartadas (clube antigo)', fRejected);
 
 const es = JSON.parse(await readFile('scripts/esports.json', 'utf8'));
 const WIKI = { cs: 'counterstrike', lol: 'leagueoflegends', val: 'valorant' };
@@ -93,6 +141,6 @@ for (const [mode, teams] of Object.entries(es)) {
   console.log(mode, Object.keys(esOut[mode]).length + '/' + names.length);
 }
 
-const body = JSON.stringify({ updated: new Date().toISOString(), sources: ['Wikidata / Wikimedia Commons', 'Liquipedia'], football: foot, esports: esOut, stats: { football: [fFound, fTotal], esports: [eFound, eTotal] } });
+const body = JSON.stringify({ updated: new Date().toISOString(), sources: ['ESPN', 'Wikimedia Commons (só fotos no clube atual)', 'Liquipedia'], football: foot, esports: esOut, stats: { football: [fFound, fTotal], espn: fEspn, commons: fCommons, rejected: fRejected, esports: [eFound, eTotal] } });
 await writeFile('out/data/photos.json', body);
 console.log('fotos futebol', fFound, '/', fTotal, '· e-sports', eFound, '/', eTotal);
