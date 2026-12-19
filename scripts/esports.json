@@ -1,0 +1,268 @@
+{
+ "cs": [
+  {
+   "team": "Natus Vincere",
+   "players": [
+    "Aleksib",
+    "makazze",
+    "b1t",
+    "iM",
+    "w0nderful"
+   ]
+  },
+  {
+   "team": "FaZe Clan",
+   "players": [
+    "Twistzz",
+    "jcobbb",
+    "frozen",
+    "Neityu",
+    "JBOEN"
+   ]
+  },
+  {
+   "team": "Team Vitality",
+   "players": [
+    "apEX",
+    "flameZ",
+    "ropz",
+    "mezii",
+    "ZywOo"
+   ]
+  },
+  {
+   "team": "G2 Esports",
+   "players": [
+    "huNter-",
+    "MATYS",
+    "HeavyGod",
+    "NertZ",
+    "r1nkle"
+   ]
+  },
+  {
+   "team": "FURIA",
+   "players": [
+    "FalleN",
+    "YEKINDAR",
+    "KSCERATO",
+    "yuurih",
+    "molodoy"
+   ]
+  },
+  {
+   "team": "MOUZ",
+   "players": [
+    "PR",
+    "xertioN",
+    "xelex",
+    "Spinx",
+    "torzsi"
+   ]
+  },
+  {
+   "team": "Spirit",
+   "players": [
+    "magixx",
+    "donk",
+    "tN1R",
+    "zont1x",
+    "sh1ro"
+   ]
+  },
+  {
+   "team": "FUT",
+   "players": [
+    "Krabeni",
+    "xfl0ud",
+    "dem0n",
+    "dziugss",
+    "SunPayus"
+   ]
+  },
+  {
+   "team": "Aurora",
+   "players": [
+    "kyxsan",
+    "Wicadia",
+    "XANTARES",
+    "Jimpphat",
+    "woxic"
+   ]
+  },
+  {
+   "team": "Falcons",
+   "players": [
+    "karrigan",
+    "kyousuke",
+    "NiKo",
+    "TeSeS",
+    "m0NESY"
+   ]
+  },
+  {
+   "team": "The MongolZ",
+   "players": [
+    "bLitz",
+    "cobrazera",
+    "Techno",
+    "nin9",
+    "910"
+   ]
+  },
+  {
+   "team": "Legacy",
+   "players": [
+    "arT",
+    "dumau",
+    "latto",
+    "ksloks",
+    "try"
+   ]
+  },
+  {
+   "team": "Astralis",
+   "players": [
+    "siuhy",
+    "ryu",
+    "Anlelele",
+    "Staehr",
+    "phzy"
+   ]
+  },
+  {
+   "team": "Liquid",
+   "players": [
+    "JT",
+    "malbsMd",
+    "EliGE",
+    "NAF",
+    "Jorko"
+   ]
+  },
+  {
+   "team": "MIBR",
+   "players": [
+    "LNZ",
+    "insani",
+    "tomaszin",
+    "venomzera",
+    "nqz"
+   ]
+  },
+  {
+   "team": "Imperial",
+   "players": [
+    "VINI",
+    "chelo",
+    "decenty",
+    "noway",
+    "saadzin"
+   ]
+  }
+ ],
+ "lol": [
+  {
+   "team": "T1",
+   "players": [
+    "Zeus",
+    "Oner",
+    "Faker",
+    "Peyz",
+    "Keria"
+   ]
+  },
+  {
+   "team": "Gen.G",
+   "players": [
+    "Siwoo",
+    "Sharvel",
+    "Chovy",
+    "Ruler",
+    "Cloud"
+   ]
+  },
+  {
+   "team": "Dplus KIA",
+   "players": [
+    "Doran",
+    "Kanavi",
+    "ShowMaker",
+    "Smash",
+    "Delight"
+   ]
+  },
+  {
+   "team": "Hanwha Life Esports",
+   "players": [
+    "Kiin",
+    "Canyon",
+    "Zeka",
+    "Gumayusi",
+    "Career"
+   ]
+  },
+  {
+   "team": "Team Liquid",
+   "players": [
+    "Morgan",
+    "Josedeodo",
+    "Quid",
+    "FBI",
+    "Ackerman"
+   ]
+  }
+ ],
+ "val": [
+  {
+   "team": "Sentinels",
+   "players": [
+    "OXY",
+    "brawk",
+    "keiko",
+    "johnqt",
+    "canezerra"
+   ]
+  },
+  {
+   "team": "G2 Esports",
+   "players": [
+    "HYUNMIN",
+    "trent",
+    "Sato",
+    "kiNgg",
+    "leaf"
+   ]
+  },
+  {
+   "team": "Team Liquid",
+   "players": [
+    "kamo",
+    "Kicks",
+    "Kachoww",
+    "nAts",
+    "GSR"
+   ]
+  },
+  {
+   "team": "Leviatán",
+   "players": [
+    "Neon",
+    "blowz",
+    "spike",
+    "erde",
+    "lukxo"
+   ]
+  },
+  {
+   "team": "Paper Rex",
+   "players": [
+    "something",
+    "invy",
+    "primmie",
+    "f0rsakeN",
+    "PatMen"
+   ]
+  }
+ ]
+}

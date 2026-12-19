@@ -21,6 +21,10 @@ jobs:
         with:
           node-version: 22
       - run: node scripts/fetch-leagues.mjs
+      - name: Fotos (Wikidata e Liquipedia)
+        run: node scripts/fetch-photos.mjs
+        continue-on-error: true
+        timeout-minutes: 40
       - name: Gravar no ramo data
         run: |
           cd out
