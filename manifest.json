@@ -1,7 +1,7 @@
 {
- "version": "0.42.0",
+ "version": "0.42.1",
  "file": "game.html",
- "sha256": "06c08d13c82b45f4d154b3328486efd2cc7284028565ff417332ef9f0140b561",
- "size": 3687701,
- "notes": "Sacasfoot: posições, características, promessas, ataque x defesa, relacionamentos e seleção. CS: IA organizada. Dado de Craques no molde do 7a0."
+ "sha256": "1ed7ad4a8c52cd527d6cc793a22834eb0d69dca40d2dabb1f0c4f949592218fd",
+ "size": 3693947,
+ "notes": "Seleções: qualquer país pode chamar, conforme a reputação do técnico"
 }
