@@ -1,7 +1,7 @@
 {
- "version": "0.42.2",
+ "version": "0.43.0",
  "file": "game.html",
- "sha256": "b029bcb5a0f6763fff6feab5a4281d21da880862b04bcead343ec46ed2f0369c",
- "size": 3696863,
- "notes": "Celular: barra de baixo não cobre mais botões; veto do CS mais claro"
+ "sha256": "da5df2c01c15bae244aae9a974bf7096b8730881f4b3adf4bb459d2c34618125",
+ "size": 3725040,
+ "notes": "Negociações em duas etapas, eventos do elenco mais raros e com desdobramento, substituições no celular"
 }
