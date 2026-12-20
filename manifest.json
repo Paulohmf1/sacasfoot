@@ -1,7 +1,7 @@
 {
- "version": "0.48.1",
+ "version": "0.49.0",
  "file": "game.html",
- "sha256": "363ca2c352389a5d392ae8ded415e392b5671b3681708ad5ec667bc5004dabc2",
- "size": 5998978,
- "notes": "CS Manager 0.48.1: tutorial Como jogar"
+ "sha256": "1ace48074cbaa1ffc5ebde5b054caa275b5bf6169cc7d138bf76daacd7626fdb",
+ "size": 6199651,
+ "notes": "CS Manager 0.49.0: visual novo e tutorial in-game"
 }
