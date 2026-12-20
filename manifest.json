@@ -1,7 +1,7 @@
 {
- "version": "0.38.0",
+ "version": "0.39.0",
  "file": "game.html",
- "sha256": "402244e45acd41e9d6c3bc6aeee719d4d854006c112cfa50a1dc97e1ba1c2be1",
- "size": 3536101,
- "notes": "Minijogos com regras novas: Dado de Craques, Intruso, Conexões, Mais ou Menos e Trajetória"
+ "sha256": "b7d0a7ae892aca3b0f261a1c07be848b34ee7d54d7e20ce181e8c8ce66e9de3b",
+ "size": 3548128,
+ "notes": "CS Manager revisado: folga, contratos, avisos, modo automático, veto e escolha de organização"
 }
