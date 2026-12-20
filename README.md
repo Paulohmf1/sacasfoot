@@ -21,3 +21,9 @@ O launcher troca o jogo e os elencos sem reinstalar nem reiniciar o app:
 - **Jogo**: o ramo `game-beta` é o canal de testes. Para liberar para todos, abra a aba Actions → “Publicar versão do jogo para todos” → “Run workflow” (copia `game-beta` para `game`).
 - **Elencos das ligas**: o robô “Atualizar dados das ligas” roda todo dia e grava no ramo `data` os clubes, números, posições, idades e fotos da ESPN.
 - No jogo instalado, o menu **Atualizações** mostra as versões, troca o canal (Estável/Testes) e aplica na hora.
+
+## CS Manager (instalador próprio)
+
+- Pasta `cs/`: launcher do CS Manager (mesmo esquema do Sacasfoot, saves próprios em `app://csmanager`).
+- Jogo: ramos `cs-game` (estável) e `cs-game-beta` (testes), cada um com `game.html` e `manifest.json`.
+- Instalador: envie para o ramo `release-cs` (ou rode “Gerar instalador do CS Manager” na aba Actions). O release sai com a tag `cs-vX.Y.Z`.
