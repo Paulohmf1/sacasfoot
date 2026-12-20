@@ -1,7 +1,7 @@
 {
- "version": "0.43.1",
+ "version": "0.44.0",
  "file": "game.html",
- "sha256": "591300fd5f585240f9bf82b7e34ccd1e96a496222f36a2aab4f4e547e8d8b37f",
- "size": 3729431,
- "notes": "Fundar clube: sortear habilidades dos jogadores antes de fundar"
+ "sha256": "0368e1d06ec1b487d8a05a137eff484517ef722c2d804c018bc1497a64602f7f",
+ "size": 3757102,
+ "notes": "CS: aba Semana com agenda, decisões e papéis"
 }
