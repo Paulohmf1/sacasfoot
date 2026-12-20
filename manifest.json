@@ -1,7 +1,7 @@
 {
- "version": "0.48.0",
+ "version": "0.48.1",
  "file": "game.html",
- "sha256": "11b5f823f128776159c50968905fe47e52d5c3fd8726916ffc191b304bd0a58c",
- "size": 5985922,
- "notes": "CS Manager 0.48.0: 50 equipes, Major em Stages, Copa das Nações na carreira"
+ "sha256": "363ca2c352389a5d392ae8ded415e392b5671b3681708ad5ec667bc5004dabc2",
+ "size": 5998978,
+ "notes": "CS Manager 0.48.1: tutorial Como jogar"
 }
