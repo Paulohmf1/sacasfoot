@@ -1,0 +1,36 @@
+name: Gerar instalador do CS Manager
+
+on:
+  push:
+    branches: [release-cs]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: cs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Montar o instalador
+        run: npm run dist
+      - name: Ler a versão
+        id: v
+        shell: bash
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - name: Publicar o release do CS Manager
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: cs-v${{ steps.v.outputs.version }}
+          name: CS Manager ${{ steps.v.outputs.version }}
+          body: Instalador do CS Manager para Windows. O jogo se atualiza sozinho ao abrir (ramo cs-game). Os saves ficam no computador.
+          files: cs/dist/*.exe
+          make_latest: false
