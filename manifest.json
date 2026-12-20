@@ -1,7 +1,7 @@
 {
- "version": "0.36.0",
+ "version": "0.37.0",
  "file": "game.html",
- "sha256": "26383044097dca4d500d8290e7214c9b816f63e36bc6cf4dda5a53a532bf0c3c",
- "size": 3485346,
- "notes": "Desafios do dia: Dado de Craques, Impostor, Mais ou Menos e Conecte"
+ "sha256": "428328ea9e55d3029325d30f2debe533ecc21fc7fee6c74a0781bb2cf0ed1565",
+ "size": 3492940,
+ "notes": "Camisas dos times na partida, prancheta no Espaço, técnicos revisados"
 }
