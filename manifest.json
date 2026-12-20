@@ -1,7 +1,7 @@
 {
- "version": "0.37.1",
+ "version": "0.38.0",
  "file": "game.html",
- "sha256": "19b644c91f79a511a1a8ea95ed79acd3f4dab4046dfb7080a705a6fb3b1c0b4a",
- "size": 3495356,
- "notes": "LoL e Valorant em reforma; foco em Sacasfoot e CS"
+ "sha256": "402244e45acd41e9d6c3bc6aeee719d4d854006c112cfa50a1dc97e1ba1c2be1",
+ "size": 3536101,
+ "notes": "Minijogos com regras novas: Dado de Craques, Intruso, Conexões, Mais ou Menos e Trajetória"
 }
