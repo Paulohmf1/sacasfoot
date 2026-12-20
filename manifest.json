@@ -1,7 +1,7 @@
 {
- "version": "0.43.0",
+ "version": "0.43.1",
  "file": "game.html",
- "sha256": "da5df2c01c15bae244aae9a974bf7096b8730881f4b3adf4bb459d2c34618125",
- "size": 3725040,
- "notes": "Negociações em duas etapas, eventos do elenco mais raros e com desdobramento, substituições no celular"
+ "sha256": "591300fd5f585240f9bf82b7e34ccd1e96a496222f36a2aab4f4e547e8d8b37f",
+ "size": 3729431,
+ "notes": "Fundar clube: sortear habilidades dos jogadores antes de fundar"
 }
