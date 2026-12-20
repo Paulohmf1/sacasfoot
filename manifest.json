@@ -1,7 +1,7 @@
 {
- "version": "0.39.0",
+ "version": "0.42.0",
  "file": "game.html",
- "sha256": "b7d0a7ae892aca3b0f261a1c07be848b34ee7d54d7e20ce181e8c8ce66e9de3b",
- "size": 3548128,
- "notes": "CS Manager revisado: folga, contratos, avisos, modo automático, veto e escolha de organização"
+ "sha256": "06c08d13c82b45f4d154b3328486efd2cc7284028565ff417332ef9f0140b561",
+ "size": 3687701,
+ "notes": "Sacasfoot: posições, características, promessas, ataque x defesa, relacionamentos e seleção. CS: IA organizada. Dado de Craques no molde do 7a0."
 }
