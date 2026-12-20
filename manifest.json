@@ -1,7 +1,7 @@
 {
- "version": "0.47.0",
+ "version": "0.48.0",
  "file": "game.html",
- "sha256": "79cea9d018d3db1155e0f6e742121de9981d08799b107adfd69721f0f4c24897",
- "size": 5969710,
- "notes": "CS Manager 0.47.0: Copa das Nações, mercado vivo, saves, fotos oficiais"
+ "sha256": "11b5f823f128776159c50968905fe47e52d5c3fd8726916ffc191b304bd0a58c",
+ "size": 5985922,
+ "notes": "CS Manager 0.48.0: 50 equipes, Major em Stages, Copa das Nações na carreira"
 }
