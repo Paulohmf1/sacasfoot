@@ -1,7 +1,7 @@
 {
- "version": "0.42.1",
+ "version": "0.42.2",
  "file": "game.html",
- "sha256": "1ed7ad4a8c52cd527d6cc793a22834eb0d69dca40d2dabb1f0c4f949592218fd",
- "size": 3693947,
- "notes": "Seleções: qualquer país pode chamar, conforme a reputação do técnico"
+ "sha256": "b029bcb5a0f6763fff6feab5a4281d21da880862b04bcead343ec46ed2f0369c",
+ "size": 3696863,
+ "notes": "Celular: barra de baixo não cobre mais botões; veto do CS mais claro"
 }
