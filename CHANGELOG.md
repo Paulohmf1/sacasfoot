@@ -1,3 +1,7 @@
+# 0.54.1 experimental — 22/12/2026
+- Correções de teste do usuário: cenas, mercado, contratos, posição, base, seleção CS, consulta de elenco, fluxo de rounds e draft. Ver HANDOFF e TEST_FEEDBACK.
+- 0.54.0 experimental publicada nos canais de atualização Windows com autorização explícita.
+
 # Histórico
 ## 0.54.0-preview.1 — 22/12/2026 — branch de integração / prévia separada
 - Cenas 2D refeitas (Sacasfoot/CS), fotos em proporção e sem upscale artificial, PNG customizado até 768 px e backup local maior. 3D suspenso.

@@ -22,11 +22,18 @@
 - CS: anúncio da line-up, entrada no palco, scrim, MVP.
 - Primeiro sistema de cenas 2D reutilizável e específicas por modalidade. Fotos/PNG do save, efeitos, ritmo, controle e pular. Não confundir cenas fictícias com fatos reais.
 - Protótipo 3D anterior permanece arquivado; não investir, não colocar na navegação e não migrar sem nova autorização.
+## 0.54.1 — retorno do teste de Paulo
+- Hotfix experimental: fechamento de cenas, valores digitáveis, contraproposta estável, contratos legíveis, PNG de base, peneira sem taxa, aptidão de Arias, consulta de elencos, remoção de interrupções do CS, seleção dos 50 times já existentes e desbloqueio do draft. Ver TEST_FEEDBACK_2026-12-22.md.
+- QA de navegador/Windows e imagens pendente. Claude é chefe de desenvolvimento conforme CLAUDE_LEAD.md.
 ## Próximo checkpoint 0.55 — expansão CS
-- [ ] Corrigir seleção inicial (16) para oferecer as 50 organizações existentes e expandir por região, tier e academias com elencos reais verificados.
+- [x] Oferta inicial das 50 organizações existentes (0.54.1; teste de lógica).
+- [ ] Expandir por região, tier e academias além das 50 organizações com elencos reais verificados, fotos, escudos e VRS; estatísticas históricas de mapa com datas e amostra.
 - [ ] Calendário real de Major, tiers 1/2/3, qualificatórias e circuitos regionais: elegibilidade, vagas por mérito, calendários e formatos próprios, rankings e prêmios. Nenhum acesso artificial à elite.
 - [ ] Validar novas equipes e imagens, migração segura de saves, torneios e desempenho; publicar prévia testada.
-## P3 — mercado e gestão
+## P3 — mercado e gestão (0.56–0.57)
+- 0.56: folha mensal pelo calendário e migração retrocompatível; contratos, renovação, empréstimos, parcelas, cláusulas, moedas locais/euro, orçamento/fluxo inteligível, posições primárias/secundárias verificadas.
+- 0.57: treinador criado ao assumir clube real, PNG, anúncio 2D, coletivas opcionais, notícias da base/profissional, Copinha e outras competições de base simuladas, jovens reais com fonte, tutorial in-game.
+- 0.58: mapa CS visual e geometria/visibilidade com dados permitidos; revisão dos motores e QA de posição/escalação; imagem oficial prioridade transversal.
 - Negociações dinâmicas, empresários, desejos, salários, cláusulas, parcelamento, concorrência, empréstimos quando aplicáveis, balanço, patrocínios, delegação.
 - Futebol: hierarquia, diretoria, categorias de base, jovens, técnicos rivais, desempregado, acesso/rebaixamento.
 - CS: academia, scouting, analistas, estrutura, economia, mercado rival, tiers.
