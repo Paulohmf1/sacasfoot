@@ -1,4 +1,9 @@
 # Histórico
+## 0.52.0-preview.1 — 22/12/2026 — branch de integração, não publicado
+- CS: compra e tempo efetivo de kit, ajuste da retomada, linha de visão e ordens de suporte; testes de regra.
+- Sacasfoot: empréstimos após troca de clube, XI rival saudável com cobertura e crédito de gol seguro.
+- Cenas 2D específicas de futebol/CS, foto real ou custom, replay/pular/velocidade/preferência; demo WebGL da mesma contratação independente.
+- Testes Node VM e WebGL simulado; QA visual, Windows e saves antigos ainda pendentes.
 ## 0.51.0-preview.1 — 22/12/2026 — branch de integração, não publicado
 - CS: revisão do motor 0.50/0.51 e gestão rival, aplicada no portal e standalone.
 - Sacasfoot: numeração de camisas, sorteio/limpeza sem alterar idade, standalone de prévia.

@@ -4,11 +4,15 @@
 - [x] Combinar motor CS 0.50/0.51 e rivais com portal fixo e correções de futebol. Standalone futebol separado em channel-preview/football/game.html; CS em cs/app/index.html.
 - [x] Testar em Node VM também via portal. Registrar entradas, hashes, resultados e módulos de reprodução.
 - [ ] Revisar em navegador desktop/mobile: criação/carreira carregada, tutorial, elenco, numeração, mercado, partidas, mortes/placar, C4, smokes, dados antigos e PNGs. Instalar/testar Windows em canal de testes; não publicar sem aprovação.
-## P1 — motores e bugs (próximo checkpoint)
+## P1 — motores e bugs (em andamento)
+- [x] 0.52: kit de desarme, retomada, visibilidade e limpeza de callbacks; empréstimos, XI rival e crédito de gols.
+- [ ] Homologação visual e refinamento contrafactual de instruções individuais e gestão rival; manter prioridade.
 - CS: QA visual e regras de round, estabilidade de movimento e traçado pelos mapas reais, prevenção de flicks, economia/kit, compra, visibilidade, mortes, posição e comunicação baseada em eventos; instruções simples com impacto verificável e replay/analista.
 - Futebol: QA de partidas 2D, movimentação/posições/cobertura, IA dos adversários, substituições, formações e instruções que alteram decisões.
 - Testes contrafactuais com semente/estado iguais e instruções distintas; não garantir vitória por efeito artificial.
-## P2 — primeiras cenas
+## P2 — primeiras cenas (prévia entregue, homologação pendente)
+- [x] Primeiras cenas de contratação/empréstimo e anúncio de line-up; laboratório 2D/3D offline.
+- [ ] Validação visual/mobile, desempenho e extensão a outros eventos e caminhos de mercado.
 - Sacasfoot: anúncio/apresentação de contratação com número e foto do próprio save; coletiva interativa; vestiário e troféu.
 - CS: anúncio da line-up, entrada no palco, scrim, MVP.
 - Primeiro sistema de cenas 2D reutilizável e específicas por modalidade. Fotos/PNG do save, efeitos, ritmo, controle e pular. Não confundir cenas fictícias com fatos reais.

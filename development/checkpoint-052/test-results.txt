@@ -1,0 +1,73 @@
+PORTAL
+{ catalogChecks: 17, ageChecks: 200, numberChecks: 1, artists: 3 }
+FOOTBALL_CHANNEL
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+PORTAL_FOOTBALL
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+CS_STANDALONE
+{
+  count: 84,
+  orders: 84,
+  postPlant: 51,
+  results: {
+    'C4 desarmada': 50,
+    'Defesa eliminada': 11,
+    'C4 detonada': 18,
+    'Ataque eliminado': 5
+  },
+  fullMap: [ 11, 13 ],
+  rounds: 24,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+CS_FROM_PORTAL
+{
+  count: 84,
+  orders: 84,
+  postPlant: 51,
+  results: {
+    'C4 desarmada': 50,
+    'Defesa eliminada': 11,
+    'C4 detonada': 18,
+    'Ataque eliminado': 5
+  },
+  fullMap: [ 11, 13 ],
+  rounds: 24,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+{ footballChecks: 9, sceneChecks: 5 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+{ footballChecks: 9, sceneChecks: 5 }
+{
+  scriptsSyntax: 3,
+  geometryDrawCalls: 88,
+  cameraChanged: true,
+  webglFallback: true,
+  visualBrowser: false
+}
