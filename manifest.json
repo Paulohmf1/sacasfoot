@@ -1,7 +1,7 @@
 {
-  "version": "0.54.0",
+  "version": "0.54.1",
   "file": "game.html",
-  "sha256": "d816dd001b2d85fcbc972be9602a0123f47d68a20c5b29d4acff7e2c4940059e",
-  "size": 4201770,
-  "notes": "0.54.0 experimental: atualização autorizada para testes; revisão visual e correções em andamento."
+  "sha256": "a94e0fbe7af13ff9b4be61dd64aa32a3bd45f21f49ce89170a348c0fd3faabff",
+  "size": 4216603,
+  "notes": "0.54.1 experimental: correções de negociação, cenas, elenco, base e fluxo das partidas. Sem homologação Windows completa."
 }
