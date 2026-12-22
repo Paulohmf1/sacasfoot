@@ -1,30 +1,35 @@
 name: Atualizar dados das ligas
-
 on:
   schedule:
     - cron: '17 7 * * *'
   workflow_dispatch:
   push:
     branches: [data-run]
-
 permissions:
   contents: write
-
 concurrency: data
-
 jobs:
   data:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: previous
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: node scripts/fetch-leagues.mjs
-      - name: Fotos (Wikidata e Liquipedia)
-        run: node scripts/fetch-photos.mjs
+      - name: Fotos e escudos (catálogo validado)
+        id: photos
+        run: node scripts/photo-refresh.mjs
         continue-on-error: true
-        timeout-minutes: 40
+        timeout-minutes: 45
+      - name: Preservar catálogo anterior se a atualização de imagens falhar
+        if: steps.photos.outcome != 'success'
+        run: cp previous/data/photos.json out/data/photos.json
       - name: Gravar no ramo data
         run: |
           cd out

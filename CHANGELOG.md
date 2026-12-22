@@ -1,0 +1,27 @@
+# 0.54.1 experimental — 22/12/2026
+- Correções de teste do usuário: cenas, mercado, contratos, posição, base, seleção CS, consulta de elenco, fluxo de rounds e draft. Ver HANDOFF e TEST_FEEDBACK.
+- 0.54.0 experimental publicada nos canais de atualização Windows com autorização explícita.
+
+# Histórico
+## 0.54.0-preview.1 — 22/12/2026 — branch de integração / prévia separada
+- Cenas 2D refeitas (Sacasfoot/CS), fotos em proporção e sem upscale artificial, PNG customizado até 768 px e backup local maior. 3D suspenso.
+- Snapshot de imagens de 22/12 e seed CS de 80/250 URLs identificadas; processo de atualização/validação de todas as ligas e das 50 organizações, escudos e origem; candidato no CI, sem afirmar renovação integral.
+- Regressões e testes estáticos/mocks aprovados; Chromium e catálogo de rede pendentes.
+- Solicitada 0.55: mais times CS e campeonatos reais por tier/região, qualificatórias e Major.
+## 0.53.0-preview.1 — 22/12/2026 — branch de integração, não publicado
+- Sacasfoot: instruções individuais com efeito no posicionamento, seleção de passes/finalizações/recuperações e energia; promoção da base com cena.
+- CS: ordens distinguem pré e pós-plantio e lados, retake em dupla e prioridade de kit, registro por round; cena de destaque da equipe.
+- Testes contrafactuais e regressivos concluídos. Usuário rejeitou 3D geométrico e PNGs de baixa definição: suspender 3D e refinar 2D.
+## 0.52.0-preview.1 — 22/12/2026 — branch de integração, não publicado
+- CS: compra e tempo efetivo de kit, ajuste da retomada, linha de visão e ordens de suporte; testes de regra.
+- Sacasfoot: empréstimos após troca de clube, XI rival saudável com cobertura e crédito de gol seguro.
+- Cenas 2D específicas de futebol/CS, foto real ou custom, replay/pular/velocidade/preferência; demo WebGL da mesma contratação independente.
+- Testes Node VM e WebGL simulado; QA visual, Windows e saves antigos ainda pendentes.
+## 0.51.0-preview.1 — 22/12/2026 — branch de integração, não publicado
+- CS: revisão do motor 0.50/0.51 e gestão rival, aplicada no portal e standalone.
+- Sacasfoot: numeração de camisas, sorteio/limpeza sem alterar idade, standalone de prévia.
+- Portal: três minigames permanentes, capas autorais, persistência do Dado e Trajetória livre, pausa das entradas principais LoL/Valorant (dados mantidos).
+- Build modular exato, testes e documentação de continuidade Codex/Claude.
+- Homologação visual/mobile/saves antigos/Windows pendente.
+## 0.49.0 — 20/12/2026 — base anterior
+- Visual moderno do CS e tutorial in-game (commit ab9f5be).

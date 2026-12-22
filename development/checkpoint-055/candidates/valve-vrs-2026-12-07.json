@@ -1,0 +1,1439 @@
+{
+  "source": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/main/invitation/2026/standings_global_2026_12_07.md",
+  "snapshot": "2026-12-07",
+  "retrieved": "2026-12-22",
+  "kind": "official-invitation-ranking-snapshot-not-current-rosters",
+  "coverage": {
+    "totalSourceRows": 359,
+    "top": 100
+  },
+  "notes": [
+    "Candidate only; cross-check latest roster and images before importing. Roles/ratings not inferred from VRS.",
+    "Multiple registrations / nickname collisions require verification. Do not add same person to two teams without evidence."
+  ],
+  "teams": [
+    {
+      "standing": 1,
+      "points": 1959,
+      "name": "MOUZ",
+      "roster": [
+        "PR",
+        "Spinx",
+        "torzsi",
+        "xelex",
+        "xertioN"
+      ],
+      "existing": "MOUZ",
+      "recheck": false
+    },
+    {
+      "standing": 2,
+      "points": 1938,
+      "name": "FURIA",
+      "roster": [
+        "FalleN",
+        "KSCERATO",
+        "molodoy",
+        "YEKINDAR",
+        "yuurih"
+      ],
+      "existing": "FURIA",
+      "recheck": false
+    },
+    {
+      "standing": 3,
+      "points": 1863,
+      "name": "Vitality",
+      "roster": [
+        "flameZ",
+        "jL",
+        "mezii",
+        "ropz",
+        "ZywOo"
+      ],
+      "existing": "Team Vitality",
+      "recheck": false
+    },
+    {
+      "standing": 4,
+      "points": 1846,
+      "name": "BETBOOM",
+      "roster": [
+        "Boombl4",
+        "d1Ledez",
+        "Magnojez",
+        "S1ren",
+        "zorte"
+      ],
+      "existing": "BETBOOM",
+      "recheck": false
+    },
+    {
+      "standing": 5,
+      "points": 1845,
+      "name": "Spirit",
+      "roster": [
+        "donk",
+        "magixx",
+        "sh1ro",
+        "tN1R",
+        "zont1x"
+      ],
+      "existing": "Spirit",
+      "recheck": false
+    },
+    {
+      "standing": 6,
+      "points": 1790,
+      "name": "Aurora",
+      "roster": [
+        "Jimpphat",
+        "kyxsan",
+        "Wicadia",
+        "woxic",
+        "XANTARES"
+      ],
+      "existing": "Aurora",
+      "recheck": false
+    },
+    {
+      "standing": 7,
+      "points": 1762,
+      "name": "Natus Vincere",
+      "roster": [
+        "Aleksib",
+        "b1t",
+        "iM",
+        "makazze",
+        "w0nderful"
+      ],
+      "existing": "Natus Vincere",
+      "recheck": false
+    },
+    {
+      "standing": 8,
+      "points": 1740,
+      "name": "Falcons",
+      "roster": [
+        "karrigan",
+        "kyousuke",
+        "m0NESY",
+        "NiKo",
+        "TeSeS"
+      ],
+      "existing": "Falcons",
+      "recheck": false
+    },
+    {
+      "standing": 9,
+      "points": 1716,
+      "name": "The MongolZ",
+      "roster": [
+        "910",
+        "bLitz",
+        "cobrazera",
+        "nin9",
+        "Techno"
+      ],
+      "existing": "The MongolZ",
+      "recheck": false
+    },
+    {
+      "standing": 10,
+      "points": 1678,
+      "name": "FUT",
+      "roster": [
+        "dem0n",
+        "dziugss",
+        "Krabeni",
+        "SunPayus",
+        "xfl0ud"
+      ],
+      "existing": "FUT",
+      "recheck": false
+    },
+    {
+      "standing": 11,
+      "points": 1643,
+      "name": "G2",
+      "roster": [
+        "HeavyGod",
+        "huNter-",
+        "MATYS",
+        "NertZ",
+        "r1nkle"
+      ],
+      "existing": "G2 Esports",
+      "recheck": false
+    },
+    {
+      "standing": 12,
+      "points": 1626,
+      "name": "Nemiga",
+      "roster": [
+        "KaiR0N-",
+        "khaN",
+        "robo",
+        "syph0",
+        "Xant3r"
+      ],
+      "existing": "Nemiga",
+      "recheck": false
+    },
+    {
+      "standing": 13,
+      "points": 1600,
+      "name": "1win",
+      "roster": [
+        "ArtFr0st",
+        "Ax1Le",
+        "BELCHONOKK",
+        "fame",
+        "nafany"
+      ],
+      "existing": "1win",
+      "recheck": false
+    },
+    {
+      "standing": 14,
+      "points": 1574,
+      "name": "Ninjas in Pyjamas",
+      "roster": [
+        "adamb",
+        "Krimbo",
+        "sjuush",
+        "stavn",
+        "xKacpersky"
+      ],
+      "existing": "Ninjas in Pyjamas",
+      "recheck": false
+    },
+    {
+      "standing": 15,
+      "points": 1567,
+      "name": "PARIVISION",
+      "roster": [
+        "FL1T",
+        "HObbit",
+        "Jame",
+        "xiELO",
+        "zweih"
+      ],
+      "existing": "PARIVISION",
+      "recheck": false
+    },
+    {
+      "standing": 16,
+      "points": 1557,
+      "name": "Legacy",
+      "roster": [
+        "arT",
+        "dumau",
+        "latto",
+        "n1ssim",
+        "try"
+      ],
+      "existing": "Legacy",
+      "recheck": false
+    },
+    {
+      "standing": 17,
+      "points": 1554,
+      "name": "Astralis",
+      "roster": [
+        "phzy",
+        "ryu",
+        "siuhy",
+        "Staehr"
+      ],
+      "existing": "Astralis",
+      "recheck": true
+    },
+    {
+      "standing": 18,
+      "points": 1541,
+      "name": "100 Thieves",
+      "roster": [
+        "device",
+        "Gizmy",
+        "poiii",
+        "rain",
+        "sirah"
+      ],
+      "existing": "100 Thieves",
+      "recheck": false
+    },
+    {
+      "standing": 19,
+      "points": 1528,
+      "name": "Liquid",
+      "roster": [
+        "EliGE",
+        "Jorko",
+        "JT",
+        "malbsMd",
+        "NAF"
+      ],
+      "existing": "Liquid",
+      "recheck": false
+    },
+    {
+      "standing": 20,
+      "points": 1503,
+      "name": "BIG",
+      "roster": [
+        "blameF",
+        "faveN",
+        "gr1ks",
+        "JDC",
+        "tabseN"
+      ],
+      "existing": "BIG",
+      "recheck": false
+    },
+    {
+      "standing": 21,
+      "points": 1488,
+      "name": "MIBR",
+      "roster": [
+        "insani",
+        "LNZ",
+        "nqz",
+        "tomaszin",
+        "venomzera"
+      ],
+      "existing": "MIBR",
+      "recheck": false
+    },
+    {
+      "standing": 22,
+      "points": 1478,
+      "name": "fnatic",
+      "roster": [
+        "cairne",
+        "fEAR",
+        "jackasmo",
+        "jambo",
+        "mazay"
+      ],
+      "existing": "fnatic",
+      "recheck": false
+    },
+    {
+      "standing": 23,
+      "points": 1453,
+      "name": "B8",
+      "roster": [
+        "alex666",
+        "esenthial",
+        "kensizor",
+        "npl",
+        "s1zzi"
+      ],
+      "existing": "B8",
+      "recheck": false
+    },
+    {
+      "standing": 24,
+      "points": 1453,
+      "name": "HEROIC",
+      "roster": [
+        "Brollan",
+        "Chr1zN",
+        "MartinezSa",
+        "nilo",
+        "susp"
+      ],
+      "existing": "HEROIC",
+      "recheck": false
+    },
+    {
+      "standing": 25,
+      "points": 1452,
+      "name": "FlyQuest",
+      "roster": [
+        "aliStair",
+        "INS",
+        "jks",
+        "nettik",
+        "Vexite"
+      ],
+      "existing": "FlyQuest",
+      "recheck": false
+    },
+    {
+      "standing": 26,
+      "points": 1450,
+      "name": "Eternal Fire",
+      "roster": [
+        "jottAAA",
+        "Kvem",
+        "MisteM",
+        "regali",
+        "soulfly"
+      ],
+      "existing": "Eternal Fire",
+      "recheck": false
+    },
+    {
+      "standing": 27,
+      "points": 1438,
+      "name": "HOTU",
+      "roster": [
+        "dwushka",
+        "frontales",
+        "kade0",
+        "mizu",
+        "n0rb3r7"
+      ],
+      "existing": "HOTU",
+      "recheck": false
+    },
+    {
+      "standing": 28,
+      "points": 1404,
+      "name": "M80",
+      "roster": [
+        "JBa",
+        "Lake",
+        "s1n",
+        "slaxz-",
+        "Swisher"
+      ],
+      "existing": "M80",
+      "recheck": false
+    },
+    {
+      "standing": 29,
+      "points": 1401,
+      "name": "SINNERS",
+      "roster": [
+        "beastik",
+        "kisserek",
+        "MoDo",
+        "SHOCK",
+        "stressarN"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 30,
+      "points": 1400,
+      "name": "Luminosity",
+      "roster": [
+        "afro",
+        "AZUWU",
+        "lux",
+        "Rainwaker",
+        "yxngstxr"
+      ],
+      "existing": "Luminosity",
+      "recheck": false
+    },
+    {
+      "standing": 31,
+      "points": 1393,
+      "name": "FaZe",
+      "roster": [
+        "frozen",
+        "JBOEN",
+        "jcobbb",
+        "Neityu",
+        "Twistzz"
+      ],
+      "existing": "FaZe Clan",
+      "recheck": false
+    },
+    {
+      "standing": 32,
+      "points": 1383,
+      "name": "magic",
+      "roster": [
+        "AW",
+        "lattykk",
+        "MaSvAl",
+        "sFade8",
+        "tenzy"
+      ],
+      "existing": "magic",
+      "recheck": true
+    },
+    {
+      "standing": 33,
+      "points": 1377,
+      "name": "Virtus.pro",
+      "roster": [
+        "AquaRS",
+        "b1st",
+        "mir",
+        "Patsi",
+        "tO0RO"
+      ],
+      "existing": null,
+      "recheck": true
+    },
+    {
+      "standing": 34,
+      "points": 1363,
+      "name": "DENDELE",
+      "roster": [
+        "doc",
+        "gafolo",
+        "koala",
+        "maxxkor",
+        "rdnzao"
+      ],
+      "existing": "DENDELE",
+      "recheck": false
+    },
+    {
+      "standing": 35,
+      "points": 1357,
+      "name": "Sangal",
+      "roster": [
+        "adamS",
+        "bnox",
+        "Joey",
+        "puuha",
+        "R4DYX"
+      ],
+      "existing": "Sangal",
+      "recheck": false
+    },
+    {
+      "standing": 36,
+      "points": 1357,
+      "name": "Imperial",
+      "roster": [
+        "chelo",
+        "decenty",
+        "noway",
+        "saadzin",
+        "VINI"
+      ],
+      "existing": "Imperial",
+      "recheck": false
+    },
+    {
+      "standing": 37,
+      "points": 1338,
+      "name": "Envy",
+      "roster": [
+        "Graviti",
+        "Kursy",
+        "Lucky",
+        "Maka",
+        "misutaaa"
+      ],
+      "existing": "Envy",
+      "recheck": false
+    },
+    {
+      "standing": 38,
+      "points": 1337,
+      "name": "JiJieHao",
+      "roster": [
+        "0SAMAS",
+        "Bibu",
+        "CacaNito",
+        "m1N1",
+        "sinnopsyy"
+      ],
+      "existing": "JiJieHao",
+      "recheck": false
+    },
+    {
+      "standing": 39,
+      "points": 1328,
+      "name": "K27",
+      "roster": [
+        "clax",
+        "kashl1d",
+        "qw1nk1",
+        "X5G7V",
+        "xeedo"
+      ],
+      "existing": "K27",
+      "recheck": false
+    },
+    {
+      "standing": 40,
+      "points": 1325,
+      "name": "GamerLegion",
+      "roster": [
+        "FL4MUS",
+        "hypex",
+        "REZ",
+        "shalfey",
+        "Tauson"
+      ],
+      "existing": "GamerLegion",
+      "recheck": false
+    },
+    {
+      "standing": 41,
+      "points": 1314,
+      "name": "Wildcard",
+      "roster": [
+        "Cxzi",
+        "fr3nd",
+        "HexT",
+        "nEMANHA",
+        "reck"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 42,
+      "points": 1310,
+      "name": "BBL",
+      "roster": [
+        "IceBerg",
+        "leakz",
+        "MistR",
+        "NickyB",
+        "salazar"
+      ],
+      "existing": "BBL",
+      "recheck": true
+    },
+    {
+      "standing": 43,
+      "points": 1308,
+      "name": "9z",
+      "roster": [
+        "dgt",
+        "HUASOPEEK",
+        "luchov",
+        "max",
+        "meyern"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 44,
+      "points": 1308,
+      "name": "Lynn Vision",
+      "roster": [
+        "C4LLM3SU3",
+        "EmiliaQAQ",
+        "Starry",
+        "Westmelon",
+        "z4KR"
+      ],
+      "existing": "Lynn Vision",
+      "recheck": false
+    },
+    {
+      "standing": 45,
+      "points": 1279,
+      "name": "Inner Circle",
+      "roster": [
+        "cptkurtka023",
+        "Dawy",
+        "headtr1ck",
+        "onic",
+        "zeRRoFIX"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 46,
+      "points": 1263,
+      "name": "Nemesis",
+      "roster": [
+        "mag1k3Y",
+        "r3salt",
+        "Sdaim",
+        "SELLTER",
+        "tex1y"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 47,
+      "points": 1255,
+      "name": "Betclic",
+      "roster": [
+        "Brain47",
+        "Demho",
+        "ex1st",
+        "Prism",
+        "Qlocuu"
+      ],
+      "existing": "Betclic",
+      "recheck": false
+    },
+    {
+      "standing": 48,
+      "points": 1250,
+      "name": "BESTIA",
+      "roster": [
+        "buda",
+        "cass1n",
+        "drop",
+        "kauez",
+        "timo"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 49,
+      "points": 1248,
+      "name": "Alliance",
+      "roster": [
+        "avid",
+        "bobeksde",
+        "eraa",
+        "twist",
+        "upE"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 50,
+      "points": 1242,
+      "name": "SAW",
+      "roster": [
+        "ewjerkz",
+        "Jayy2s",
+        "krazy",
+        "MUTiRiS",
+        "story"
+      ],
+      "existing": "SAW",
+      "recheck": false
+    },
+    {
+      "standing": 51,
+      "points": 1236,
+      "name": "PRIVATE",
+      "roster": [
+        "1eeR",
+        "H4SAN4TOR",
+        "sh1nejezzz",
+        "sowalio",
+        "z1k4"
+      ],
+      "existing": "PRIVATE",
+      "recheck": false
+    },
+    {
+      "standing": 52,
+      "points": 1232,
+      "name": "Nuclear TigeRES",
+      "roster": [
+        "ayuki",
+        "Djon8",
+        "flouzer",
+        "senka",
+        "tronic"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 53,
+      "points": 1231,
+      "name": "BC.Game",
+      "roster": [
+        "asap",
+        "Magisk",
+        "mzinho",
+        "s1mple",
+        "Senzu"
+      ],
+      "existing": "BC.Game",
+      "recheck": false
+    },
+    {
+      "standing": 54,
+      "points": 1229,
+      "name": "Iberian Soul",
+      "roster": [
+        "Ag1l",
+        "alex",
+        "dav1g",
+        "mopoz",
+        "sausol"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 55,
+      "points": 1224,
+      "name": "Metizport",
+      "roster": [
+        "F1KU",
+        "forsyy",
+        "MaiL09",
+        "Plopski",
+        "stanislaw"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 56,
+      "points": 1219,
+      "name": "NRG",
+      "roster": [
+        "Grim",
+        "hallzerk",
+        "Jeorge",
+        "nitr0",
+        "Sonic"
+      ],
+      "existing": "NRG",
+      "recheck": false
+    },
+    {
+      "standing": 57,
+      "points": 1214,
+      "name": "Chinggis Warriors",
+      "roster": [
+        "cool4st",
+        "fury5k",
+        "ROUX",
+        "sk0R",
+        "tikuak"
+      ],
+      "existing": "Chinggis Warriors",
+      "recheck": false
+    },
+    {
+      "standing": 58,
+      "points": 1212,
+      "name": "paiN",
+      "roster": [
+        "biguzera",
+        "Rkzinho",
+        "saffee",
+        "snow",
+        "Tatu"
+      ],
+      "existing": "paiN",
+      "recheck": false
+    },
+    {
+      "standing": 59,
+      "points": 1205,
+      "name": "Nexus",
+      "roster": [
+        "fNk",
+        "HOLY",
+        "Nexius",
+        "s0und",
+        "shield"
+      ],
+      "existing": "Nexus",
+      "recheck": false
+    },
+    {
+      "standing": 60,
+      "points": 1204,
+      "name": "TYLOO",
+      "roster": [
+        "JamYoung",
+        "Jee",
+        "Mercury",
+        "Moseyuh",
+        "Zero"
+      ],
+      "existing": "TYLOO",
+      "recheck": false
+    },
+    {
+      "standing": 61,
+      "points": 1198,
+      "name": "FOKUS",
+      "roster": [
+        "Banjo",
+        "jocab",
+        "Matheos",
+        "podi",
+        "ztr"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 62,
+      "points": 1187,
+      "name": "Phantom",
+      "roster": [
+        "KEi",
+        "Kunai",
+        "Kylar",
+        "nicoodoz",
+        "TMB"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 63,
+      "points": 1174,
+      "name": "UNiTY",
+      "roster": [
+        "2high",
+        "Dytor",
+        "KWERTZZ",
+        "M1key",
+        "Sn0w"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 64,
+      "points": 1166,
+      "name": "Fluxo",
+      "roster": [
+        "dav1deuS",
+        "exit",
+        "kye",
+        "Ltz",
+        "zevy"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 65,
+      "points": 1164,
+      "name": "Voca",
+      "roster": [
+        "dare",
+        "junior",
+        "MarKE",
+        "nosraC",
+        "snav"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 66,
+      "points": 1143,
+      "name": "Black Phoenix",
+      "roster": [
+        "4X1s",
+        "karnez",
+        "MRcreed",
+        "Salazar",
+        "topo"
+      ],
+      "existing": null,
+      "recheck": true
+    },
+    {
+      "standing": 67,
+      "points": 1140,
+      "name": "WBT",
+      "roster": [
+        "DemQQ",
+        "Psycho",
+        "s4ltovsk1yy",
+        "Smash",
+        "tyr1k"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 68,
+      "points": 1127,
+      "name": "NEXVOID",
+      "roster": [
+        "AccuracyTG",
+        "erkaSt",
+        "MiQ",
+        "xerolte",
+        "Zesta"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 69,
+      "points": 1125,
+      "name": "RBLS",
+      "roster": [
+        "aragornN",
+        "arrozdoce",
+        "Icarus",
+        "Shr",
+        "stadodo"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 70,
+      "points": 1108,
+      "name": "Hype Tech",
+      "roster": [
+        "brutmonster",
+        "Cjoffo",
+        "Dragon",
+        "Kind0",
+        "VLDN"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 71,
+      "points": 1107,
+      "name": "FORZE Reload",
+      "roster": [
+        "HeCkBNk",
+        "interz",
+        "KusMe",
+        "Lack1",
+        "YumsaN"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 72,
+      "points": 1107,
+      "name": "PURE",
+      "roster": [
+        "aNdu",
+        "keen",
+        "Polbandana",
+        "POLO",
+        "tein"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 73,
+      "points": 1102,
+      "name": "5star",
+      "roster": [
+        "ariucle",
+        "clouden",
+        "hoolig4n",
+        "NEUZ",
+        "rate"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 74,
+      "points": 1099,
+      "name": "LUNTIKI",
+      "roster": [
+        "DAN9ARMATURA",
+        "pleynnn",
+        "SquEzxc",
+        "synyx",
+        "tw1sterzaza"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 75,
+      "points": 1081,
+      "name": "STATE",
+      "roster": [
+        "Altekz",
+        "kwezz",
+        "Queenix",
+        "sL1m3",
+        "Zanto"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 76,
+      "points": 1077,
+      "name": "SportsBetExpert",
+      "roster": [
+        "consti",
+        "Infinite",
+        "motm",
+        "Peeping",
+        "shane"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 77,
+      "points": 1076,
+      "name": "33",
+      "roster": [
+        "bluewh1te",
+        "executor",
+        "Raijin",
+        "shg",
+        "z1Nny"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 78,
+      "points": 1074,
+      "name": "Galorys",
+      "roster": [
+        "destiny",
+        "detr0ittJ",
+        "gbb",
+        "PKL",
+        "tomate"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 79,
+      "points": 1071,
+      "name": "BARCA",
+      "roster": [
+        "Alisson",
+        "divine",
+        "happ",
+        "pancc",
+        "zmb"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 80,
+      "points": 1064,
+      "name": "EYEBALLERS",
+      "roster": [
+        "dex",
+        "JW",
+        "KRIMZ",
+        "maxster",
+        "Ro1f"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 81,
+      "points": 1060,
+      "name": "INFINITE",
+      "roster": [
+        "Blytz",
+        "kyuubii",
+        "ScrunK",
+        "sl3nd",
+        "volt"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 82,
+      "points": 1058,
+      "name": "NAVI Junior",
+      "roster": [
+        "FAZERY",
+        "kodak",
+        "MahaR",
+        "skizzyee",
+        "yoki"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 83,
+      "points": 1053,
+      "name": "Omega",
+      "roster": [
+        "adai",
+        "Aldikon",
+        "Botpa1",
+        "dan4o",
+        "def1zer"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 84,
+      "points": 1042,
+      "name": "BRUTE",
+      "roster": [
+        "aidKiT",
+        "nbqq",
+        "oontoma",
+        "tAk",
+        "ZEDKO"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 85,
+      "points": 1038,
+      "name": "BASEMENT BOYS",
+      "roster": [
+        "kAlash",
+        "kr1vda",
+        "maggent",
+        "OWNER",
+        "Tr0ublE"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 86,
+      "points": 1037,
+      "name": "Inner Circle Academy",
+      "roster": [
+        "Flierax",
+        "L1seYoung",
+        "NaYz",
+        "Tamefear",
+        "Trou"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 87,
+      "points": 1034,
+      "name": "QUAZAR",
+      "roster": [
+        "gehji",
+        "kaiori",
+        "Ne1XXX",
+        "newt",
+        "Porya"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 88,
+      "points": 1032,
+      "name": "Spirit Academy",
+      "roster": [
+        "Kiryasoo",
+        "Netrix",
+        "s1nside",
+        "Tresh",
+        "VILBy"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 89,
+      "points": 1031,
+      "name": "Color",
+      "roster": [
+        "cronuss",
+        "lattykk",
+        "oz1k",
+        "Patsi",
+        "reyoz"
+      ],
+      "existing": null,
+      "recheck": true
+    },
+    {
+      "standing": 90,
+      "points": 1031,
+      "name": "Lazer Cats",
+      "roster": [
+        "Kiy0o",
+        "Magic",
+        "n0rths",
+        "nikitea",
+        "tripex17"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 91,
+      "points": 1029,
+      "name": "Alter Ego",
+      "roster": [
+        "adeX",
+        "Bloody",
+        "laxiee",
+        "PokemoN",
+        "shadiy"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 92,
+      "points": 1028,
+      "name": "WBT Academy",
+      "roster": [
+        "fl1peR",
+        "kL1o",
+        "marat2k",
+        "NxStep",
+        "tired73"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 93,
+      "points": 1028,
+      "name": "LAG",
+      "roster": [
+        "Bwills",
+        "Cryptic",
+        "djay",
+        "Sandman",
+        "SLIGHT"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 94,
+      "points": 1027,
+      "name": "NT",
+      "roster": [
+        "fakerealityy",
+        "Ryuzak1",
+        "ta9z",
+        "Woro2k",
+        "zogeN"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 95,
+      "points": 1018,
+      "name": "Butterfly",
+      "roster": [
+        "ayano",
+        "Forester",
+        "Kurama",
+        "nitzie",
+        "TRAVIS"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 96,
+      "points": 1017,
+      "name": "Acend",
+      "roster": [
+        "AwaykeN",
+        "REDSTAR",
+        "SHiPZ",
+        "Skrimo",
+        "SPELLAN"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 97,
+      "points": 1007,
+      "name": "PCIFIC",
+      "roster": [
+        "jresy",
+        "lugseN",
+        "mini",
+        "oyesil",
+        "rim3"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 98,
+      "points": 998,
+      "name": "ShindeN",
+      "roster": [
+        "abizz",
+        "guty",
+        "naz",
+        "reNTU",
+        "tom1jed"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 99,
+      "points": 997,
+      "name": "ex-INOX",
+      "roster": [
+        "El1an",
+        "finW",
+        "gooddeph",
+        "k0s",
+        "m1QUSE"
+      ],
+      "existing": null,
+      "recheck": false
+    },
+    {
+      "standing": 100,
+      "points": 997,
+      "name": "Without a Roof",
+      "roster": [
+        "autimatic",
+        "Brehze",
+        "CeRq",
+        "FaNg",
+        "Stewie2K"
+      ],
+      "existing": null,
+      "recheck": false
+    }
+  ],
+  "duplicates": [
+    [
+      "lattykk",
+      [
+        "magic",
+        "Color"
+      ]
+    ],
+    [
+      "patsi",
+      [
+        "Virtus.pro",
+        "Color"
+      ]
+    ],
+    [
+      "salazar",
+      [
+        "BBL",
+        "Black Phoenix"
+      ]
+    ]
+  ],
+  "sourceBlobSha": "097b3f23477ad4c5de3d48763538960a47ccf198"
+}

@@ -1,0 +1,55 @@
+name: Prévia 0.54 — imagens e cenas
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'development/checkpoint-054/**'
+      - 'scripts/photo-refresh.mjs'
+      - 'scripts/cs-image-seed.json'
+      - '.github/workflows/preview-054.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: preview-054-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bash development/checkpoint-054/run-tests.sh
+      - name: Instalar Chromium de teste
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+      - name: Testar cenas responsivas e PNG real no navegador
+        run: SACAS_ROOT="$GITHUB_WORKSPACE" node development/checkpoint-054/tests/visual.cjs
+  catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 48
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: previous
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar catálogo candidato (sem publicação)
+        env:
+          LEAGUES_PATH: previous/data/leagues.json
+          PREVIOUS_PHOTOS: previous/data/photos.json
+        run: node scripts/photo-refresh.mjs
+      - name: Guardar relatório e catálogo para homologação
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: photos-054-candidate
+          path: out/data/photos.json
+          if-no-files-found: warn

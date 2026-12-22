@@ -1,0 +1,613 @@
+{
+  "snapshot": "2026-12-17",
+  "description": "URLs do acervo 0.53; candidatos identificados, não verificados novamente em rede nesta versão.",
+  "rosters": [
+    {
+      "team": "Natus Vincere",
+      "players": [
+        "Aleksib",
+        "makazze",
+        "b1t",
+        "iM",
+        "w0nderful"
+      ]
+    },
+    {
+      "team": "FaZe Clan",
+      "players": [
+        "Twistzz",
+        "jcobbb",
+        "frozen",
+        "Neityu",
+        "JBOEN"
+      ]
+    },
+    {
+      "team": "Team Vitality",
+      "players": [
+        "apEX",
+        "flameZ",
+        "ropz",
+        "mezii",
+        "ZywOo"
+      ]
+    },
+    {
+      "team": "G2 Esports",
+      "players": [
+        "huNter-",
+        "MATYS",
+        "HeavyGod",
+        "NertZ",
+        "r1nkle"
+      ]
+    },
+    {
+      "team": "FURIA",
+      "players": [
+        "FalleN",
+        "YEKINDAR",
+        "KSCERATO",
+        "yuurih",
+        "molodoy"
+      ]
+    },
+    {
+      "team": "MOUZ",
+      "players": [
+        "PR",
+        "xertioN",
+        "xelex",
+        "Spinx",
+        "torzsi"
+      ]
+    },
+    {
+      "team": "Spirit",
+      "players": [
+        "magixx",
+        "donk",
+        "tN1R",
+        "zont1x",
+        "sh1ro"
+      ]
+    },
+    {
+      "team": "FUT",
+      "players": [
+        "Krabeni",
+        "xfl0ud",
+        "dem0n",
+        "dziugss",
+        "SunPayus"
+      ]
+    },
+    {
+      "team": "Aurora",
+      "players": [
+        "kyxsan",
+        "Wicadia",
+        "XANTARES",
+        "Jimpphat",
+        "woxic"
+      ]
+    },
+    {
+      "team": "Falcons",
+      "players": [
+        "karrigan",
+        "kyousuke",
+        "NiKo",
+        "TeSeS",
+        "m0NESY"
+      ]
+    },
+    {
+      "team": "The MongolZ",
+      "players": [
+        "bLitz",
+        "cobrazera",
+        "Techno",
+        "nin9",
+        "910"
+      ]
+    },
+    {
+      "team": "Legacy",
+      "players": [
+        "arT",
+        "dumau",
+        "latto",
+        "ksloks",
+        "try"
+      ]
+    },
+    {
+      "team": "Astralis",
+      "players": [
+        "siuhy",
+        "ryu",
+        "Anlelele",
+        "Staehr",
+        "phzy"
+      ]
+    },
+    {
+      "team": "Liquid",
+      "players": [
+        "JT",
+        "malbsMd",
+        "EliGE",
+        "NAF",
+        "Jorko"
+      ]
+    },
+    {
+      "team": "MIBR",
+      "players": [
+        "LNZ",
+        "insani",
+        "tomaszin",
+        "venomzera",
+        "nqz"
+      ]
+    },
+    {
+      "team": "Imperial",
+      "players": [
+        "VINI",
+        "chelo",
+        "decenty",
+        "noway",
+        "saadzin"
+      ]
+    },
+    {
+      "team": "BETBOOM",
+      "players": [
+        "Boombl4",
+        "zorte",
+        "S1ren",
+        "d1Ledez",
+        "Magnojez"
+      ]
+    },
+    {
+      "team": "1win",
+      "players": [
+        "Ax1Le",
+        "nafany",
+        "BELCHONOKK",
+        "fame",
+        "ArtFr0st"
+      ]
+    },
+    {
+      "team": "Nemiga",
+      "players": [
+        "KaiR0N-",
+        "Xant3r",
+        "robo",
+        "khaN",
+        "syph0"
+      ]
+    },
+    {
+      "team": "Ninjas in Pyjamas",
+      "players": [
+        "stavn",
+        "sjuush",
+        "Krimbo",
+        "adamb",
+        "xKacpersky"
+      ]
+    },
+    {
+      "team": "PARIVISION",
+      "players": [
+        "HObbit",
+        "FL1T",
+        "Jame",
+        "xiELO",
+        "zweih"
+      ]
+    },
+    {
+      "team": "Eternal Fire",
+      "players": [
+        "MisteM",
+        "regali",
+        "soulfly",
+        "Kvem",
+        "jottAAA"
+      ]
+    },
+    {
+      "team": "100 Thieves",
+      "players": [
+        "device",
+        "rain",
+        "Gizmy",
+        "sirah",
+        "poiii"
+      ]
+    },
+    {
+      "team": "BIG",
+      "players": [
+        "tabseN",
+        "JDC",
+        "faveN",
+        "blameF",
+        "gr1ks"
+      ]
+    },
+    {
+      "team": "B8",
+      "players": [
+        "alex666",
+        "npl",
+        "kensizor",
+        "esenthial",
+        "s1zzi"
+      ]
+    },
+    {
+      "team": "fnatic",
+      "players": [
+        "fEAR",
+        "jambo",
+        "jackasmo",
+        "cairne",
+        "mazay"
+      ]
+    },
+    {
+      "team": "HOTU",
+      "players": [
+        "n0rb3r7",
+        "kade0",
+        "mizu",
+        "dwushka",
+        "frontales"
+      ]
+    },
+    {
+      "team": "FlyQuest",
+      "players": [
+        "jks",
+        "aliStair",
+        "INS",
+        "Vexite",
+        "nettik"
+      ]
+    },
+    {
+      "team": "GamerLegion",
+      "players": [
+        "REZ",
+        "shalfey",
+        "Tauson",
+        "FL4MUS",
+        "hypex"
+      ]
+    },
+    {
+      "team": "HEROIC",
+      "players": [
+        "Brollan",
+        "nilo",
+        "susp",
+        "MartinezSa",
+        "Chr1zN"
+      ]
+    },
+    {
+      "team": "magic",
+      "players": [
+        "MaSvAl",
+        "lattykk",
+        "sFade8",
+        "AW",
+        "tenzy"
+      ]
+    },
+    {
+      "team": "TYLOO",
+      "players": [
+        "JamYoung",
+        "Jee",
+        "Mercury",
+        "L1haNg",
+        "Zero"
+      ]
+    },
+    {
+      "team": "M80",
+      "players": [
+        "slaxz-",
+        "Swisher",
+        "s1n",
+        "JBa",
+        "Lake"
+      ]
+    },
+    {
+      "team": "Luminosity",
+      "players": [
+        "Rainwaker",
+        "afro",
+        "lux",
+        "yxngstxr",
+        "AZUWU"
+      ]
+    },
+    {
+      "team": "DENDELE",
+      "players": [
+        "gafolo",
+        "koala",
+        "maxxkor",
+        "rdnzao",
+        "doc"
+      ]
+    },
+    {
+      "team": "Envy",
+      "players": [
+        "Maka",
+        "Lucky",
+        "misutaaa",
+        "Kursy",
+        "Graviti"
+      ]
+    },
+    {
+      "team": "Lynn Vision",
+      "players": [
+        "Westmelon",
+        "z4KR",
+        "Starry",
+        "EmiliaQAQ",
+        "C4LLM3SU3"
+      ]
+    },
+    {
+      "team": "Sangal",
+      "players": [
+        "adamS",
+        "bnox",
+        "puuha",
+        "R4DYX",
+        "Joey"
+      ]
+    },
+    {
+      "team": "NRG",
+      "players": [
+        "nitr0",
+        "Sonic",
+        "hallzerk",
+        "Grim",
+        "Jeorge"
+      ]
+    },
+    {
+      "team": "JiJieHao",
+      "players": [
+        "m1N1",
+        "sinnopsyy",
+        "Bibu",
+        "CacaNito",
+        "0SAMAS"
+      ]
+    },
+    {
+      "team": "Nexus",
+      "players": [
+        "shield",
+        "fNk",
+        "s0und",
+        "Nexius",
+        "HOLY"
+      ]
+    },
+    {
+      "team": "PRIVATE",
+      "players": [
+        "1eeR",
+        "H4SAN4TOR",
+        "sowalio",
+        "sh1nejezzz",
+        "z1k4"
+      ]
+    },
+    {
+      "team": "SAW",
+      "players": [
+        "MUTiRiS",
+        "story",
+        "ewjerkz",
+        "krazy",
+        "Jayy2s"
+      ]
+    },
+    {
+      "team": "BBL",
+      "players": [
+        "IceBerg",
+        "MistR",
+        "salazar",
+        "leakz",
+        "NickyB"
+      ]
+    },
+    {
+      "team": "K27",
+      "players": [
+        "clax",
+        "X5G7V",
+        "xeedo",
+        "kashl1d",
+        "qw1nk1"
+      ]
+    },
+    {
+      "team": "BC.Game",
+      "players": [
+        "s1mple",
+        "Magisk",
+        "asap",
+        "Senzu",
+        "mzinho"
+      ]
+    },
+    {
+      "team": "KOI",
+      "players": [
+        "alex",
+        "mopoz",
+        "sausol",
+        "dav1g",
+        "Ag1l"
+      ]
+    },
+    {
+      "team": "paiN",
+      "players": [
+        "biguzera",
+        "saffee",
+        "snow",
+        "gtw",
+        "Rkzinho"
+      ]
+    },
+    {
+      "team": "Chinggis Warriors",
+      "players": [
+        "sk0R",
+        "ROUX",
+        "cool4st",
+        "fury5k",
+        "tikuak"
+      ]
+    },
+    {
+      "team": "Betclic",
+      "players": [
+        "Demho",
+        "Prism",
+        "ex1st",
+        "Qlocuu",
+        "Brain47"
+      ]
+    }
+  ],
+  "portraits": {
+    "Aleksib": "https://img.navi.gg/players/2026/06/players-1778/navi_portrait/62765/Aleksib-840x1044.png",
+    "makazze": "https://img-cdn.hltv.org/playerbodyshot/U6KmIKHcqg2OpMrNn-Aqk6.png?ixlib=java-2.1.0&s=420f1bcb0e6943b68fafb5e2d933197c&w=400",
+    "b1t": "https://img.navi.gg/players/2026/06/players-1873/navi_portrait/62773/b1t-840x1044.png",
+    "iM": "https://img.navi.gg/players/2026/06/players-2562/navi_portrait/62777/iM-840x1044.png",
+    "w0nderful": "https://img.navi.gg/players/2026/06/players-5571/navi_portrait/62785/w0nderful-840x1044.png",
+    "Twistzz": "https://img-cdn.hltv.org/playerbodyshot/PCSINzcDefhizsF2uUomaJ.png?ixlib=java-2.1.0&s=cb5d369bbaa5de43e89ae8a2186396c9&w=400",
+    "jcobbb": "https://img-cdn.hltv.org/playerbodyshot/p7FT2lakYf81iut-tnKwq0.png?ixlib=java-2.1.0&s=6d4348f642b30fe80f136ac9ec6d463f&w=400",
+    "frozen": "https://img-cdn.hltv.org/playerbodyshot/pJ_qThD08hB8MZNHsO875O.png?ixlib=java-2.1.0&s=f5d55752ccaba22e6c089a4bbee4cfb5&w=400",
+    "Neityu": "https://img-cdn.hltv.org/playerbodyshot/KxkxUQbYS6RMJMSrUKaUK3.png?ixlib=java-2.1.0&s=7c622194105a46320d17d9d57c342f70&w=400",
+    "JBOEN": "https://img-cdn.hltv.org/playerbodyshot/0HyBziDA3NGKeczCJhp3pQ.png?ixlib=java-2.1.0&s=7ec6b57225290a445eb2898d1675fa86&w=400",
+    "apEX": "https://img-cdn.hltv.org/playerbodyshot/3M9h08qvl3YOsaRcAvKhs4.png?ixlib=java-2.1.0&s=c1acc9777d9e3165140548582e9bf1f5&w=400",
+    "flameZ": "https://img-cdn.hltv.org/playerbodyshot/LUQi5dX9boyO0uDadUGht5.png?ixlib=java-2.1.0&s=1c5c46fe41e79b19a69b479d8abbbb41&w=400",
+    "ropz": "https://img-cdn.hltv.org/playerbodyshot/YQ9kQQ3aop1JZQE9xJ140r.png?ixlib=java-2.1.0&s=d4c7a00036511e25b4854ba3d3af80ca&w=400",
+    "mezii": "https://img-cdn.hltv.org/playerbodyshot/7GVUrVLAQkgnuovRkk5Bxw.png?ixlib=java-2.1.0&s=00b346853396c35e5889b00be2766c99&w=400",
+    "ZywOo": "https://vitality.gg/cdn/shop/files/CS2_260109_ZYWOO_GAMEPACK__SevenOneThree_054_300dpi.png?v=1775893776&width=750",
+    "huNter-": "https://img-cdn.hltv.org/playerbodyshot/t1LYbcudTc6d2iau4tqN-8.png?ixlib=java-2.1.0&s=baabaae08e34d87461f3f42644f13957&w=400",
+    "MATYS": "https://img-cdn.hltv.org/playerbodyshot/JluNok7czCXoXiPwrhQjgk.png?ixlib=java-2.1.0&s=2eb8d06a59b4c48fb64a4312971c3e8f&w=400",
+    "HeavyGod": "https://img-cdn.hltv.org/playerbodyshot/W7ENc6jtdpnlJ98iCkLCFM.png?ixlib=java-2.1.0&s=56e496ebd7376bebbf57761369186fef&w=400",
+    "NertZ": "https://img-cdn.hltv.org/playerbodyshot/6NpXCWi632T7Ne7nO372ql.png?ixlib=java-2.1.0&s=a26996dd9356580421735171da527435&w=400",
+    "r1nkle": "https://img-cdn.hltv.org/playerbodyshot/6OpaX4K1fJ7yFMn-rtUrCV.png?ixlib=java-2.1.0&s=623d9bd7021fcb2f5ec3f84b075009c9&w=400",
+    "FalleN": "https://img-cdn.hltv.org/playerbodyshot/gQbb4I0TeHmxx7bYBOtd7T.png?ixlib=java-2.1.0&s=744dd676bd5ad23e4adfc8dc8fcbaa80&w=400",
+    "YEKINDAR": "https://img-cdn.hltv.org/playerbodyshot/IO3vEa2fT2qFPRlrPid7hf.png?ixlib=java-2.1.0&s=2826592c7787a70711b1ca5651ab25a7&w=400",
+    "KSCERATO": "https://cdn.furia.gg/experiences/portal/images/teams/cs2/portraits/kscerato.webp",
+    "yuurih": "https://img-cdn.hltv.org/playerbodyshot/ZapU9KMKIlH1bDpSlV6MO1.png?ixlib=java-2.1.0&s=09cb203041b92340db49939164bc6f99&w=400",
+    "molodoy": "https://img-cdn.hltv.org/playerbodyshot/oPoWLYFq87cIs2cYDo8id7.png?ixlib=java-2.1.0&s=26d135bacbf9f98ff775421c3ca2bf4c&w=400",
+    "PR": "https://img-cdn.hltv.org/playerbodyshot/qgtrIM6HuuODqC9t-Wk8Ns.png?ixlib=java-2.1.0&s=aa9a81234340db161c8e70674efb4c61&w=400",
+    "xertioN": "https://img-cdn.hltv.org/playerbodyshot/fyajl5mNcEXmcBR735_SCr.png?ixlib=java-2.1.0&s=5eb4ee913d12b260777a0fe446517287&w=400",
+    "xelex": "https://img-cdn.hltv.org/playerbodyshot/1jpQXLmNcxeWkS1BgNkb0W.png?ixlib=java-2.1.0&s=b7dd9785bef736421cdb863a32fd893a&w=400",
+    "Spinx": "https://img-cdn.hltv.org/playerbodyshot/vNVYnyrr0yEZri02irvEmg.png?ixlib=java-2.1.0&s=071cf47b32885a7968d22ce835ee574d&w=400",
+    "torzsi": "https://img-cdn.hltv.org/playerbodyshot/i6V2CCrNMUMwQyQMHavBVS.png?ixlib=java-2.1.0&s=cd485fa450acb9c39f6d17b0d960e5ab&w=400",
+    "magixx": "https://img-cdn.hltv.org/playerbodyshot/HrWpH_vGGmmidy_5NGYzot.png?ixlib=java-2.1.0&s=54f03db9912d953797325482ca72ccd1&w=400",
+    "donk": "https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&s=8e517263589f06013ef1459fe040ec82&w=400",
+    "tN1R": "https://img-cdn.hltv.org/playerbodyshot/ldyCGGQLnZ0aE9hjoomgs0.png?ixlib=java-2.1.0&s=86c8761d17d98a55a366777b5bd8fa12&w=400",
+    "zont1x": "https://img-cdn.hltv.org/playerbodyshot/V29V5S3QXOX7Q5AxiHoxYg.png?ixlib=java-2.1.0&s=2709cc2e952f739c63d835a9459fb550&w=400",
+    "sh1ro": "https://img-cdn.hltv.org/playerbodyshot/KrsTmqu-PCTaMrChcomGkg.png?ixlib=java-2.1.0&s=967fd451428681f693675db991bdf6c2&w=400",
+    "Krabeni": "https://img-cdn.hltv.org/playerbodyshot/tsJRXTst52OZqz1cmr3ybX.png?ixlib=java-2.1.0&s=4382e86e4d7de0b7f05a1ae28f56320c&w=400",
+    "xfl0ud": "https://img-cdn.hltv.org/playerbodyshot/Lvt9zeg7K0fiNBCDmlVlHh.png?ixlib=java-2.1.0&s=0e6f8b7a2350eec8671e5c47893b45d7&w=400",
+    "dem0n": "https://img-cdn.hltv.org/playerbodyshot/kqPYFhNMp8HGcvXBOJ0eGb.png?ixlib=java-2.1.0&s=5a40e0dee8f86aaae5fd66042f4da9a4&w=400",
+    "dziugss": "https://img-cdn.hltv.org/playerbodyshot/gcp66tbFcDqoJ9DhlcPet9.png?ixlib=java-2.1.0&s=eaab90bbbb89b62b3599d0c3c22ec722&w=400",
+    "SunPayus": "https://img-cdn.hltv.org/playerbodyshot/x36lh9rdVAcgz5azVxKED1.png?ixlib=java-2.1.0&s=6e37a3de5599b20dcb7fe3fb2af7d8c6&w=400",
+    "kyxsan": "https://img-cdn.hltv.org/playerbodyshot/J0y8JcMMhuMg9oZ5VhrrIp.png?ixlib=java-2.1.0&s=73d96af92e3e63ee59559bdcca2d7ffe&w=400",
+    "Wicadia": "https://img-cdn.hltv.org/playerbodyshot/Ewe2uyIIaNKBDTs_Zkv-PC.png?ixlib=java-2.1.0&s=0b4cbf6f3252f3233b39257551870f26&w=400",
+    "XANTARES": "https://img-cdn.hltv.org/playerbodyshot/9zPNSNo_4XxREmOgFhVWY8.png?ixlib=java-2.1.0&s=921783f5c5bd3d054acef1f62eb92dd5&w=400",
+    "Jimpphat": "https://img-cdn.hltv.org/playerbodyshot/YV17JXjtrMTI4G0LULROlE.png?ixlib=java-2.1.0&s=429021ee8e8ce7cfced630caa82ea4a2&w=400",
+    "woxic": "https://img-cdn.hltv.org/playerbodyshot/HwdtHmtO-pl5oKVeVJqhP1.png?ixlib=java-2.1.0&s=1565383f86356916f098e1969e0495d2&w=400",
+    "karrigan": "https://img-cdn.hltv.org/playerbodyshot/4nm-v1aawxy5SUrv81H9JZ.png?ixlib=java-2.1.0&s=5dd93d8662a38f7eae1780cc2ba7dbe7&w=400",
+    "kyousuke": "https://img-cdn.hltv.org/playerbodyshot/hkLE4eILVbTT3QigB1gFqp.png?ixlib=java-2.1.0&s=3e95d87dd9b57017eddaacb6777db1a2&w=400",
+    "NiKo": "https://img-cdn.hltv.org/playerbodyshot/ZPB6zop8FumkqqbHl8BGos.png?ixlib=java-2.1.0&s=a81b4da0555bb1f3599bd3ca854f5515&w=400",
+    "TeSeS": "https://img-cdn.hltv.org/playerbodyshot/8WRqHyjmzJ6HqrG6ZkQ1Vh.png?ixlib=java-2.1.0&s=49e132ae6b4902017caa625d9206bca3&w=400",
+    "m0NESY": "https://img-cdn.hltv.org/playerbodyshot/Xn6RSL5KIFiD6hXiBseskM.png?ixlib=java-2.1.0&s=f65656a3af86ed20f055cc25e35dc8e9&w=400",
+    "bLitz": "https://img-cdn.hltv.org/playerbodyshot/ChsqlvePYmnCEuv46YtUCc.png?ixlib=java-2.1.0&s=ee3c2b44e294e57926e8cc1925664b03&w=400",
+    "cobrazera": "https://img-cdn.hltv.org/playerbodyshot/Yr6yy6WMtva1NfrCNHqApO.png?ixlib=java-2.1.0&s=75f55ed08ac83ac7446d077d660f6272&w=400",
+    "Techno": "https://img-cdn.hltv.org/playerbodyshot/cJ4Q0dgnTFNrb6Gd1U-ZZo.png?ixlib=java-2.1.0&s=a5ddeea684dbe991894d6b2d9eabb2d0&w=400",
+    "nin9": "https://img-cdn.hltv.org/playerbodyshot/ueZwxEJvhVhKBM3TB-rUDL.png?ixlib=java-2.1.0&s=3d062f58eebd4d93d2e684407448a0cb&w=400",
+    "910": "https://img-cdn.hltv.org/playerbodyshot/tstnweWzL8qYTmluwME8qm.png?ixlib=java-2.1.0&s=af0cca741c88650683e3791522f946fe&w=400",
+    "arT": "https://img-cdn.hltv.org/playerbodyshot/1I6-Bmw60fFs08T0yIZGyk.png?ixlib=java-2.1.0&s=68a317eb2adf2f4049cb302e8b615c39&w=400",
+    "dumau": "https://img-cdn.hltv.org/playerbodyshot/maDe03TRmcl6znXP1m7E97.png?ixlib=java-2.1.0&s=e04283e73a8cbe8dee250713dfb5290e&w=400",
+    "latto": "https://img-cdn.hltv.org/playerbodyshot/GVLwX-b32ymwYlkIi8bxXT.png?ixlib=java-2.1.0&s=6858f68bd2717b69c92dc386603205f8&w=400",
+    "ksloks": "https://img-cdn.hltv.org/playerbodyshot/ijviscYTlK0Rpe1ILS4TjC.png?ixlib=java-2.1.0&s=2ec03bd1e5db614e3425e2895ed13bd6&w=400",
+    "try": "https://img-cdn.hltv.org/playerbodyshot/Uz1xO5knrhB-Y_rtofw2fn.png?ixlib=java-2.1.0&s=38be9e1cdc44da4f8dba01a549f34552&w=400",
+    "siuhy": "https://img-cdn.hltv.org/playerbodyshot/ofUYfMzSFIXBKy0Nmuu8_8.png?ixlib=java-2.1.0&s=b5efac7a107026c1cc04a02be9a5276e&w=400",
+    "ryu": "https://img-cdn.hltv.org/playerbodyshot/OaN_EwHXMvNUUEggfjAtJI.png?ixlib=java-2.1.0&s=a6adee93205e4f32a4db69de0d769181&w=400",
+    "Anlelele": "https://img-cdn.hltv.org/playerbodyshot/uGph2SXhhAJhMfz8E6UUU0.png?ixlib=java-2.1.0&s=7ed1da0691b3256acebe4a0b7c25f624&w=400",
+    "Staehr": "https://img-cdn.hltv.org/playerbodyshot/XggvhWbo2KMe7bOB6AoI86.png?ixlib=java-2.1.0&s=57569df51e24b0ebf6ce108b1ac05774&w=400",
+    "phzy": "https://img-cdn.hltv.org/playerbodyshot/5nOzaTt-TUzlshK2dSlRb6.png?ixlib=java-2.1.0&s=a13dc4060c581443c915ac52476767e4&w=400",
+    "JT": "https://img-cdn.hltv.org/playerbodyshot/f80kfFbSHORtnVaQz559ha.png?ixlib=java-2.1.0&s=839cb2658384cc872b6f0b64aec07f2e&w=400",
+    "malbsMd": "https://img-cdn.hltv.org/playerbodyshot/Jp6Y0b77HIJ_M7wBxjyzC1.png?ixlib=java-2.1.0&s=c6856869c9a5ff3c1b66a1eafa47c5fb&w=400",
+    "EliGE": "https://img-cdn.hltv.org/playerbodyshot/TcRKfhgP8gTZ4xt84bxvxw.png?ixlib=java-2.1.0&s=f418c7d4e203c35939d2c9ad7e03b499&w=400",
+    "NAF": "https://img-cdn.hltv.org/playerbodyshot/8PojZfV5ivnLrlQY8q55Lh.png?ixlib=java-2.1.0&s=bd5bc2458b41611b08d875ce468b3b7c&w=400",
+    "Jorko": "https://img-cdn.hltv.org/playerbodyshot/VdM4WgTpFOapNAwb4DCRR6.png?ixlib=java-2.1.0&s=0170385e15572d2f8288e09cfccb41fb&w=400",
+    "LNZ": "https://img-cdn.hltv.org/playerbodyshot/TCLjLd7ECpqwXpRMSXgn0Y.png?ixlib=java-2.1.0&s=fb61e86abbb773b8734ccf13cfbac31e&w=400",
+    "insani": "https://img-cdn.hltv.org/playerbodyshot/ahr2XJlGk-UU7V3UOtFvwd.png?ixlib=java-2.1.0&s=b4e9f92f5da6868806118cd4b0ae227a&w=400",
+    "tomaszin": "https://img-cdn.hltv.org/playerbodyshot/6-QQquZa6wHi2McLFNQDvH.png?ixlib=java-2.1.0&s=a34903ed6cf250c2314878a963c0da7f&w=400",
+    "venomzera": "https://img-cdn.hltv.org/playerbodyshot/-3fdPMoH4RebMdhWQ72i2O.png?ixlib=java-2.1.0&s=98c8c49a9cb4b7a2c55a8302e091dae3&w=400",
+    "nqz": "https://img-cdn.hltv.org/playerbodyshot/AAvHJ-yrDpW6YuaUsllly4.png?ixlib=java-2.1.0&s=1288f9523d362a4f4ab1dd54ca330c9b&w=400",
+    "VINI": "https://img-cdn.hltv.org/playerbodyshot/NVWPaqn56Bcj07kdrIHhi8.png?ixlib=java-2.1.0&s=1b469b6c2100f8d7c2f7a78e51c5247f&w=400",
+    "chelo": "https://img-cdn.hltv.org/playerbodyshot/vIfxljQALwzL52X8driYzf.png?ixlib=java-2.1.0&s=15c30d1afbb6fc315b966256b3d4bed1&w=400",
+    "decenty": "https://img-cdn.hltv.org/playerbodyshot/nPO-HMgRIfZ_38K3WoD0e6.png?ixlib=java-2.1.0&s=81638e2c2405639ef80213049b831c32&w=400",
+    "noway": "https://img-cdn.hltv.org/playerbodyshot/kIcrSzdBJ_sjcFzkFGnI6x.png?ixlib=java-2.1.0&s=597d642798c579043b809288c04a3894&w=400",
+    "saadzin": "https://img-cdn.hltv.org/playerbodyshot/nbNTf0bfICX3OwPrLetPNP.png?ixlib=java-2.1.0&s=9f7c5998519766dadd5f6641a0dccf70&w=400"
+  },
+  "crests": {
+    "Natus Vincere": "https://static-cdn.jtvnw.net/team-assets/navi-1c349a1dace44aaaadc96d6c8860ee00.png",
+    "FaZe Clan": "https://fazeproshop.com/cdn/shop/files/FAZE-RED_-1200x1200.webp?v=1747875485&width=600",
+    "Team Vitality": "https://owcdn.net/img/6466d79e1ed40.png",
+    "G2 Esports": "https://ssb.wiki.gallery/images/1/11/G2_logo.png",
+    "FURIA": "https://liquipedia.net/commons/images/a/aa/FURIA_Esports_allmode.png",
+    "MOUZ": "https://img-cdn.hltv.org/teamlogo/IejtXpquZnE8KqYPB1LNKw.svg?ixlib=java-2.1.0&s=7fd33b8def053fbfd8fdbb58e3bdcd3c",
+    "Spirit": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&s=40e66714687bec05ea422255b1c0099e&w=50",
+    "FUT": "https://img-cdn.hltv.org/teamlogo/Os71GAOy8KDuQFc0M8HE6O.png?ixlib=java-2.1.0&s=86f2bded6bcb7c690a42a62250ed69e7&w=50",
+    "Aurora": "https://img-cdn.hltv.org/teamlogo/yJzPNOeXlyiniNxanYJCrv.png?ixlib=java-2.1.0&s=2c08f70c2f2f8c2024a438ddcf19bbf1&w=50",
+    "Falcons": "https://img-cdn.hltv.org/teamlogo/4eJSkDQINNM6Tbs4WvLzkN.png?ixlib=java-2.1.0&s=d8c857ea47046f61eca695beab0d12ef&w=50",
+    "The MongolZ": "https://img-cdn.hltv.org/teamlogo/bRk2sh_tSTO6fq1GLhgcal.png?ixlib=java-2.1.0&s=8b08e53858eb817852ae74b30a30151d&w=50",
+    "Legacy": "https://img-cdn.hltv.org/teamlogo/RWbHH6RA8uGwJurGeLFvSr.png?ixlib=java-2.1.0&s=3d251032e156cab2f6df8c630ca29745&w=50",
+    "Astralis": "https://img-cdn.hltv.org/teamlogo/9bgXHp-oh1oaXr7F0mTGmd.svg?ixlib=java-2.1.0&s=f567161ab183001be33948b98c4b2067",
+    "Liquid": "https://img-cdn.hltv.org/teamlogo/JMeLLbWKCIEJrmfPaqOz4O.svg?ixlib=java-2.1.0&s=c02caf90234d3a3ebac074c84ba1ea62",
+    "MIBR": "https://img-cdn.hltv.org/teamlogo/sVnH-oAf1J5TnMwoY4cxUC.png?ixlib=java-2.1.0&s=b0ef463fa0f1638bce72a89590fbaddf&w=50",
+    "Imperial": "https://img-cdn.hltv.org/teamlogo/offXpEUnVMbg4c18JKyZ-v.png?ixlib=java-2.1.0&s=7fd70696fa7720a09e58d03c6b9cdc63&w=50"
+  },
+  "officialPages": {
+    "Natus Vincere": "https://navi.gg/en/teams/cs2",
+    "FURIA": "https://us.furia.gg/teams/cs2",
+    "Team Vitality": "https://vitality.gg/en-world/pages/teams/counter-strike-2",
+    "Liquid": "https://teamliquid.com/games/cs",
+    "MOUZ": "https://mousesports.com/category/teams/csgo-teams/"
+  }
+}

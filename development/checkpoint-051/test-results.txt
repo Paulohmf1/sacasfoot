@@ -1,0 +1,64 @@
+PORTAL
+{ catalogChecks: 17, ageChecks: 200, numberChecks: 1, artists: 3 }
+FOOTBALL_CHANNEL
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+PORTAL_FOOTBALL
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+CS_STANDALONE
+{
+  count: 84,
+  orders: 84,
+  postPlant: 53,
+  results: {
+    'C4 desarmada': 47,
+    'Defesa eliminada': 11,
+    'Ataque eliminado': 4,
+    'C4 detonada': 21,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 16, 14 ],
+  rounds: 30,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+CS_FROM_PORTAL
+{
+  count: 84,
+  orders: 84,
+  postPlant: 53,
+  results: {
+    'C4 desarmada': 47,
+    'Defesa eliminada': 11,
+    'Ataque eliminado': 4,
+    'C4 detonada': 21,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 16, 14 ],
+  rounds: 30,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}

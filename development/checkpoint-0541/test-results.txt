@@ -1,0 +1,112 @@
+{ catalogChecks: 17, ageChecks: 200, numberChecks: 1, artists: 3 }
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 10,
+  aggregate: [
+    { passes: 36, shots: 6, tackles: 10, used: 436.32 },
+    { passes: 41, shots: 11, tackles: 8, used: 522.72 },
+    { passes: 31, shots: 1, tackles: 12, used: 401.76 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 10,
+  aggregate: [
+    { passes: 36, shots: 6, tackles: 10, used: 436.32 },
+    { passes: 41, shots: 11, tackles: 8, used: 522.72 },
+    { passes: 31, shots: 1, tackles: 12, used: 401.76 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/channel-preview/football/game.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 62,
+  results: {
+    'C4 desarmada': 51,
+    'Defesa eliminada': 10,
+    'C4 detonada': 19,
+    'Ataque eliminado': 4
+  },
+  fullMap: [ 2, 13 ],
+  rounds: 15,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 62,
+  results: {
+    'C4 desarmada': 51,
+    'Defesa eliminada': 10,
+    'C4 detonada': 19,
+    'Ataque eliminado': 4
+  },
+  fullMap: [ 2, 13 ],
+  rounds: 15,
+  rules: 15
+}
+{
+  teams: 50,
+  series: 200,
+  maps: 465,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/cs/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+/workspace/scratch/51216e02f472/checkpoint0541/output/app/index.html { count: 82 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/cs/app/index.html { count: 71 }
+/workspace/scratch/51216e02f472/checkpoint0541/output/channel-preview/football/game.html { count: 11 }
