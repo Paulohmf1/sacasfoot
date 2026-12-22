@@ -1,4 +1,9 @@
 # Histórico
+## 0.54.0-preview.1 — 22/12/2026 — branch de integração / prévia separada
+- Cenas 2D refeitas (Sacasfoot/CS), fotos em proporção e sem upscale artificial, PNG customizado até 768 px e backup local maior. 3D suspenso.
+- Snapshot de imagens de 22/12 e seed CS de 80/250 URLs identificadas; processo de atualização/validação de todas as ligas e das 50 organizações, escudos e origem; candidato no CI, sem afirmar renovação integral.
+- Regressões e testes estáticos/mocks aprovados; Chromium e catálogo de rede pendentes.
+- Solicitada 0.55: mais times CS e campeonatos reais por tier/região, qualificatórias e Major.
 ## 0.53.0-preview.1 — 22/12/2026 — branch de integração, não publicado
 - Sacasfoot: instruções individuais com efeito no posicionamento, seleção de passes/finalizações/recuperações e energia; promoção da base com cena.
 - CS: ordens distinguem pré e pós-plantio e lados, retake em dupla e prioridade de kit, registro por round; cena de destaque da equipe.

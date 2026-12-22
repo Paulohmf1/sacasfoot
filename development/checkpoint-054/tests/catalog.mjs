@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {existsSync} from 'node:fs';
+const path=new URL('../scripts/photo-refresh.mjs',import.meta.url);
+const {refresh,officialPortraits,validUrl,imageMagic,checkImage}=await import(existsSync(path)?path:new URL('../../../scripts/photo-refresh.mjs',import.meta.url));
+const base='https://img.navi.gg/players/';
+const img=base+'new.png',old=base+'old.png',crest=base+'crest.png';
+const espn='https://a.espncdn.com/i/headshots/soccer/players/full/7.png';
+const seed={rosters:[{team:'Natus Vincere',players:['b1t','Missing','Known']}],portraits:{Known:old},crests:{'Natus Vincere':crest},officialPages:{'Natus Vincere':'https://navi.gg/en/teams/cs2'}};
+const leagues=[{code:'bra.1',teams:[{name:'A',logo:crest,players:[{id:'7',name:'New'},{id:'8',name:'Old'},{id:'9',name:'Nobody'}]}]},{code:'jpn.1',teams:[{name:'Z',players:[{id:'10',name:'New2',photo:img}]}]}];
+const previous={football:{'bra.1':{A:{Old:old}}},esports:{cs:{Known:old},lol:{Faker:old}},crests:{football:{},cs:{}}};
+assert.deepEqual(officialPortraits('<img alt="Valeriy (b1t)" src="'+img+'"><img alt="b1t Jr" src="'+old+'"><img alt="Missing" src="https://evil.invalid/x.png">',['b1t','Missing'],seed.officialPages['Natus Vincere']),{b1t:img});
+assert(!validUrl('https://img.navi.gg.evil.invalid/foo'));assert(!validUrl('file:///tmp/a.png'));
+const p=Buffer.alloc(24);p[0]=137;p.write('PNG',1);p.write('IHDR',12);p.writeUInt32BE(300,16);p.writeUInt32BE(420,20);assert(imageMagic(p));p.writeUInt32BE(1,16);assert(!imageMagic(p));assert(!imageMagic(Buffer.from('<html>not photo</html>')));
+assert(await checkImage(img,false,async()=>new Response(Buffer.from('RIFF0000WEBP'),{headers:{'content-type':'image/webp'}})));assert(!await checkImage(img,false,async()=>new Response('<html>',{headers:{'content-type':'text/html'}})));
+const c=await refresh({leagues,seed,previous,check:async(u)=>[img,espn,crest].includes(u),official:async()=>'<img alt="b1t" src="'+img+'">'});
+assert.deepEqual(c.stats.football,[3,4]);assert.deepEqual(c.stats.cs,[2,3]);assert.equal(c.stats.verified.football,2);assert.equal(c.stats.verified.cs,1);assert.equal(c.byId['7'],espn);assert.equal(c.football['jpn.1'].Z.New2,img);assert.equal(c.esports.lol.Faker,old);assert(!c.esports.cs.Missing);assert.equal(c.provenance.cs.Known.checked,null);assert.equal(c.crests.cs['Natus Vincere'],crest);
+const failed=await refresh({leagues,seed,previous:c,check:async()=>false,official:async()=>{throw Error('down')}});assert.equal(failed.stats.verified.cs,0);assert.equal(failed.esports.cs.b1t,img);assert.equal(failed.byId['7'],espn);
+console.log('Catálogo: 18 verificações; origem, identidade, todas as ligas, falha de servidor, acervo anterior, imagens inválidas e preservação LoL.');

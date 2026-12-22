@@ -1,0 +1,20 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const source=fs.readFileSync(process.argv[2],'utf8').split('<script>')[1].split('</script>')[0];
+const stub=new Proxy(function(){return stub},{get(t,k){if(k===Symbol.iterator)return function*(){};if(k===Symbol.toPrimitive)return ()=>'';if(k==='length')return 0;return stub}});
+const data=new Map(),ctx={console,atob,btoa,URL,scrollTo:stub,document:stub,navigator:stub,MutationObserver:stub,localStorage:{getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k)},location:stub,addEventListener:stub,setTimeout:stub,setInterval:stub,clearTimeout:stub,requestAnimationFrame:stub,matchMedia:stub,performance,URLSearchParams,Image:stub,fetch:async()=>({ok:false}),alert:stub};
+ctx.window=ctx;vm.createContext(ctx);vm.runInContext(source,ctx,{timeout:8000});
+const checks=vm.runInContext(`(()=>{
+ const a=(v,m)=>{if(!v)throw Error(m)};
+ a(PH32.updated==='2026-12-22T15:20:54.676Z','snapshot fonte');a(PH32.stats.football[0]===1471&&PH32.stats.cs[0]===80&&PH32.stats.cs[1]===250,'cobertura honesta');
+ const photo=PH32.esports.cs.b1t;a(validRemote54(photo)&&photo.includes('navi.gg'),'original real');a(!validRemote54('https://img.navi.gg.evil.com/p.png'),'host');a(!validRemote54('javascript:alert(1)'),'scheme');
+ const z=mergePhotoCatalog54(PH32,{updated:'2026-12-23T00:00:00Z',football:{},esports:{cs:{}}});a(Object.keys(z.esports.cs).length===80,'falha fonte não apaga fotos');a(mergePhotoCatalog54(PH32,{updated:'2020-01-01'})===PH32,'snapshot antigo');
+ const old='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a4V0AAAAASUVORK5CYII=';
+ a(isPhoto8(old)&&plain7(old),'legado');const prefix='data:image/png;base64,';const raw=atob(old.split(',')[1]);const big=prefix+btoa(raw+'a'.repeat(24000));a(isPhoto8(big)&&plain7(big),'foto maior no backup');a(!plain7('x'.repeat(12000)),'texto arbitrário não ganha limite');a(!isPhoto8(prefix+btoa(raw+'x'.repeat(40000))),'foto oversized');
+ const name='Atleta <X>',e={mode:'fm',kind:'sign',title:'NOVA CONTRATAÇÃO',name,club:'Clube',photo:customImage8(old,name,'s52-photo'),detail:'Camisa 10'};
+ const html=SacasScenes52.stageHTML(e);a(html.includes('s54-stage')&&html.includes(old)&&html.includes('Camisa 10')&&html.includes('&lt;X&gt;'),'cena e upload');
+ const no=SacasScenes52.stageHTML({mode:'cs',kind:'sign',name,title:'ROSTER',club:'A'});a(no.includes('SEM FOTO'),'sem substituto');
+ const h=portraitHTML54(photo,old,'b1t','s52-photo');a(h.includes('data-offline54')&&h.includes('photoError54'),'fallback único');a(!portraitHTML54('https://evil.invalid/img.png','','X','s52-photo'),'rejeita origem');
+ const properties={};SacasScenes52.pose({style:{setProperty:(k,v)=>properties[k]=v}},6500);a(properties['--copy']===1&&properties['--portrait']===1,'timeline');
+ return {checks:16,football:PH32.stats.football,cs:PH32.stats.cs,preview:true};
+})()`,ctx);
+console.log(process.argv[2],checks);

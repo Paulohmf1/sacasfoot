@@ -12,14 +12,20 @@
 - Futebol: QA de partidas 2D, movimentação/posições/cobertura, IA dos adversários, substituições, formações e instruções que alteram decisões.
 - Testes contrafactuais com semente/estado iguais e instruções distintas; não garantir vitória por efeito artificial.
 ## P2 — cenas 2D (prioridade de qualidade)
+- [x] 0.54: composição 2D específica com alta resolução quando fonte disponível, PNG de maior definição e catálogo candidato.
+- [ ] Revalidar todas as imagens via CI/inspeção; publicar o catálogo somente com relatório. Testar prévia visual e instaladores.
 - [x] 0.53: promoção da base do futebol e destaque da série CS.
-- [ ] Corrigir baixa definição das fotos, melhorar pipeline PNG e cenários 2D. Usuário rejeitou 3D estilizado; **suspender 3D até nova autorização.**
+- [x] Refinar pipeline PNG e cenário 2D; usuário rejeitou 3D estilizado. **Suspender 3D até nova autorização.**
 - [x] Primeiras cenas de contratação/empréstimo e anúncio de line-up; laboratório 2D/3D offline.
 - [ ] Validação visual/mobile, desempenho e extensão a outros eventos e caminhos de mercado.
 - Sacasfoot: anúncio/apresentação de contratação com número e foto do próprio save; coletiva interativa; vestiário e troféu.
 - CS: anúncio da line-up, entrada no palco, scrim, MVP.
 - Primeiro sistema de cenas 2D reutilizável e específicas por modalidade. Fotos/PNG do save, efeitos, ritmo, controle e pular. Não confundir cenas fictícias com fatos reais.
 - Protótipo 3D anterior permanece arquivado; não investir, não colocar na navegação e não migrar sem nova autorização.
+## Próximo checkpoint 0.55 — expansão CS
+- [ ] Corrigir seleção inicial (16) para oferecer as 50 organizações existentes e expandir por região, tier e academias com elencos reais verificados.
+- [ ] Calendário real de Major, tiers 1/2/3, qualificatórias e circuitos regionais: elegibilidade, vagas por mérito, calendários e formatos próprios, rankings e prêmios. Nenhum acesso artificial à elite.
+- [ ] Validar novas equipes e imagens, migração segura de saves, torneios e desempenho; publicar prévia testada.
 ## P3 — mercado e gestão
 - Negociações dinâmicas, empresários, desejos, salários, cláusulas, parcelamento, concorrência, empréstimos quando aplicáveis, balanço, patrocínios, delegação.
 - Futebol: hierarquia, diretoria, categorias de base, jovens, técnicos rivais, desempregado, acesso/rebaixamento.
