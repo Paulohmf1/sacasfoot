@@ -1,3 +1,20 @@
+# Handoff — 22/12/2026 • 0.53.0-preview.1
+## Base e publicação
+- Base exata e353f34a3326527b50891ab3245d18e5e6990a25 (0.52) na branch codex/checkpoint-051-integration, PR #1 em rascunho. Main permanece ab9f5be (0.49.0). Não mesclar, publicar canais estáveis ou gerar instaladores sem homologação. 
+- Laboratório anterior foi disponibilizado em Site privado separado, https://sacas-laboratorio-animacoes.smallsquirrel6.chatgpt.site. Não altera jogo público. Usuário avaliou negativamente qualidade das fotos e 3D geométrico. Decisão: **suspender 3D, priorizar qualidade 2D e fotos**. Protótipo 3D apenas arquivado no GitHub; substituir laboratório por prévia 2D quando pronta.
+## Mudanças
+- Sacasfoot: prancheta pausada tem instruções individuais equilibrado/apoiar ataque/proteger posição. Alteram coordenada no campo, seleção real de portadores/receptores/finalizadores/recuperadores por posição e distância, desgaste. Não somam chance direta de gol. Instrução vale apenas na partida, salva em orders53; goleiros e atletas fora de campo excluídos. Adicionada cena de promoção da base após sucesso (foto/PNG, número e identidade da carreira).
+- CS: ordens de posicionamento de ataque/defesa com descrição, janela de decisão pós-plantio, estado real de vivos/tempo/kit. TR cruza fogo, mantém posição perto da C4 ou busca cobertura mais afastada. CT cobertura, dupla ou priorização de kit próximo com tempo; não interrompe desarme já iniciado. Log real por round, sem bônus arbitrário por ordem. Destaque da série vitoriosa calculado no elenco do usuário por K-D+0,5A, não é MVP global; cena própria com estatísticas.
+- Nenhuma alteração de chaves de save, elencos reais ou canais estáveis. LoL/Valorant pausados.
+## Testes
+- Regressões 0.51/0.52 + 84 rounds por entrada, 123 ordens, 200 séries/465 mapas por entrada. 36 simulações de futebol de 36 minutos, 12 sementes x 3 ordens por entrada, 9 sementes com lances distintos; equilíbrio 43 passes/9 chutes/7 recuperações, apoio 49/13/5, proteger 35/4/10 (amostra, não garantia). Verificação de desgaste, coordenadas, validação, promoção PNG. 24 rounds adicionais por entrada, 11 janelas pós-plantio TR e 12 CT com registro efetivo. Regra de kit/tempo e destaque da equipe verificados. Teste WebGL simulado continua no histórico; não aprovar 3D.
+- Teste visual automatizado do laboratório privado bloqueado no login do navegador; publicação nativa confirmada, usuário avaliou visual e rejeitou o 3D. Sem homologação de web/mobile/Windows do jogo. 
+- Reproduzir por git worktree add --detach /tmp/sacas052 e353f34a3326527b50891ab3245d18e5e6990a25 ; node development/checkpoint-053/build.cjs /tmp/sacas052 /tmp/sacas053 ; bash development/checkpoint-053/run-tests.sh (no checkout atualizado).
+## Próximo checkpoint
+1. Corrigir qualidade de imagens e animações 2D, foco em fotos oficiais adequadas, sem esticar, sem substituto fictício da pessoa, sem desfigurar PNG. Melhorar pipeline de compressão mantendo saves portáveis e limites de armazenamento; novo teste de validação e qualidade.
+2. Refinar cenários, iluminação, narrativa de apresentação, visual de camisa e composição responsiva. 3D suspenso.
+3. Homologar prancheta/ordens em navegador desktop e celular, fixtures, save antigo, partidas, mercado, imagens e instalador Windows; continuar mercado avançado e gestão após qualidade visual.
+## Histórico anterior
 # Handoff — 22/12/2026 • 0.52.0-preview.1
 ## Base e publicação
 - GitHub Paulohmf1/sacasfoot. Branch existente codex/checkpoint-051-integration; PR #1 em rascunho. Base exata ed1e5d1e17d5990ceff212a16d6d37966d302fea (0.51.0-preview.1). Main não alterada (0.49.0).

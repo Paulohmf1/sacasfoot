@@ -1,4 +1,8 @@
 # Histórico
+## 0.53.0-preview.1 — 22/12/2026 — branch de integração, não publicado
+- Sacasfoot: instruções individuais com efeito no posicionamento, seleção de passes/finalizações/recuperações e energia; promoção da base com cena.
+- CS: ordens distinguem pré e pós-plantio e lados, retake em dupla e prioridade de kit, registro por round; cena de destaque da equipe.
+- Testes contrafactuais e regressivos concluídos. Usuário rejeitou 3D geométrico e PNGs de baixa definição: suspender 3D e refinar 2D.
 ## 0.52.0-preview.1 — 22/12/2026 — branch de integração, não publicado
 - CS: compra e tempo efetivo de kit, ajuste da retomada, linha de visão e ordens de suporte; testes de regra.
 - Sacasfoot: empréstimos após troca de clube, XI rival saudável com cobertura e crédito de gol seguro.
