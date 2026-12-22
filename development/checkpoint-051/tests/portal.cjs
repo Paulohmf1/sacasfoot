@@ -1,0 +1,38 @@
+const fs=require('fs'),vm=require('vm');
+const src=fs.readFileSync((process.argv[2]||'output/app/index.html'),'utf8').split('<script>')[1].split('</script>')[0];
+const stub=new Proxy(function(){return stub},{get(t,k){if(k===Symbol.iterator)return function*(){};if(k===Symbol.toPrimitive)return ()=>'';if(k==='length')return 0;return Reflect.get(t,k)||stub}});
+const html={innerHTML:'',querySelector:()=>null,querySelectorAll:()=>[],insertAdjacentHTML(_,x){this.innerHTML+=x}};
+const search={value:''};
+const doc=new Proxy({querySelector:s=>s==='#view'?html:s==='#search'?search:null,querySelectorAll:()=>[],body:stub},{get(t,k){return Reflect.get(t,k)||stub}});
+const data=new Map();
+const ctx={console,document:doc,navigator:stub,MutationObserver:stub,localStorage:{getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k)},location:stub,scrollTo:stub,addEventListener:stub,setTimeout:stub,setInterval:stub,clearTimeout:stub,requestAnimationFrame:stub,matchMedia:stub,performance,URLSearchParams,Image:stub,fetch:async()=>({ok:false}),alert:stub,confirm:()=>true};
+ctx.window=ctx;vm.createContext(ctx);vm.runInContext(src,ctx,{timeout:8000});
+console.log(vm.runInContext(`(()=>{
+ const assert=(x,m)=>{if(!x)throw Error(m)};
+ assert(SACAS12.target==='portal','portal');
+ page='home';render();
+ assert(view.innerHTML.includes('Dado de Craques')&&view.innerHTML.includes('Trajetória')&&view.innerHTML.includes('Da Base ao Topo'),'três jogos');
+ assert(!view.innerHTML.includes('Quatro jogos novos todo dia'),'sem diária');
+ assert(!view.innerHTML.includes('Outros jogos e desafios'),'catalogo reduzido');
+ assert(!view.innerHTML.includes("esOpen('lol')")&&!view.innerHTML.includes("esOpen('val')"),'managers em pausa');
+ page='games';filter='Todos';search.value='';render();
+ assert((view.innerHTML.match(/class="fixed-card52"/g)||[]).length===3,'3 cards');
+ assert((view.innerHTML.split('data:image/png;base64,').slice(1)).length===3,'3 PNGs');
+ search.value='trajetória';render();assert((view.innerHTML.match(/class="fixed-card52"/g)||[]).length===1,'busca');
+ search.value='';filter='E-sports';render();assert((view.innerHTML.match(/class="fixed-card52"/g)||[]).length===1,'filtro');
+ filter='Todos';openFixedDado52();assert(D36.daily===false&&D36.s.phase==='setup','inicio fixo');
+ d42go();d42roll();let a=JSON.stringify(D36.s),meta=JSON.parse(localStorage.getItem(DADO_KEY52));
+ assert(meta.state.di===1&&meta.state.re===2,'persistencia draft');
+ let expected=D36.r();D36.s=null;D36.r=null;Date.now=()=>9e12;openFixedDado52();
+ assert(JSON.stringify(D36.s)===a,'continua apos virada de dia e reload');
+ assert(D36.r()===expected,'rng recuperada');
+ assert(!view.innerHTML.includes('Desafio do dia'),'sem diaria no dado');
+ cs=null;careerNew6('daily','20260101');assert(cs.mode6==='casual','link antigo vira livre');
+ assert(!view.innerHTML.includes('Desafio do dia'),'sem diaria na trajetoria');
+ let deck=JSON.stringify(cs.deck);cs.mode6='daily';careerDraw();assert(cs.mode6==='casual'&&JSON.stringify(cs.deck)===deck,'deck preservado');
+ quickOpen11();assert(!view.innerHTML.includes("quickOpen11('lol')")&&!view.innerHTML.includes("quickOpen11('val')"),'carreira esports pausados');
+ clubDraft={players:[{age:17,role:'GOL'},{age:31,role:'ATA'},{age:null,role:'MEI'},{age:45,role:'DEF'}]};clubDraftView=()=>{};const ages=clubDraft.players.map(p=>p.age);
+ for(let i=0;i<100;i++){rollAll46();assert(JSON.stringify(clubDraft.players.map(p=>p.age))===JSON.stringify(ages),'idade sorteada');clear46();assert(JSON.stringify(clubDraft.players.map(p=>p.age))===JSON.stringify(ages),'idade limpa')}
+ const p=[{id:1,num22:9},{id:2,num22:10}];const d=numberDraft51(p);assert(swapNumber51(d,1,10)&&d[1]===10&&d[2]===9,'troca de numero no portal');
+ return {catalogChecks:17,ageChecks:200,numberChecks:1,artists:3};
+})()`,ctx,{timeout:10000}));

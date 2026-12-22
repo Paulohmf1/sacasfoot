@@ -1,0 +1,25 @@
+# Roadmap aprovado
+## P0 — checkpoint de integração da 0.51
+- [x] Conferir 0.49.0 / ab9f5be e origem de todas as três prévias.
+- [x] Combinar motor CS 0.50/0.51 e rivais com portal fixo e correções de futebol. Standalone futebol separado em channel-preview/football/game.html; CS em cs/app/index.html.
+- [x] Testar em Node VM também via portal. Registrar entradas, hashes, resultados e módulos de reprodução.
+- [ ] Revisar em navegador desktop/mobile: criação/carreira carregada, tutorial, elenco, numeração, mercado, partidas, mortes/placar, C4, smokes, dados antigos e PNGs. Instalar/testar Windows em canal de testes; não publicar sem aprovação.
+## P1 — motores e bugs (próximo checkpoint)
+- CS: QA visual e regras de round, estabilidade de movimento e traçado pelos mapas reais, prevenção de flicks, economia/kit, compra, visibilidade, mortes, posição e comunicação baseada em eventos; instruções simples com impacto verificável e replay/analista.
+- Futebol: QA de partidas 2D, movimentação/posições/cobertura, IA dos adversários, substituições, formações e instruções que alteram decisões.
+- Testes contrafactuais com semente/estado iguais e instruções distintas; não garantir vitória por efeito artificial.
+## P2 — primeiras cenas
+- Sacasfoot: anúncio/apresentação de contratação com número e foto do próprio save; coletiva interativa; vestiário e troféu.
+- CS: anúncio da line-up, entrada no palco, scrim, MVP.
+- Primeiro sistema de cenas 2D reutilizável e específicas por modalidade. Fotos/PNG do save, efeitos, ritmo, controle e pular. Não confundir cenas fictícias com fatos reais.
+- Protótipo 3D isolado da MESMA apresentação de contratação com personagem e ambiente 3D de verdade, sequências comparáveis. Medir fluidez, carga, mobile e manutenção. Não migrar sem aprovação.
+## P3 — mercado e gestão
+- Negociações dinâmicas, empresários, desejos, salários, cláusulas, parcelamento, concorrência, empréstimos quando aplicáveis, balanço, patrocínios, delegação.
+- Futebol: hierarquia, diretoria, categorias de base, jovens, técnicos rivais, desempregado, acesso/rebaixamento.
+- CS: academia, scouting, analistas, estrutura, economia, mercado rival, tiers.
+## P4 — personalidades e bastidores
+- Simulação fictícia de ambição, disciplina, liderança, lealdade, profissionalismo, reação à pressão; moral e confiança. Decisões, efeitos mensuráveis e delegação; detalhe opcional.
+## P5 — dados e refinamento
+- Atualizações por janela com fontes autorizadas e validação, dados versionados, editor, fotos/escudos oficial/permitido, competições reais e mais clubes/times por tier. Não alterar saves em andamento.
+- Refinar só os minigames existentes; leilão e fantasy futuros. Outros managers pausados, sem perda de dados.
+- Homologação web/mobile/offline/Windows, testes regressivos e posterior avaliação de nuvem e multiplayer.
