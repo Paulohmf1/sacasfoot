@@ -1,7 +1,7 @@
 {
-  "version": "0.58.1",
+  "version": "0.59.0",
   "file": "game.html",
-  "sha256": "8b32ba47823c87e6095d8ede6e3ad3ad9833f81e15432f51d0d9dc6aa3069a82",
-  "size": 4426586,
-  "notes": "0.58.1 experimental — mercado/contratos e navegação; contratos e busca conferidos no navegador; Windows pendente."
+  "sha256": "9b88ca19e6718876661da3bed543027bbf248874308dcf93f9c5d0ad1137d458",
+  "size": 4428015,
+  "notes": "0.59.0 experimental — melhorias na IA de partida; testes lógicos aprovados, QA visual/Windows pendente."
 }
