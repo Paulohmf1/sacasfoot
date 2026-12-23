@@ -46,3 +46,6 @@
 .s61-missing.s52-logo,.s61-missing.goalcrest060{background:transparent}
 @media(max-width:620px){.s61-stage{padding:10px 14px;gap:0 10px;height:clamp(355px,99vw,425px)}.s61-stage .s52-title{font-size:16px}.s61-stage .s52-player{font-size:clamp(23px,6vw,38px)}.s61-stage .s61-detail{padding:7px;gap:5px;margin-top:4px}.s61-stage .s61-detail svg{width:30px;height:30px}.s61-sub{font-size:12px}.s61-ident{font-size:11px}.s61-ident .s52-logo{width:26px;height:26px}.s61-lineup .s61-line{gap:3px}.s61-lineup .s54-member-label{padding:4px 0}.s61-stage.s61-lineup .s54-member-label b{font-size:10px}.s61-stage .s61-photo-frame{min-height:0}.s61-title .s61-trophy{transform:scale(.65);transform-origin:center}.s61-press .s61-props{inset:72% 5% auto 50%;height:30px}.s61-press .mic{height:24px}.s61-press .mic:nth-child(2){height:32px}}
 @media(prefers-reduced-motion:reduce){.s61-stage .s61-set,.s61-stage .s61-copy,.s61-stage .s61-portrait,.s61-stage .s61-member{transform:none!important;opacity:1!important}.s61-stage .s61-light{display:none}}
+/* The manager hides its own global header; the scene toolbar must remain visible. */
+.s52-overlay .s52-dialog>.s52-toolbar{display:flex!important;position:sticky;top:0;z-index:50;visibility:visible!important}
+.s52-overlay .s52-toolbar>[data-s52=skip]{display:inline-flex!important;visibility:visible!important}
