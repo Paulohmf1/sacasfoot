@@ -1,3 +1,6 @@
+# 0.59.0 experimental — 23/12/2026
+- Passe espacial e pressão, finalização pelo receptor, deslocamento natural da bola. CS: retirada inteligente em retomada inviável, cegueira e cobertura. QA lógico aprovado, demais limites no HANDOFF.
+
 # 0.58.1 experimental — 23/12/2026
 - Mercado: filtro de idade/clube/posição/verba, pedido inicial consistente com a negociação, perfil e navegação compactos; contratos com validação e projeção de folha.
 - CS: trajetórias interpoladas por distância, HUD vivos, sem clamp/oscilações artificiais de direção. Testes e limites no HANDOFF.

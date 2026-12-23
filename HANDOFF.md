@@ -1,3 +1,9 @@
+# Checkpoint 0.59.0 experimental — 23/12/2026
+- Futebol: escolha de passe usa distância, interceptação e pressão local, ritmo e construção; bola chega ao receptor, portador renderizado junto à bola; finalização do receptor em zona ofensiva; xG depende da posição e pressão. Motor continua discreto, amostra teve 45 gols/40 jogos (calibrar maior volume e realismo), não física contínua.
+- CS: tempo de rota navegável + tempo de desarme decide quando abandonar retake e guardar equipamento; retirada tem destino de baixo risco; flash bloqueia visão de movimento; apoio deixa espaço ao desarmador. Rotação e regras anteriores preservadas. Não há novos mapas/equipes, dano de explosão ou evolução completa da economia nesta entrega.
+- QA: 80 partidas (40 por HTML), 4936 passes, 678 chutes, 90 gols; 168 rounds (84 por HTML), 66 saves, 18 rotações, 838 ticks contestados, 70 desarmes; regressão 0.51–0.55 e teste de mercado/competição incluído. Sem QA visual, Windows/mobile nem auditoria de fotos. Próximo 0.60: regulamentos reais, base e mercado internacional; 0.61 imagens e cenas 2D, manter revisão IA. Tripo, LoL, Valorant pausados. Claude pode modificar todo código e design; preservar saves e histórico.
+- Reproduzir python development/checkpoint-059/build.py BASE OUTPUT, base 0.58.1; testes spatial059.cjs e rounds059.cjs. Publicação pendente até nota de distribuição.
+
 # Publicação 0.58.1 — 23/12/2026
 - Portal oficial publicado, Sites versão 20, source 7e0b279dd2dca5866e6752585ff665380dacf163. Quatro refs promovidas com lease: game e game-beta fcc37ecd2287a078e1bed7603c39aba028f68a46; cs-game e cs-game-beta 8126b51fc29204a942832c6fc2fca61f8e2e6c39. Não há novo EXE homologado. Imagens, QA Windows/mobile/CS visual pendentes. Próximo 0.59.
 

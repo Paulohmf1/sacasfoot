@@ -1,3 +1,7 @@
+# 0.59.0 experimental
+- [x] Passe espacial, autoria de finalização e retomada/retirada CS por tempo de rota. Testes de lógica e regressão.
+- [ ] 0.60 regulamentos, calendários, mercado internacional e universo de base; 0.61 imagens e cenas 2D. Homologação e calibração do motor seguem pendentes.
+
 # 0.58.1 — 23/12/2026
 - [x] Refinar mercado e contratos, navegação e correções visuais pontuais no CS.
 - [ ] 0.59: IA de partida dos dois managers, teste contrafactual e visual/Windows.

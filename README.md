@@ -6,7 +6,7 @@ Manager de futebol do Tá de Sacas para Windows, com atualização automática.
 
 **[Jogar Tá de Sacas online](https://sacas-play.smallsquirrel6.chatgpt.site/)** · [Instaladores Windows](https://github.com/Paulohmf1/sacasfoot/releases)
 
-[Endereços oficiais e checklist de publicação](LINKS.md). O GitHub é a fonte do código; o portal acima é o único endereço de distribuição web. Prévia de Claude e laboratório não são produção. O checkpoint integrado atual é [codex-0562-experimental](https://github.com/Paulohmf1/sacasfoot/tree/codex-0562-experimental), versão 0.56.2 experimental. A branch main contém uma base anterior; consulte o HANDOFF do checkpoint antes de desenvolver.
+[Endereços oficiais e checklist de publicação](LINKS.md). O GitHub é a fonte do código; o portal acima é o único endereço de distribuição web. Prévia de Claude e laboratório não são produção. O checkpoint integrado atual é [codex-059-experimental](https://github.com/Paulohmf1/sacasfoot/tree/codex-059-experimental), versão 0.59.0 experimental. A branch main contém uma base anterior; consulte o HANDOFF do checkpoint antes de desenvolver.
 
 ## Como sai uma versão nova
 
