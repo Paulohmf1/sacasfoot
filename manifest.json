@@ -1,7 +1,7 @@
 {
-  "version": "0.56.0",
+  "version": "0.56.1",
   "file": "game.html",
-  "sha256": "d9027afedcb9a166175a1201d82691b2a9614b05644481f637aa6f00785b4962",
-  "size": 4230659,
-  "notes": "0.56 experimental: posições e 13 formações integradas, editor de posições, folha mensal e painel de finanças. QA Windows/visual pendente."
+  "sha256": "6235add84bfcd1e698e6ce174d2d16460b52f69298bb1f7f32e85a1ac1f8da98",
+  "size": 4274814,
+  "notes": "0.56.1 experimental: contratos, 17 janelas, pré-jogo, uniformes alternativos, instruções por posição, parcelas, atualização visual. QA Windows pendente."
 }
