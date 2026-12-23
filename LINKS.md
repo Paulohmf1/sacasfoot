@@ -30,4 +30,4 @@ O portal contém os jogos disponíveis. O instalador de cada manager consulta se
 Em 23/12/2026: portal e quatro canais confirmados em 0.56.1 experimental. Não equivale à homologação geral de gameplay, imagens, dados ou Windows.
 
 
-0.56.2: candidata validada em lógica; confirmar os quatro manifestos e Sites antes de declarar publicação completa.
+0.56.2: quatro manifestos e Sites versão 18 confirmados; QA lógica e backup local aprovados. Homologação visual/Windows pendente.

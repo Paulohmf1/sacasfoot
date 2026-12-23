@@ -1,3 +1,10 @@
+# Publicação 0.56.2 — 23/12/2026
+- Portal canônico publicado com sucesso, Sites versão 18, commit de hospedagem `084b3023a135b4d886b2923518729ebee77a2332`; fonte GitHub `514df5f40cec5408bb2146d7856f1e28b83978ba`.
+- Quatro manifestos confirmados em 0.56.2: futebol `942185b5b47b0aeade2b1381653783614164293b`; CS `1eb5a8e715b2184ef68b442e37a056d1ae84d40c`. Hashes correspondem aos blobs enviados. D1/origem preservados; testes locais de backup e API passaram. Atualiza jogo no instalador compatível, não é novo EXE homologado.
+- Claude pode revisar/reformular/manter/remover as propostas visuais. Pendentes: escolha visual final, configuração de mundo e pré-temporada, 0.57/0.58. Sem homologação visual/Windows.
+
+---
+
 # 0.56.2 experimental — 23/12/2026
 Base integrada codex-0561-experimental 03f76a8f5bf70399699e3bd4e27da4fd8c39b435; canais anteriores futebol 179a5d47 e CS 73513da7. Claude mantém supervisão do projeto e pode reformular, retirar, melhorar ou manter qualquer recurso; não sobrescrever saves, trabalho alheio ou história.
 ## Alterações
