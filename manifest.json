@@ -1,7 +1,7 @@
 {
-  "version": "0.56.2",
+  "version": "0.58.0",
   "file": "game.html",
-  "sha256": "1dd8d6748ff91884792fda33345f76be511c7746ab3daf6e738efdd4c706c799",
-  "size": 4295331,
-  "notes": "0.56.2 experimental: coerência espacial de gols, escalação interativa, painel de elenco, mercado e competição. QA visual e Windows pendentes."
+  "sha256": "f5574131c1e5673b0a9140ac444b84cc139d718819cad1d1dc26baf81c653f9d",
+  "size": 4412795,
+  "notes": "0.58 cumulativa: treinador, amistosos, ligas paralelas, Copinha, tutorial e transições 2D; QA visual/Windows pendente."
 }
