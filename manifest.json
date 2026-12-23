@@ -1,7 +1,7 @@
 {
-  "version": "0.58.1",
+  "version": "0.59.0",
   "file": "game.html",
-  "sha256": "dc9626a64fd9533d99b5ab390a3c2d4790c1f9e46238aa6bd479c99e11253c16",
-  "size": 6522775,
-  "notes": "0.58.1 experimental — interpolação de rota por distância, HUD vivos; QA Windows/visual pendente."
+  "sha256": "d7e39c3258992560200e6ded7fb5f41d7eca6afce09a97d7cbe301e7979fb19b",
+  "size": 6524567,
+  "notes": "0.59.0 experimental — melhorias na IA de partida; testes lógicos aprovados, QA visual/Windows pendente."
 }
