@@ -1,4 +1,6 @@
 # Tá de Sacas — instruções permanentes
+## Endereço canônico e publicação
+- Portal único: https://sacas-play.smallsquirrel6.chatgpt.site/ ; GitHub Releases para instaladores. Ler LINKS.md e sincronizar o mesmo Site após cada lançamento aprovado. Não criar outros domínios/artifacts de produção; manter D1, saves e histórico. Se a IA não tiver acesso, entregar checkpoint para o agente com acesso ao Site e indicar que a publicação ainda está pendente.
 ## Fonte da verdade e fluxo de trabalho
 - Repositório oficial: Paulohmf1/sacasfoot. Leia HANDOFF.md, ROADMAP.md, GAME_DESIGN.md e CHANGELOG.md antes de começar.
 - Codex e Claude alternam. Verifique HEAD, branch, PRs e mudanças locais antes de escrever. Use uma branch isolada e checkpoints pequenos; não sobrescreva o trabalho anterior. Não publique, não faça merge em main, não altere branches game, game-beta, cs-game, cs-game-beta, release/release-cs nem acione workflows de release sem aprovação do proprietário.

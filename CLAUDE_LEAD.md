@@ -12,3 +12,6 @@ Autorização expressa de Paulo em 22/12/2026. Aplicável como orientação reut
 
 ## Tá de Sacas
 Manter Sacasfoot e CS como prioridades; LoL e Valorant suspensos, 3D suspenso, leilão/fantasy reservados. Jogos independentes, navegador, instalador próprio, saves locais/nuvem. A versão 0.55 permanece expansão CS de equipes/tiers/calendário por mérito. Os relatos de Paulo entram no calendário sem suprimi-lo. Rever outras decisões técnicas com independência, inclusive as correções 0.54.1; não aceitar mudanças cegamente.
+
+## Endereço canônico (decisão posterior de Paulo)
+Manter https://sacas-play.smallsquirrel6.chatgpt.site/ como único portal público e o GitHub Releases para instaladores. Leia LINKS.md e preserve o Site existente, origem, D1 e histórico. Caso Claude não possa publicar no Site, entregar o checkpoint ao Codex; a publicação só termina com ambos os canais e o portal coerentes. Não criar outro artifact como link oficial.

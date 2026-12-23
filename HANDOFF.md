@@ -1,3 +1,9 @@
+# Endereço canônico e continuidade — 23/12/2026
+- Paulo decidiu centralizar a distribuição no portal existente. A regra está em [LINKS.md](LINKS.md), AGENTS.md e CLAUDE_LEAD.md. Somente o endereço oficial deve ser compartilhado como jogo online; GitHub continua referência de código e downloads. Não criar novos sites ou artifacts de distribuição. Preservar fontes/saves e manter laboratório separado. Todos os quatro manifestos confirmados em 0.56.1; portal Sites versão 17.
+- Próximo checkpoint permanece correção das IAs de partida dos dois managers, antes da expansão 0.57. Nenhum motor foi alterado nesta etapa documental.
+
+---
+
 # Sincronização web 0.56.1 — 23/12/2026
 - Portal oficial publicado: https://sacas-play.smallsquirrel6.chatgpt.site/ . Site version 17, commit de hospedagem `4aa8c358b716725c0b03cf94a4468bd413740f3d`, deploy confirmado com sucesso. Antes estava em 0.15.2; agora usa snapshot da mesma versão 0.56.1 experimental dos quatro canais, com SHA verificado. Sem alterar main, os canais ou os instaladores.
 - Binding D1 DB, tabelas e origem mantidos. Ajuste da validação web para 70 equipes, slots adicionais CS e desafio fixo. Testes locais com SQLite, ida/volta de backup de carreiras novas e validação de dados antigos passaram. Não homologado em Windows, navegador real ou todos os saves existentes.
