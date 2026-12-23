@@ -240,3 +240,7 @@ Node VM com DOM/storage simulados: 17 checks catálogo + 200 idades + 1 número;
 - Não foram atualizados os elencos reais, nem implementadas as cenas, multiplayer ou instaladores. Rivais usam economia e atributos fictícios do jogo, não avaliações do mundo real. Renovações rivais são temporárias, copas avulsas ainda não usam o mesmo motor de séries.
 - As datas e nomes atribuídos à próxima versão são de desenvolvimento; não significam lançamento.
 
+
+## Publicação confirmada
+- Site público versão 24 e API /api/version confirmando 0.62.0 (experimental). Commit do portal publicado: 9bc1c960f60627a834c43045f1092d5b68ea5df4; commit do Site: 51e171cb20cb57ead7ae98c4d269b55d9cfe8e01.
+- game e game-beta confirmados em 28347bb4acba5a41c35db46ea53478b7ad3abf9c (0.62.0); cs-game confirmado em af485d4b5658f78e760f56acba6ab6c705321a80 (0.61.0). Main não alterada; este registro posterior é apenas documental. Instalador existente recebe a atualização de conteúdo ao consultar a sua branch; nenhum novo EXE compilado ou testado.
