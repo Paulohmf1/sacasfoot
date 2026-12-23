@@ -1,3 +1,6 @@
+# Publicação 0.59.0 — 23/12/2026
+- Portal oficial publicado com sucesso, Sites versão 21, commit de hospedagem d27dddf79d91d39e08ddf9e45f1ba08dad7a4aed. Fonte 0b7c6d7fb26cc7d7c1561c5e5269e667c7fea662. Quatro manifestos confirmados por hash: futebol 05e4a6908cb419e2369d6f02797141701757a7c6; CS 025c8f929d55ba89f543c7f6505fbf5e283a368a. Testes 0.57–0.58.1 e backup/API em mock SQLite também passaram. Não houve novo EXE, auditoria imagens nem homologação visual/Windows. Claude continua autorizado a revisar/reformular. Próximo 0.60.
+
 # Checkpoint 0.59.0 experimental — 23/12/2026
 - Futebol: escolha de passe usa distância, interceptação e pressão local, ritmo e construção; bola chega ao receptor, portador renderizado junto à bola; finalização do receptor em zona ofensiva; xG depende da posição e pressão. Motor continua discreto, amostra teve 45 gols/40 jogos (calibrar maior volume e realismo), não física contínua.
 - CS: tempo de rota navegável + tempo de desarme decide quando abandonar retake e guardar equipamento; retirada tem destino de baixo risco; flash bloqueia visão de movimento; apoio deixa espaço ao desarmador. Rotação e regras anteriores preservadas. Não há novos mapas/equipes, dano de explosão ou evolução completa da economia nesta entrega.
