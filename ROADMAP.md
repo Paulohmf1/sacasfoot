@@ -1,3 +1,10 @@
+# Atualização 0.56.1 — checkpoint concluído
+- [x] Contratos pesquisáveis e negociáveis, vencimento/calendário e salários mensais, proposta parcelada doméstica, cláusula de saída e finanças mensais rivais.
+- [x] Janela por datas (17 regras), bloqueios no motor e IA; manutenção das temporadas legadas.
+- [x] Pré-partida de liga/copas interativas, escalação/funções, dois uniformes simulados editáveis, instruções específicas de posição ligadas ao motor.
+- [x] 22 retratos HLTV + 4 escudos visualizados, 8 imagens oficiais Palmeiras e 22 posições primárias verificadas. Auditoria geral ainda pendente.
+- [ ] Homologação Windows/navegador, cenários de competições passivas, mercado internacional parcelado e câmbio global, fontes/licenças. Próximo 0.57 mantém o escopo já aprovado; consultar handoff.
+
 # Roadmap aprovado
 ## P0 — checkpoint de integração da 0.51
 - [x] Conferir 0.49.0 / ab9f5be e origem de todas as três prévias.

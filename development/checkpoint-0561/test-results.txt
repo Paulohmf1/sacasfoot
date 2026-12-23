@@ -1,0 +1,32 @@
+{
+  formations: 13,
+  slots: 143,
+  swap: 'passed',
+  salaryPeriods: 3,
+  oldPerMatchSuppressed: true
+}
+{ actualFinanceCalls: 6, oldBills: 0, monthlyBills: 1 }
+{
+  leagues: 17,
+  contracts: 27,
+  preflight: true,
+  installments: 3,
+  roles: true,
+  officialPositions: 22
+}
+{
+  formations: 13,
+  slots: 143,
+  swap: 'passed',
+  salaryPeriods: 3,
+  oldPerMatchSuppressed: true
+}
+{ actualFinanceCalls: 6, oldBills: 0, monthlyBills: 1 }
+{
+  leagues: 17,
+  contracts: 27,
+  preflight: true,
+  installments: 3,
+  roles: true,
+  officialPositions: 22
+}

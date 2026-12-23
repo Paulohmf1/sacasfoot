@@ -1,3 +1,10 @@
+# Checkpoint 0.56.1 experimental — 22/12/2026
+- Paulo solicitou publicação da próxima atualização e acrescentou: contratos claros, janela realista, confirmação pré-jogo, dois uniformes e instruções específicas que influenciam o jogo. Testes de regressão aprovados no Node VM. Sem homologação Windows ou navegador real.
+- Sacasfoot release programada 179a5d47efa03b3feb2aa9530765477787b5689c; CS 73513da7460185bf54a4716cb514d9c255663849. Canais game/game-beta e cs-game/cs-game-beta, version 0.56.1. Verificar refs e manifestos após publicação; main não mesclada. Branch de integração codex-0561-experimental.
+- Detalhes, limitações, fontes e testes em [Handoff 0.56.1](development/checkpoint-0561/HANDOFF.md). Claude é chefe de desenvolvimento e tem mandato para manter/reformular/retirar. Próximo: 0.57 criação de treinador, notícias/base/tutorial e cenas 2D; 0.58 visual, IA e geometria; pendências específicas no handoff. LoL/Valorant/3D suspensos.
+
+---
+
 # Checkpoint atual — 0.56.0 experimental
 - Paulo pediu publicar imediatamente para jogar. CS 0.55.0, 70 organizações, commit e38db68567d0103a2471e16f73af533ca989807c em cs-game/cs-game-beta; Sacasfoot 0.56.0, posições e folha mensal, commit e982e5d104dcd73daa5acfc07cbf0495d32d8dbc em game/game-beta. Manifestos e blobs dos quatro canais verificados; não foi executado instalador real.
 - Código consolidado na branch codex-056-experimental (preserva branch 0.55 e main). Handoff mínimo: development/checkpoint-056/HANDOFF.md. Testes de 13 formações e débito mensal aprovados; base real de posições e revisão visual ainda pendentes. Documentação detalhada para próxima atualização, conforme pedido.

@@ -1,3 +1,8 @@
+# 0.56.1 experimental (22/12/2026)
+- Sacasfoot: contratos novos, janelas por calendário em 17 ligas, pré-jogo com escalação/táticas/funções/uniformes, instruções individuais por posição com efeitos no motor, parcelas e cláusula de saída, folhas mensais dos rivais, posições e imagens de fonte oficial.
+- CS: 7 organizações auditadas (22 retratos e 4 escudos acessíveis adicionados), nenhum reset de elenco ou circuito.
+- Testes de lógica e regressão passaram; Windows/visual pendente; dados de referência repetidos em futuras temporadas; saves preservados. Relatório completo development/checkpoint-0561/HANDOFF.md.
+
 # 0.56.0 experimental — 22/12/2026
 - Sacasfoot: 13 formações, posição e aptidão integradas ao desenho e motor, seleção global por aptidão e editor, débito mensal e painel de finanças, testes de regressão. Publicado game/game-beta e982e5d; CS segue 0.55.0. Sem homologação visual/Windows e sem auditoria individual dos dados de posição. Próxima versão completa mercado, fontes e outros pontos da 0.56.
 
