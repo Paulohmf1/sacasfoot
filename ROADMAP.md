@@ -1,3 +1,8 @@
+# 0.58.1 — 23/12/2026
+- [x] Refinar mercado e contratos, navegação e correções visuais pontuais no CS.
+- [ ] 0.59: IA de partida dos dois managers, teste contrafactual e visual/Windows.
+- [ ] Regulamentos, base juvenil, fotografias e animações — manter calendário.
+
 # 0.57 / 0.58 — checkpoint experimental
 - [x] Aprovação do modelo híbrido mercado e campeonatos.
 - [x] Treinador, pré-temporada opcional, guia, coletiva, Copinha e universo paralelo simplificado (0.57).

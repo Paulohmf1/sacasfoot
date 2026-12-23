@@ -1,3 +1,7 @@
+# 0.58.1 experimental — 23/12/2026
+- Mercado: filtro de idade/clube/posição/verba, pedido inicial consistente com a negociação, perfil e navegação compactos; contratos com validação e projeção de folha.
+- CS: trajetórias interpoladas por distância, HUD vivos, sem clamp/oscilações artificiais de direção. Testes e limites no HANDOFF.
+
 # 0.58.0 experimental — 23/12/2026
 - Cumulativa: perfil do treinador/PNG, amistosos, guia, coletivas, notícias, ligas paralelas e Copinha 2027 simulada (0.57); interpolação do campo, posse/finalização e C4 observável (0.58).
 - Limitações e testes: HANDOFF.md. QA visual/Windows, regulamentos e fotos pendentes.
