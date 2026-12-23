@@ -1,3 +1,9 @@
+# Complemento pós-publicação 0.56.1 — 23/12/2026
+- [x] Sincronizar portal oficial com canais game/game-beta e cs-game/cs-game-beta, versão 0.56.1 experimental; preservar D1 e saves. Incluir atualização do portal nos checkpoints seguintes.
+- [ ] P0 de qualidade: Sacasfoot — gol sempre deve resultar de ação espacial coerente com bola, posse, direção e autoria da finalização; testar ataques, contra-ataques e reinícios.
+- [ ] P0 de qualidade: CS — avaliar bombsite bloqueado, rotação coerente mediante tempo e informações, contestação de desarme e condições reais de término do round; sem garantir resultado nem impedir desarme legítimo protegido.
+- [ ] Ideia futura: avaliar Tripo AI para protótipos de objetos, ambientes e modelos 3D autorais; testar malhas, texturas, rig, formatos, custos, licenças, desempenho. **Não integrar agora, manter foco 2D e aguardar autorização específica.**
+
 # Atualização 0.56.1 — checkpoint concluído
 - [x] Contratos pesquisáveis e negociáveis, vencimento/calendário e salários mensais, proposta parcelada doméstica, cláusula de saída e finanças mensais rivais.
 - [x] Janela por datas (17 regras), bloqueios no motor e IA; manutenção das temporadas legadas.

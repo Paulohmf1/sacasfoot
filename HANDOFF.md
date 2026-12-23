@@ -1,3 +1,11 @@
+# Sincronização web 0.56.1 — 23/12/2026
+- Portal oficial publicado: https://sacas-play.smallsquirrel6.chatgpt.site/ . Site version 17, commit de hospedagem `4aa8c358b716725c0b03cf94a4468bd413740f3d`, deploy confirmado com sucesso. Antes estava em 0.15.2; agora usa snapshot da mesma versão 0.56.1 experimental dos quatro canais, com SHA verificado. Sem alterar main, os canais ou os instaladores.
+- Binding D1 DB, tabelas e origem mantidos. Ajuste da validação web para 70 equipes, slots adicionais CS e desafio fixo. Testes locais com SQLite, ida/volta de backup de carreiras novas e validação de dados antigos passaram. Não homologado em Windows, navegador real ou todos os saves existentes.
+- Ver [procedimento de sincronização do portal](development/checkpoint-0561/RELEASE_SYNC.md). Próxima versão deve publicar também no portal oficial, não apenas no GitHub.
+- PRIORIDADE: Paulo relatou gols incoerentes com posição da bola e lado atacante no futebol; CS defuse sem disputa e ausência de rotação após ataque bloqueado. Corrigir motor e testar invariantes antes da próxima publicação. Tripo AI anotado como estudo futuro, manter 2D.
+
+---
+
 # Checkpoint 0.56.1 experimental — 22/12/2026
 - Paulo solicitou publicação da próxima atualização e acrescentou: contratos claros, janela realista, confirmação pré-jogo, dois uniformes e instruções específicas que influenciam o jogo. Testes de regressão aprovados no Node VM. Sem homologação Windows ou navegador real.
 - Sacasfoot release publicada 179a5d47efa03b3feb2aa9530765477787b5689c; CS 73513da7460185bf54a4716cb514d9c255663849. Canais game/game-beta e cs-game/cs-game-beta, version 0.56.1. Refs, manifestos e blobs verificados após publicação nos quatro canais; main não mesclada. Branch de integração codex-0561-experimental.

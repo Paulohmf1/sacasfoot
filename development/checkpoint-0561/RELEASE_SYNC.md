@@ -1,0 +1,10 @@
+# Sincronização do portal — 0.56.1 experimental
+Fonte oficial: Paulohmf1/sacasfoot. Snapshot HTML conferido com blob e SHA-256 do checkpoint codex-0561-experimental; canais estável/beta de futebol e CS têm manifestos 0.56.1. As versões do **instalador** (launcher) são independentes da versão do jogo. Consulte o SHA e os canais em releases/current.json e /api/version.
+
+## Integrar a próxima publicação
+1. Claude/Codex deve concluir o checkpoint no GitHub, testar e obter autorização conforme AGENTS.md. Não promover prévias automaticamente para os jogadores.
+2. Compare manifest.json de game, game-beta, cs-game e cs-game-beta; leia HANDOFF e confirme o commit fonte do portal. Copie o app/index.html do checkpoint aprovado para releases/portal-VERSÃO.html, atualize current.json e os marcadores estritos de release-page.mjs se necessário. Não use um HTML antigo nem substitua o D1.
+3. npm test: verifica checksum, boot, validação de saves e API em SQLite (sem tocar dados reais). Reuse também os testes do checkpoint GitHub; teste visual desktop/mobile/Windows quando disponível.
+4. Publique no mesmo projeto Sites appgprj_6b2346f332c88191b8d65209552c827d, mantendo binding DB, origem e audiência. Confira versão e status da publicação. O portal anterior permanece no histórico Sites; não regrave a base. Os assets e versões de lançamento vêm do GitHub, não desse repositório de hospedagem.
+
+Esta integração mantém o código de jogo do snapshot, ajusta apenas os rótulos de versão/atalho para instaladores e amplia a validação de backups para a expansão CS, os três slots e o desafio fixo. As validações existentes de estrutura e imagem foram mantidas. A API continua com limite de 1,5 MB por backup, privacidade por código e ranking beta. Não equivale a homologação de todos os saves reais nem atualização de todos os dados/imagens. LoL e Valorant permanecem suspensos. Tripo AI: ideia de protótipos 3D autorais apenas para futura avaliação, depois que os motores 2D estejam estáveis e com autorização de Paulo. Bugs de gol/posição de bola e comportamento de bomba/rotação CS ficam para checkpoint específico (não corrigidos nesta sincronização).
