@@ -1,0 +1,103 @@
+{
+  "Palmeiras": [
+    {
+      "season": "2026",
+      "model": "lisa",
+      "c1": "#006437",
+      "c2": "#e30613",
+      "source": "https://www.palmeiras.com.br/noticias/palmeiras-e-puma-apresentam-novos-uniformes-para-temporada-2026/",
+      "photo": "https://www.palmeiras.com.br/wp-content/uploads/2026/01/DSC07884.jpg"
+    },
+    {
+      "season": "2026",
+      "model": "duasfaixas",
+      "c1": "#ffffff",
+      "c2": "#006437",
+      "c3": "#e30613",
+      "source": "https://www.palmeiras.com.br/noticias/palmeiras-e-puma-apresentam-novos-uniformes-para-temporada-2026/",
+      "photo": "https://www.palmeiras.com.br/wp-content/uploads/2026/01/DSC07745.jpg"
+    },
+    {
+      "season": "2026",
+      "model": "lisa",
+      "c1": "#163e99",
+      "c2": "#d6b56b",
+      "source": "https://www.palmeiras.com.br/noticias/palmeiras-e-puma-celebram-raizes-italianas-do-clube-em-nova-terceira-camisa-com-detalhes-ineditos/"
+    }
+  ],
+  "Flamengo": [
+    {
+      "season": "2026",
+      "model": "horizontal",
+      "c1": "#bd1823",
+      "c2": "#111111",
+      "source": "https://www.flamengo.com.br/noticias/institucional/a-maior-torcida-do-mundo"
+    },
+    {
+      "season": "2026",
+      "model": "lisa",
+      "c1": "#ffffff",
+      "c2": "#bd1823",
+      "source": "https://www.flamengo.com.br/noticias/institucional/apos-aposentadoria-da-camisa-ii--adidas-e-flamengo-lancam-o-novo--manto-1-branco"
+    },
+    {
+      "season": "2026",
+      "model": "lisa",
+      "c1": "#df3138",
+      "c2": "#ffffff",
+      "source": "https://www.flamengo.com.br/flamengo/noticias/institucional/flamengo-lanca-manto-3--com-conexao--entre-estilo-e-alta-performance"
+    }
+  ],
+  "Grêmio": [
+    {
+      "season": "2026",
+      "model": "vertical",
+      "c1": "#67bce8",
+      "c2": "#111111",
+      "c3": "#ffffff",
+      "source": "https://gremio.net/noticias/detalhes/30130/gremio-lanca-novos-uniformes-para-2026-em-parceria-com-a-new-balance"
+    },
+    {
+      "season": "2026",
+      "model": "gola",
+      "c1": "#ffffff",
+      "c2": "#67bce8",
+      "source": "https://www.footballkitarchive.com/gremio-fbpa-2026-away-kit-455673/"
+    },
+    {
+      "season": "2026",
+      "model": "vertical",
+      "c1": "#1e79b3",
+      "c2": "#22669a",
+      "source": "https://portal.gremio.net/noticias/gremio-lanca-terceira-camisa-para-temporada-14-08-2026",
+      "photo": "https://gremio.blob.core.windows.net/assets/noticias/GREMIO-CAMISA3NB2196.jpg"
+    }
+  ],
+  "Real Madrid": [
+    {
+      "season": "2026/27",
+      "model": "lisa",
+      "c1": "#ffffff",
+      "c2": "#184b3b",
+      "c3": "#e78bae",
+      "source": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/index.html",
+      "photo": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/assets/images/content/products/primera2026.png"
+    },
+    {
+      "season": "2026/27",
+      "model": "lisa",
+      "c1": "#164536",
+      "c2": "#f1e9d8",
+      "source": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/index.html",
+      "photo": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/assets/images/content/products/2nd_camiseta2026.png"
+    },
+    {
+      "season": "2026/27",
+      "model": "lisa",
+      "c1": "#ef5699",
+      "c2": "#f1e9d8",
+      "source": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/index.html",
+      "photo": "https://www.realmadrid.com/StaticFiles/RealMadridResponsive/especiales/en/shirts-and-kits/assets/images/content/products/3era_camiseta2026.png"
+    }
+  ]
+}

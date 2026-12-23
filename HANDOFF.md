@@ -1,3 +1,7 @@
+## 0.62.0 experimental – revisão Sacasfoot
+- Contraste de abas, reservas sem titulares, tática sem emojis, nomes de clubes e grupos sem corte, gol por 4,2s reais, três uniformes personalizados, 13 modelos. Catálogo parcial de 12 uniformes verificados em quatro clubes, sem inventar terceira camisa real; fontes e limitações no HANDOFF_CLAUDE_0.62.md.
+- CS: equipe de tier baixo sem competição — agendar auditoria do calendário, elegibilidade e qualificatórios reais. Não modificar agora. Negociação livre preservada. Testes check062, check061, career060 em ambos HTMLs; validação Windows/mobile pendente.
+
 
 ## Publicação verificada 0.61.0 — 23/12/2026
 - Fonte: `5f575d67721ac27a828f5693815d1382efdbbc7a`, branch `codex-061-experimental`; main preservada. Canais game/game-beta: `67df2951fc6a3697b86a387e3140a8764ba7e6ad`; cs-game/cs-game-beta: `af485d4b5658f78e760f56acba6ab6c705321a80`. Os quatro manifestos retornaram 0.61.0 e hashes esperados.

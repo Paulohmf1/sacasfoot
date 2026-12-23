@@ -1,0 +1,32 @@
+/* Sacasfoot 0.62: accessible selection, consistent competition rows and three-kit editor. */
+.pre058 .side058 nav button.active,.pre058 .side058 nav button.active *, .viewtoggle058 button.active,.viewtoggle058 button.active *, .kit62-tabs button.active,.kit62-tabs button.active *, .plan24 .seg24 button.on24,.plan24 .seg24 button.on24 * {background:#ffc400!important;color:#111!important;border-color:#ffc400!important;opacity:1!important;text-shadow:none!important}
+.pre058 .side058 nav button{font-weight:650;min-height:42px}
+.pre058 .side058 nav button:focus-visible,.pre058 button:focus-visible,.kit62-tabs button:focus-visible{outline:2px solid #f5f5f5;outline-offset:3px}
+.plan24 .seg24 button span:empty{display:none}
+.pre058 .pool058 .candidate058{grid-template-columns:38px minmax(0,1fr) auto!important;min-height:49px;gap:10px}
+.pre058 .pool058 .candidate058 span b{white-space:normal;overflow-wrap:anywhere}
+.pre058 .pool058 .candidate058 small{white-space:normal}
+.pre058 .pitchslot058 b{white-space:normal;text-overflow:clip;overflow-wrap:anywhere;line-height:1.12}
+.pre058 .fixtureteam058{display:grid;grid-template-columns:38px minmax(0,1fr) 48px minmax(110px,auto);align-items:center}
+.pre058 .fixtureteam058 b{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.pre058 .fixtureteam058 select{max-width:none;width:100%}
+.pre058 .fixtureteam058 .kit62-source{grid-column:2/-1;display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:11px;color:#c4c9d1}
+.kit62-source a{color:#ffe383}
+.cont27 .gg27{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
+.cont27 .grp27{background:#151b22;border:1px solid #333a45;padding:13px;border-radius:10px}
+.cont27 .grp27 h4{color:#f6d761;font-size:14px;margin:0 0 12px}
+.cont27 .gr27{display:grid;grid-template-columns:28px minmax(0,1fr) 28px 34px;gap:9px;align-items:center;min-height:42px;border-bottom:1px solid #ffffff0e;padding:7px 2px;background:transparent}
+.cont27 .gr27:last-child{border-bottom:0}
+.cont27 .gr27 .clubname62,.cont27 .tie27 .clubname62{font-weight:500;font-size:13px;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;line-height:1.3}
+.cont27 .gr27 .clubid62,.cont27 .tie27 .clubid62{display:grid;place-items:center;width:28px;height:28px;min-width:28px;flex:none;overflow:hidden;white-space:normal;line-height:1;flex-grow:0;color:#b7c0cb}
+.cont27 .clubid62 img,.cont27 .clubid62 .realcrest{width:24px!important;height:24px!important;max-width:24px;object-fit:contain}
+.cont27 .clubid62 .fc27{width:24px;font-size:10px;text-align:center;white-space:normal}
+.cont27 .gr27 small{font-size:12px;color:#c0c6d0;text-align:right}.cont27 .gr27 b{font-variant-numeric:tabular-nums;font-size:14px;text-align:right}
+.cont27 .gr27.q{box-shadow:inset 2px 0 #4aaf79;background:#4aaf790c}.cont27 .gr27.me{outline:none}
+.cont27 .tie27>div{display:grid;grid-template-columns:28px minmax(0,1fr) 25px;gap:7px;align-items:center}.cont27 .col27{min-width:235px}
+.kit62-tabs{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.kit62-tabs button{flex:1;min-width:95px}
+.kit62-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:12px}.kit62-summary button{display:grid;justify-items:center;gap:4px;background:#171e26;border:1px solid #3b414a;color:#fff;padding:10px}.kit62-summary button[aria-pressed=true]{border:2px solid #ffc400}
+.kit62-editor{border:1px solid #343a44;padding:14px;border-radius:10px;background:#171b22;margin:12px 0}.kit62-editor .km32{display:grid;grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:6px}.kit62-editor .km32 button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#fff}.kit62-editor .km32 button.on{border:2px solid #ffc400;background:#292719;color:#fff}
+.kit62-editor input[type=color]{min-height:32px;min-width:42px}
+.kit62-photo{height:42px;width:44px;object-fit:contain;border-radius:3px}
+@media(max-width:740px){.pre058 .fixtureteam058{grid-template-columns:30px minmax(0,1fr);gap:5px}.pre058 .fixtureteam058 select{grid-column:1/-1}.pre058 .fixtureteam058 .kit62-source{grid-column:1/-1}.pre058 .fixtureteam058 .kit32{justify-self:center}.cont27 .gg27{grid-template-columns:1fr}.kit62-editor .kp32{display:grid;grid-template-columns:1fr}.kit62-summary svg{max-width:75px}}

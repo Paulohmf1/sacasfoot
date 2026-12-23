@@ -14,7 +14,7 @@ O portal contém os jogos disponíveis. O instalador de cada manager consulta se
 ## Para desenvolvimento
 
 - Repositório único: https://github.com/Paulohmf1/sacasfoot
-- Checkpoint integrado atual: `codex-061-experimental` (0.61.0 experimental; confirmar publicação em HANDOFF.md).
+- Checkpoint integrado atual: `codex-062-experimental` (0.62.0 experimental; confirmar publicação em HANDOFF.md).
 - Canal estável de futebol: `game`; teste: `game-beta`.
 - Canal estável de CS: `cs-game`; teste: `cs-game-beta`.
 - Hospedagem oficial existente: projeto Sites `appgprj_6b2346f332c88191b8d65209552c827d`. Preservar origem, binding D1 `DB`, acesso público, saves e histórico.
