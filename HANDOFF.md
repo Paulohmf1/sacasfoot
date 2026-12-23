@@ -1,3 +1,8 @@
+# Publicação 0.58.0 — 23/12/2026
+- Portal oficial publicado com sucesso, Sites versão 19, commit de hospedagem e29e0c8a8923d466b9c22e0add0e81bc82d82c24, fonte GitHub 78faa1752cad767ed793f1822bca3586dfd62230. Quatro manifestos confirmados: futebol 01097fa67ac56cff6c7b8e9025a2cdbb90080b28; CS 9138e857af3a9d4b8f79188d609b859961c032b3. Instalação em Windows não testada.
+- Build intermediário 0.57 testado localmente, incorporado à 0.58; não houve publicação separada da 0.57. Regressões 0.55/0.56 e novos testes aprovados, inclusive 80 partidas de futebol/168 rodadas de CS em dois HTML, saves e API D1 em mock SQLite. Não equivale a QA visual ou validação integral de dados/imagens.
+- Próximo: homologação real, aprofundar física/IA e regulamentos, ampliar base e retratos; Claude autorizado a revisar/reformular.
+
 # Checkpoint cumulativo 0.57 → 0.58 experimental — 23/12/2026
 Base: 0ff0781fd9fb49d6ba8553ef4f7f957a0c0efbc6; aprovação de Paulo: modelo híbrido mercado e competições, todas as ligas automáticas, apenas pré-temporada opcional, elenco compacto/visual, troca por toque/arraste + automático. Claude continua chefe de desenvolvimento e pode reformular, manter, retirar ou melhorar as propostas.
 ## 0.57 (build intermediário testado)
