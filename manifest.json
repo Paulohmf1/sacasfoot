@@ -1,7 +1,7 @@
 {
-  "version": "0.61.0",
+  "version": "0.62.0",
   "file": "game.html",
-  "sha256": "4bf543a31c24b4418fe3681bf5c2f1a6f2fe341a5b0f890be0230234235ac2f1",
-  "size": 5188028,
-  "notes": "0.61.0 experimental — retratos oficiais, cenas 2D e IA de partida."
+  "sha256": "8f06efbea00ac1675b106a77d311229afbed42b72ee768c42ebd51b743567e64",
+  "size": 5201475,
+  "notes": "0.62.0 experimental — escalação, contraste, grupos, gol e uniformes."
 }
