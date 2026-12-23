@@ -1,7 +1,7 @@
 {
-  "version": "0.60.0",
+  "version": "0.61.0",
   "file": "game.html",
-  "sha256": "bd53404ab9dd777cc56eab499754956d4e8248585ce0f0eb5ffa351043d3c7f7",
-  "size": 6525857,
-  "notes": "0.60.0 experimental — calendário, base, mercado exterior e painel de gol; CS projeção de classificação."
+  "sha256": "e59b44e321b23c1ec25b86e159f62302106259101d494aea4bd54952bd0f90fd",
+  "size": 6864795,
+  "notes": "0.61.0 experimental — retratos oficiais, cenas 2D e IA de partida."
 }
