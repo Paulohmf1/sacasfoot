@@ -1,3 +1,7 @@
+# 0.58.0 experimental — 23/12/2026
+- Cumulativa: perfil do treinador/PNG, amistosos, guia, coletivas, notícias, ligas paralelas e Copinha 2027 simulada (0.57); interpolação do campo, posse/finalização e C4 observável (0.58).
+- Limitações e testes: HANDOFF.md. QA visual/Windows, regulamentos e fotos pendentes.
+
 # 0.56.2 experimental (23/12/2026)
 - Correções de posse, posição da bola, autoria e reinício de gol; finalizações dependem de zona ofensiva.
 - Pré-jogo visual com troca de titulares por toque/arraste, escalação automática, abas táticas; modos compacto/visual; mercado e competição com propostas A+B provisórias.

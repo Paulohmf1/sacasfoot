@@ -1,3 +1,9 @@
+# 0.57 / 0.58 — checkpoint experimental
+- [x] Aprovação do modelo híbrido mercado e campeonatos.
+- [x] Treinador, pré-temporada opcional, guia, coletiva, Copinha e universo paralelo simplificado (0.57).
+- [x] Interpolação do campo e indicação de estado real do desarme (0.58).
+- [ ] Regulamentos e calendários integrais, IA de rivais, imagens, visual/Windows. Não declarar universo completo.
+
 # 0.56.2 — 23/12/2026
 - [x] Invariantes de gols e desarme sob disputa, rotações em situações sustentadas de pressão; QA lógica.
 - [x] Quadro de escalação, alternância compacto/visual no elenco, mercado e competições iniciais.

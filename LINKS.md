@@ -1,3 +1,4 @@
+
 # Tá de Sacas — endereços oficiais e distribuição
 
 Decisão de Paulo, 23/12/2026: manter **um único portal público** para jogar e compartilhar. Não criar novo domínio, site, artefato de publicação ou link de distribuição para cada versão.
@@ -12,7 +13,7 @@ O portal contém os jogos disponíveis. O instalador de cada manager consulta se
 ## Para desenvolvimento
 
 - Repositório único: https://github.com/Paulohmf1/sacasfoot
-- Checkpoint integrado atual: `codex-0562-experimental` (0.56.2 experimental; atualizar esta referência quando o novo checkpoint for aprovado).
+- Checkpoint integrado atual: `codex-058-experimental` (0.58.0 experimental, cumulativa; confirmar publicação em HANDOFF.md).
 - Canal estável de futebol: `game`; teste: `game-beta`.
 - Canal estável de CS: `cs-game`; teste: `cs-game-beta`.
 - Hospedagem oficial existente: projeto Sites `appgprj_6b2346f332c88191b8d65209552c827d`. Preservar origem, binding D1 `DB`, acesso público, saves e histórico.
