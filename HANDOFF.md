@@ -1,3 +1,10 @@
+# Checkpoint atual — 0.56.0 experimental
+- Paulo pediu publicar imediatamente para jogar. CS 0.55.0, 70 organizações, commit e38db68567d0103a2471e16f73af533ca989807c em cs-game/cs-game-beta; Sacasfoot 0.56.0, posições e folha mensal, commit e982e5d104dcd73daa5acfc07cbf0495d32d8dbc em game/game-beta. Manifestos e blobs dos quatro canais verificados; não foi executado instalador real.
+- Código consolidado na branch codex-056-experimental (preserva branch 0.55 e main). Handoff mínimo: development/checkpoint-056/HANDOFF.md. Testes de 13 formações e débito mensal aprovados; base real de posições e revisão visual ainda pendentes. Documentação detalhada para próxima atualização, conforme pedido.
+- Próximo checkpoint: completar 0.56 (mercado/câmbio/cláusulas/parcelas, salários e rivais, fontes para posições), depois 0.57 conforme ROADMAP. Claude chefe conforme CLAUDE_LEAD; não retomar LoL/Valorant/3D. 
+
+---
+
 # Handoff atual — 22/12/2026 • 0.55.0-preview.1
 - Prévia CS em `codex/checkpoint-051-integration`; 70 equipes, 61 elencos conciliados, 135 URLs de retratos e 27 escudos nos perfis HLTV, 167 registros por mapa, duas Majors de 32, eliminatórias e inscrição por mérito. Calendário 2027 com formatos adaptados; não é regulamento oficial completo. Veja [relatório completo](development/checkpoint-055/HANDOFF.md) e [fontes](development/checkpoint-055/SOURCES.md).
 - Testes de lógica e regressões passaram. Não homologado visualmente/mobile/Windows; URLs remotas ainda não validadas na interface. CS 0.55.0 experimental publicado após autorização de Paulo, commit e38db68567d0103a2471e16f73af533ca989807c em cs-game/cs-game-beta; manifestos e blob verificados. Futebol segue 0.54.1. Nenhum save foi apagado ou substituído; saves existentes mantêm calendário anterior e expansão opcional. Main e canais de futebol intactos; prévia de integração registrada para o Claude.

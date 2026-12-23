@@ -32,6 +32,8 @@
 - [ ] Refinar circuitos separados por região, calendários e formatos exatos, caminhos para EPL, mais torneios e dados; validar direitos e imagens.
 - [ ] Validar novas equipes e imagens, migração segura de saves, torneios e desempenho; publicar prévia testada.
 ## P3 — mercado e gestão (0.56–0.57)
+- [x] 0.56 primeiro checkpoint publicado: encaixe global das 13 formações, editor, aptidão/slot visual e motor, salários da equipe do usuário e comissão no mês; regressões passaram. 
+- [ ] Fechar 0.56: dados reais de posições/escalações, homologação visual e Windows, salários dos rivais, negociação, câmbio internacional e cláusulas/parcelas.
 - 0.56: folha mensal pelo calendário e migração retrocompatível; contratos, renovação, empréstimos, parcelas, cláusulas, moedas locais/euro, orçamento/fluxo inteligível. **Auditoria geral de posição, não exceção Arias:** todos os jogadores, posições primárias/secundárias verificadas (quando possível), cores e formações em acordo com aptidão, IA de escalação e editor; teste de todos os slots e formações.
 - 0.57: treinador criado ao assumir clube real, PNG, anúncio 2D, coletivas opcionais, notícias da base/profissional, Copinha e outras competições de base simuladas, jovens reais com fonte, tutorial in-game.
 - 0.58: mapa CS visual e geometria/visibilidade com dados permitidos; revisão dos motores e QA de posição/escalação; imagem oficial prioridade transversal.

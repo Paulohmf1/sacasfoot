@@ -1,3 +1,6 @@
+# 0.56.0 experimental — 22/12/2026
+- Sacasfoot: 13 formações, posição e aptidão integradas ao desenho e motor, seleção global por aptidão e editor, débito mensal e painel de finanças, testes de regressão. Publicado game/game-beta e982e5d; CS segue 0.55.0. Sem homologação visual/Windows e sem auditoria individual dos dados de posição. Próxima versão completa mercado, fontes e outros pontos da 0.56.
+
 # 0.55.0-preview.1 — 22/12/2026 — prévia de integração
 - CS: 70 equipes (20 novas verificadas); 61 elencos conciliados; filtros por região/tier e pesquisa; 135 referências de retratos, 27 escudos e 167 amostras equipe/mapa de 27 organizações. Dados de dezembro com divergências sinalizadas.
 - Sete etapas baseadas no circuito anunciado 2027, duas Majors de 32 equipes, acesso por mérito, copas regionais adaptadas e classificação MD3. Correção da premiação de posições 17–32. Treino de mapa separado da taxa real.
