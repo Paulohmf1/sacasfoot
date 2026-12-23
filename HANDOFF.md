@@ -1,3 +1,6 @@
+# Correção encontrada no navegador antes da publicação
+- A classificação de painéis legada escondia contratos e alternância de modo de elenco. Corrigida para contract057/viewtoggle058; verificação visual em navegador local: busca Lucas Ronier, preço consistente, janela fechada, contrato de Rafael Cavalheira, salário editado de 220000 para 275000 e folha projetada de 1950000 para 2005000; sem submeter proposta. QA CS visual, mobile e Windows pendentes.
+
 # Checkpoint 0.58.1 experimental — 23/12/2026
 Base a11d9f128057d86eec016b1bd081529c72b88bca; main diverge apenas em AGENTS.md, LINKS.md, README.md, não mesclar nem sobrescrever. Próximo passo autorizado por Paulo, conforme publicação automática anterior. Claude mantém liderança técnica.
 - Sacasfoot: navegação do clube mais compacta, painéis auxiliares abaixo do elenco, mercado com filtros reais por clube, idade, posição, verba da diretoria e ordenação; preço inicial calculado pelo mesmo club45/offerResult541, venda sem comprador não negociável, ficha e lista consistentes. Mobile: tabela em cartões, perfil acima, navegação horizontal. Estoque de dados preservado.

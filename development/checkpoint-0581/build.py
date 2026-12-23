@@ -6,7 +6,12 @@ out=Path(sys.argv[2]) if len(sys.argv)>2 else root/'output'
 for rel in ['app/index.html','channel-preview/football/game.html','cs/app/index.html']:
  s=(base/rel).read_text()
  js=''
- if not rel.startswith('cs/'):js+=(root/'modules/football.js').read_text()
+ if not rel.startswith('cs/'):
+  js+=(root/'modules/football.js').read_text()
+  a="else if(c.contains('con26'))put(e,'Contratos')"
+  assert s.count(a)==1;s=s.replace(a,"else if(c.contains('con26')||c.contains('contract057'))put(e,'Contratos')")
+  a="else if(c.contains('squad20'))put(e,'Jogadores')"
+  assert s.count(a)==1;s=s.replace(a,"else if(c.contains('squad20')||c.contains('viewtoggle058'))put(e,'Jogadores')")
  if rel!='channel-preview/football/game.html':js+='\n'+(root/'modules/cs.js').read_text()
  if rel!='channel-preview/football/game.html':
   a='y=clamp(y,28,500);let col=colors[m33?p.sd:s];'
