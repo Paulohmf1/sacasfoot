@@ -1,7 +1,7 @@
 {
-  "version": "0.60.0",
+  "version": "0.61.0",
   "file": "game.html",
-  "sha256": "9e4f8c2e0cf9e2a0923e7ad4950d871aecdced3933ca940fc7017d12d51a048b",
-  "size": 4448770,
-  "notes": "0.60.0 experimental — campo compacto, gol lateral, calendário e mercado exterior."
+  "sha256": "4bf543a31c24b4418fe3681bf5c2f1a6f2fe341a5b0f890be0230234235ac2f1",
+  "size": 5188028,
+  "notes": "0.61.0 experimental — retratos oficiais, cenas 2D e IA de partida."
 }
