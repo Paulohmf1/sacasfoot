@@ -1,0 +1,216 @@
+{ catalogChecks: 17, ageChecks: 200, numberChecks: 1, artists: 3 }
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 11,
+  aggregate: [
+    { passes: 25, shots: 4, tackles: 4, used: 439.78 },
+    { passes: 34, shots: 8, tackles: 4, used: 526.18 },
+    { passes: 28, shots: 0, tackles: 6, used: 405.22 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 11,
+  aggregate: [
+    { passes: 25, shots: 4, tackles: 4, used: 439.78 },
+    { passes: 34, shots: 8, tackles: 4, used: 526.18 },
+    { passes: 28, shots: 0, tackles: 6, used: 405.22 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/channel-preview/football/game.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 89,
+  results: {
+    'C4 desarmada': 33,
+    'Defesa eliminada': 22,
+    'Ataque eliminado': 11,
+    'C4 detonada': 17,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 11 ],
+  rounds: 24,
+  rules: 15
+}
+{
+  teams: 70,
+  series: 200,
+  maps: 437,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 89,
+  results: {
+    'C4 desarmada': 33,
+    'Defesa eliminada': 22,
+    'Ataque eliminado': 11,
+    'C4 detonada': 17,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 11 ],
+  rounds: 24,
+  rules: 15
+}
+{
+  teams: 70,
+  series: 200,
+  maps: 437,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/cs/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+/workspace/scratch/51216e02f472/checkpoint0562/output/app/index.html { count: 122 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/cs/app/index.html { count: 111 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/channel-preview/football/game.html { count: 11 }
+/workspace/scratch/51216e02f472/checkpoint0562/output/app/index.html {
+  teams: 70,
+  verified: 61,
+  newTeams: 20,
+  profileStats: 27,
+  majorSimulation: 'two complete',
+  legacyExpansion: 'passed'
+}
+/workspace/scratch/51216e02f472/checkpoint0562/output/cs/app/index.html {
+  teams: 70,
+  verified: 61,
+  newTeams: 20,
+  profileStats: 27,
+  majorSimulation: 'two complete',
+  legacyExpansion: 'passed'
+}
+{
+  formations: 13,
+  slots: 143,
+  swap: 'passed',
+  salaryPeriods: 3,
+  oldPerMatchSuppressed: true
+}
+{ actualFinanceCalls: 6, oldBills: 0, monthlyBills: 1 }
+{
+  leagues: 17,
+  contracts: 27,
+  preflight: true,
+  installments: 3,
+  roles: true,
+  officialPositions: 22
+}
+{
+  matches: 40,
+  minutes: 3560,
+  goals: 65,
+  shots: 367,
+  swap: true,
+  market: true,
+  competitions: true
+}
+{
+  formations: 13,
+  slots: 143,
+  swap: 'passed',
+  salaryPeriods: 3,
+  oldPerMatchSuppressed: true
+}
+{ actualFinanceCalls: 6, oldBills: 0, monthlyBills: 1 }
+{
+  leagues: 17,
+  contracts: 27,
+  preflight: true,
+  installments: 3,
+  roles: true,
+  officialPositions: 22
+}
+{
+  matches: 40,
+  minutes: 3560,
+  goals: 65,
+  shots: 367,
+  swap: true,
+  market: true,
+  competitions: true
+}
+{
+  count: 84,
+  rotations: 8,
+  contestedTicks: 692,
+  desarmes: 33,
+  orders: 0,
+  postPlant: 89,
+  results: {
+    'C4 desarmada': 33,
+    'Defesa eliminada': 22,
+    'Ataque eliminado': 11,
+    'C4 detonada': 17,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 11 ],
+  rounds: 24,
+  rules: 15
+}
+{
+  count: 84,
+  rotations: 8,
+  contestedTicks: 692,
+  desarmes: 33,
+  orders: 0,
+  postPlant: 89,
+  results: {
+    'C4 desarmada': 33,
+    'Defesa eliminada': 22,
+    'Ataque eliminado': 11,
+    'C4 detonada': 17,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 11 ],
+  rounds: 24,
+  rules: 15
+}

@@ -12,7 +12,7 @@ O portal contém os jogos disponíveis. O instalador de cada manager consulta se
 ## Para desenvolvimento
 
 - Repositório único: https://github.com/Paulohmf1/sacasfoot
-- Checkpoint integrado atual: `codex-0561-experimental` (0.56.1 experimental; atualizar esta referência quando o novo checkpoint for aprovado).
+- Checkpoint integrado atual: `codex-0562-experimental` (0.56.2 experimental; atualizar esta referência quando o novo checkpoint for aprovado).
 - Canal estável de futebol: `game`; teste: `game-beta`.
 - Canal estável de CS: `cs-game`; teste: `cs-game-beta`.
 - Hospedagem oficial existente: projeto Sites `appgprj_6b2346f332c88191b8d65209552c827d`. Preservar origem, binding D1 `DB`, acesso público, saves e histórico.
@@ -28,3 +28,6 @@ O portal contém os jogos disponíveis. O instalador de cada manager consulta se
 5. Registrar publicação em HANDOFF e CHANGELOG e atualizar a referência do checkpoint aqui e no README principal. Se falhar, manter o último portal funcional, informar discrepância e permitir retorno ao build anterior sem apagar dados.
 
 Em 23/12/2026: portal e quatro canais confirmados em 0.56.1 experimental. Não equivale à homologação geral de gameplay, imagens, dados ou Windows.
+
+
+0.56.2: candidata validada em lógica; confirmar os quatro manifestos e Sites antes de declarar publicação completa.

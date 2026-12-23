@@ -1,3 +1,9 @@
+# 0.56.2 — 23/12/2026
+- [x] Invariantes de gols e desarme sob disputa, rotações em situações sustentadas de pressão; QA lógica.
+- [x] Quadro de escalação, alternância compacto/visual no elenco, mercado e competições iniciais.
+- [ ] Aprovar refinamentos visuais de mercado/campeonatos com Paulo; expandir o motor de universo: todas as ligas ativas, estaduais/regionais/nacionais/internacionais obrigatórios conforme elegibilidade, apenas pré-temporada opcional. Não expor opções falsas.
+- [ ] Preservar 0.57/0.58; testar visual e Windows; melhorar imagens e elencos.
+
 # Complemento pós-publicação 0.56.1 — 23/12/2026
 - [x] Sincronizar portal oficial com canais game/game-beta e cs-game/cs-game-beta, versão 0.56.1 experimental; preservar D1 e saves. Incluir atualização do portal nos checkpoints seguintes.
 - [ ] P0 de qualidade: Sacasfoot — gol sempre deve resultar de ação espacial coerente com bola, posse, direção e autoria da finalização; testar ataques, contra-ataques e reinícios.

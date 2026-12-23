@@ -1,3 +1,9 @@
+# 0.56.2 experimental (23/12/2026)
+- Correções de posse, posição da bola, autoria e reinício de gol; finalizações dependem de zona ofensiva.
+- Pré-jogo visual com troca de titulares por toque/arraste, escalação automática, abas táticas; modos compacto/visual; mercado e competição com propostas A+B provisórias.
+- CS: rotação em pressão sustentada e desarme contestável. QA de lógica em 80 partidas e 168 rounds novos, além de regressões. Sem homologação visual/Windows.
+- Todas as ligas automáticas e somente pré-temporada opcional: aprovado para o futuro motor de mundo, não entregue neste checkpoint.
+
 # 0.56.1 experimental (22/12/2026)
 - Sacasfoot: contratos novos, janelas por calendário em 17 ligas, pré-jogo com escalação/táticas/funções/uniformes, instruções individuais por posição com efeitos no motor, parcelas e cláusula de saída, folhas mensais dos rivais, posições e imagens de fonte oficial.
 - CS: 7 organizações auditadas (22 retratos e 4 escudos acessíveis adicionados), nenhum reset de elenco ou circuito.

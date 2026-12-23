@@ -1,3 +1,7 @@
+# Decisões de 23/12/2026
+- Todas as ligas disponíveis devem ser ativadas automaticamente; apenas pré-temporada opcional. Implementar calendários/mundo com efeitos reais, não apenas seletores.
+- Alternar modo compacto e visual; escalação com toque/arraste/automático. Mercado e competição: solicitar aprovação visual antes da revisão definitiva.
+
 # Diretrizes de game design aprovadas
 ## Geral
 Gestão avançada com delegação, temporadas atuais, modelo de banco real/editável com atributos calculados, edição de atletas/clubes/ligas/campeonatos/regras, overall visível e atributos detalhados opcionais. Dificuldades fácil/normal/difícil/realista; 2D completa com intervenção e velocidade ajustável. Escolher real/criar/desempregado. Universos independentes, offline e ligas online entre amigos futuras, saves locais e nuvem, cada manager instalador Windows próprio. Tutorial interativo em três modos. Design competitivo moderno, minimalista, preto/branco/amarelo, fotos reais e PNGs customizados, logos oficiais nas identificações, capas autorais.
