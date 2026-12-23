@@ -1,0 +1,33 @@
+{
+  "version": "0.56.1",
+  "published": "2026-12-22",
+  "channels": [
+    {
+      "branch": "game-beta",
+      "version": "0.56.1",
+      "commit": "179a5d47efa03b3feb2aa9530765477787b5689c",
+      "blob": "d2af7fd8c51730348edc8b841a1d8b254b58b6c0"
+    },
+    {
+      "branch": "cs-game-beta",
+      "version": "0.56.1",
+      "commit": "73513da7460185bf54a4716cb514d9c255663849",
+      "blob": "55dcf85255354a499cbf045882609a58102aa6df"
+    },
+    {
+      "branch": "game",
+      "version": "0.56.1",
+      "commit": "179a5d47efa03b3feb2aa9530765477787b5689c",
+      "blob": "d2af7fd8c51730348edc8b841a1d8b254b58b6c0"
+    },
+    {
+      "branch": "cs-game",
+      "version": "0.56.1",
+      "commit": "73513da7460185bf54a4716cb514d9c255663849",
+      "blob": "55dcf85255354a499cbf045882609a58102aa6df"
+    }
+  ],
+  "portalBlob": "e41eec8243f0fc1596e4a80c889573cc2bdaae44",
+  "windowsExecutableTested": false,
+  "mainMerged": false
+}
