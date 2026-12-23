@@ -1,3 +1,12 @@
+# Checkpoint 0.60.0 experimental — 23/12/2026
+- Sacasfoot: gol real dispara cartão 2D pequeno lateral, junto à ação e aos últimos lances; campo não sobreposto. Foto do autor via person8 (inclusive PNG local), escudo do clube; sem inventar retrato. Respeita opção animações e movimento reduzido. Histórico e estatísticas dobráveis. Mobile adapta para faixa abaixo do campo. QA visual/Windows pendente.
+- Calendário Série A 2027: 38 datas-base CBF, confrontos simulados. Série B: 38 rodadas adaptadas ao intervalo, sem playoff oficial. Janelas gerais CBF 2027, sem exceção doméstica março/abril; carreiras antigas migram na temporada seguinte. Outras competições ainda parciais.
+- Exterior: pool Brasil/Inglaterra existente, euro, câmbio simulado, contraproposta estável, salário, parcelas, luvas, cláusula; não há economia completa do clube estrangeiro. Sub-20: 19 rodadas simuladas, evolução e notícias, sem afirmar elencos reais.
+- CS: calendário projeta o caminho de qualificação a partir do próprio motor de eventos; IA da 0.59 preservada. Sem novos mapas/times/fotos nesta entrega.
+- QA: 40 partidas, 3560 minutos, 48 gols sincronizados, 343 chutes, 2474 passes; testes específicos nos dois HTMLs de futebol, regressão anterior. Não houve auditoria visual completa, EXE novo ou atualização geral de imagens/elencos. Claude tem liberdade para reformular/remover/manter todas as decisões técnicas sem quebrar saves. LoL/Valorant/3D suspensos.
+- Reproduzir: python development/checkpoint-060/build.py BASE OUTPUT (base 0.59.0); node development/checkpoint-060/tests/career060.cjs HTML; node development/checkpoint-060/tests/spatial060.cjs HTML.
+- Próximo 0.61: revisão visual, imagens oficiais e cenas 2D próprias por modalidade; completar exceções e regulamentos, calibração IA.
+
 # 0.59.0 experimental — 23/12/2026
 - Passe espacial e pressão, finalização pelo receptor, deslocamento natural da bola. CS: retirada inteligente em retomada inviável, cegueira e cobertura. QA lógico aprovado, demais limites no HANDOFF.
 

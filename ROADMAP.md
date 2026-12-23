@@ -1,3 +1,7 @@
+# 0.60.0 experimental
+- [x] Calendário referência CBF, mercado exterior, liga de desenvolvimento simulada, painel ao vivo e gol lateral, projeção CS.
+- [ ] 0.61: fotos, cenas 2D, QA visual/Windows e IA; regulamentos completos pendentes.
+
 # 0.59.0 experimental
 - [x] Passe espacial, autoria de finalização e retomada/retirada CS por tempo de rota. Testes de lógica e regressão.
 - [ ] 0.60 regulamentos, calendários, mercado internacional e universo de base; 0.61 imagens e cenas 2D. Homologação e calibração do motor seguem pendentes.

@@ -1,0 +1,130 @@
+{ catalogChecks: 17, ageChecks: 200, numberChecks: 1, artists: 3 }
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 12,
+  aggregate: [
+    { passes: 33, shots: 0, tackles: 8, used: 439.78 },
+    { passes: 34, shots: 11, tackles: 5, used: 526.18 },
+    { passes: 25, shots: 0, tackles: 5, used: 405.22 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint060/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  numbersChecks: 12,
+  ageChecks: 600,
+  nums: [ 2, 10, 9, 1, 99 ],
+  ages: [ 17, 31, null, 45 ]
+}
+{
+  counterfactualMatches: 36,
+  minutes: 1296,
+  changedSeeds: 12,
+  aggregate: [
+    { passes: 33, shots: 0, tackles: 8, used: 439.78 },
+    { passes: 34, shots: 11, tackles: 5, used: 526.18 },
+    { passes: 25, shots: 0, tackles: 5, used: 405.22 }
+  ],
+  academyScene: true
+}
+{ footballChecks: 9, sceneChecks: 5 }
+/workspace/scratch/51216e02f472/checkpoint060/output/channel-preview/football/game.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 79,
+  results: {
+    'C4 desarmada': 35,
+    'Defesa eliminada': 8,
+    'C4 detonada': 30,
+    'Ataque eliminado': 10,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 10 ],
+  rounds: 23,
+  rules: 15
+}
+{
+  teams: 70,
+  series: 200,
+  maps: 437,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint060/output/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+{
+  count: 84,
+  orders: 0,
+  postPlant: 79,
+  results: {
+    'C4 desarmada': 35,
+    'Defesa eliminada': 8,
+    'C4 detonada': 30,
+    'Ataque eliminado': 10,
+    'Tempo esgotado': 1
+  },
+  fullMap: [ 13, 10 ],
+  rounds: 23,
+  rules: 15
+}
+{
+  teams: 70,
+  series: 200,
+  maps: 437,
+  windows: 21,
+  transfers: 105,
+  activeOffers: 0
+}
+{ rules: 9, rounds: 24, postPlantTR: 0, postPlantCT: 0, logged: 0 }
+{ kitChecks: 10, radarChecks: 21, csScenes: 5 }
+/workspace/scratch/51216e02f472/checkpoint060/output/cs/app/index.html {
+  checks: 16,
+  football: [ 1471, 7838 ],
+  cs: [ 80, 250 ],
+  preview: true
+}
+/workspace/scratch/51216e02f472/checkpoint060/output/app/index.html { count: 122 }
+/workspace/scratch/51216e02f472/checkpoint060/output/cs/app/index.html { count: 111 }
+/workspace/scratch/51216e02f472/checkpoint060/output/channel-preview/football/game.html { count: 11 }
+/workspace/scratch/51216e02f472/checkpoint060/output/app/index.html {
+  teams: 70,
+  verified: 61,
+  newTeams: 20,
+  profileStats: 27,
+  majorSimulation: 'two complete',
+  legacyExpansion: 'passed'
+}
+/workspace/scratch/51216e02f472/checkpoint060/output/cs/app/index.html {
+  teams: 70,
+  verified: 61,
+  newTeams: 20,
+  profileStats: 27,
+  majorSimulation: 'two complete',
+  legacyExpansion: 'passed'
+}
