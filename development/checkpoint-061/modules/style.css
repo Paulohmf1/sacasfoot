@@ -1,0 +1,48 @@
+/* 0.61 — original, distinct 2D environments; portraits are never synthesized. */
+.s61-stage{--camera:0;--light:0;--reveal:0;--detail:0;--scene-progress:0;background:#0a0d11;overflow:hidden;isolation:isolate}
+.s61-stage .s61-set{position:absolute;inset:0;z-index:-2;overflow:hidden;transform:scale(calc(1 + var(--camera)*.035));transform-origin:70% 50%}
+.s61-stage .s61-wall,.s61-stage .s61-floor,.s61-stage .s61-light,.s61-props{position:absolute;inset:0}
+.s61-stage .s61-light{background:linear-gradient(110deg,transparent 25%,#fff2 49%,transparent 55%);transform:translateX(calc(-100% + var(--light)*210%));opacity:.65;mix-blend-mode:screen}
+.s61-stage .s61-copy{z-index:2;gap:10px;opacity:var(--copy);transform:translateX(calc((1 - var(--copy))*-36px))}
+.s61-ident{display:flex;align-items:center;gap:10px;font-size:13px;color:#cdd4db;font-weight:600}
+.s61-ident .s52-logo{width:36px;height:36px;object-fit:contain;flex:none}
+.s61-sub{color:#d8dbe0;font-size:14px;line-height:1.35}
+.s61-stage .s52-title{font-size:clamp(18px,2.4vw,34px);letter-spacing:-.015em;color:#fff}
+.s61-stage .s52-player{font-size:clamp(28px,5.6vw,66px);overflow-wrap:anywhere;color:#ffdb42}
+.s61-stage .s61-detail{opacity:var(--prop);transform:translateY(calc((1 - var(--prop))*16px));max-width:100%}
+.s61-stage .s61-detail b{font-size:14px}.s61-stage .s61-detail small{color:#cbd0d5;font-size:12px}
+.s61-stage .s61-portrait{padding:12px 0;opacity:var(--portrait);transform:translateY(calc((1 - var(--portrait))*28px))}
+.s61-stage .s61-photo-frame{background:radial-gradient(ellipse at center,#ffffff17,transparent 65%);border:0;box-shadow:none}
+.s61-stage .s61-photo-frame:before{display:none}
+.s61-stage .s61-photo-frame img{max-width:min(100%,var(--native-w))!important;max-height:min(100%,var(--native-h))!important;object-fit:contain!important;filter:drop-shadow(0 12px 18px #0007)}
+/* Football press: media wall and lower desk, microphones (decorative, no fake person). */
+.s61-press .s61-wall{background:linear-gradient(90deg,#0a0f16 0%,#112131aa 37%,#15273710 100%),repeating-linear-gradient(90deg,transparent 0 13%,#8098a22c 13% 13.2%,transparent 13.4% 25%),repeating-linear-gradient(0deg,#172633 0 17%,#384957 17.2% 17.5%,#20313d 18% 34%);inset:0 0 14% 0}
+.s61-press .s61-floor{inset:79% 0 0 0;background:linear-gradient(180deg,#58616a 0 3px,#151a20 4px,#0b0f12 100%);box-shadow:0 -12px 32px #0008}
+.s61-press .s61-props{inset:74% 9% auto 56%;display:flex;align-items:end;justify-content:space-around;height:50px;z-index:2;transform:translateY(calc((1 - var(--detail))*20px));opacity:var(--detail)}
+.s61-press .mic{position:relative;display:block;height:38px;width:5px;background:#15171a;transform:rotate(-12deg);border-radius:5px;box-shadow:0 1px 1px #fff3}
+.s61-press .mic:before{content:"";position:absolute;width:17px;height:12px;top:-9px;left:-6px;background:#353c43;border:1px solid #636b71;border-radius:9px;transform:rotate(-10deg)}
+.s61-press .mic:nth-child(2){height:49px;transform:rotate(6deg)}.s61-press .mic:nth-child(3){transform:rotate(16deg)}
+/* Academy: a stadium tunnel, green light and white opening. */
+.s61-academy .s61-wall{background:linear-gradient(90deg,#0b100e,#14241c 52%,#b9d7aa55 88%,#101b14),repeating-linear-gradient(90deg,#324436 0 3%,#101914 3% 22%);clip-path:polygon(0 0,100% 0,100% 90%,0 100%)}
+.s61-academy .s61-floor{inset:55% 0 0;background:repeating-linear-gradient(105deg,transparent 0 12%,#fff1 12.3% 12.5%,transparent 13% 23%),linear-gradient(0deg,#101b11,#476b3a60);clip-path:polygon(58% 0,100% 9%,100% 100%,0 100%)}
+.s61-academy .s61-props{inset:10% 4% 12% 68%;border:2px solid #b9e6a25a;border-bottom:0;box-shadow:0 0 44px #9bff6640,inset 0 0 35px #d4efbf3d}
+/* CS: stage LEDs, parallel light bars, gaming stations; lineup uses staggered cards. */
+.s52-cs.s61-stage .s61-wall{background:radial-gradient(ellipse at 75% 30%,#33465c90,transparent 60%),repeating-linear-gradient(105deg,#0a111a 0 18%,#f8c4162c 18.2% 18.6%,#101b24 19% 25%)}
+.s52-cs.s61-stage .s61-floor{inset:68% 0 0;background:repeating-linear-gradient(120deg,#0000 0 12%,#e9b8321b 12.2% 12.6%,#0000 13% 23%),linear-gradient(0deg,#060a10,#1f2d3c)}
+.s52-cs .s61-props{inset:62% 8% 15% 45%;display:flex;gap:12px;align-items:center;opacity:.66}
+.s52-cs .s61-props i{flex:1;height:45px;border:1px solid #e9cf5a3a;background:linear-gradient(145deg,#141c26,#070b10);box-shadow:0 5px 15px #0008;transform:skew(-8deg)}
+.s61-lineup .s61-copy{padding:8px 0}.s61-lineup .s52-player{font-size:clamp(21px,3.5vw,40px)}
+.s61-stage .s61-line{gap:8px;z-index:1}.s61-stage .s61-member{opacity:clamp(0,calc(var(--portrait)*2 - var(--stagger)*.16),1);transform:translateY(calc((1 - var(--portrait))*25px + var(--stagger)*(1 - var(--portrait))*7px));border-top:2px solid #ffc72e}
+.s61-lineup .s61-props{inset:60% 4% 12% 4%}
+.s61-mvp .s61-photo-frame{border-bottom:2px solid #ffcc35;background:radial-gradient(ellipse at 50% 55%,#d6aa3a38,transparent 65%)}
+.s61-title .s61-trophy{grid-column:2;grid-row:2;align-self:center;justify-self:center;width:150px;height:210px;position:relative;opacity:var(--portrait);transform:translateY(calc((1 - var(--portrait))*45px));filter:drop-shadow(0 10px 18px #0008)}
+.s61-trophy i{display:block;position:absolute;inset:0 20% 34%;border-radius:5px 5px 65% 65%;background:linear-gradient(90deg,#8d6419,#ffe2a0 37%,#c18d27 68%,#785318);border:1px solid #f8d774}
+.s61-trophy i:before,.s61-trophy i:after{position:absolute;content:"";width:35px;height:45px;top:10px;border:6px solid #c69c46;border-radius:50%}.s61-trophy i:before{left:-31px}.s61-trophy i:after{right:-31px}
+.s61-trophy b{position:absolute;left:43%;width:14%;height:38%;bottom:14%;background:linear-gradient(90deg,#795717,#ffe0a0,#986c25)}
+.s61-trophy span{position:absolute;inset:84% 17% 0;border-radius:5px;background:linear-gradient(0deg,#0b0e13,#6a583a);border-top:4px solid #c69d4b}
+.s61-stage .s52-footer-line{z-index:3}
+.s61-stage .s52-fallback small{font-size:10px}
+.s61-missing{display:inline-grid;place-items:center;min-width:24px;min-height:24px;color:#aeb6c2;background:#242a31;font-size:12px;font-weight:700;border-radius:4px;overflow:hidden}
+.s61-missing.s52-logo,.s61-missing.goalcrest060{background:transparent}
+@media(max-width:620px){.s61-stage{padding:10px 14px;gap:0 10px;height:clamp(355px,99vw,425px)}.s61-stage .s52-title{font-size:16px}.s61-stage .s52-player{font-size:clamp(23px,6vw,38px)}.s61-stage .s61-detail{padding:7px;gap:5px;margin-top:4px}.s61-stage .s61-detail svg{width:30px;height:30px}.s61-sub{font-size:12px}.s61-ident{font-size:11px}.s61-ident .s52-logo{width:26px;height:26px}.s61-lineup .s61-line{gap:3px}.s61-lineup .s54-member-label{padding:4px 0}.s61-stage.s61-lineup .s54-member-label b{font-size:10px}.s61-stage .s61-photo-frame{min-height:0}.s61-title .s61-trophy{transform:scale(.65);transform-origin:center}.s61-press .s61-props{inset:72% 5% auto 50%;height:30px}.s61-press .mic{height:24px}.s61-press .mic:nth-child(2){height:32px}}
+@media(prefers-reduced-motion:reduce){.s61-stage .s61-set,.s61-stage .s61-copy,.s61-stage .s61-portrait,.s61-stage .s61-member{transform:none!important;opacity:1!important}.s61-stage .s61-light{display:none}}

@@ -1,3 +1,7 @@
+# 0.61.0 experimental
+- [x] 37 retratos validados com fallback offline, cenas cinematográficas distintas, calibragem inicial de futebol e retake CS.
+- [ ] 0.62: ampliar banco oficial, QA visual/Windows, regulamentos e mercado/IA; preservação de saves.
+
 # 0.60.0 experimental
 - [x] Calendário referência CBF, mercado exterior, liga de desenvolvimento simulada, painel ao vivo e gol lateral, projeção CS.
 - [ ] 0.61: fotos, cenas 2D, QA visual/Windows e IA; regulamentos completos pendentes.
