@@ -1,7 +1,7 @@
 {
-  "version": "0.58.0",
+  "version": "0.58.1",
   "file": "game.html",
-  "sha256": "f5574131c1e5673b0a9140ac444b84cc139d718819cad1d1dc26baf81c653f9d",
-  "size": 4412795,
-  "notes": "0.58 cumulativa: treinador, amistosos, ligas paralelas, Copinha, tutorial e transições 2D; QA visual/Windows pendente."
+  "sha256": "8b32ba47823c87e6095d8ede6e3ad3ad9833f81e15432f51d0d9dc6aa3069a82",
+  "size": 4426586,
+  "notes": "0.58.1 experimental — mercado/contratos e navegação; contratos e busca conferidos no navegador; Windows pendente."
 }
