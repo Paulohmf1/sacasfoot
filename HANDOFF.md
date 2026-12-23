@@ -1,3 +1,6 @@
+# Publicação 0.58.1 — 23/12/2026
+- Portal oficial publicado, Sites versão 20, source 7e0b279dd2dca5866e6752585ff665380dacf163. Quatro refs promovidas com lease: game e game-beta fcc37ecd2287a078e1bed7603c39aba028f68a46; cs-game e cs-game-beta 8126b51fc29204a942832c6fc2fca61f8e2e6c39. Não há novo EXE homologado. Imagens, QA Windows/mobile/CS visual pendentes. Próximo 0.59.
+
 # Correção encontrada no navegador antes da publicação
 - A classificação de painéis legada escondia contratos e alternância de modo de elenco. Corrigida para contract057/viewtoggle058; verificação visual em navegador local: busca Lucas Ronier, preço consistente, janela fechada, contrato de Rafael Cavalheira, salário editado de 220000 para 275000 e folha projetada de 1950000 para 2005000; sem submeter proposta. QA CS visual, mobile e Windows pendentes.
 
