@@ -1,7 +1,7 @@
 {
-  "version": "0.59.0",
+  "version": "0.60.0",
   "file": "game.html",
-  "sha256": "d7e39c3258992560200e6ded7fb5f41d7eca6afce09a97d7cbe301e7979fb19b",
-  "size": 6524567,
-  "notes": "0.59.0 experimental — melhorias na IA de partida; testes lógicos aprovados, QA visual/Windows pendente."
+  "sha256": "bd53404ab9dd777cc56eab499754956d4e8248585ce0f0eb5ffa351043d3c7f7",
+  "size": 6525857,
+  "notes": "0.60.0 experimental — calendário, base, mercado exterior e painel de gol; CS projeção de classificação."
 }
