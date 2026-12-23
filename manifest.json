@@ -1,7 +1,7 @@
 {
-  "version": "0.55.0",
+  "version": "0.56.1",
   "file": "game.html",
-  "sha256": "c5b6a2332c9c7f31a9aee1bb3bb02cd969e3c1a025056117f7097c2201cccdff",
-  "size": 6509441,
-  "notes": "0.55 experimental: 70 organizações, novo circuito 2027, Majors, dados de mapas e expansão opt-in de saves. Sem homologação Windows completa."
+  "sha256": "c1b82e8a91013ea31949379ded1edfbeb1459d8c34dd3b7e2fbd578d61271fcb",
+  "size": 6513080,
+  "notes": "0.56.1 experimental: atualização de retratos e escudos HLTV verificados; preserva circuito 0.55. QA Windows pendente."
 }
