@@ -25,13 +25,14 @@
 ## 0.54.1 — retorno do teste de Paulo
 - Hotfix experimental: fechamento de cenas, valores digitáveis, contraproposta estável, contratos legíveis, PNG de base, peneira sem taxa, aptidão de Arias, consulta de elencos, remoção de interrupções do CS, seleção dos 50 times já existentes e desbloqueio do draft. Ver TEST_FEEDBACK_2026-12-22.md.
 - QA de navegador/Windows e imagens pendente. Claude é chefe de desenvolvimento conforme CLAUDE_LEAD.md.
-## Próximo checkpoint 0.55 — expansão CS
+## 0.55 — expansão CS (prévia de integração 0.55.0-preview.1)
 - [x] Oferta inicial das 50 organizações existentes (0.54.1; teste de lógica).
-- [ ] Expandir por região, tier e academias além das 50 organizações com elencos reais verificados, fotos, escudos e VRS; estatísticas históricas de mapa com datas e amostra.
-- [ ] Calendário real de Major, tiers 1/2/3, qualificatórias e circuitos regionais: elegibilidade, vagas por mérito, calendários e formatos próprios, rankings e prêmios. Nenhum acesso artificial à elite.
+- [x] 70 organizações disponíveis, 61 elencos conciliados Valve/HLTV, 135 URLs de fotos, 27 logos e 167 amostras equipe/mapa em 27 equipes. Expansão gradual; nove elencos pendentes, cobertura restante e direitos pendentes.
+- [x] Agenda 2027 com sete etapas inspiradas no calendário anunciado, classificação por mérito, dois Majors de 32 times, chaves MD3, copas regionais combinadas; torneio fora do ranking simulado. Formatos, cotas, datas e premiações não oficiais quando adaptados.
+- [ ] Refinar circuitos separados por região, calendários e formatos exatos, caminhos para EPL, mais torneios e dados; validar direitos e imagens.
 - [ ] Validar novas equipes e imagens, migração segura de saves, torneios e desempenho; publicar prévia testada.
 ## P3 — mercado e gestão (0.56–0.57)
-- 0.56: folha mensal pelo calendário e migração retrocompatível; contratos, renovação, empréstimos, parcelas, cláusulas, moedas locais/euro, orçamento/fluxo inteligível, posições primárias/secundárias verificadas.
+- 0.56: folha mensal pelo calendário e migração retrocompatível; contratos, renovação, empréstimos, parcelas, cláusulas, moedas locais/euro, orçamento/fluxo inteligível. **Auditoria geral de posição, não exceção Arias:** todos os jogadores, posições primárias/secundárias verificadas (quando possível), cores e formações em acordo com aptidão, IA de escalação e editor; teste de todos os slots e formações.
 - 0.57: treinador criado ao assumir clube real, PNG, anúncio 2D, coletivas opcionais, notícias da base/profissional, Copinha e outras competições de base simuladas, jovens reais com fonte, tutorial in-game.
 - 0.58: mapa CS visual e geometria/visibilidade com dados permitidos; revisão dos motores e QA de posição/escalação; imagem oficial prioridade transversal.
 - Negociações dinâmicas, empresários, desejos, salários, cláusulas, parcelamento, concorrência, empréstimos quando aplicáveis, balanço, patrocínios, delegação.
@@ -43,3 +44,4 @@
 - Atualizações por janela com fontes autorizadas e validação, dados versionados, editor, fotos/escudos oficial/permitido, competições reais e mais clubes/times por tier. Não alterar saves em andamento.
 - Refinar só os minigames existentes; leilão e fantasy futuros. Outros managers pausados, sem perda de dados.
 - Homologação web/mobile/offline/Windows, testes regressivos e posterior avaliação de nuvem e multiplayer.
+

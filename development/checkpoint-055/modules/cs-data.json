@@ -1,0 +1,2721 @@
+[
+  {
+    "name": "MOUZ",
+    "canonical": "MOUZ",
+    "rank": 1,
+    "points": 1959,
+    "region": "europe",
+    "regionRank": 1,
+    "hltvRank": 2,
+    "roster": [
+      "torzsi",
+      "Spinx",
+      "xertioN",
+      "PR",
+      "xelex"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Nuke": [
+        8,
+        0,
+        2
+      ],
+      "Mirage": [
+        13,
+        0,
+        6
+      ],
+      "Inferno": [
+        6,
+        0,
+        3
+      ],
+      "Ancient": [
+        6,
+        0,
+        3
+      ],
+      "Dust II": [
+        7,
+        0,
+        4
+      ],
+      "Cache": [
+        4,
+        0,
+        4
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/IejtXpquZnE8KqYPB1LNKw.svg?ixlib=java-2.1.0&s=7fd33b8def053fbfd8fdbb58e3bdcd3c",
+    "profile": "https://www.hltv.org/team/4494/mouz",
+    "ratings": {
+      "PR": 1.05,
+      "xelex": 1.05
+    },
+    "photos": {
+      "torzsi": "https://img-cdn.hltv.org/playerbodyshot/i6V2CCrNMUMwQyQMHavBVS.png?ixlib=java-2.1.0&s=cd485fa450acb9c39f6d17b0d960e5ab&w=400",
+      "xertioN": "https://img-cdn.hltv.org/playerbodyshot/fyajl5mNcEXmcBR735_SCr.png?ixlib=java-2.1.0&s=5eb4ee913d12b260777a0fe446517287&w=400",
+      "Spinx": "https://img-cdn.hltv.org/playerbodyshot/vNVYnyrr0yEZri02irvEmg.png?ixlib=java-2.1.0&s=071cf47b32885a7968d22ce835ee574d&w=400",
+      "PR": "https://img-cdn.hltv.org/playerbodyshot/qgtrIM6HuuODqC9t-Wk8Ns.png?ixlib=java-2.1.0&s=aa9a81234340db161c8e70674efb4c61&w=400",
+      "xelex": "https://img-cdn.hltv.org/playerbodyshot/1jpQXLmNcxeWkS1BgNkb0W.png?ixlib=java-2.1.0&s=b7dd9785bef736421cdb863a32fd893a&w=400"
+    }
+  },
+  {
+    "name": "FURIA",
+    "canonical": "FURIA",
+    "rank": 2,
+    "points": 1938,
+    "region": "americas",
+    "regionRank": 1,
+    "hltvRank": 1,
+    "roster": [
+      "FalleN",
+      "yuurih",
+      "YEKINDAR",
+      "KSCERATO",
+      "molodoy"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Dust II": [
+        15,
+        0,
+        2
+      ],
+      "Inferno": [
+        11,
+        0,
+        3
+      ],
+      "Cache": [
+        10,
+        0,
+        3
+      ],
+      "Mirage": [
+        11,
+        0,
+        5
+      ],
+      "Nuke": [
+        4,
+        0,
+        5
+      ],
+      "Ancient": [
+        7,
+        0,
+        9
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/mvNQc4csFGtxXk5guAh8m1.svg?ixlib=java-2.1.0&s=11e5056829ad5d6c06c5961bbe76d20c",
+    "profile": "https://www.hltv.org/team/8297/furia",
+    "ratings": {},
+    "photos": {
+      "FalleN": "https://img-cdn.hltv.org/playerbodyshot/gQbb4I0TeHmxx7bYBOtd7T.png?ixlib=java-2.1.0&s=744dd676bd5ad23e4adfc8dc8fcbaa80&w=400",
+      "yuurih": "https://img-cdn.hltv.org/playerbodyshot/ZapU9KMKIlH1bDpSlV6MO1.png?ixlib=java-2.1.0&s=09cb203041b92340db49939164bc6f99&w=400",
+      "KSCERATO": "https://img-cdn.hltv.org/playerbodyshot/z0vT0V815B0MdeeKhcf44Y.png?ixlib=java-2.1.0&s=32afd770ba5023b0eefc0712e029065a&w=400",
+      "YEKINDAR": "https://img-cdn.hltv.org/playerbodyshot/IO3vEa2fT2qFPRlrPid7hf.png?ixlib=java-2.1.0&s=2826592c7787a70711b1ca5651ab25a7&w=400",
+      "molodoy": "https://img-cdn.hltv.org/playerbodyshot/oPoWLYFq87cIs2cYDo8id7.png?ixlib=java-2.1.0&s=26d135bacbf9f98ff775421c3ca2bf4c&w=400"
+    }
+  },
+  {
+    "name": "Team Vitality",
+    "canonical": "Vitality",
+    "rank": 3,
+    "points": 1863,
+    "region": "europe",
+    "regionRank": 2,
+    "hltvRank": 4,
+    "roster": [
+      "apEX",
+      "ropz",
+      "ZywOo",
+      "flameZ",
+      "mezii"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {
+      "Mirage": [
+        7,
+        0,
+        2
+      ],
+      "Dust II": [
+        9,
+        0,
+        4
+      ],
+      "Inferno": [
+        6,
+        0,
+        3
+      ],
+      "Cache": [
+        7,
+        0,
+        4
+      ],
+      "Anubis": [
+        2,
+        0,
+        4
+      ],
+      "Nuke": [
+        1,
+        0,
+        2
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/ogcHrcCdzRvxbYvAz04KAN.png?ixlib=java-2.1.0&s=e1f6019aa9f274ffe45a5e99c88dbc02&w=50",
+    "profile": "https://www.hltv.org/team/9565/vitality",
+    "ratings": {},
+    "photos": {
+      "apEX": "https://img-cdn.hltv.org/playerbodyshot/3M9h08qvl3YOsaRcAvKhs4.png?ixlib=java-2.1.0&s=c1acc9777d9e3165140548582e9bf1f5&w=400",
+      "ropz": "https://img-cdn.hltv.org/playerbodyshot/YQ9kQQ3aop1JZQE9xJ140r.png?ixlib=java-2.1.0&s=d4c7a00036511e25b4854ba3d3af80ca&w=400",
+      "ZywOo": "https://img-cdn.hltv.org/playerbodyshot/blnoWFtH8GUJZjhr8H0P4u.png?ixlib=java-2.1.0&s=dc0fe6bd817ef852f59185ccf6b6c868&w=400",
+      "flameZ": "https://img-cdn.hltv.org/playerbodyshot/LUQi5dX9boyO0uDadUGht5.png?ixlib=java-2.1.0&s=1c5c46fe41e79b19a69b479d8abbbb41&w=400",
+      "mezii": "https://img-cdn.hltv.org/playerbodyshot/7GVUrVLAQkgnuovRkk5Bxw.png?ixlib=java-2.1.0&s=00b346853396c35e5889b00be2766c99&w=400"
+    }
+  },
+  {
+    "name": "BETBOOM",
+    "canonical": "BETBOOM",
+    "rank": 4,
+    "points": 1846,
+    "region": "europe",
+    "regionRank": 3,
+    "hltvRank": 9,
+    "roster": [
+      "Boombl4",
+      "zorte",
+      "S1ren",
+      "d1Ledez",
+      "Magnojez"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Spirit",
+    "canonical": "Spirit",
+    "rank": 5,
+    "points": 1845,
+    "region": "europe",
+    "regionRank": 4,
+    "hltvRank": 3,
+    "roster": [
+      "sh1ro",
+      "magixx",
+      "tN1R",
+      "zont1x",
+      "donk"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Cache": [
+        4,
+        0,
+        2
+      ],
+      "Nuke": [
+        5,
+        0,
+        3
+      ],
+      "Mirage": [
+        8,
+        0,
+        7
+      ],
+      "Anubis": [
+        4,
+        0,
+        4
+      ],
+      "Ancient": [
+        5,
+        0,
+        6
+      ],
+      "Dust II": [
+        4,
+        0,
+        7
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/syrtYYKR7sBRw3ZHy1YFX7.png?ixlib=java-2.1.0&s=40e66714687bec05ea422255b1c0099e&w=50",
+    "profile": "https://www.hltv.org/team/7020/spirit",
+    "ratings": {
+      "sh1ro": 1.18
+    },
+    "photos": {
+      "sh1ro": "https://img-cdn.hltv.org/playerbodyshot/KrsTmqu-PCTaMrChcomGkg.png?ixlib=java-2.1.0&s=967fd451428681f693675db991bdf6c2&w=400",
+      "magixx": "https://img-cdn.hltv.org/playerbodyshot/HrWpH_vGGmmidy_5NGYzot.png?ixlib=java-2.1.0&s=54f03db9912d953797325482ca72ccd1&w=400",
+      "tN1R": "https://img-cdn.hltv.org/playerbodyshot/ldyCGGQLnZ0aE9hjoomgs0.png?ixlib=java-2.1.0&s=86c8761d17d98a55a366777b5bd8fa12&w=400",
+      "zont1x": "https://img-cdn.hltv.org/playerbodyshot/V29V5S3QXOX7Q5AxiHoxYg.png?ixlib=java-2.1.0&s=2709cc2e952f739c63d835a9459fb550&w=400",
+      "donk": "https://img-cdn.hltv.org/playerbodyshot/xVbHhluSLk5eWQqcYL-bBY.png?ixlib=java-2.1.0&s=8e517263589f06013ef1459fe040ec82&w=400"
+    }
+  },
+  {
+    "name": "Aurora",
+    "canonical": "Aurora",
+    "rank": 6,
+    "points": 1790,
+    "region": "europe",
+    "regionRank": 5,
+    "hltvRank": 8,
+    "roster": [
+      "XANTARES",
+      "woxic",
+      "Jimpphat",
+      "kyxsan",
+      "Wicadia"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Natus Vincere",
+    "canonical": "Natus Vincere",
+    "rank": 7,
+    "points": 1762,
+    "region": "europe",
+    "regionRank": 6,
+    "hltvRank": 5,
+    "roster": [
+      "Aleksib",
+      "iM",
+      "b1t",
+      "w0nderful",
+      "makazze"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Ancient": [
+        12,
+        0,
+        4
+      ],
+      "Anubis": [
+        3,
+        0,
+        1
+      ],
+      "Nuke": [
+        5,
+        0,
+        2
+      ],
+      "Inferno": [
+        7,
+        0,
+        5
+      ],
+      "Dust II": [
+        6,
+        0,
+        5
+      ],
+      "Mirage": [
+        8,
+        0,
+        7
+      ],
+      "Cache": [
+        4,
+        0,
+        6
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c",
+    "profile": "https://www.hltv.org/team/4608/natus-vincere",
+    "ratings": {},
+    "photos": {
+      "Aleksib": "https://img-cdn.hltv.org/playerbodyshot/7-TvianW79yWk13gdw-Jc5.png?ixlib=java-2.1.0&s=f94eda5a77f332bc02821e6b845ca207&w=400",
+      "iM": "https://img-cdn.hltv.org/playerbodyshot/lWNcoOFOcHF3uIERANZRXh.png?ixlib=java-2.1.0&s=cd5df4d5e89df8cab0e4a7edd6db0d8b&w=400",
+      "w0nderful": "https://img-cdn.hltv.org/playerbodyshot/OepRRBoc68iVojIfgK3JIA.png?ixlib=java-2.1.0&s=99dcc1115ffec1ed275a5cf4eacca825&w=400",
+      "b1t": "https://img-cdn.hltv.org/playerbodyshot/CgO3veixSYH5OMIePtwp1u.png?ixlib=java-2.1.0&s=1b5f0f326bf822540d59ae246c1b7e65&w=400",
+      "makazze": "https://img-cdn.hltv.org/playerbodyshot/U6KmIKHcqg2OpMrNn-Aqk6.png?ixlib=java-2.1.0&s=420f1bcb0e6943b68fafb5e2d933197c&w=400"
+    }
+  },
+  {
+    "name": "Falcons",
+    "canonical": "Falcons",
+    "rank": 8,
+    "points": 1740,
+    "region": "europe",
+    "regionRank": 7,
+    "hltvRank": 13,
+    "roster": [
+      "NiKo",
+      "TeSeS",
+      "m0NESY"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "The MongolZ",
+    "canonical": "The MongolZ",
+    "rank": 9,
+    "points": 1716,
+    "region": "asia",
+    "regionRank": 1,
+    "hltvRank": 11,
+    "roster": [
+      "nin9",
+      "bLitz",
+      "Techno",
+      "910",
+      "cobrazera"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "FUT",
+    "canonical": "FUT",
+    "rank": 10,
+    "points": 1678,
+    "region": "europe",
+    "regionRank": 8,
+    "hltvRank": 7,
+    "roster": [
+      "SunPayus",
+      "xfl0ud",
+      "dem0n",
+      "Krabeni",
+      "dziugss"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "G2 Esports",
+    "canonical": "G2",
+    "rank": 11,
+    "points": 1643,
+    "region": "europe",
+    "regionRank": 9,
+    "hltvRank": 6,
+    "roster": [
+      "huNter-",
+      "NertZ",
+      "r1nkle",
+      "HeavyGod",
+      "MATYS"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Ancient": [
+        7,
+        0,
+        3
+      ],
+      "Dust II": [
+        7,
+        0,
+        5
+      ],
+      "Inferno": [
+        5,
+        0,
+        4
+      ],
+      "Anubis": [
+        2,
+        0,
+        2
+      ],
+      "Nuke": [
+        2,
+        0,
+        5
+      ],
+      "Mirage": [
+        2,
+        0,
+        7
+      ],
+      "Cache": [
+        0,
+        0,
+        2
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&s=affb583e6716d8ee904826992255cc4b&w=50",
+    "profile": "https://www.hltv.org/team/5995/g2",
+    "ratings": {
+      "NertZ": 1.07,
+      "r1nkle": 0.98
+    },
+    "photos": {
+      "huNter-": "https://img-cdn.hltv.org/playerbodyshot/t1LYbcudTc6d2iau4tqN-8.png?ixlib=java-2.1.0&s=baabaae08e34d87461f3f42644f13957&w=400",
+      "NertZ": "https://img-cdn.hltv.org/playerbodyshot/6NpXCWi632T7Ne7nO372ql.png?ixlib=java-2.1.0&s=a26996dd9356580421735171da527435&w=400",
+      "r1nkle": "https://img-cdn.hltv.org/playerbodyshot/6OpaX4K1fJ7yFMn-rtUrCV.png?ixlib=java-2.1.0&s=623d9bd7021fcb2f5ec3f84b075009c9&w=400",
+      "HeavyGod": "https://img-cdn.hltv.org/playerbodyshot/W7ENc6jtdpnlJ98iCkLCFM.png?ixlib=java-2.1.0&s=56e496ebd7376bebbf57761369186fef&w=400",
+      "MATYS": "https://img-cdn.hltv.org/playerbodyshot/JluNok7czCXoXiPwrhQjgk.png?ixlib=java-2.1.0&s=2eb8d06a59b4c48fb64a4312971c3e8f&w=400"
+    }
+  },
+  {
+    "name": "Nemiga",
+    "canonical": "Nemiga",
+    "rank": 12,
+    "points": 1626,
+    "region": "europe",
+    "regionRank": 10,
+    "hltvRank": 12,
+    "roster": [
+      "KaiR0N-",
+      "Xant3r",
+      "robo",
+      "khaN",
+      "syph0"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "1win",
+    "canonical": "1win",
+    "rank": 13,
+    "points": 1600,
+    "region": "europe",
+    "regionRank": 11,
+    "hltvRank": 10,
+    "roster": [
+      "Ax1Le",
+      "nafany",
+      "BELCHONOKK",
+      "fame",
+      "ArtFr0st"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Ninjas in Pyjamas",
+    "canonical": "Ninjas in Pyjamas",
+    "rank": 14,
+    "points": 1574,
+    "region": "europe",
+    "regionRank": 12,
+    "hltvRank": 14,
+    "roster": [
+      "stavn",
+      "sjuush",
+      "Krimbo",
+      "adamb",
+      "xKacpersky"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "PARIVISION",
+    "canonical": "PARIVISION",
+    "rank": 15,
+    "points": 1567,
+    "region": "europe",
+    "regionRank": 13,
+    "hltvRank": 15,
+    "roster": [
+      "HObbit",
+      "FL1T",
+      "Jame",
+      "xiELO",
+      "zweih"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Legacy",
+    "canonical": "Legacy",
+    "rank": 16,
+    "points": 1557,
+    "region": "americas",
+    "regionRank": 2,
+    "hltvRank": 16,
+    "roster": [
+      "arT",
+      "dumau",
+      "latto",
+      "try"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Astralis",
+    "canonical": "Astralis",
+    "rank": 17,
+    "points": 1554,
+    "region": "europe",
+    "regionRank": 14,
+    "hltvRank": 23,
+    "roster": [
+      "phzy",
+      "siuhy",
+      "Staehr",
+      "ryu"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "100 Thieves",
+    "canonical": "100 Thieves",
+    "rank": 18,
+    "points": 1541,
+    "region": "europe",
+    "regionRank": 15,
+    "hltvRank": 19,
+    "roster": [
+      "device",
+      "rain",
+      "Gizmy",
+      "sirah",
+      "poiii"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Liquid",
+    "canonical": "Liquid",
+    "rank": 19,
+    "points": 1528,
+    "region": "americas",
+    "regionRank": 3,
+    "hltvRank": 17,
+    "roster": [
+      "NAF",
+      "EliGE",
+      "malbsMd",
+      "JT",
+      "Jorko"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "BIG",
+    "canonical": "BIG",
+    "rank": 20,
+    "points": 1503,
+    "region": "europe",
+    "regionRank": 16,
+    "hltvRank": 26,
+    "roster": [
+      "tabseN",
+      "JDC",
+      "faveN",
+      "blameF",
+      "gr1ks"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "MIBR",
+    "canonical": "MIBR",
+    "rank": 21,
+    "points": 1488,
+    "region": "americas",
+    "regionRank": 4,
+    "hltvRank": 18,
+    "roster": [
+      "LNZ",
+      "nqz",
+      "insani",
+      "venomzera",
+      "tomaszin"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "fnatic",
+    "canonical": "fnatic",
+    "rank": 22,
+    "points": 1478,
+    "region": "europe",
+    "regionRank": 17,
+    "hltvRank": 27,
+    "roster": [
+      "fEAR",
+      "jambo",
+      "jackasmo",
+      "cairne",
+      "mazay"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "B8",
+    "canonical": "B8",
+    "rank": 23,
+    "points": 1453,
+    "region": "europe",
+    "regionRank": 18,
+    "hltvRank": 21,
+    "roster": [
+      "alex666",
+      "npl",
+      "kensizor",
+      "esenthial",
+      "s1zzi"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "HEROIC",
+    "canonical": "HEROIC",
+    "rank": 24,
+    "points": 1453,
+    "region": "europe",
+    "regionRank": 19,
+    "hltvRank": 22,
+    "roster": [
+      "Brollan",
+      "nilo",
+      "susp",
+      "MartinezSa",
+      "Chr1zN"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "FlyQuest",
+    "canonical": "FlyQuest",
+    "rank": 25,
+    "points": 1452,
+    "region": "asia",
+    "regionRank": 2,
+    "hltvRank": 29,
+    "roster": [
+      "jks",
+      "aliStair",
+      "INS",
+      "Vexite",
+      "nettik"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Eternal Fire",
+    "canonical": "Eternal Fire",
+    "rank": 26,
+    "points": 1450,
+    "region": "europe",
+    "regionRank": 20,
+    "hltvRank": 20,
+    "roster": [
+      "MisteM",
+      "regali",
+      "soulfly",
+      "Kvem",
+      "jottAAA"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "HOTU",
+    "canonical": "HOTU",
+    "rank": 27,
+    "points": 1438,
+    "region": "europe",
+    "regionRank": 21,
+    "hltvRank": 28,
+    "roster": [
+      "n0rb3r7",
+      "kade0",
+      "mizu",
+      "dwushka",
+      "frontales"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "M80",
+    "canonical": "M80",
+    "rank": 28,
+    "points": 1404,
+    "region": "americas",
+    "regionRank": 5,
+    "hltvRank": 35,
+    "roster": [
+      "slaxz-",
+      "Swisher",
+      "s1n",
+      "JBa",
+      "Lake"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Luminosity",
+    "canonical": "Luminosity",
+    "rank": 30,
+    "points": 1400,
+    "region": "europe",
+    "regionRank": 23,
+    "hltvRank": 33,
+    "roster": [
+      "Rainwaker",
+      "afro",
+      "lux",
+      "yxngstxr",
+      "AZUWU"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "FaZe Clan",
+    "canonical": "FaZe",
+    "rank": 31,
+    "points": 1393,
+    "region": "europe",
+    "regionRank": 24,
+    "hltvRank": 24,
+    "roster": [
+      "frozen",
+      "Twistzz",
+      "Neityu",
+      "jcobbb",
+      "JBOEN"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "magic",
+    "canonical": "magic",
+    "rank": 32,
+    "points": 1383,
+    "region": "europe",
+    "regionRank": 25,
+    "hltvRank": 31,
+    "roster": [
+      "MaSvAl",
+      "lattykk",
+      "sFade8",
+      "AW",
+      "tenzy"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "DENDELE",
+    "canonical": "DENDELE",
+    "rank": 34,
+    "points": 1363,
+    "region": "americas",
+    "regionRank": 6,
+    "hltvRank": 36,
+    "roster": [
+      "gafolo",
+      "koala",
+      "maxxkor",
+      "rdnzao",
+      "doc"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Sangal",
+    "canonical": "Sangal",
+    "rank": 35,
+    "points": 1357,
+    "region": "europe",
+    "regionRank": 27,
+    "hltvRank": 40,
+    "roster": [
+      "adamS",
+      "bnox",
+      "puuha",
+      "R4DYX",
+      "Joey"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Imperial",
+    "canonical": "Imperial",
+    "rank": 36,
+    "points": 1357,
+    "region": "americas",
+    "regionRank": 7,
+    "hltvRank": 38,
+    "roster": [
+      "chelo",
+      "VINI",
+      "decenty",
+      "noway",
+      "saadzin"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {
+      "Nuke": [
+        8,
+        0,
+        1
+      ],
+      "Dust II": [
+        6,
+        0,
+        2
+      ],
+      "Cache": [
+        7,
+        0,
+        5
+      ],
+      "Anubis": [
+        4,
+        0,
+        3
+      ],
+      "Mirage": [
+        6,
+        0,
+        5
+      ],
+      "Inferno": [
+        4,
+        0,
+        6
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/offXpEUnVMbg4c18JKyZ-v.png?ixlib=java-2.1.0&s=7fd70696fa7720a09e58d03c6b9cdc63&w=50",
+    "profile": "https://www.hltv.org/team/9455/imperial",
+    "ratings": {
+      "decenty": 1.12,
+      "saadzin": 1.18
+    },
+    "photos": {
+      "chelo": "https://img-cdn.hltv.org/playerbodyshot/vIfxljQALwzL52X8driYzf.png?ixlib=java-2.1.0&s=15c30d1afbb6fc315b966256b3d4bed1&w=400",
+      "VINI": "https://img-cdn.hltv.org/playerbodyshot/NVWPaqn56Bcj07kdrIHhi8.png?ixlib=java-2.1.0&s=1b469b6c2100f8d7c2f7a78e51c5247f&w=400",
+      "decenty": "https://img-cdn.hltv.org/playerbodyshot/nPO-HMgRIfZ_38K3WoD0e6.png?ixlib=java-2.1.0&s=81638e2c2405639ef80213049b831c32&w=400",
+      "noway": "https://img-cdn.hltv.org/playerbodyshot/kIcrSzdBJ_sjcFzkFGnI6x.png?ixlib=java-2.1.0&s=597d642798c579043b809288c04a3894&w=400",
+      "saadzin": "https://img-cdn.hltv.org/playerbodyshot/nbNTf0bfICX3OwPrLetPNP.png?ixlib=java-2.1.0&s=9f7c5998519766dadd5f6641a0dccf70&w=400"
+    }
+  },
+  {
+    "name": "Envy",
+    "canonical": "Envy",
+    "rank": 37,
+    "points": 1338,
+    "region": "europe",
+    "regionRank": 28,
+    "hltvRank": 34,
+    "roster": [
+      "Maka",
+      "Lucky",
+      "misutaaa",
+      "Kursy",
+      "Graviti"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "JiJieHao",
+    "canonical": "JiJieHao",
+    "rank": 38,
+    "points": 1337,
+    "region": "europe",
+    "regionRank": 29,
+    "hltvRank": 46,
+    "roster": [
+      "m1N1",
+      "sinnopsyy",
+      "Bibu",
+      "CacaNito",
+      "0SAMAS"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "K27",
+    "canonical": "K27",
+    "rank": 39,
+    "points": 1328,
+    "region": "europe",
+    "regionRank": 30,
+    "hltvRank": 52,
+    "roster": [
+      "clax",
+      "X5G7V",
+      "xeedo",
+      "kashl1d",
+      "qw1nk1"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "GamerLegion",
+    "canonical": "GamerLegion",
+    "rank": 40,
+    "points": 1325,
+    "region": "europe",
+    "regionRank": 31,
+    "hltvRank": 30,
+    "roster": [
+      "REZ",
+      "shalfey",
+      "Tauson",
+      "FL4MUS",
+      "hypex"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "BBL",
+    "canonical": "BBL",
+    "rank": 42,
+    "points": 1310,
+    "region": "europe",
+    "regionRank": 32,
+    "hltvRank": 44,
+    "roster": [
+      "IceBerg",
+      "MistR",
+      "salazar",
+      "leakz",
+      "NickyB"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Lynn Vision",
+    "canonical": "Lynn Vision",
+    "rank": 44,
+    "points": 1308,
+    "region": "asia",
+    "regionRank": 3,
+    "hltvRank": 39,
+    "roster": [
+      "Westmelon",
+      "z4KR",
+      "Starry",
+      "EmiliaQAQ",
+      "C4LLM3SU3"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Nemesis",
+    "canonical": "Nemesis",
+    "rank": 46,
+    "points": 1263,
+    "region": "europe",
+    "regionRank": 34,
+    "hltvRank": 60,
+    "roster": [
+      "SELLTER",
+      "r3salt",
+      "mag1k3Y",
+      "tex1y",
+      "Sdaim"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        12,
+        0,
+        1
+      ],
+      "Cache": [
+        10,
+        0,
+        5
+      ],
+      "Nuke": [
+        6,
+        0,
+        5
+      ],
+      "Ancient": [
+        9,
+        0,
+        9
+      ],
+      "Mirage": [
+        6,
+        0,
+        7
+      ],
+      "Dust II": [
+        9,
+        0,
+        12
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/elLVHPbX3OkW4t8CHjKnoY.png?ixlib=java-2.1.0&s=334764e4cfd4a3b805b21085a21a4c5b&w=50",
+    "profile": "https://www.hltv.org/team/13355/nemesis",
+    "ratings": {
+      "SELLTER": 1,
+      "r3salt": 1.11,
+      "mag1k3Y": 1.07,
+      "tex1y": 1.09,
+      "Sdaim": 1.12
+    },
+    "photos": {
+      "mag1k3Y": "https://img-cdn.hltv.org/playerbodyshot/hTLYCvz8waN75AD8T7yfpL.png?ixlib=java-2.1.0&s=55e21d7f59310fc2c7784ffcb3a5ec16&w=400",
+      "SELLTER": "https://img-cdn.hltv.org/playerbodyshot/7Nn8fE9_xEi3QniB6_yRxD.png?ixlib=java-2.1.0&s=6262aa2ebde2081e16f4e3d4d10e54da&w=400",
+      "Sdaim": "https://img-cdn.hltv.org/playerbodyshot/bPMFH4ijGuWhPbhMPve8Bc.png?ixlib=java-2.1.0&s=7bd2019f26b81ee84de84a86826dfdf6&w=400",
+      "r3salt": "https://img-cdn.hltv.org/playerbodyshot/mIJg2u1tyo5pIwrkSkqWCv.png?ixlib=java-2.1.0&s=7c091147fd2165c0143a956e6cbea408&w=400",
+      "tex1y": "https://img-cdn.hltv.org/playerbodyshot/Hrgronq0qBXzuGRTBTPVTK.png?ixlib=java-2.1.0&s=26a1b88ade51f47b4368d623b277e1dd&w=400"
+    }
+  },
+  {
+    "name": "Betclic",
+    "canonical": "Betclic",
+    "rank": 47,
+    "points": 1255,
+    "region": "europe",
+    "regionRank": 35,
+    "hltvRank": 59,
+    "roster": [
+      "Demho",
+      "Prism",
+      "ex1st",
+      "Qlocuu",
+      "Brain47"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "BESTIA",
+    "canonical": "BESTIA",
+    "rank": 48,
+    "points": 1250,
+    "region": "americas",
+    "regionRank": 10,
+    "hltvRank": 64,
+    "roster": [
+      "drop",
+      "kauez",
+      "cass1n",
+      "buda",
+      "timo"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        5,
+        0,
+        1
+      ],
+      "Mirage": [
+        5,
+        0,
+        4
+      ],
+      "Ancient": [
+        2,
+        0,
+        2
+      ],
+      "Dust II": [
+        3,
+        0,
+        5
+      ],
+      "Cache": [
+        1,
+        0,
+        2
+      ],
+      "Nuke": [
+        0,
+        0,
+        3
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/Z_R5K__qrvHmPjF66iCay-.png?ixlib=java-2.1.0&s=7e2afd72c2b3cabf53244ed6bc5142e3&w=50",
+    "profile": "https://www.hltv.org/team/12144/bestia",
+    "ratings": {
+      "drop": 1.07,
+      "kauez": 1.07,
+      "timo": 1.06
+    },
+    "photos": {
+      "cass1n": "https://img-cdn.hltv.org/playerbodyshot/sq8fXqzvePWElge6gezosb.png?ixlib=java-2.1.0&s=9a58dac6a362f6b692ef52dc229fe478&w=400",
+      "buda": "https://img-cdn.hltv.org/playerbodyshot/dzF-NB8yIKgGhFusYTO97S.png?ixlib=java-2.1.0&s=8ffb22fb0275bf13468cd85bac44b824&w=400",
+      "timo": "https://img-cdn.hltv.org/playerbodyshot/VYOwO302PmXLb1S1ijNpB8.png?ixlib=java-2.1.0&s=1121ec083d55f7076569c3a94973b1bf&w=400",
+      "drop": "https://img-cdn.hltv.org/playerbodyshot/CUBujPrHWqJgp-g1m9qHQa.png?ixlib=java-2.1.0&s=a0d6cd97c02121c78d1b68ade19a157e&w=400",
+      "kauez": "https://img-cdn.hltv.org/playerbodyshot/2Fm-YLPRcTq7CaYyYisrHD.png?ixlib=java-2.1.0&s=0d659562388232b0f457fc25de800eea&w=400"
+    }
+  },
+  {
+    "name": "SAW",
+    "canonical": "SAW",
+    "rank": 50,
+    "points": 1242,
+    "region": "europe",
+    "regionRank": 37,
+    "hltvRank": 45,
+    "roster": [
+      "MUTiRiS",
+      "story",
+      "ewjerkz",
+      "krazy",
+      "Jayy2s"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "PRIVATE",
+    "canonical": "PRIVATE",
+    "rank": 51,
+    "points": 1236,
+    "region": "europe",
+    "regionRank": 38,
+    "hltvRank": 51,
+    "roster": [
+      "1eeR",
+      "H4SAN4TOR",
+      "sowalio",
+      "sh1nejezzz",
+      "z1k4"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Nuclear TigeRES",
+    "canonical": "Nuclear TigeRES",
+    "rank": 52,
+    "points": 1232,
+    "region": "europe",
+    "regionRank": 39,
+    "hltvRank": 69,
+    "roster": [
+      "senka",
+      "Djon8",
+      "flouzer",
+      "ayuki",
+      "tronic"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Cache": [
+        2,
+        0,
+        0
+      ],
+      "Anubis": [
+        15,
+        0,
+        7
+      ],
+      "Ancient": [
+        12,
+        0,
+        6
+      ],
+      "Dust II": [
+        13,
+        0,
+        7
+      ],
+      "Nuke": [
+        8,
+        0,
+        5
+      ],
+      "Inferno": [
+        5,
+        0,
+        5
+      ],
+      "Mirage": [
+        1,
+        0,
+        2
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/GcO3SLh1j8cgiNGoEXNUVS.png?ixlib=java-2.1.0&s=856dc9f0ffdbeedbe76d9874fbcdb546&w=50",
+    "profile": "https://www.hltv.org/team/13027/nuclear-tigeres",
+    "ratings": {
+      "Djon8": 1.03,
+      "ayuki": 1.1,
+      "tronic": 1.11
+    },
+    "photos": {
+      "senka": "https://img-cdn.hltv.org/playerbodyshot/eDZ47qVhKR6T_d1xiC6vFO.png?ixlib=java-2.1.0&s=8018a1ab20f53358d4df78a9607ca14c&w=400",
+      "flouzer": "https://img-cdn.hltv.org/playerbodyshot/raSGvazp2eJUaBEQ3VAfnQ.png?ixlib=java-2.1.0&s=614db791b09d3b1ad0613fe16dc3b777&w=400",
+      "ayuki": "https://img-cdn.hltv.org/playerbodyshot/csasOQeIux3ySu21e4byRJ.png?ixlib=java-2.1.0&s=b398a0bdbe563a348d657d09b26bdd33&w=400",
+      "Djon8": "https://img-cdn.hltv.org/playerbodyshot/1bHWrxWecwcBtgyoeotxRj.png?ixlib=java-2.1.0&s=eb710c6a375c63bbcf7f59b68a8ba1b5&w=400",
+      "tronic": "https://img-cdn.hltv.org/playerbodyshot/j5XSsVxYPBAz7iBMLYcWRK.png?ixlib=java-2.1.0&s=ace761c048e4bc603d087534c956880c&w=400"
+    }
+  },
+  {
+    "name": "BC.Game",
+    "canonical": "BC.Game",
+    "rank": 53,
+    "points": 1231,
+    "region": "asia",
+    "regionRank": 4,
+    "hltvRank": 48,
+    "roster": [
+      "s1mple",
+      "Magisk",
+      "asap",
+      "Senzu",
+      "mzinho"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Metizport",
+    "canonical": "Metizport",
+    "rank": 55,
+    "points": 1224,
+    "region": "europe",
+    "regionRank": 41,
+    "hltvRank": 61,
+    "roster": [
+      "stanislaw",
+      "Plopski",
+      "F1KU",
+      "forsyy",
+      "MaiL09"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Ancient": [
+        6,
+        0,
+        3
+      ],
+      "Cache": [
+        5,
+        0,
+        3
+      ],
+      "Mirage": [
+        7,
+        0,
+        7
+      ],
+      "Inferno": [
+        6,
+        0,
+        6
+      ],
+      "Nuke": [
+        7,
+        0,
+        8
+      ],
+      "Anubis": [
+        4,
+        0,
+        6
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/L6vT42LZaQh88EXiZ5FpHK.png?ixlib=java-2.1.0&s=85eeac10933db8bdbf17dfcc28972af2&w=50",
+    "profile": "https://www.hltv.org/team/11641/metizport",
+    "ratings": {
+      "stanislaw": 0.93,
+      "F1KU": 1.07,
+      "forsyy": 1.11,
+      "MaiL09": 1.09
+    },
+    "photos": {
+      "Plopski": "https://img-cdn.hltv.org/playerbodyshot/Ng623xyuiKMV7pTmDrobLs.png?ixlib=java-2.1.0&s=c5d3970a5d2a38e118fbc33ac0b69d4d&w=400",
+      "MaiL09": "https://img-cdn.hltv.org/playerbodyshot/sg5RDMQoGuO9Ssrea2JZ5h.png?ixlib=java-2.1.0&s=84e5538db12edaa5cb19f8a66ae054d2&w=400",
+      "stanislaw": "https://img-cdn.hltv.org/playerbodyshot/VgrbfJUpu0Xhs870X9xiIK.png?ixlib=java-2.1.0&s=b3146e885b5eed3dbd732b2368c19056&w=400",
+      "F1KU": "https://img-cdn.hltv.org/playerbodyshot/iI4bLgYotGlyruIb2ZKTuJ.png?ixlib=java-2.1.0&s=43a2c46b124ba3b248a89b6660df66cb&w=400",
+      "forsyy": "https://img-cdn.hltv.org/playerbodyshot/D0pS27pkupmE0D_hT7veXV.png?ixlib=java-2.1.0&s=239e611241d2b5dcdcd5bc79d67442a5&w=400"
+    }
+  },
+  {
+    "name": "NRG",
+    "canonical": "NRG",
+    "rank": 56,
+    "points": 1219,
+    "region": "americas",
+    "regionRank": 11,
+    "hltvRank": 42,
+    "roster": [
+      "nitr0",
+      "Sonic",
+      "hallzerk",
+      "Grim",
+      "Jeorge"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Chinggis Warriors",
+    "canonical": "Chinggis Warriors",
+    "rank": 57,
+    "points": 1214,
+    "region": "asia",
+    "regionRank": 5,
+    "hltvRank": 58,
+    "roster": [
+      "sk0R",
+      "ROUX",
+      "cool4st",
+      "fury5k",
+      "tikuak"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "paiN",
+    "canonical": "paiN",
+    "rank": 58,
+    "points": 1212,
+    "region": "americas",
+    "regionRank": 12,
+    "hltvRank": 56,
+    "roster": [
+      "biguzera",
+      "saffee",
+      "snow",
+      "gtw",
+      "Rkzinho"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Nexus",
+    "canonical": "Nexus",
+    "rank": 59,
+    "points": 1205,
+    "region": "europe",
+    "regionRank": 42,
+    "hltvRank": 49,
+    "roster": [
+      "shield",
+      "fNk",
+      "s0und",
+      "Nexius",
+      "HOLY"
+    ],
+    "agree": true,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "TYLOO",
+    "canonical": "TYLOO",
+    "rank": 60,
+    "points": 1204,
+    "region": "asia",
+    "regionRank": 6,
+    "hltvRank": 32,
+    "roster": [
+      "JamYoung",
+      "Jee",
+      "Mercury",
+      "L1haNg",
+      "Zero"
+    ],
+    "agree": false,
+    "added": false,
+    "maps": {},
+    "logo": null,
+    "profile": null,
+    "ratings": {},
+    "photos": {}
+  },
+  {
+    "name": "Phantom",
+    "canonical": "Phantom",
+    "rank": 62,
+    "points": 1187,
+    "region": "europe",
+    "regionRank": 44,
+    "hltvRank": 75,
+    "roster": [
+      "TMB",
+      "nicoodoz",
+      "KEi",
+      "Kylar",
+      "Kunai"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Nuke": [
+        9,
+        0,
+        3
+      ],
+      "Ancient": [
+        10,
+        0,
+        5
+      ],
+      "Dust II": [
+        6,
+        0,
+        3
+      ],
+      "Mirage": [
+        6,
+        0,
+        3
+      ],
+      "Anubis": [
+        7,
+        0,
+        5
+      ],
+      "Inferno": [
+        3,
+        0,
+        9
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/DzhUnKXRRy9yV2MILp29YH.png?ixlib=java-2.1.0&s=a856dc9cf0a2e9cb79c3166059885bed&w=50",
+    "profile": "https://www.hltv.org/team/13173/phantom",
+    "ratings": {
+      "TMB": 0.99,
+      "nicoodoz": 1.14,
+      "Kunai": 1.13
+    },
+    "photos": {
+      "KEi": "https://img-cdn.hltv.org/playerbodyshot/tFmudVjIRYw8Cald6I1MYh.png?ixlib=java-2.1.0&s=e2c78d018945b34237895a543a60890e&w=400",
+      "Kunai": "https://img-cdn.hltv.org/playerbodyshot/NTQXVamTtnUX2sFVx2uNhY.png?ixlib=java-2.1.0&s=a29225e077b579025f1362a68fab598f&w=400",
+      "TMB": "https://img-cdn.hltv.org/playerbodyshot/modgbwwpIAruKNCoXyjW-G.png?ixlib=java-2.1.0&s=a6e6b91d6618bfe4a6288280a8460445&w=400",
+      "nicoodoz": "https://img-cdn.hltv.org/playerbodyshot/extJ0gKuSY0gAkOR9Yi1Pd.png?ixlib=java-2.1.0&s=089ff4ba9f39883b3125dd781c518396&w=400",
+      "Kylar": "https://img-cdn.hltv.org/playerbodyshot/PLlFx0MfvOILb68Nb6i30K.png?ixlib=java-2.1.0&s=e6e3bc5e065557d691c9932d33477e1c&w=400"
+    }
+  },
+  {
+    "name": "UNiTY",
+    "canonical": "UNiTY",
+    "rank": 63,
+    "points": 1174,
+    "region": "europe",
+    "regionRank": 45,
+    "hltvRank": 70,
+    "roster": [
+      "Dytor",
+      "KWERTZZ",
+      "2high",
+      "M1key",
+      "Sn0w"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Mirage": [
+        11,
+        0,
+        1
+      ],
+      "Ancient": [
+        11,
+        0,
+        3
+      ],
+      "Inferno": [
+        3,
+        0,
+        1
+      ],
+      "Dust II": [
+        6,
+        0,
+        6
+      ],
+      "Cache": [
+        3,
+        0,
+        5
+      ],
+      "Anubis": [
+        1,
+        0,
+        4
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/coucDlsynd0Ujutb5o2SC-.png?ixlib=java-2.1.0&s=a5d9a7be6bddda8b8c01ab037786a465&w=50",
+    "profile": "https://www.hltv.org/team/12267/unity",
+    "ratings": {
+      "Dytor": 1.12,
+      "KWERTZZ": 1.09,
+      "2high": 1.05,
+      "Sn0w": 1.05
+    },
+    "photos": {
+      "KWERTZZ": "https://img-cdn.hltv.org/playerbodyshot/BV3D_pyCorZ_Llz6iWkyQ0.png?ixlib=java-2.1.0&s=5b71ac5735a2bcde00d20c105da8ccb4&w=400",
+      "2high": "https://img-cdn.hltv.org/playerbodyshot/MLJZq2-l8Kj0WAxRPgChHa.png?ixlib=java-2.1.0&s=8a71626b7fc3e3ab3c55b5b971b4c0cc&w=400",
+      "M1key": "https://img-cdn.hltv.org/playerbodyshot/4D7s5kOZ8wnuv2iPQih6bi.png?ixlib=java-2.1.0&s=60ee0f3cf11bcf890f4c3f23f2d0da96&w=400",
+      "Dytor": "https://img-cdn.hltv.org/playerbodyshot/vcYYiL936GQhI3yXrMtb2F.png?ixlib=java-2.1.0&s=d0567af27459a031a681e076897df8d4&w=400",
+      "Sn0w": "https://img-cdn.hltv.org/playerbodyshot/O0eeBNAMv8aE-U9T3v1OyB.png?ixlib=java-2.1.0&s=f2df4aaca557fe725ae5b766ba4cc44e&w=400"
+    }
+  },
+  {
+    "name": "WBT",
+    "canonical": "WBT",
+    "rank": 67,
+    "points": 1140,
+    "region": "europe",
+    "regionRank": 47,
+    "hltvRank": 50,
+    "roster": [
+      "Psycho",
+      "Smash",
+      "s4ltovsk1yy",
+      "DemQQ",
+      "tyr1k"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Mirage": [
+        5,
+        0,
+        2
+      ],
+      "Dust II": [
+        8,
+        0,
+        5
+      ],
+      "Anubis": [
+        7,
+        0,
+        5
+      ],
+      "Cache": [
+        3,
+        0,
+        4
+      ],
+      "Ancient": [
+        5,
+        0,
+        7
+      ],
+      "Nuke": [
+        1,
+        0,
+        3
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/_coqH_U02fBToVR-m_CKsU.png?ixlib=java-2.1.0&s=75768cd6a2752f22940f96c831bb31a6&w=50",
+    "profile": "https://www.hltv.org/team/13683/wbt",
+    "ratings": {
+      "Psycho": 0.93,
+      "Smash": 1.08,
+      "s4ltovsk1yy": 1.08,
+      "DemQQ": 1.16,
+      "tyr1k": 1.06
+    },
+    "photos": {
+      "Psycho": "https://img-cdn.hltv.org/playerbodyshot/mz8YOdYdadBV7cl_QfY_UQ.png?ixlib=java-2.1.0&s=456d8340ed4f1e8ade00d6cbafaf8ee5&w=400",
+      "s4ltovsk1yy": "https://img-cdn.hltv.org/playerbodyshot/3afy-7_1e-Gaavh3MDPmFb.png?ixlib=java-2.1.0&s=0bd3796d69a9c658e027b59df90b765c&w=400",
+      "DemQQ": "https://img-cdn.hltv.org/playerbodyshot/TViC1WlFlFQxgcxgZnDYFd.png?ixlib=java-2.1.0&s=b4f5b06af71b929051d7da9288fb6bc9&w=400",
+      "Smash": "https://img-cdn.hltv.org/playerbodyshot/yj3e1AJXODVuSzOaPptCyr.png?ixlib=java-2.1.0&s=2cb0b9787c9b1f4100ad4f16d36e6de4&w=400",
+      "tyr1k": "https://img-cdn.hltv.org/playerbodyshot/JmOyGGffl8DYWEM0-MC-rJ.png?ixlib=java-2.1.0&s=028a8dfeeb7d8927f50fabed865134a8&w=400"
+    }
+  },
+  {
+    "name": "NEXVOID",
+    "canonical": "NEXVOID",
+    "rank": 68,
+    "points": 1127,
+    "region": "asia",
+    "regionRank": 7,
+    "hltvRank": 95,
+    "roster": [
+      "erkaSt",
+      "xerolte",
+      "MiQ",
+      "AccuracyTG",
+      "Zesta"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Anubis": [
+        2,
+        0,
+        0
+      ],
+      "Inferno": [
+        16,
+        0,
+        6
+      ],
+      "Nuke": [
+        7,
+        0,
+        4
+      ],
+      "Ancient": [
+        13,
+        0,
+        9
+      ],
+      "Dust II": [
+        7,
+        0,
+        11
+      ],
+      "Cache": [
+        2,
+        0,
+        5
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/dtGHo6Ay84XO2R3eQTiwgA.png?ixlib=java-2.1.0&s=9d3b53b8688ae30a8c4557fa8d6dab61&w=50",
+    "profile": "https://www.hltv.org/team/13667/nexvoid",
+    "ratings": {
+      "erkaSt": 1.06,
+      "xerolte": 1.11,
+      "MiQ": 1.09,
+      "AccuracyTG": 1.02,
+      "Zesta": 1.11
+    },
+    "photos": {
+      "erkaSt": "https://img-cdn.hltv.org/playerbodyshot/n00h_CWYnZj3WHZBXLHPRL.png?ixlib=java-2.1.0&s=3dd6492d0aa205f2aebae711cc9dcb38&w=400",
+      "xerolte": "https://img-cdn.hltv.org/playerbodyshot/sjxR3IU1kHnvWOBdmv9ayh.png?ixlib=java-2.1.0&s=9e3b438ab9a63293c24dbc20094d6b86&w=400",
+      "MiQ": "https://img-cdn.hltv.org/playerbodyshot/-kE8bnlns9zfepAiMCNWDy.png?ixlib=java-2.1.0&s=b10980b6281ebca85357a1e8db5b46b2&w=400",
+      "AccuracyTG": "https://img-cdn.hltv.org/playerbodyshot/851bNziZ3ykbJYQ4UsEyYq.png?ixlib=java-2.1.0&s=7f981aba25fe2db898e997a48461b181&w=400",
+      "Zesta": "https://img-cdn.hltv.org/playerbodyshot/oXJqFdiHmRB-ZUO-TjENB1.png?ixlib=java-2.1.0&s=3c58f11a2fbeb5d6e90fe62691254739&w=400"
+    }
+  },
+  {
+    "name": "RBLS",
+    "canonical": "RBLS",
+    "rank": 69,
+    "points": 1125,
+    "region": "europe",
+    "regionRank": 48,
+    "hltvRank": 105,
+    "roster": [
+      "stadodo",
+      "arrozdoce",
+      "Icarus",
+      "Shr",
+      "aragornN"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Nuke": [
+        6,
+        0,
+        3
+      ],
+      "Cache": [
+        4,
+        0,
+        2
+      ],
+      "Anubis": [
+        2,
+        0,
+        1
+      ],
+      "Dust II": [
+        3,
+        0,
+        2
+      ],
+      "Inferno": [
+        4,
+        0,
+        4
+      ],
+      "Ancient": [
+        4,
+        0,
+        4
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/vfupmnriFumqC8u48wFIdm.png?ixlib=java-2.1.0&s=f88ee3468bbd8661c4d9e40b2eddda29&w=50",
+    "profile": "https://www.hltv.org/team/12642/rbls",
+    "ratings": {
+      "arrozdoce": 1.05,
+      "Shr": 1.25,
+      "aragornN": 1.08
+    },
+    "photos": {
+      "stadodo": "https://img-cdn.hltv.org/playerbodyshot/PQdRsbrzwOFlGAbcegaeNM.png?ixlib=java-2.1.0&s=d9361b57b8d9920ce7a9cd805bde0973&w=400",
+      "Icarus": "https://img-cdn.hltv.org/playerbodyshot/31yjxsvUzay4NRb2FVenXv.png?ixlib=java-2.1.0&s=fcc9308f3c4ae79cf63af77785bf52cd&w=400",
+      "Shr": "https://img-cdn.hltv.org/playerbodyshot/KyRbsRUnjwGVMbdlA1kYsn.png?ixlib=java-2.1.0&s=29409115c4ac9d33e4cb4755b675164d&w=400",
+      "arrozdoce": "https://img-cdn.hltv.org/playerbodyshot/g7d1H74ubTwJsQktHa9S1s.png?ixlib=java-2.1.0&s=aec2e836708bd26530f8dba7ecd0148a&w=400",
+      "aragornN": "https://img-cdn.hltv.org/playerbodyshot/mklcvt7XGUQgzClfEmLbVP.png?ixlib=java-2.1.0&s=78c6f9f826110592a9bca694e80c7a2b&w=400"
+    }
+  },
+  {
+    "name": "Hype Tech",
+    "canonical": "Hype Tech",
+    "rank": 70,
+    "points": 1108,
+    "region": "europe",
+    "regionRank": 49,
+    "hltvRank": 63,
+    "roster": [
+      "Kind0",
+      "Dragon",
+      "VLDN",
+      "Cjoffo",
+      "brutmonster"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Mirage": [
+        5,
+        0,
+        2
+      ],
+      "Cache": [
+        7,
+        0,
+        4
+      ],
+      "Inferno": [
+        5,
+        0,
+        5
+      ],
+      "Nuke": [
+        2,
+        0,
+        4
+      ],
+      "Dust II": [
+        3,
+        0,
+        7
+      ],
+      "Anubis": [
+        1,
+        0,
+        4
+      ],
+      "Ancient": [
+        0,
+        0,
+        1
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/FLOvypvN744rUqAR5_2_Q3.png?ixlib=java-2.1.0&s=6ee3bd1865733927c4ce9ed08728d385&w=50",
+    "profile": "https://www.hltv.org/team/14147/hype-tech",
+    "ratings": {
+      "Kind0": 0.98,
+      "Dragon": 1.09,
+      "VLDN": 1.04,
+      "Cjoffo": 0.99,
+      "brutmonster": 1.04
+    },
+    "photos": {
+      "Kind0": "https://img-cdn.hltv.org/playerbodyshot/1xSzz6ebxyEfHkmv3rt7GZ.png?ixlib=java-2.1.0&s=6ffd92a2882e0cd0c5147a287ee3c83d&w=400",
+      "Dragon": "https://img-cdn.hltv.org/playerbodyshot/XSznLw7Cty7awgTWz5WxNK.png?ixlib=java-2.1.0&s=4995b126500207e2174f49d846496c83&w=400",
+      "VLDN": "https://img-cdn.hltv.org/playerbodyshot/1nJdaCfmCPu7Xy-4sHxCQv.png?ixlib=java-2.1.0&s=c26fab7b9bfd01a906ec7bd03d7c082d&w=400",
+      "Cjoffo": "https://img-cdn.hltv.org/playerbodyshot/vRz1uZRg6BFRYpOIvV6_EY.png?ixlib=java-2.1.0&s=191af0818a07dbe2531b94b76078fee4&w=400",
+      "brutmonster": "https://img-cdn.hltv.org/playerbodyshot/JHODEvYVPgumcvKUpGgnV3.png?ixlib=java-2.1.0&s=af38c8af99a8e59a8351b5593bc9b80c&w=400"
+    }
+  },
+  {
+    "name": "5star",
+    "canonical": "5star",
+    "rank": 73,
+    "points": 1102,
+    "region": "asia",
+    "regionRank": 8,
+    "hltvRank": 84,
+    "roster": [
+      "NEUZ",
+      "rate",
+      "clouden",
+      "ariucle",
+      "hoolig4n"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Anubis": [
+        1,
+        0,
+        0
+      ],
+      "Inferno": [
+        7,
+        0,
+        2
+      ],
+      "Mirage": [
+        3,
+        0,
+        2
+      ],
+      "Cache": [
+        1,
+        0,
+        2
+      ],
+      "Nuke": [
+        2,
+        0,
+        5
+      ],
+      "Ancient": [
+        1,
+        0,
+        6
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/DxfB_DH6Hhb1l1okhNQxxu.png?ixlib=java-2.1.0&s=4b5d0620de51193343d84d5247bc3fa5&w=50",
+    "profile": "https://www.hltv.org/team/13724/5star",
+    "ratings": {
+      "NEUZ": 1.04,
+      "rate": 1.08,
+      "clouden": 1.03,
+      "ariucle": 0.95,
+      "hoolig4n": 1.07
+    },
+    "photos": {
+      "NEUZ": "https://img-cdn.hltv.org/playerbodyshot/cvLbvbsmBjGJ5b9JFBcrR5.png?ixlib=java-2.1.0&s=ab105ecbfca77cafcffd740aad81543b&w=400",
+      "rate": "https://img-cdn.hltv.org/playerbodyshot/a39qOVOJAdEC7SRWtuZLZU.png?ixlib=java-2.1.0&s=8758e27ed9d96f4e65610a9503e171f3&w=400",
+      "clouden": "https://img-cdn.hltv.org/playerbodyshot/dq5QcM6uiF-UpTyXF0LxQU.png?ixlib=java-2.1.0&s=ca440e1392fc25b0be916263c90d542b&w=400",
+      "ariucle": "https://img-cdn.hltv.org/playerbodyshot/oJLZJzNFEkTejj1cE_oHJ6.png?ixlib=java-2.1.0&s=74ac1f573ab97d8268119e9b642254bf&w=400",
+      "hoolig4n": "https://img-cdn.hltv.org/playerbodyshot/srCK5IU4sKBg2lj353mQhm.png?ixlib=java-2.1.0&s=c3834824d1e02fc462951218a5aeb929&w=400"
+    }
+  },
+  {
+    "name": "LUNTIKI",
+    "canonical": "LUNTIKI",
+    "rank": 74,
+    "points": 1099,
+    "region": "europe",
+    "regionRank": 52,
+    "hltvRank": 74,
+    "roster": [
+      "synyx",
+      "SquEzxc",
+      "pleynnn",
+      "tw1sterzaza",
+      "DAN9ARMATURA"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        1,
+        0,
+        0
+      ],
+      "Mirage": [
+        3,
+        0,
+        1
+      ],
+      "Dust II": [
+        5,
+        0,
+        3
+      ],
+      "Ancient": [
+        3,
+        0,
+        3
+      ],
+      "Cache": [
+        2,
+        0,
+        2
+      ],
+      "Nuke": [
+        0,
+        0,
+        2
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/aUp5QmDdi96K27zfJCeeCH.png?ixlib=java-2.1.0&s=35bc42a960260abef3c4768101e38cef&w=50",
+    "profile": "https://www.hltv.org/team/14142/luntiki",
+    "ratings": {
+      "synyx": 1.02,
+      "SquEzxc": 1.12,
+      "pleynnn": 1.23,
+      "tw1sterzaza": 0.92,
+      "DAN9ARMATURA": 1.03
+    },
+    "photos": {
+      "synyx": "https://img-cdn.hltv.org/playerbodyshot/nPFLhyrR-Og-oN3YLqFfQ8.png?ixlib=java-2.1.0&s=dda1ed3132b4ca9032c3e6dadbc027de&w=400",
+      "SquEzxc": "https://img-cdn.hltv.org/playerbodyshot/F7K5Wg6IEs52EX7m0O8vQv.png?ixlib=java-2.1.0&s=7012e330a8192f5df7baa88782dbc710&w=400",
+      "pleynnn": "https://img-cdn.hltv.org/playerbodyshot/rluBPdflcn4Mmjbh8pz0-g.png?ixlib=java-2.1.0&s=dd2589ddb7aa20fc8f342d70d449105f&w=400",
+      "tw1sterzaza": "https://img-cdn.hltv.org/playerbodyshot/Ehb_wPsg63ND0lhq916UeU.png?ixlib=java-2.1.0&s=775e74d500c4b9dbd8d84ba10ce03f16&w=400",
+      "DAN9ARMATURA": "https://img-cdn.hltv.org/playerbodyshot/2j_ScmU87RyQycO996wPtp.png?ixlib=java-2.1.0&s=db3a2cadeca4815f21e63fd92ebeaf55&w=400"
+    }
+  },
+  {
+    "name": "STATE",
+    "canonical": "STATE",
+    "rank": 75,
+    "points": 1081,
+    "region": "europe",
+    "regionRank": 53,
+    "hltvRank": 47,
+    "roster": [
+      "kwezz",
+      "Queenix",
+      "Altekz",
+      "Zanto",
+      "sL1m3"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Anubis": [
+        10,
+        0,
+        1
+      ],
+      "Ancient": [
+        9,
+        0,
+        2
+      ],
+      "Cache": [
+        6,
+        0,
+        3
+      ],
+      "Inferno": [
+        4,
+        0,
+        3
+      ],
+      "Nuke": [
+        4,
+        0,
+        6
+      ],
+      "Mirage": [
+        3,
+        0,
+        5
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/LS8KGRWQbtUTfn8nMk5UUT.png?ixlib=java-2.1.0&s=73c4422b095d7baa4873b2f6d7ef284b&w=50",
+    "profile": "https://www.hltv.org/team/13623/state",
+    "ratings": {
+      "kwezz": 1.1,
+      "Queenix": 1,
+      "Altekz": 1.1,
+      "Zanto": 1.1,
+      "sL1m3": 1.07
+    },
+    "photos": {
+      "kwezz": "https://img-cdn.hltv.org/playerbodyshot/630ykHDkm4_jHUea7v_mxZ.png?ixlib=java-2.1.0&s=0ef4c65d3536ae174fd35f4bcf94763f&w=400",
+      "Queenix": "https://img-cdn.hltv.org/playerbodyshot/pWg2CcDMmAT5m3-j4BvtoD.png?ixlib=java-2.1.0&s=65b4afd9231b392c50d41a9db06a3347&w=400",
+      "Altekz": "https://img-cdn.hltv.org/playerbodyshot/tyJMt-tu88U4Kvrd0PC5k7.png?ixlib=java-2.1.0&s=f0858b1e36102cf6d50ad0804880c3a0&w=400",
+      "Zanto": "https://img-cdn.hltv.org/playerbodyshot/SFVpobWBLJyztqDLR5jn5j.png?ixlib=java-2.1.0&s=2e713297f8026ca686de51e9f185be83&w=400",
+      "sL1m3": "https://img-cdn.hltv.org/playerbodyshot/VORUCxD4TZvtt-WAexFcp9.png?ixlib=java-2.1.0&s=129e3e262de1cf1fcbb6a1df8890183c&w=400"
+    }
+  },
+  {
+    "name": "33",
+    "canonical": "33",
+    "rank": 77,
+    "points": 1076,
+    "region": "europe",
+    "regionRank": 54,
+    "hltvRank": 66,
+    "roster": [
+      "Raijin",
+      "shg",
+      "z1Nny",
+      "executor",
+      "bluewh1te"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        6,
+        0,
+        2
+      ],
+      "Nuke": [
+        11,
+        0,
+        6
+      ],
+      "Mirage": [
+        3,
+        0,
+        2
+      ],
+      "Anubis": [
+        3,
+        0,
+        2
+      ],
+      "Ancient": [
+        7,
+        0,
+        8
+      ],
+      "Dust II": [
+        6,
+        0,
+        9
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/15vvyZtbtOeQVaqSITBxrA.png?ixlib=java-2.1.0&s=8667190105318dc4d8cdb076f6f6837e&w=50",
+    "profile": "https://www.hltv.org/team/13297/33",
+    "ratings": {
+      "Raijin": 1.03,
+      "shg": 1.04,
+      "z1Nny": 1.09,
+      "executor": 1.15,
+      "bluewh1te": 1.05
+    },
+    "photos": {
+      "Raijin": "https://img-cdn.hltv.org/playerbodyshot/7QrZeTWrBAcJVKDxhCTTp_.png?ixlib=java-2.1.0&s=c8e142b31b68953cd8eeaa0dc62172fa&w=400",
+      "shg": "https://img-cdn.hltv.org/playerbodyshot/Et8-mAC1SEcwNdkLvKWPQE.png?ixlib=java-2.1.0&s=bbf108f9584efacb922eff2a08717d13&w=400",
+      "z1Nny": "https://img-cdn.hltv.org/playerbodyshot/77_Rcj2dJjBKLdYV-e9H_O.png?ixlib=java-2.1.0&s=a5cb7b1cff65e3e06c171f6578ef72b3&w=400",
+      "executor": "https://img-cdn.hltv.org/playerbodyshot/KWMMq7cyj5BYYwzYxXY0HR.png?ixlib=java-2.1.0&s=6a0358ffbc91e9c9e704fad272b976cb&w=400",
+      "bluewh1te": "https://img-cdn.hltv.org/playerbodyshot/J_8FT9YZlRytNJ8UewGedO.png?ixlib=java-2.1.0&s=63fc6ef9eb654062660eb10e8e6119c2&w=400"
+    }
+  },
+  {
+    "name": "Galorys",
+    "canonical": "Galorys",
+    "rank": 78,
+    "points": 1074,
+    "region": "americas",
+    "regionRank": 16,
+    "hltvRank": 80,
+    "roster": [
+      "PKL",
+      "destiny",
+      "detr0ittJ",
+      "gbb",
+      "tomate"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Nuke": [
+        7,
+        0,
+        2
+      ],
+      "Ancient": [
+        22,
+        0,
+        7
+      ],
+      "Anubis": [
+        5,
+        0,
+        3
+      ],
+      "Dust II": [
+        9,
+        0,
+        9
+      ],
+      "Cache": [
+        5,
+        0,
+        6
+      ],
+      "Inferno": [
+        3,
+        0,
+        10
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/GljsUhNlV1YdE2Z1ge-HzK.png?ixlib=java-2.1.0&s=fd7e8570af28b29e7dfa34eab2c506b1&w=50",
+    "profile": "https://www.hltv.org/team/12677/galorys",
+    "ratings": {
+      "PKL": 0.9,
+      "destiny": 1.07,
+      "detr0ittJ": 1.06
+    },
+    "photos": {
+      "destiny": "https://img-cdn.hltv.org/playerbodyshot/Et-12F5BXjPB_qOBrLosEQ.png?ixlib=java-2.1.0&s=3d25ad9b63ba8fa83dbda483f15264c9&w=400",
+      "detr0ittJ": "https://img-cdn.hltv.org/playerbodyshot/JRxdRMY8ZPLUbc0bZq6R_M.png?ixlib=java-2.1.0&s=4faed4e5b7d0c4fca70abdd48e8e93d0&w=400",
+      "gbb": "https://img-cdn.hltv.org/playerbodyshot/walw1qWxh-Wu7q9dnSMK_J.png?ixlib=java-2.1.0&s=7a3f8e1220395f59c1099aed1e169066&w=400",
+      "tomate": "https://img-cdn.hltv.org/playerbodyshot/CYo2Aj8IijiOWVVzehG3vR.png?ixlib=java-2.1.0&s=680a9013931ed8bddee38f52600f7c32&w=400",
+      "PKL": "https://img-cdn.hltv.org/playerbodyshot/bOGsQWHKSYh9H5z9VMw3_2.png?ixlib=java-2.1.0&s=1c0901e4d8fd080c06aa34fe20199cce&w=400"
+    }
+  },
+  {
+    "name": "BARCA",
+    "canonical": "BARCA",
+    "rank": 79,
+    "points": 1071,
+    "region": "americas",
+    "regionRank": 17,
+    "hltvRank": 68,
+    "roster": [
+      "zmb",
+      "pancc",
+      "Alisson",
+      "happ",
+      "divine"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        9,
+        0,
+        2
+      ],
+      "Cache": [
+        6,
+        0,
+        2
+      ],
+      "Mirage": [
+        4,
+        0,
+        4
+      ],
+      "Nuke": [
+        3,
+        0,
+        4
+      ],
+      "Dust II": [
+        3,
+        0,
+        5
+      ],
+      "Ancient": [
+        3,
+        0,
+        6
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/yKmeAPcrC8K0KTmxyD2Hu1.png?ixlib=java-2.1.0&s=1d078eb04f488f3dc987aecde0fdaf87&w=50",
+    "profile": "https://www.hltv.org/team/14107/barca",
+    "ratings": {
+      "zmb": 1,
+      "pancc": 1.12,
+      "Alisson": 1.12,
+      "happ": 1.01,
+      "divine": 1.03
+    },
+    "photos": {
+      "zmb": "https://img-cdn.hltv.org/playerbodyshot/nVU1QdC8hDahHEw3LQUoXq.png?ixlib=java-2.1.0&s=4e1bcf56ed0a9f7ad9d62f34d9277b41&w=400",
+      "pancc": "https://img-cdn.hltv.org/playerbodyshot/oHFhFkSRvjt0uhjNRtSHyv.png?ixlib=java-2.1.0&s=5b7863a6d6dfd006fac6542a1c7bc4a9&w=400",
+      "Alisson": "https://img-cdn.hltv.org/playerbodyshot/9gDyiXn-BnE38oQbaiSNWZ.png?ixlib=java-2.1.0&s=984c091e37d12d073649f851b47dac79&w=400",
+      "happ": "https://img-cdn.hltv.org/playerbodyshot/Zh9EF3NZfqX9FovMn7jJDV.png?ixlib=java-2.1.0&s=0b0a012e4cabe3298d2d2ef66f7706d0&w=400",
+      "divine": "https://img-cdn.hltv.org/playerbodyshot/HgwJFV9o0EvmloUmUMmltY.png?ixlib=java-2.1.0&s=ff6bf8c932005f01e52bd6fbbf7c6cdd&w=400"
+    }
+  },
+  {
+    "name": "Omega",
+    "canonical": "Omega",
+    "rank": 83,
+    "points": 1053,
+    "region": "europe",
+    "regionRank": 58,
+    "hltvRank": 83,
+    "roster": [
+      "def1zer",
+      "adai",
+      "Aldikon",
+      "Botpa1",
+      "dan4o"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Mirage": [
+        8,
+        0,
+        2
+      ],
+      "Inferno": [
+        3,
+        0,
+        1
+      ],
+      "Dust II": [
+        6,
+        0,
+        6
+      ],
+      "Cache": [
+        2,
+        0,
+        3
+      ],
+      "Nuke": [
+        1,
+        0,
+        2
+      ],
+      "Ancient": [
+        3,
+        0,
+        7
+      ],
+      "Anubis": [
+        0,
+        0,
+        1
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/Q9UB4lO8MMt_CQmtRkOKxQ.png?ixlib=java-2.1.0&s=aa17db8852f77ced212387620c9fef57&w=50",
+    "profile": "https://www.hltv.org/team/13479/omega",
+    "ratings": {
+      "def1zer": 1.02,
+      "Aldikon": 1.11
+    },
+    "photos": {
+      "def1zer": "https://img-cdn.hltv.org/playerbodyshot/tIUdJ8iITQ9elC7VJm8ri0.png?ixlib=java-2.1.0&s=aa7226e9636162eb42f18907a84e3a43&w=400",
+      "adai": "https://img-cdn.hltv.org/playerbodyshot/Nny4m8tScwRXNUELzEnS4D.png?ixlib=java-2.1.0&s=b84127e5472dff1f2b80e5ecdf651faf&w=400",
+      "Aldikon": "https://img-cdn.hltv.org/playerbodyshot/ZNRJDtVcjxdjw5xPmKLLa0.png?ixlib=java-2.1.0&s=2a36ab56167f4e80af978dbbfc5d393b&w=400",
+      "Botpa1": "https://img-cdn.hltv.org/playerbodyshot/z2gjsCnMlY8MLAVya0rgiM.png?ixlib=java-2.1.0&s=b52aa6c2288397b26a292d4b9e1df18e&w=400",
+      "dan4o": "https://img-cdn.hltv.org/playerbodyshot/Te3ZN-qq4VAeG2N90dTNfu.png?ixlib=java-2.1.0&s=82f50cb25ef8582334d95021c0b84a8f&w=400"
+    }
+  },
+  {
+    "name": "WBT Academy",
+    "canonical": "WBT Academy",
+    "rank": 92,
+    "points": 1028,
+    "region": "europe",
+    "regionRank": 66,
+    "hltvRank": 57,
+    "roster": [
+      "fl1peR",
+      "marat2k",
+      "kL1o",
+      "tired73",
+      "NxStep"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Anubis": [
+        17,
+        0,
+        4
+      ],
+      "Dust II": [
+        8,
+        0,
+        4
+      ],
+      "Ancient": [
+        8,
+        0,
+        4
+      ],
+      "Mirage": [
+        6,
+        0,
+        4
+      ],
+      "Cache": [
+        4,
+        0,
+        4
+      ],
+      "Nuke": [
+        3,
+        0,
+        3
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/7KNFH_dHt34XK5hMxOBYZm.png?ixlib=java-2.1.0&s=ffc4e8f82ff309c53a32718a71ab389e&w=50",
+    "profile": "https://www.hltv.org/team/13999/wbt-academy",
+    "ratings": {
+      "fl1peR": 1,
+      "marat2k": 1.11,
+      "kL1o": 1.05,
+      "tired73": 1.3,
+      "NxStep": 1.08
+    },
+    "photos": {
+      "fl1peR": "https://img-cdn.hltv.org/playerbodyshot/Atrj_QdO1l9MbfkwqpONu0.png?ixlib=java-2.1.0&s=f47b605c5e4f665926b9ee7e6c933716&w=400",
+      "marat2k": "https://img-cdn.hltv.org/playerbodyshot/HTO4cUTlqvsMhR77IhvrQY.png?ixlib=java-2.1.0&s=7748591638ad93b938d196bdc2c270da&w=400",
+      "kL1o": "https://img-cdn.hltv.org/playerbodyshot/rbpmS7rcM-pUoHESjBTkZe.png?ixlib=java-2.1.0&s=e5202764f1c5a68cc9a7d8e409f289b3&w=400",
+      "tired73": "https://img-cdn.hltv.org/playerbodyshot/_9YrMqwXLBsjDiDF6ak7dg.png?ixlib=java-2.1.0&s=cec77574d32edd3cde778e25665f88d1&w=400",
+      "NxStep": "https://img-cdn.hltv.org/playerbodyshot/97yxBcLwxHv6PapATzcUt9.png?ixlib=java-2.1.0&s=3bc2c48944bfb02ee88b707d47ceb562&w=400"
+    }
+  },
+  {
+    "name": "LAG",
+    "canonical": "LAG",
+    "rank": 93,
+    "points": 1028,
+    "region": "americas",
+    "regionRank": 18,
+    "hltvRank": 107,
+    "roster": [
+      "djay",
+      "Cryptic",
+      "Bwills",
+      "SLIGHT",
+      "Sandman"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Inferno": [
+        18,
+        0,
+        5
+      ],
+      "Ancient": [
+        6,
+        0,
+        2
+      ],
+      "Dust II": [
+        8,
+        0,
+        4
+      ],
+      "Nuke": [
+        8,
+        0,
+        5
+      ],
+      "Mirage": [
+        6,
+        0,
+        4
+      ],
+      "Anubis": [
+        7,
+        0,
+        8
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/W30xfG1IVIUuOJnlsxtHMG.png?ixlib=java-2.1.0&s=7b86122252f70538d55be737b7e80c50&w=50",
+    "profile": "https://www.hltv.org/team/11955/lag",
+    "ratings": {
+      "Cryptic": 1.2,
+      "Bwills": 1.08,
+      "SLIGHT": 1.15
+    },
+    "photos": {
+      "djay": "https://img-cdn.hltv.org/playerbodyshot/6kPe3UWdNzCxE45oEhqwVi.png?ixlib=java-2.1.0&s=08c412673487e88d15026d1112785144&w=400",
+      "Cryptic": "https://img-cdn.hltv.org/playerbodyshot/3t037NFUwFc8xrVhETWkmo.png?ixlib=java-2.1.0&s=b6f2da5182807db91421eb867ad03bb2&w=400",
+      "Bwills": "https://img-cdn.hltv.org/playerbodyshot/Ryl-9uj2azXwwD8fV0eN2i.png?ixlib=java-2.1.0&s=c502cff675c1a8e9006191d804e1da07&w=400",
+      "SLIGHT": "https://img-cdn.hltv.org/playerbodyshot/cke7FvZX_Yx9MQ_3nzkCjS.png?ixlib=java-2.1.0&s=6b1439d74739bcd47fe4cce7b82a31da&w=400",
+      "Sandman": "https://img-cdn.hltv.org/playerbodyshot/Plr4g1zhIPdNWr4uAk8DkZ.png?ixlib=java-2.1.0&s=dc239b60fa2e01f6af3f55e55419dd75&w=400"
+    }
+  },
+  {
+    "name": "Acend",
+    "canonical": "Acend",
+    "rank": 96,
+    "points": 1017,
+    "region": "europe",
+    "regionRank": 69,
+    "hltvRank": 90,
+    "roster": [
+      "SPELLAN",
+      "SHiPZ",
+      "REDSTAR",
+      "AwaykeN",
+      "Skrimo"
+    ],
+    "agree": true,
+    "added": true,
+    "maps": {
+      "Ancient": [
+        7,
+        0,
+        3
+      ],
+      "Inferno": [
+        7,
+        0,
+        5
+      ],
+      "Dust II": [
+        10,
+        0,
+        9
+      ],
+      "Mirage": [
+        3,
+        0,
+        5
+      ],
+      "Cache": [
+        3,
+        0,
+        9
+      ],
+      "Anubis": [
+        1,
+        0,
+        4
+      ]
+    },
+    "logo": "https://img-cdn.hltv.org/teamlogo/TslndPhDvsn1bLMdm1j2i6.png?ixlib=java-2.1.0&s=0b477b55a7781f7f9bd5278cd9714ca2&w=50",
+    "profile": "https://www.hltv.org/team/13518/acend",
+    "ratings": {
+      "SHiPZ": 1.06,
+      "REDSTAR": 1.08,
+      "AwaykeN": 1.04
+    },
+    "photos": {
+      "SPELLAN": "https://img-cdn.hltv.org/playerbodyshot/SqYnmqw_QODKN0bVreGgNF.png?ixlib=java-2.1.0&s=3f48721b0a2844d320a74e7a3cdbcdb4&w=400",
+      "AwaykeN": "https://img-cdn.hltv.org/playerbodyshot/iG92Q8PDD0aPlTpx9aXMqv.png?ixlib=java-2.1.0&s=f13c217abcdbdfb6f795775f71f6d4da&w=400",
+      "Skrimo": "https://img-cdn.hltv.org/playerbodyshot/B6l9KlyXKECVQuRPPuatKg.png?ixlib=java-2.1.0&s=8934dd96a9f7be100469a43b7534a8d3&w=400",
+      "SHiPZ": "https://img-cdn.hltv.org/playerbodyshot/KFVzfVOyUQ-l-ccFxThnS0.png?ixlib=java-2.1.0&s=572efc11d9dee40f46ae4ee2bab26ef5&w=400",
+      "REDSTAR": "https://img-cdn.hltv.org/playerbodyshot/mSoBW6EVbG6ljAcjBSO6rF.png?ixlib=java-2.1.0&s=6d8e3ac2379c0952ca4f315daae7ab6e&w=400"
+    }
+  }
+]

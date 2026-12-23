@@ -1,3 +1,11 @@
+# Handoff atual — 22/12/2026 • 0.55.0-preview.1
+- Prévia CS em `codex/checkpoint-051-integration`; 70 equipes, 61 elencos conciliados, 135 URLs de retratos e 27 escudos nos perfis HLTV, 167 registros por mapa, duas Majors de 32, eliminatórias e inscrição por mérito. Calendário 2027 com formatos adaptados; não é regulamento oficial completo. Veja [relatório completo](development/checkpoint-055/HANDOFF.md) e [fontes](development/checkpoint-055/SOURCES.md).
+- Testes de lógica e regressões passaram. Não homologado visualmente/mobile/Windows; URLs remotas ainda não validadas na interface. CS 0.55.0 experimental publicado após autorização de Paulo, commit e38db68567d0103a2471e16f73af533ca989807c em cs-game/cs-game-beta; manifestos e blob verificados. Futebol segue 0.54.1. Nenhum save foi apagado ou substituído; saves existentes mantêm calendário anterior e expansão opcional. Main e canais de futebol intactos; prévia de integração registrada para o Claude.
+- Paulo esclareceu que Arias foi SOMENTE exemplo: auditar sistema de posições de todo o Sacasfoot na 0.56, sem exceções isoladas. Critérios em ROADMAP.md e relatório. Reabrir calendário original aprovado, 0.56 financeiro e posições; 0.57 base/notícias/técnico/tutorial; 0.58 visual/geometria/mapa. LoL/Valorant/3D/fantasy/leilão suspensos.
+- Claude mantém liderança e autorização de reformular/retirar/manter conforme CLAUDE_LEAD.md. Preserve histórico e chaves de save; não faça deploy sem homologação/autorização.
+
+---
+
 # Handoff — 22/12/2026 • 0.54.1 experimental
 ## Publicação
 - Paulo autorizou publicar mesmo instável. 0.54.0 foi efetivamente publicada: game/game-beta em cb990df197e2f57e08b1813a86eb7852a338129e, cs-game/cs-game-beta em 7390f754e268941d4cfb796bdd72338c756c153d. Main permanece ab9f5be30582cc3d6dc22ec924886ece8a781e68; PR #1 em rascunho. Mantidos backups históricos pelos pais dos commits. Não fazer downgrade simples de manifestos (launcher só atualiza versão crescente).
@@ -96,3 +104,4 @@ Node VM com DOM/storage simulados: 17 checks catálogo + 200 idades + 1 número;
 - Próxima tarefa: QA em navegador das duas entradas do CS, da numeração/idade no futebol, do catálogo e de saves antigos; ajustar problemas verificados, validar desempenho e instruções de jogo. Só então primeira cena cinematográfica 2D específica e protótipo 3D da mesma situação. Ver ROADMAP.md.
 - Não foram atualizados os elencos reais, nem implementadas as cenas, multiplayer ou instaladores. Rivais usam economia e atributos fictícios do jogo, não avaliações do mundo real. Renovações rivais são temporárias, copas avulsas ainda não usam o mesmo motor de séries.
 - As datas e nomes atribuídos à próxima versão são de desenvolvimento; não significam lançamento.
+

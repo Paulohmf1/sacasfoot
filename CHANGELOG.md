@@ -1,3 +1,8 @@
+# 0.55.0-preview.1 — 22/12/2026 — prévia de integração
+- CS: 70 equipes (20 novas verificadas); 61 elencos conciliados; filtros por região/tier e pesquisa; 135 referências de retratos, 27 escudos e 167 amostras equipe/mapa de 27 organizações. Dados de dezembro com divergências sinalizadas.
+- Sete etapas baseadas no circuito anunciado 2027, duas Majors de 32 equipes, acesso por mérito, copas regionais adaptadas e classificação MD3. Correção da premiação de posições 17–32. Treino de mapa separado da taxa real.
+- Testes de lógica e regressões aprovados; preserve saves; expansão opcional para antigos. Visual/mobile/Windows e licença de imagens pendentes. CS publicado como 0.55.0 experimental nos canais normal e beta (e38db68567d0103a2471e16f73af533ca989807c); futebol permanece 0.54.1. Próximo: fechar QA e 0.56 Sacasfoot (posições de todos os jogadores, não só Arias).
+
 # 0.54.1 experimental — 22/12/2026
 - Correções de teste do usuário: cenas, mercado, contratos, posição, base, seleção CS, consulta de elenco, fluxo de rounds e draft. Ver HANDOFF e TEST_FEEDBACK.
 - 0.54.0 experimental publicada nos canais de atualização Windows com autorização explícita.
@@ -25,3 +30,4 @@
 - Homologação visual/mobile/saves antigos/Windows pendente.
 ## 0.49.0 — 20/12/2026 — base anterior
 - Visual moderno do CS e tutorial in-game (commit ab9f5be).
+
