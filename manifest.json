@@ -1,7 +1,7 @@
 {
-  "version": "0.56.2",
+  "version": "0.58.0",
   "file": "game.html",
-  "sha256": "935bc85dd2860c41524d8d3da9371219c6ef7d436133cff5e49ef054bfd8c1ff",
-  "size": 6515145,
-  "notes": "0.56.2 experimental: rotação sob pressão, desarme contestado e retomada. QA visual e Windows pendentes."
+  "sha256": "71e4daa71e50a9d3c55ca3a676bd4a89ec829d4de7850c98ecdb3ef992186d9c",
+  "size": 6518607,
+  "notes": "0.58 cumulativa: visualização real do desarme, C4 contestada e fusível; QA visual/Windows pendente."
 }
