@@ -1,7 +1,7 @@
 {
-  "version": "0.58.0",
+  "version": "0.58.1",
   "file": "game.html",
-  "sha256": "71e4daa71e50a9d3c55ca3a676bd4a89ec829d4de7850c98ecdb3ef992186d9c",
-  "size": 6518607,
-  "notes": "0.58 cumulativa: visualização real do desarme, C4 contestada e fusível; QA visual/Windows pendente."
+  "sha256": "dc9626a64fd9533d99b5ab390a3c2d4790c1f9e46238aa6bd479c99e11253c16",
+  "size": 6522775,
+  "notes": "0.58.1 experimental — interpolação de rota por distância, HUD vivos; QA Windows/visual pendente."
 }
