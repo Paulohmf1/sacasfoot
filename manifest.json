@@ -1,7 +1,7 @@
 {
-  "version": "0.54.1",
+  "version": "0.56.0",
   "file": "game.html",
-  "sha256": "a94e0fbe7af13ff9b4be61dd64aa32a3bd45f21f49ce89170a348c0fd3faabff",
-  "size": 4216603,
-  "notes": "0.54.1 experimental: correções de negociação, cenas, elenco, base e fluxo das partidas. Sem homologação Windows completa."
+  "sha256": "d9027afedcb9a166175a1201d82691b2a9614b05644481f637aa6f00785b4962",
+  "size": 4230659,
+  "notes": "0.56 experimental: posições e 13 formações integradas, editor de posições, folha mensal e painel de finanças. QA Windows/visual pendente."
 }
