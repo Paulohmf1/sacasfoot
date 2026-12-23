@@ -1,7 +1,7 @@
 {
-  "version": "0.54.1",
+  "version": "0.55.0",
   "file": "game.html",
-  "sha256": "1d933b9686580ef7e299b27b26b4ee2f3de6749af8fa8c06322dc5cd272c2ee0",
-  "size": 6442315,
-  "notes": "0.54.1 experimental: correções de negociação, cenas, elenco, base e fluxo das partidas. Sem homologação Windows completa."
+  "sha256": "c5b6a2332c9c7f31a9aee1bb3bb02cd969e3c1a025056117f7097c2201cccdff",
+  "size": 6509441,
+  "notes": "0.55 experimental: 70 organizações, novo circuito 2027, Majors, dados de mapas e expansão opt-in de saves. Sem homologação Windows completa."
 }
