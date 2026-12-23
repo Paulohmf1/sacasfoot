@@ -1,7 +1,7 @@
 {
-  "version": "0.56.1",
+  "version": "0.56.2",
   "file": "game.html",
-  "sha256": "6235add84bfcd1e698e6ce174d2d16460b52f69298bb1f7f32e85a1ac1f8da98",
-  "size": 4274814,
-  "notes": "0.56.1 experimental: contratos, 17 janelas, pré-jogo, uniformes alternativos, instruções por posição, parcelas, atualização visual. QA Windows pendente."
+  "sha256": "1dd8d6748ff91884792fda33345f76be511c7746ab3daf6e738efdd4c706c799",
+  "size": 4295331,
+  "notes": "0.56.2 experimental: coerência espacial de gols, escalação interativa, painel de elenco, mercado e competição. QA visual e Windows pendentes."
 }
