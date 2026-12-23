@@ -26,3 +26,7 @@ python development/checkpoint-062/build.py BASE OUTPUT
 node development/checkpoint-062/tests/check062.cjs OUTPUT/app/index.html
 node development/checkpoint-062/tests/check062.cjs OUTPUT/channel-preview/football/game.html
 Base = HTMLs 0.61.0; CS standalone não precisa ser reconstruído nesta rodada.
+
+## Publicação confirmada
+- Site público versão 24 e API /api/version confirmando 0.62.0 (experimental). Commit do portal publicado: 9bc1c960f60627a834c43045f1092d5b68ea5df4; commit do Site: 51e171cb20cb57ead7ae98c4d269b55d9cfe8e01.
+- game e game-beta confirmados em 28347bb4acba5a41c35db46ea53478b7ad3abf9c (0.62.0); cs-game confirmado em af485d4b5658f78e760f56acba6ab6c705321a80 (0.61.0). Main não alterada; este registro posterior é apenas documental. Instalador existente recebe a atualização de conteúdo ao consultar a sua branch; nenhum novo EXE compilado ou testado.
