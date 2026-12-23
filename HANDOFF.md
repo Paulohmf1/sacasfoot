@@ -1,3 +1,10 @@
+# Próximos checkpoints — retorno de Paulo (23/12/2026)
+**Planejamento, ainda não lançado.** Detalhes e critérios de aceitação em [FEEDBACK_PAULO_0.62_E_PROXIMOS_CHECKPOINTS.md](FEEDBACK_PAULO_0.62_E_PROXIMOS_CHECKPOINTS.md).
+- 0.63: prancheta livre com papéis reais no motor; variantes ofensiva/equilibrada/defensiva; múltiplas táticas salvas e renomeáveis, incluindo instruções; corrigir Copas, classificação/navegação das ligas e uniformizar interface de saves ao CS.
+- 0.64: auditoria de equilíbrio de ambos os motores (amostras reproduzíveis por força/dificuldade), conflitos esporádicos, disciplina inteligente, lesões calibradas, treino com evolução e entrevistas pós-jogo contextuais.
+- 0.65: acesso competitivo para organizações CS de tiers inferiores, qualificação e temporada realista.
+- 0.66: repaginar Clube, menus e editor de camisas; ampliar banco real de imagens em lotes contínuos desde já. Ordem proposta, Claude pode reordenar sem perder demandas; LoL/Valorant/3D suspensos.
+
 ## 0.62.0 experimental – revisão Sacasfoot
 - Contraste de abas, reservas sem titulares, tática sem emojis, nomes de clubes e grupos sem corte, gol por 4,2s reais, três uniformes personalizados, 13 modelos. Catálogo parcial de 12 uniformes verificados em quatro clubes, sem inventar terceira camisa real; fontes e limitações no HANDOFF_CLAUDE_0.62.md.
 - CS: equipe de tier baixo sem competição — agendar auditoria do calendário, elegibilidade e qualificatórios reais. Não modificar agora. Negociação livre preservada. Testes check062, check061, career060 em ambos HTMLs; validação Windows/mobile pendente.
