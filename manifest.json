@@ -1,7 +1,7 @@
 {
-  "version": "0.56.1",
+  "version": "0.56.2",
   "file": "game.html",
-  "sha256": "c1b82e8a91013ea31949379ded1edfbeb1459d8c34dd3b7e2fbd578d61271fcb",
-  "size": 6513080,
-  "notes": "0.56.1 experimental: atualização de retratos e escudos HLTV verificados; preserva circuito 0.55. QA Windows pendente."
+  "sha256": "935bc85dd2860c41524d8d3da9371219c6ef7d436133cff5e49ef054bfd8c1ff",
+  "size": 6515145,
+  "notes": "0.56.2 experimental: rotação sob pressão, desarme contestado e retomada. QA visual e Windows pendentes."
 }
