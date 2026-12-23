@@ -29,3 +29,6 @@ section.live .matchstats060 summary{color:#b7c3d1;font-size:13px}
 @media(prefers-reduced-motion:reduce){.goalflash060,.goaltext060 strong{animation:none}}
 @media(min-width:801px){.livefeed060{min-height:340px}.liveevents060{max-height:145px}.goalscene060{height:102px}}
 @media(max-width:800px){.broadcast060{gap:7px}.livefeed060{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.liveaction060:only-child{grid-column:1/-1}}
+/* Compact pitch and live event board share one row, so other scores rise into view. */
+@media(min-width:801px){.broadcast060{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.pitch060{grid-column:2;grid-row:1}.livefeed060{grid-column:1;grid-row:1;align-content:start;min-height:0}.liveevents060{max-height:145px}.pitch060 .action-belt10{display:none}.pitch060 .football-arena{margin-bottom:0}}
+@media(max-width:800px){.broadcast060{display:flex;flex-direction:column;align-items:stretch}.livefeed060{order:-1;min-height:0;align-content:start}.pitch060 .action-belt10{display:none}.livefeed060 .liveevents060{max-height:50px}.liveaction060{grid-column:1/-1}.goalscene060+.liveaction060{grid-column:auto}}
