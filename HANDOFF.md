@@ -1,3 +1,7 @@
+# Publicação 0.60.0 — 23/12/2026
+- Site oficial publicado com sucesso (Sites versão 22, fonte de hospedagem 2a4d70f954b421c39cdf0fa0d2e725e4eacf1e1b, checkpoint b8d9cb2b05e07d8041906c8aad8b86055effc11e). Canais verificados: game/game-beta 5baa57b739eb41d81321e9c0c2a652a427460523; cs-game/cs-game-beta 3cdb7ec673295244aab8d3a98d78fc036c17612d. Todos os manifestos 0.60.0 com SHA-256 conferido.
+- Prévia desktop testada ao vivo e no intervalo: placar em cima, lances à esquerda, campo reduzido à direita, tabela de jogos e notas visíveis mais acima. Segunda amostra de 40 jogos no HTML do instalador confirmou 48 gols sincronizados, total 80 jogos. API/backup em mock passaram. Sem novo EXE, QA visual mobile/Windows/CS completo ou auditoria de fotos. Próximo 0.61.
+
 # Checkpoint 0.60.0 experimental — 23/12/2026
 - Sacasfoot: gol real dispara cartão 2D pequeno lateral, junto à ação e aos últimos lances; campo não sobreposto. Foto do autor via person8 (inclusive PNG local), escudo do clube; sem inventar retrato. Respeita opção animações e movimento reduzido. Histórico e estatísticas dobráveis. Campo compacto à direita e lances à esquerda no desktop; mobile coloca lances antes do campo. Prévia desktop anterior verificada até intervalo; QA mobile/Windows pendente.
 - Calendário Série A 2027: 38 datas-base CBF, confrontos simulados. Série B: 38 rodadas adaptadas ao intervalo, sem playoff oficial. Janelas gerais CBF 2027, sem exceção doméstica março/abril; carreiras antigas migram na temporada seguinte. Outras competições ainda parciais.
