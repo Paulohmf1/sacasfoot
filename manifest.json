@@ -1,7 +1,7 @@
 {
-  "version": "0.75.0",
+  "version": "0.76.0",
   "file": "game.html",
-  "sha256": "488cc11074c98409304d7f7e6d56a7d75b382eb7b643ffe58b6ee0ee35d4114d",
-  "size": 6450766,
-  "notes": "0.75.0 — Sacasfoot: 263 fotos novas e fim das fotos quebradas."
+  "sha256": "4621ba2b8bc238c39c4f2898f0637d59e38d29702cd9ef061784d74ee915aa8f",
+  "size": 6451926,
+  "notes": "0.76.0 — Sacasfoot: elenco completo com imagem (camisa do clube para quem não tem foto)."
 }
