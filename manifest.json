@@ -1,7 +1,7 @@
 {
-  "version": "0.79.0",
+  "version": "0.80.0",
   "file": "game.html",
-  "sha256": "95adad26a28ce6111c336409d95873b10a0f3a74659d7170634a9f5f1bd7e5ea",
-  "size": 6498014,
-  "notes": "0.79.0 — Sacasfoot: competições do mundo, finanças dos clubes, transfer ban."
+  "sha256": "2670fd76109b51320b2602608f1991c27606931a5ef2448f85a6bcbb8a346b13",
+  "size": 6510216,
+  "notes": "0.80.0 — Sacasfoot: Seleção em tela própria."
 }
