@@ -1,3 +1,8 @@
+# 0.80.0 — Sacasfoot: Seleção em tela própria (Claude, 24/12/2026)
+- A aba Seleção mostra só a seleção: sem cabeçalho, próximo jogo ou blocos do clube; e nada da seleção aparece nas abas do clube (removido o botão "Seleção" que entrava em barras de outras telas). O clube continua sendo dirigido junto.
+- Sem seleção: reputação com barra, convite pendente em destaque com Aceitar/Recusar ali mesmo, lista de seleções que já podem chamar (com "Demonstrar interesse", até 3) e próximas ao alcance com quantos pontos faltam. Convites agora também podem chegar antes de cada data FIFA (rodadas 7, 15, 23, 31), além do meio e do fim da temporada.
+- Com seleção: cabeçalho com sigla do país, confederação, campanha, ataque/defesa e próxima data FIFA com botão de jogar. Abas internas Convocação (cartas como no mercado, contador por setor com mínimos, convocação automática), Titulares (campo em 4-4-2) e Jogos (placar, competição e autores dos gols).
+
 # 0.79.0 — Sacasfoot: competições do mundo, finanças dos clubes e transfer ban (Claude, 24/12/2026)
 - Competições › Mundo: 45 ligas por continente com busca; classificação (zonas em verde/vermelho) e rodadas navegáveis (‹ ›) com placares e escudos de cada jogo, inclusive rodadas já disputadas.
 - Fim de temporada: além da premiação por posição que já existia (Série A: (21−posição)×R$ 2,4 mi), cada clube rival ganha uma saúde financeira pela posição e pela folha. Clube endividado vende 15% mais barato ("precisa vender"); clube rico pede mais.
