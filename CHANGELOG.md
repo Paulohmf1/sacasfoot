@@ -1,3 +1,10 @@
+# 0.77.0 — Sacasfoot: coletiva 2, arte das notícias e campeonatos de base (Claude, 24/12/2026)
+- Coletiva: painel ao fundo com escudo e nome do clube, patrocinador master (quando assinado) e marca Tá de Sacas; bancada com patrocinador e clube; foto do treinador corrigida (usa a foto da carreira ou a do clube).
+- Perguntas variam conforme o jogo (vitória, goleada, empate, derrota, derrota pesada). 4 respostas sempre embaralhadas, sem mostrar efeito; sempre há uma resposta que critica publicamente um jogador (derruba moral e forma dele). Efeitos escondidos e variáveis: a mesma linha de resposta pode render coisas diferentes na próxima coletiva (ex.: elogiar o grupo após goleada pode gerar acomodação).
+- Notícias: arte com as cores dos dois clubes, escudos grandes, placar em destaque, foto recortada do atleta sobre a cor do clube, transferência com origem → destino e valor, marca d'água do escudo. Renovações de outros clubes viram um resumo por rodada.
+- Base: "Copinha simulada" virou "X conquista a Copa São Paulo de Futebol Júnior ao vencer Y por 2 a 1 na final". Novos torneios simulados que viram notícia: Copa do Brasil Sub-20 (R12), Brasileirão Sub-17 (R22), Brasileirão Sub-20 (R30), Copa do Brasil Sub-17 (R34), com campanha do seu clube; título levanta a moral dos garotos.
+- Saves antigos: a manchete da Copinha é reescrita na exibição.
+
 # 0.76.0 — Sacasfoot: elenco completo com imagem (Claude, 24/12/2026)
 - Atleta sem foto real agora aparece com a camisa do próprio clube e o número dele (mesmo desenho de uniforme do jogo), em Treino, Mercado, Elenco, Notícias e onde mais houver retrato. Iniciais só para quem não tem clube identificado.
 - Busca adicional no TheSportsDB para as Séries C e D (720 atletas): nenhuma foto disponível. Wikipédia/Commons recusou o acesso deste ambiente por limite de requisições (429); não foi contornado.
