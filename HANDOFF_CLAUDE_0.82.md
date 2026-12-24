@@ -13,6 +13,7 @@ Versões publicadas (portal, portal-beta e canal game): 0.72 a 0.82. O canal cs-
 - 0.82 · aba Táticas e fotos Wikimedia (lote 1).
 
 - 0.83 · calendário real (cal083.js). O Estadual usa slots negativos (c.done começa em -P) para jogar antes da rodada 1; c.cal083 troca CDB17.dates por sync083().
+- 0.84 · world084.js reescreve compose23 (todas as divisões, FILL084 com clubes de acesso, padTeam084 com atletas gerados de ids 20M+) e cria clube em liga do mundo (draftWorld084).
 
 ## Fotos (processo)
 - A busca roda no navegador embutido do PC do Paulo (aba pt.wikipedia.org), com window.__L = development/checkpoint-081/research/missing.json, window.__R2 = resultados, window.__I = índice e uma pausa de 1 s entre requisições.
@@ -21,6 +22,5 @@ Versões publicadas (portal, portal-beta e canal game): 0.72 a 0.82. O canal cs-
 - Proibido: proxy pelo worker Cloudflare (negado no modo automático).
 
 ## Pendentes (ordem)
-- 0.84 · jogar ou criar clube em qualquer liga.
 - 0.85 · Prêmios com nomes reais; Copas e Ligas mais limpos.
 - Fotos: lotes seguintes.

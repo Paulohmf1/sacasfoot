@@ -110,6 +110,14 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.84.0 — 24/12/2026 (Sacasfoot)
+- **Jogar em qualquer liga do mundo**: as 45 ligas carregadas, incluindo as segundas divisões (Championship, 2. Bundesliga, LaLiga 2, Serie B, Ligue 2, Eerste Divisie, Primera Nacional, Liga de Expansión, USL), podem ser escolhidas. Não existe mais "em breve".
+- **Liga com menos de 20 clubes**: completamos com a divisão de baixo quando ela está nos dados. Quando não está, entram clubes reais da divisão de acesso (lista do jogo, aproximada) com elenco gerado. O aviso aparece na escolha.
+- **Elenco incompleto na fonte ESPN** (ex.: Nigéria, Equador, Uruguai, Paraguai): as posições que faltam são completadas com atletas gerados, com nomes no idioma do país.
+- **Criar clube do zero em qualquer liga**: escolha continente, liga e vaga por botões (sem listas suspensas).
+- Testes: checkpoint-084/tests/test084.cjs (45 ligas montam 20 clubes; carreira na Escócia joga 3 rodadas; clube criado na Áustria); test070 e test083 OK.
+- Limitação: o motor continua com 20 clubes e 38 rodadas. Ligas maiores usam os 20 melhores da tabela; as menores ficam em formato adaptado.
+
 ## 0.83.0 — 24/12/2026 (Sacasfoot)
 - **Calendário real no Brasil (CBF 2027)**:
   - Estaduais de 10/01 a 07/03. A maior parte é jogada antes da 1ª rodada da Série A (27/01); só as últimas datas convivem com as 3 primeiras rodadas, como na vida real.
