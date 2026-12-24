@@ -19,3 +19,8 @@ Fonte: development/checkpoint-070 (build.py aplica sobre os HTMLs 0.69 do reposi
 - Preparação de partida (preflight057) ainda usa selects — revisar com o layout.
 - Fim de temporada: com Mundial de Clubes pendente, "Começar temporada" agenda o Mundial antes de virar (comportamento igual ao 0.69).
 - Sem homologação Windows/mobile real; testado em Chromium 1366×900 e 390×844.
+
+## Cloudflare (24/12)
+- Pages `tadesacas` + D1 `tadesacas` (id 03eda17f-215b-40b8-977e-646bdbe7662d), na conta de Paulo. Código em hosting/cloudflare.
+- `/` = branch `portal` (hoje 0.69.0, commit 2145dc0) · `/beta` = branch `portal-beta` (0.70.0). Promover a 0.70 ao estável só com o OK de Paulo: `git push origin claude-070:portal`.
+- API de backup/ranking testada localmente (mock) e GET /api/ranking em produção. Backups do D1 do Sites não foram migrados.

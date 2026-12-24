@@ -1,4 +1,4 @@
-> **24/12/2026 — decisão de Paulo:** o link oficial passará para a **Cloudflare** (fora dos domínios OpenAI/Claude). Até a migração ser confirmada por Paulo, o portal do ChatGPT Sites abaixo continua no ar. Ver HANDOFF_CLAUDE_0.70.md.
+> **24/12/2026 — decisão de Paulo:** link oficial na **Cloudflare**: https://tadesacas.pages.dev/ (branch `portal`) e testes em https://tadesacas.pages.dev/beta (branch `portal-beta`). Publicar = mover a branch; ver hosting/cloudflare/README.md. O portal do ChatGPT Sites abaixo continua no ar até Paulo confirmar o desligamento.
 
 
 
