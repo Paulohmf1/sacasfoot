@@ -12,6 +12,8 @@ Versões publicadas (portal, portal-beta e canal game): 0.72 a 0.82. O canal cs-
 - 0.81 · correções (kits, foto do técnico JPG, menu de botão direito, número da camisa, luvas, gols mais longos, jornais fictícios).
 - 0.82 · aba Táticas e fotos Wikimedia (lote 1).
 
+- 0.83 · calendário real (cal083.js). O Estadual usa slots negativos (c.done começa em -P) para jogar antes da rodada 1; c.cal083 troca CDB17.dates por sync083().
+
 ## Fotos (processo)
 - A busca roda no navegador embutido do PC do Paulo (aba pt.wikipedia.org), com window.__L = development/checkpoint-081/research/missing.json, window.__R2 = resultados, window.__I = índice e uma pausa de 1 s entre requisições.
 - Regra (__ok2): miniatura obrigatória; o texto precisa dizer futebolista e não treinador ou ex-atleta; o nome precisa estar no título ou no arquivo; o clube precisa estar no texto.
@@ -19,7 +21,6 @@ Versões publicadas (portal, portal-beta e canal game): 0.72 a 0.82. O canal cs-
 - Proibido: proxy pelo worker Cloudflare (negado no modo automático).
 
 ## Pendentes (ordem)
-- 0.83 · calendário real e layout do Calendário.
 - 0.84 · jogar ou criar clube em qualquer liga.
 - 0.85 · Prêmios com nomes reais; Copas e Ligas mais limpos.
 - Fotos: lotes seguintes.

@@ -110,6 +110,20 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.83.0 — 24/12/2026 (Sacasfoot)
+- **Calendário real no Brasil (CBF 2027)**:
+  - Estaduais de 10/01 a 07/03. A maior parte é jogada antes da 1ª rodada da Série A (27/01); só as últimas datas convivem com as 3 primeiras rodadas, como na vida real.
+  - O Estadual tem até 8 rodadas + final. A Copa do Brasil começa depois do Estadual (datas +3 rodadas), sem bater com Libertadores e Sul-Americana.
+- **Calendário pelo mundo**: datas por liga (Inglaterra, Espanha, Itália, Alemanha, França, Portugal, Holanda, Bélgica, Turquia, Arábia, México, MLS, Argentina, Séries C/D). Inclui pausa de fim de ano, datas FIFA (setembro/outubro, novembro e março) e intervalo entre Apertura e Clausura.
+- **Nova tela do Calendário**:
+  - Próximos jogos em cartões (o layout quebrado foi corrigido).
+  - Linha do tempo da temporada por competição e janelas.
+  - Situação do mercado.
+  - Mês a mês com atalhos.
+  - Dias com escudo e placar, e detalhe do dia.
+- Compatibilidade: vale para temporadas que começam a partir da 0.83 (campo fm.cal083From). Uma temporada em andamento termina como estava.
+- Testes: checkpoint-083/tests/test083.cjs (pré-temporada com 6 jogos do Paulista antes da 1ª rodada, temporada completa com Paulista, Copa do Brasil e Libertadores); test070 OK.
+
 ## 0.82.0 — 24/12/2026 (Sacasfoot)
 - **Táticas salvas com aba própria**: Time › Elenco › Táticas. Cada tática aparece num cartão com campinho e nomes, esquema e estilo, e os botões Aplicar, Atualizar, Renomear, Duplicar e Excluir. A Escalação ganhou uma faixa de atalhos (aplicar com um toque, + Salvar atual, Gerenciar). Antes, o painel ficava escondido no meio da Escalação e da preparação pré-jogo.
 - **Fotos Wikimedia Commons**: 101 atletas que estavam sem foto, buscados pelo navegador do PC do Paulo em ritmo educado. Cada foto foi conferida por nome no título/arquivo e clube no texto, e 18 casos duvidosos foram retirados à mão. As fotos são servidas por Special:FilePath (330 px). O crédito está em Dados e fontes.
