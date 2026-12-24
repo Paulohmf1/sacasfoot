@@ -1,7 +1,7 @@
 {
-  "version": "0.76.0",
+  "version": "0.77.0",
   "file": "game.html",
-  "sha256": "4621ba2b8bc238c39c4f2898f0637d59e38d29702cd9ef061784d74ee915aa8f",
-  "size": 6451926,
-  "notes": "0.76.0 — Sacasfoot: elenco completo com imagem (camisa do clube para quem não tem foto)."
+  "sha256": "6b047ad21280d3d8b646ed010358854189c370905824e35acedb7ae17814b39d",
+  "size": 6469566,
+  "notes": "0.77.0 — Sacasfoot: coletiva nova, arte das notícias, campeonatos de base."
 }
