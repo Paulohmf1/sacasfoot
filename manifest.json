@@ -1,7 +1,7 @@
 {
-  "version": "0.68.0",
+  "version": "0.71.0",
   "file": "game.html",
-  "sha256": "f183e1669db5eb5a1c3ea29c0cba64fb486cdb02eb1b96c0c286a9e6fbeea071",
-  "size": 6877716,
-  "notes": "0.68.0 experimental — Sacasfoot: gestão, copas e prêmios; CS sem alteração do motor. HANDOFF_CLAUDE_0.68.md."
+  "sha256": "de3851910f4814c085b1dd2da7b4e767288131c93b30866e232708af441a8c79",
+  "size": 6881181,
+  "notes": "0.71.0 — CS Manager: desarme contestado, rounds mais reais e economia CS2. HANDOFF_CLAUDE_0.71.md."
 }
