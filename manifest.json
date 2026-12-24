@@ -1,7 +1,7 @@
 {
- "version": "0.85.0",
+ "version": "0.86.0",
  "file": "game.html",
- "sha256": "2a5ff1ff93062fe5dd4734f9ec37ca786c1014fc2adac9b760f4b60cf56839d6",
- "size": 6595343,
- "notes": "Prêmios com nomes reais e lista do Mundo mais limpa"
+ "sha256": "04ba8de7d247253d07a68b621a66ddc3df4083f698c56a5ab8e4515bb4c7580d",
+ "size": 6598411,
+ "notes": "Revisão de layout, cores e organização"
 }
