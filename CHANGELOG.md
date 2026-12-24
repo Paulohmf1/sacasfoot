@@ -110,6 +110,17 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.87.0 — 24/12/2026 (Sacasfoot)
+- **Economia corrigida.** A simulação de temporadas (checkpoint-087/tests/sim087.cjs) mostrou o Corinthians saindo de R$ 20 mi para R$ 266 mi de caixa num só ano. Havia três causas:
+  1. o lançamento antigo "Patrocínio menos salários" continuava somando, junto com o modelo atual (TV, sócios, bilheteria);
+  2. o salário era descontado duas vezes, uma por rodada e outra no fechamento do mês;
+  3. as receitas são reais, mas os salários do jogo são menores que os reais.
+- O que mudou: o lançamento antigo saiu, ficou só a folha mensal e entraram os custos fixos do futebol (amortizações, base, impostos e dívidas), iguais a 115% da cota de TV.
+- Resultado: um grande clube fecha a temporada com cerca de R$ 80–90 mi de sobra (com títulos e premiações), e não mais centenas de milhões. O saldo mensal estimado das telas usa a mesma conta.
+- **Elenco mínimo**: na virada de temporada, se sobrarem menos de 18 atletas (contratos vencidos sem renovar), a comissão promove jovens da base e completa com atletas sem clube, avisando por carta.
+- Verificado na simulação: os elencos da IA ficam estáveis (22–29 atletas), média de 2,6 gols por jogo, campeão com 78 pontos e rebaixamento com cerca de 40.
+- Testes: sim087 (2 temporadas) e test070 OK.
+
 ## 0.86.0 — 24/12/2026 (Sacasfoot)
 - **Cores**: os painéis azul-marinho viraram cinzas neutros de mesma luminosidade (recolor086.py). A identidade agora é preto, branco e amarelo em todas as telas.
 - **Layout**:
