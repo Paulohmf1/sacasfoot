@@ -1,7 +1,7 @@
 {
-  "version": "0.80.0",
+  "version": "0.81.0",
   "file": "game.html",
-  "sha256": "2670fd76109b51320b2602608f1991c27606931a5ef2448f85a6bcbb8a346b13",
-  "size": 6510216,
-  "notes": "0.80.0 — Sacasfoot: Seleção em tela própria."
+  "sha256": "41f063f0da3b21551edd54f5d68da1e5be97bb14d45b1cf6879a4dbc6e807f7c",
+  "size": 6524676,
+  "notes": "0.81.0 — Sacasfoot: correções do feedback de 24/12."
 }
