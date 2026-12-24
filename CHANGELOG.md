@@ -110,6 +110,23 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.88.0 — 24/12/2026 (site e segurança)
+- **Download direto**: o portal serve os instaladores pelo próprio domínio, sem levar o visitante ao GitHub. Ele busca o instalador mais recente nas Releases e transmite o arquivo.
+  - https://tadesacas.pages.dev/download/sacasfoot
+  - https://tadesacas.pages.dev/download/cs-manager
+- **Página inicial**:
+  - Sacasfoot primeiro, depois CS Manager, a seção "Baixe e jogue no computador" (oculta dentro do aplicativo) e a carreira individual por último.
+  - Textos atualizados ("Brasil e 45 ligas do mundo").
+  - Saiu o rótulo "experimental" da versão.
+- **Segurança do worker** (hosting/cloudflare/_worker.js, reimplantado):
+  - Cabeçalhos: CSP (object-src none, base-uri, form-action, frame-ancestors), nosniff, HSTS, Referrer-Policy, Permissions-Policy e COOP.
+  - Limite de 20 gravações por minuto por IP (tabela rl no D1, criada automaticamente).
+  - O tamanho do corpo é checado antes da leitura (413) e JSON inválido volta 400 sem expor detalhes internos.
+  - Ranking validado: pontos 0–114, gols 0–400, até 16 campos extras com nomes simples e textos sem < >.
+  - Métodos não suportados recebem 405.
+- Limitação: o jogo usa handlers inline e `new Function`, então a CSP precisa permitir 'unsafe-inline' e 'unsafe-eval'. Tirar isso exige reescrever os handlers (fica no planejamento).
+- Verificado no ar: HTML com cabeçalhos, os dois downloads (o arquivo começa com MZ), GET do ranking e POST com código inválido (401).
+
 ## 0.87.0 — 24/12/2026 (Sacasfoot)
 - **Economia corrigida.** A simulação de temporadas (checkpoint-087/tests/sim087.cjs) mostrou o Corinthians saindo de R$ 20 mi para R$ 266 mi de caixa num só ano. Havia três causas:
   1. o lançamento antigo "Patrocínio menos salários" continuava somando, junto com o modelo atual (TV, sócios, bilheteria);
