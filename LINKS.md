@@ -37,3 +37,7 @@ Em 23/12/2026: portal e quatro canais confirmados em 0.56.1 experimental. Não e
 
 ## Checkpoint 0.67.0
 Origem: codex-067-experimental; canais game/game-beta e cs-game/cs-game-beta. Portal oficial permanece o mesmo.
+
+
+## Checkpoint 0.68.0
+Fonte codex-068-experimental. Portal único, canais Windows sincronizados.

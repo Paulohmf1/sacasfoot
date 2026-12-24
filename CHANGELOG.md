@@ -1,3 +1,8 @@
+# 0.68.0 experimental — Sacasfoot: calendário, gestão e premiações
+[Handoff técnico](HANDOFF_CLAUDE_0.68.md). CS sem mudanças de motor; Paulo solicitou que seu refinamento seja deixado para Claude posteriormente.
+
+- Treino, clube, notícias, presets, gestão de copas e premiações.
+
 # 0.67.0 experimental — equilíbrio e circuito regional
 Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). Base 0.66 preservada; Claude mantém a liderança técnica, pode reformular ou remover o código após validar saves e regressões.
 
