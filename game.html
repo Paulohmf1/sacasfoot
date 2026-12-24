@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévia · Sacasfoot · 0.62.0</title><style>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévia · Sacasfoot · 0.66.0</title><style>
 :root{color-scheme:dark;--yellow:#ffc400;--bg:#101010;--panel:#191919;--muted:#aaa}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fafafa;font:15px system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer;border:1px solid #333;background:#202020;color:white;border-radius:9px;padding:12px 16px}button:disabled{opacity:.45;cursor:not-allowed}button:hover{border-color:var(--yellow)}button:focus-visible,input:focus-visible{outline:2px solid var(--yellow)}.active,.primary{background:var(--yellow);color:#111;border-color:var(--yellow);font-weight:700}aside{position:fixed;width:220px;height:100%;padding:26px 18px;border-right:1px solid #292929;background:#141414;display:flex;flex-direction:column;gap:8px}aside button{text-align:left;background:transparent;border:0}aside button.active{background:var(--yellow);color:#111}.brand{font-size:24px;font-weight:900;letter-spacing:-1px;margin:0 8px 24px}.brand b{color:var(--yellow)}small,.muted{color:var(--muted)}aside small{margin-top:auto;padding:12px}main{margin-left:220px;padding:30px 40px;max-width:1500px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}input{background:#191919;border:1px solid #333;border-radius:8px;padding:12px;color:white;width:min(400px,100%)}h1{font-size:clamp(26px,4vw,44px);line-height:1.1;margin:0 0 12px;letter-spacing:-1.5px}h2{font-size:21px;margin:30px 0 16px}p{line-height:1.6}.hero{background:linear-gradient(115deg,#202020,#151515);border:1px solid #333;border-radius:16px;padding:32px;position:relative;overflow:hidden}.hero:after{content:'S';position:absolute;right:35px;top:-55px;font-size:270px;font-weight:900;color:#ffffff06;pointer-events:none}.hero strong{color:var(--yellow)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.tile{text-align:left;padding:18px;min-height:145px;background:var(--panel);border:1px solid #303030;display:flex;flex-direction:column;align-items:flex-start;gap:10px}.tile .symbol{font-size:28px;color:var(--yellow);font-weight:800}.tile b{font-size:17px}.tile small{font-size:12px}.tile .status{margin-top:auto}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.panel{background:var(--panel);border:1px solid #333;border-radius:14px;padding:24px;max-width:760px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}.answers button{text-align:left}.correct{border-color:#56b87b;color:#8fe5a9}.wrong{border-color:#e56a6a;color:#ff9999}.bar{height:5px;background:#333;border-radius:8px;overflow:hidden}.bar div{height:100%;background:var(--yellow)}.stat{display:flex;justify-content:space-between;gap:12px}.hidden{display:none!important}@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:24px}}@media(max-width:650px){aside{position:fixed;bottom:0;width:100%;height:auto;flex-direction:row;justify-content:space-around;padding:7px;z-index:5;border-top:1px solid #333}aside .brand,aside small{display:none}aside button{font-size:11px;padding:12px 7px;text-align:center}main{margin:0;padding:18px 16px 90px}header{margin-bottom:18px}.hero{padding:22px}.grid{gap:10px}.tile{padding:14px;min-height:130px}.answers{grid-template-columns:1fr}header small{display:none}}
 .fmhead{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#191919;border:1px solid #333;padding:18px;border-radius:12px}.fmhead h2{margin:8px 0}select{background:#202020;color:white;border:1px solid #444;border-radius:8px;padding:10px}.tablewrap{overflow:auto;border:1px solid #333;border-radius:12px}table{border-collapse:collapse;width:100%;text-align:left;background:#191919}td,th{padding:10px 14px;border-bottom:1px solid #303030;white-space:nowrap}th{color:#aaa;font-size:12px}.mine{color:#ffc400}td button{padding:7px 12px}@media(max-width:650px){.fmhead{align-items:flex-start;flex-direction:column}}body,select{font-family:Arial,'Liberation Sans',sans-serif}body{background:#101113}aside{background:#151618}.brand{font-style:italic}.fmhead{background:linear-gradient(105deg,#25272a,#191b1d);padding:16px 22px}.fmhead h2{margin:4px 0}.board{display:grid;grid-template-columns:1.45fr 1fr;gap:20px;margin-bottom:28px}.grass{position:relative;display:grid;grid-template-rows:repeat(4,1fr);height:440px;background:repeating-linear-gradient(#222e2a 0 10%,#26322e 10% 20%);border-radius:14px;padding:10px}.grass svg{width:100%;height:100%;position:absolute;pointer-events:none}.line,.score,.plan{display:flex;align-items:center;justify-content:space-around;position:relative}.jersey{width:19%;font-size:13px;display:grid;justify-items:center;gap:4px;border:0;background:none;padding:3px 0;font-weight:bold;text-shadow:0 1px 2px black}.jersey b{display:grid;place-items:center;width:42px;height:36px;background:#ffcc19;color:#141414;font-size:15px;text-shadow:none;clip-path:polygon(0 18%,33% 0,43% 9%,57% 9%,67% 0,100% 18%,88% 49%,79% 44%,79% 100%,21% 100%,21% 44%,12% 49%)}.line:last-child b,.marked b,.jersey:hover b{background:white}.marked{background:#ffffff26}.jersey i{width:32px;height:3px;background:linear-gradient(90deg,white var(--e),#ffffff33 var(--e))}.bench{padding:24px;background:#191a1c;border-radius:14px}.hint{color:#bebfc3;line-height:1.45;font-size:14px}.plan{margin-top:18px;gap:5px}.plan button{padding:12px 5px;font-size:14px;flex:1}.sub{display:block;margin:10px 0;width:100%}hr{border:0;border-top:1px solid #333;margin:24px 0}.score{font-weight:bold;gap:10px;text-align:center}.score strong{font-size:30px;color:#ffc400;white-space:nowrap}.score span{flex:1}.panel .primary{margin-top:8px}main{max-width:1360px}body.match header{display:none}body.match h1{margin:7px 0}body.match .filters{margin:14px 0}body.match .muted{margin:6px 0}.filters button{font-size:14px}select{font-size:16px} @media(max-width:1050px){.board{grid-template-columns:1fr}}@media(max-width:650px){.fmhead{padding:12px;gap:6px}.fmhead button{width:100%}.fmhead h2{font-size:17px}.grass{height:340px;padding:8px 5px}.jersey{font-size:11px}.jersey b{width:34px;height:30px;font-size:13px}.filters{gap:4px}.filters button{padding:11px 8px;font-size:13px}.bench{padding:15px}.board{gap:10px}.panel{padding:15px}aside{padding-bottom:max(8px,env(safe-area-inset-bottom))}body.match .muted{font-size:13px}.score strong{font-size:22px}.score{font-size:13px}.brand{display:none}input{font-size:16px}}
 .clubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:10px}.clubs button,.actions,.deal{display:flex;align-items:center;gap:12px;text-align:left}.clubs button{background:#191b1e;padding:16px}.clubs small,.deal small,td small{display:block;margin-top:5px}.shield{font-weight:bold;color:#ffc400;border:1px solid #575044;border-radius:6px 6px 16px 16px;padding:12px 4px;min-width:46px;text-align:center;font-size:13px}.actions button{font-size:14px}.deal{justify-content:space-between;border-bottom:1px solid #333;padding:12px 0}.deal button{white-space:nowrap}.deal select{max-width:45%}details{background:#191b1e;padding:14px;margin:14px 0;border-radius:10px;color:#ccc;font-size:14px}summary{cursor:pointer}a{color:#ffc400}.result{margin:18px 0;text-align:center;color:#ffcd21;background:#202020;font-weight:bold;padding:16px;border-radius:12px}.jersey{overflow:hidden;font-size:12px}.fmhead{flex-wrap:wrap}body.match .muted{margin-bottom:12px}body.match h1{margin:6px 0 8px}@media(max-width:650px){.actions{width:100%;gap:5px;margin-top:6px}.actions button{padding:12px 4px;font-size:13px}.jersey{font-size:10px;white-space:nowrap;text-overflow:ellipsis}.deal button{font-size:13px;padding:10px}.clubs button{padding:11px 14px}td,th{padding:8px 6px;font-size:12px}.fmhead{align-items:stretch}.board{margin-top:6px}} .finance,.tools,.controls{display:flex;gap:10px;align-items:center}.finance,.board3{background:#1b1d21;border:1px solid #303339;padding:20px;border-radius:15px}.finance span,.tools label{flex:1;color:#bbb;font-size:13px}.finance b{font-size:22px;color:white;display:block;margin-top:7px}.finance span:first-child b,.note,.board3 strong,.event b{color:#ffca1d}.tools{margin:15px 0;flex-wrap:wrap}.tools input{width:100%;min-width:0}.tools>input{flex:1 1 180px}.limit{display:flex;align-items:center;color:#ccc;gap:7px;font-size:14px;padding-bottom:8px}.limit input{width:auto;accent-color:#ffca1d}.rate{border-radius:8px;background:#282b30;color:white;padding:10px;font-weight:bold}.grow{flex:1}.deal .fav{background:transparent;border:0;padding:4px;color:#ffcd1c;font-size:21px}.negotiation input{margin-top:7px}.live{max-width:760px;margin:auto}.board3{text-align:center;margin:12px 0}.score{margin:14px 0 18px}.stat{color:#b9b9b9;padding:5px;font-size:14px}.stat b{color:white}.controls button{flex:1}.event{display:flex;gap:15px;padding:12px 0;line-height:1.4;border-bottom:1px solid #333}.event b{min-width:30px}.live h2{margin:18px 0 6px}.board3>strong{font-size:13px;letter-spacing:1px}.live .sub{margin:0}.deal .grow{overflow-wrap:anywhere}td small{font-size:11px} @media(max-width:650px){.finance{padding:14px}.finance span{font-size:11px}.finance b{font-size:20px}.tools{gap:6px}.deal{gap:6px;font-size:13px}.deal button{padding:11px 7px;font-size:12px}.deal small{font-size:11px}.board3{padding:16px 12px}.score strong{font-size:26px}.controls button{padding:12px 3px;font-size:14px}.rate{padding:7px}.tools label{font-size:12px}.tools>input{flex-basis:100%}.tools select{flex:1}.live .plan{margin-top:8px}.live .plan button{margin-right:4px}}
@@ -912,8 +912,11 @@ section.live .matchstats060 summary{color:#b7c3d1;font-size:13px}
 .kit62-editor input[type=color]{min-height:32px;min-width:42px}
 .kit62-photo{height:42px;width:44px;object-fit:contain;border-radius:3px}
 @media(max-width:740px){.pre058 .fixtureteam058{grid-template-columns:30px minmax(0,1fr);gap:5px}.pre058 .fixtureteam058 select{grid-column:1/-1}.pre058 .fixtureteam058 .kit62-source{grid-column:1/-1}.pre058 .fixtureteam058 .kit32{justify-self:center}.cont27 .gg27{grid-template-columns:1fr}.kit62-editor .kp32{display:grid;grid-template-columns:1fr}.kit62-summary svg{max-width:75px}}
-</style></head><body><aside><div class="brand"><b>//</b> SACAS</div><button data-page="home">Início</button><button data-page="managers">Carreira</button><button data-page="games">Jogos</button><button data-page="group">Desafio</button><button data-page="saves">Saves</button><small>Tá de Sacas · 0.62.0 experimental</small></aside><main><header><b>TÁ DE SACAS</b><input id="search" placeholder="Buscar jogos" aria-label="Buscar jogos"><button onclick="shareGame()">Compartilhar</button></header><div id="view"></div></main><script>
-const SACAS_BUILD12={"version":"0.62.0","profiles":{"portal":{"title":"Tá de Sacas","file":"SACAS-0.49.0.html","route":"","keys":null},"fm":{"title":"Sacasfoot","file":"SACAS-Futebol-0.49.0.html","route":"#manager-futebol","keys":["sacas.034.0","sacas.034.1","sacas.034.2","sacas.034.last"]},"cs":{"title":"SACAS · CS Manager","file":"SACAS-CS-0.49.0.html","route":"#manager-cs","keys":["sacas.05.es.cs"]},"lol":{"title":"SACAS · LoL Manager","file":"SACAS-LoL-0.49.0.html","route":"#manager-lol","keys":["sacas.05.es.lol"]},"val":{"title":"SACAS · Valorant Manager","file":"SACAS-Valorant-0.49.0.html","route":"#manager-valorant","keys":["sacas.05.es.val"]}},"target":"fm"};
+</style><style>.formcontrols063{display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin:8px 0 12px}.formcontrols063 label{display:grid;gap:4px;min-width:135px;font-size:12px}.variants063,.regions063,.leagueList063{display:flex;flex-wrap:wrap;gap:6px}.variants063 button,.regions063 button,.leagueList063 button{border:1px solid #354252;background:#19222e;color:#f0f3f8;border-radius:8px;padding:8px 12px}.on063{background:#ffc400!important;color:#101318!important;border-color:#ffc400!important;font-weight:700}.presets063{padding:12px;border:1px solid #344150;background:#151b24;border-radius:10px;margin:12px 0}.presets063 header,.presets063 article{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}.presets063 h3{margin:0 0 4px}.presets063 article{border-top:1px solid #36414d;padding:10px 0}.presets063 article.active063{border-left:3px solid #ffc400;padding-left:8px}.presets063 article small,.presets063 header small{display:block;color:#b4becb}.presets063 article div:last-child{display:flex;gap:5px;flex-wrap:wrap}.presets063 button{font-size:12px;padding:6px 9px}.league063 input{margin:10px 0;width:100%;max-width:400px}.leagueList063{max-height:185px;overflow:auto;padding-bottom:8px}.leagueList063 button[hidden]{display:none!important}.rank063 td:nth-child(2){white-space:normal;min-width:145px}.rank063 td:first-child{font-variant-numeric:tabular-nums;font-weight:bold}.individual063{margin-top:12px}.footballSaves063 .svl49{width:58px;height:58px;object-fit:contain}.footballSaves063 h3{white-space:normal;overflow-wrap:anywhere}.footballSaves063 .svg49{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}.footballSaves063 .sv49{min-width:0}.pitch058{cursor:crosshair}.pitchslot058{cursor:grab}.boardtools058{flex-wrap:wrap}.presets063 button:disabled{opacity:.45}.fchip30{pointer-events:none}.presets063 .active063 b{color:#ffd34e}
+</style><style>.tr064{padding:20px;background:#141a21;border:1px solid #303a45;border-radius:12px;margin:16px 0}.trainlist064{display:grid;gap:8px}.trainlist064 article{display:grid;grid-template-columns:42px minmax(160px,1fr) minmax(220px,2fr);align-items:center;gap:12px;padding:10px;border-bottom:1px solid #303841}.trainlist064 article>div>small{display:block;color:#b5c0cc}.focus064{display:flex;gap:5px;flex-wrap:wrap}.focus064 button{font-size:12px;padding:7px 9px}.focus064 .active{background:#ffc400;color:#111;font-weight:700}.trainlist064 .fm-photo{width:42px;height:50px;object-fit:contain}@media(max-width:680px){.trainlist064 article{grid-template-columns:42px 1fr}.focus064{grid-column:1/-1}}
+</style><style>.clubnav066>header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:12px 0}.clubnav066>header h2{margin:0;font-size:19px}.clubnav066>header>div{display:flex;gap:6px;flex-wrap:wrap}.clubnav066 button[aria-pressed=true],.kit62-editor button[aria-pressed=true]{background:#ffc400!important;color:#151515!important;border-color:#ffc400!important}.clubnav066[data-tab066="Visão geral"] [data-club066]:not([data-club066="Visão geral"]),.clubnav066[data-tab066="Estádio"] [data-club066]:not([data-club066="Estádio"]),.clubnav066[data-tab066="Finanças"] [data-club066]:not([data-club066="Finanças"]),.clubnav066[data-tab066="Estádio"] .cf32,.clubnav066[data-tab066="Finanças"] .cf32,.clubnav066[data-tab066="Finanças"] .hero25{display:none}.clubnav066 .grid25{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.clubnav066 .box25,.clubnav066 .cf32,.clubnav066 .hero25{border-radius:12px}.clubnav066 .bh25{gap:12px;flex-wrap:wrap}.kit62-editor .kitpreview066{gap:24px;align-items:flex-start}.kitpreview066>svg{width:min(220px,38vw);height:auto;filter:drop-shadow(0 10px 10px #0008);padding:12px;background:#23313c;border:1px solid #47515e;border-radius:16px}.kit62-editor .km32{grid-template-columns:repeat(auto-fit,minmax(82px,1fr));gap:8px}.kit62-editor .km32 button{min-height:85px;white-space:normal;line-height:1.2}.kit62-editor .kcu32{display:flex;align-items:center;gap:10px;max-width:330px;padding:10px 0}.kit62-editor input[type=color]{width:54px;min-height:35px;border:1px solid #82909e;border-radius:6px;margin-left:auto}.hex066{font:12px monospace;color:#bdc7d3}.kit62-summary button svg{max-width:100%;filter:drop-shadow(0 3px 3px #0006)}.kit62-photo{object-fit:contain!important;background:#e9edf1;border-radius:8px}.rank063 td:nth-child(2){white-space:normal;overflow-wrap:anywhere}.rank063 td:nth-child(2) img,.clubid62 img{object-fit:contain}.filters button.active{color:#161616!important;background:#ffc400!important;font-weight:700}.filters{gap:6px;flex-wrap:wrap}.circuit065{border-left:3px solid #ffc400}.circuit065 h3{margin:6px 0}.clubnav066 .tix25,.clubnav066 .works25,.clubnav066 .spo25{gap:10px}@media(max-width:680px){.kitpreview066{display:flex;flex-direction:column}.kitpreview066>svg{width:160px;align-self:center}.clubnav066>header>div{width:100%}.clubnav066>header>div button{flex:1}}
+</style></head><body><aside><div class="brand"><b>//</b> SACAS</div><button data-page="home">Início</button><button data-page="managers">Carreira</button><button data-page="games">Jogos</button><button data-page="group">Desafio</button><button data-page="saves">Saves</button><small>Tá de Sacas · 0.66.0 experimental</small></aside><main><header><b>TÁ DE SACAS</b><input id="search" placeholder="Buscar jogos" aria-label="Buscar jogos"><button onclick="shareGame()">Compartilhar</button></header><div id="view"></div></main><script>
+const SACAS_BUILD12={"version":"0.66.0","profiles":{"portal":{"title":"Tá de Sacas","file":"SACAS-0.49.0.html","route":"","keys":null},"fm":{"title":"Sacasfoot","file":"SACAS-Futebol-0.49.0.html","route":"#manager-futebol","keys":["sacas.034.0","sacas.034.1","sacas.034.2","sacas.034.last"]},"cs":{"title":"SACAS · CS Manager","file":"SACAS-CS-0.49.0.html","route":"#manager-cs","keys":["sacas.05.es.cs"]},"lol":{"title":"SACAS · LoL Manager","file":"SACAS-LoL-0.49.0.html","route":"#manager-lol","keys":["sacas.05.es.lol"]},"val":{"title":"SACAS · Valorant Manager","file":"SACAS-Valorant-0.49.0.html","route":"#manager-valorant","keys":["sacas.05.es.val"]}},"target":"fm"};
 /* Pure platform contracts; injected metadata is the only build-specific input. */
 const SACAS12=(()=>{
   const {version,profiles,target}=SACAS_BUILD12;
@@ -2327,7 +2330,7 @@ function hub(){
 return `<section class="career-hero">${(fm&&fm.teams[fm.club].name!=='Flamengo'?(asset('crest:'+fm.teams[fm.club].name,fm.teams[fm.club].name,'feature-crest')||''):asset('photo:football','Flamengo','team-photo'))}<div><small>FUTEBOL · MODO CARREIRA</small><h1>${fm?esc(fm.teams[fm.club].name):'Seu time.'}<br><span style="color:#ffc400">${fm?'Temporada '+fm.season:'Suas decisões.'}</span></h1><p>${fm?fm.teams[fm.club].pts+' pontos · '+fm.round+' de 38 jogos':'40 clubes históricos · Crie seu próprio clube'}</p><p><button class="primary" onclick="launch(slot)">${fm?'Continuar carreira':'Escolher clube'}</button> <button onclick="go('saves')">Carreiras</button></p></div></section>
 <h2>Managers de e-sports</h2><div class="es-home">${['cs','lol','val'].map(m=>`<button onclick="esOpen('${m}')">${asset('banner:'+m,esNames[m],'')}<b>${esNames[m]}</b><small>Carreira competitiva</small></button>`).join('')}</div>
 <h2>Jogue agora</h2><div class="quick">${[['PRO','Da Base ao Topo','Sua carreira como jogador','proOpen()'],['XI','Copa de Clubes','Monte seu XI e dispute uma copa','cupOpen()'],['TR','Trajetória','Reconheça o jogador pelos clubes','careerStart()'],['5','Cinco rodadas','Desafio entre amigos',"go('group')"],['DF','Draft de futebol','Quatro posições, três confrontos','draftStart()'],['Q','Quiz de futebol','Perguntas e revisão','start()']].map(([n,t,d,a])=>`<button onclick="${a}"><b class="badgeRow">${n==='TR'?['Cruzeiro','PSV','Barcelona'].map(crest).join(''):n==='PRO'?crest('Santos'):n==='XI'?crest('Liverpool'):n==='DF'?crest('Manchester City'):n==='Q'?crest('Milan'):crest('Flamengo')}</b><strong>${t}</strong><small>${d}</small></button>`).join('')}</div>
-<p class="hint">Versão 0.62.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>`
+<p class="hint">Versão 0.66.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>`
 }
 const leagues=['Brasileirão Série A','Premier League','Brasileirão Série B']
 let division=0,clubNames=[],marketRole='Todos'
@@ -2825,14 +2828,14 @@ const quote5=quote; quote=function(t,p){let q=quote5(t,p),form=p.form6??70,mod=1
 const market5=market;market=function(){let html=market5();if(neg)return html;let list=own().filter(p=>canMove(fm.teams[fm.club],p)).sort((a,b)=>(b.form6??70)-(a.form6??70)||b.skill-a.skill).slice(0,3);return (windowOpen()&&list.length?'<section class="panel"><h2>Sondagens do mercado</h2>'+list.map(p=>{let b=buyer(p);return '<div class="fixture">'+teamVisual(b.t.name)+'<div class="grow"><b>'+esc(p.name)+'</b><small>'+esc(b.t.name)+' · '+b.fee+' créditos</small></div><button onclick="begin('+p.id+')">Avaliar</button></div>'}).join('')+'<small class="hint">Interesse simulado, calculado pela necessidade do comprador e pela forma do atleta.</small></section>':'')+html}
 minute=function(quick){
  let m=fmData6(fm.half),i=m.side,j=1-i,p=fmPlan6();m.min++;
- let a=liveTeam(),b=m.ai||(m.ai=roles.flatMap((r,k)=>rival().players.filter(x=>x.role===r).sort((x,y)=>y.skill-x.skill).slice(0,[1,4,4,2][k])));
+ let a=liveTeam(),b=(m.ai||(m.ai=roles.flatMap((r,k)=>rival().players.filter(x=>x.role===r).sort((x,y)=>y.skill-x.skill).slice(0,[1,4,4,2][k])))).filter(x=>!m.red.includes(x.id)&&!m.hurt.includes(x.id));
  let mode=m.aiTactic7??(m.min>60&&m.goals[i]!==m.goals[j]?(m.goals[i]>m.goals[j]?2:0):approach());if(mode!==m.mode){m.mode=mode;note(rival().coach+' altera o bloco adversário.')}
  for(let x of a)m.used[x.id]=(m.used[x.id]||0)+(0.75+p.pace*.20+p.press*.14+(fm.style==='Ataque'?.19:0)+fmOrderFatigue53(m,x,i));for(let x of a)playerLine10(m,x,i).mins++;for(let x of b)playerLine10(m,x,j).mins++;
- const team=s=>s===i?a:b, rate=(s,r,k=0)=>avg(team(s).filter(x=>(x.cover||x.role)===r).map(x=>(profile(x)[k][1]-(x.cover?13:0))*(.73+.0027*clamp(x.energy-(s===i?(m.used[x.id]||0)/4:m.min/5),20,100))+(s===i?((x.form6??70)-70)*.16:0)));
+ const team=s=>s===i?a:b, rate=(s,r,k=0)=>avg(team(s).filter(x=>(x.cover||x.role)===r).map(x=>(profile(x)[k][1]-(x.cover?13:0))*(.73+.0027*clamp(x.energy-(s===i?(m.used[x.id]||0)/4:m.min*.28),20,100))+(s===i?((x.form6??70)-70)*.16:0)));
  let restart=false;
  m.attack058=null;
  if(m.restart058){let z=m.restart058;m.ball6=z.side;m.zone6=z.x;m.y6=z.y;m.carrier10=z.id??null;m.build6=0;delete m.restart058;}
- if(a.length>7&&chance6(.021)){let x=chooseOne(a.filter(x=>x.role!=='GOL'));restart=incident(x,chance6(.12));if(quick&&m.hurt.includes(x.id)&&replacement(x).length)subIn(x.id,replacement(x)[0].id)}
+ restart=matchIncident064(m,a,b,quick);
  let s=m.ball6,o=1-s,ownBall=s===i,style=ownBall?['Defesa','Equilíbrio','Ataque'].indexOf(fm.style)-1:mode-1,pace=ownBall?p.pace:1,press=ownBall?mode:p.press;
  if(!m.build6){m.build6=1;if(![0,1].includes(s)){s=i;o=1-s;m.ball6=s}ownBall=s===i}
  m.pos[s]++;m.lastSide=s;m.passes6[s]++;
@@ -2840,13 +2843,13 @@ minute=function(quick){
  const positions=[fmPositions10(m,team(0),0),fmPositions10(m,team(1),1)],lookup=(side,id)=>positions[side].find(z=>z.v.id===id);
  let attacker=active.find(x=>x.id===m.carrier10)||selectWeighted10(active,x=>fmSpatialWeight53(m,x,s,'carry',({GOL:m.build6===1?1:.08,DEF:m.build6<=2?3:1,MEI:4,ATA:m.build6>=3?4:1})[x.cover||x.role],null,positions))||active[0];
  let from059={x:m.zone6,y:m.y6}, receiver=selectWeighted10(active.filter(x=>x.id!==attacker.id),x=>passWeight059(m,s,x,from059,lookup(s,x.id),positions,fmSpatialWeight53(m,x,s,'receive',({GOL:.12,DEF:m.build6<2?3:1,MEI:4,ATA:m.build6>2?5:2})[x.cover||x.role],from059,positions),pace,ownBall?p.width:1));let laneInfo059=lane059(from059,lookup(s,receiver?.id),positions[o]);let av=playerLine10(m,attacker,s);av.passes++;let defending=team(o);let blocker=selectWeighted10(defending.filter(x=>(x.cover||x.role)!=='GOL'),x=>fmSpatialWeight53(m,x,o,'recover',({DEF:4,MEI:3,ATA:1})[x.cover||x.role],lookup(s,receiver?.id??attacker.id),positions));let keeper=defending.find(x=>(x.cover||x.role)==='GOL')||defending[0];style=ownBall?['Defesa','Equilíbrio','Ataque'].indexOf(fm.style)-1:mode-1;pace=ownBall?p.pace:1;press=ownBall?mode:p.press;
- let pass=clamp(.80+(rate(s,'MEI')-rate(o,'DEF'))*.004+(profile(attacker)[0][1]-75)*.0015+(receiver?(receiver.skill-75)*.001:0)-(blocker?(blocker.skill-75)*.0012:0)-(pace-1)*.045-(press-1)*.045-(ownBall?Math.min(.075,Math.max(0,(m.pattern7?.[p.width]??0)-1)*.025):0),.48,.94);
+ let pass=clamp(.81+(rate(s,'MEI')-rate(o,'DEF'))*.005+(profile(attacker)[0][1]-75)*.0015+(receiver?(receiver.skill-75)*.001:0)-(blocker?(blocker.skill-75)*.0012:0)-(pace-1)*.035-(press-1)*.028-(ownBall?Math.min(.025,Math.max(0,(m.pattern7?.[p.width]??0)-1)*.008):0),.48,.94);
  pass=clamp(pass-laneInfo059.intercept*.087-laneInfo059.pressure*.040-Math.max(0,laneInfo059.distance-28)*.002,.30,.96);
  if(chance6(pass)){m.complete6[s]++;av.complete++;m.carrier10=receiver?.id??attacker.id;matchAction10(m,attacker,s,'Passe',receiver);m.build6++;let to=lookup(s,m.carrier10),direction=s===0?1:-1;m.zone6=clamp(to?.x??m.zone6,8,92);m.y6=clamp(to?.y??m.y6,8,92);m.pass059={side:s,from:[from059.x,from059.y],to:[m.zone6,m.y6],receiver:m.carrier10,min:m.min};m.attack058={side:s,x:m.zone6,y:m.y6,minute:m.min};
 
    if(m.build6>=2&&(receiver?.cover||receiver?.role||attacker.role)!=='GOL'&&(s===0?m.zone6:100-m.zone6)>=63&&chance6(.59+style*.085+(pace-1)*.055)){
     let shooter=receiver||attacker;let sv=playerLine10(m,shooter,s);if(shooter.id!==attacker.id)av.key++;
-    let xg=clamp(.116+(rate(s,'ATA')-rate(o,'DEF'))*.0025+(rate(s,'MEI',1)-rate(o,'GOL'))*.0015+(ownBall&&p.width===2?.022:0)+style*.017+(profile(shooter)[0][1]-75)*.002+(Math.abs(m.zone6-50)-20)*.0015-Math.abs(m.y6-50)*.001-laneInfo059.pressure*.013-(keeper?(profile(keeper)[0][1]-75)*.0014:0)+rnd(-3,5)/100,.025,.34);
+    let xg=clamp(.132+(rate(s,'ATA')-rate(o,'DEF'))*.004+(rate(s,'MEI',1)-rate(o,'GOL'))*.0015+(ownBall&&p.width===2?.022:0)+style*.017+(profile(shooter)[0][1]-75)*.002+(Math.abs(m.zone6-50)-20)*.0015-Math.abs(m.y6-50)*.001-laneInfo059.pressure*.013-(keeper?(profile(keeper)[0][1]-75)*.0014:0)+rnd(-3,5)/100,.025,.34);
     m.shots[s]++;m.xg6[s]+=xg;sv.shots++;sv.xg+=xg;m.attack058=null;let shotFrom=m.zone6;m.zone6=s===0?94:6;m.y6=50;m.shot058={side:s,from:shotFrom,to:m.zone6,min:m.min};
     let r=Math.random();if(r<xg){m.goals[s]++;sv.goals++;sv.on++;if(shooter.id!==attacker.id)av.assists++;matchAction10(m,shooter,s,'Gol',shooter.id!==attacker.id?attacker:null);let f=findPlayer(shooter.id);if(f)f.p.goals++;m.on6[s]++;note('GOL · '+esc(shooter.name)+' · '+esc(clubNames[m.pair[s]])+' ('+m.goals.join(' × ')+')')}
     else if(r<xg+.29){m.on6[s]++;sv.on++;m.saves[o]++;if(keeper)playerLine10(m,keeper,o).saves++;matchAction10(m,shooter,s,'Finalização defendida',keeper);note(esc(shooter.name)+' finaliza após a construção. Defesa de '+esc(keeper?.name||'goleiro')+'!')}
@@ -3144,7 +3147,7 @@ const crest7=crest;crest=function(name){let t=page==='fm'&&fm?.teams?.find(t=>t.
 const teamVisual7=teamVisual;teamVisual=function(name,cls='team-logo'){let t=page==='es'&&es?.rosters?.find(t=>t.name===name&&t.custom8);if(t)return clubBadge8(t,cls);if(page==='fm'){let fc=fm?.teams?.find(t=>t.name===name&&t.custom);if(fc)return clubBadge8(fc,cls)}return teamVisual7(name,cls)}
 /* Portal identity. All game-card illustrations are original PNGs, never club crests. */
 tiles=function(list){return '<div class="grid">'+list.map(g=>'<button class="tile tile8" onclick="openGame('+games.indexOf(g)+')">'+gameIcon8(GAME_ICON8[games.indexOf(g)])+'<b>'+esc(g[0])+'</b><small>'+esc(g[1])+'</small><small class="status">'+(g[3]==='planned'?'Em planejamento':'Disponível · Jogar')+'</small></button>').join('')+'</div>'}
-hub=function(){let t=fm?.teams?.[fm.club];return '<section class="career-hero hero8">'+(t?'<div class="hero-club8">'+clubBadge8(t,'feature-crest')+'</div>':iconHero8('fm'))+'<div><small>FUTEBOL · MODO CARREIRA</small><h1>'+(t?esc(t.name):'Seu time.')+'<br><span style="color:#ffc400">'+(fm?'Temporada '+fm.season:'Suas decisões.')+'</span></h1><p>'+(t?t.pts+' pontos · '+fm.round+' de 38 jogos':'40 clubes históricos · Crie seu próprio clube')+'</p><p><button class="primary" onclick="launch(slot)">'+(fm?'Continuar carreira':'Escolher clube')+'</button> <button onclick="go(\'saves\')">Carreiras</button></p></div></section><h2>Managers de e-sports</h2><div class="es-home es-home8">'+['cs','lol','val'].map(m=>'<button onclick="esOpen(\''+m+'\')">'+gameIcon8(m)+'<b>'+esNames[m]+'</b><small>Carreira competitiva</small></button>').join('')+'</div><h2>Jogue agora</h2><div class="quick quick8">'+[['pro','Da Base ao Topo','Carreira como jogador','proOpen()'],['cup','Copa de Clubes','Monte seu XI e dispute uma copa','cupOpen()'],['trail','Trajetória','Reconheça o jogador pelos clubes','careerStart()'],['challenge','Cinco rodadas','Desafie seus amigos',"go('group')"],['draft','Draft de futebol','Quatro posições, três confrontos','draftStart()'],['quiz','Quiz de futebol','Perguntas e revisão','start()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div><p class="hint">Versão 0.62.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>'}
+hub=function(){let t=fm?.teams?.[fm.club];return '<section class="career-hero hero8">'+(t?'<div class="hero-club8">'+clubBadge8(t,'feature-crest')+'</div>':iconHero8('fm'))+'<div><small>FUTEBOL · MODO CARREIRA</small><h1>'+(t?esc(t.name):'Seu time.')+'<br><span style="color:#ffc400">'+(fm?'Temporada '+fm.season:'Suas decisões.')+'</span></h1><p>'+(t?t.pts+' pontos · '+fm.round+' de 38 jogos':'40 clubes históricos · Crie seu próprio clube')+'</p><p><button class="primary" onclick="launch(slot)">'+(fm?'Continuar carreira':'Escolher clube')+'</button> <button onclick="go(\'saves\')">Carreiras</button></p></div></section><h2>Managers de e-sports</h2><div class="es-home es-home8">'+['cs','lol','val'].map(m=>'<button onclick="esOpen(\''+m+'\')">'+gameIcon8(m)+'<b>'+esNames[m]+'</b><small>Carreira competitiva</small></button>').join('')+'</div><h2>Jogue agora</h2><div class="quick quick8">'+[['pro','Da Base ao Topo','Carreira como jogador','proOpen()'],['cup','Copa de Clubes','Monte seu XI e dispute uma copa','cupOpen()'],['trail','Trajetória','Reconheça o jogador pelos clubes','careerStart()'],['challenge','Cinco rodadas','Desafie seus amigos',"go('group')"],['draft','Draft de futebol','Quatro posições, três confrontos','draftStart()'],['quiz','Quiz de futebol','Perguntas e revisão','start()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div><p class="hint">Versão 0.66.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>'}
 
 /* PNG processing: signature and dimensions verified, rasterized safely, alpha preserved.
    Bounded images remain inline with the entity, so transfers and portable saves carry them. */
@@ -3308,13 +3311,13 @@ validSaveValue7=function(key,x){if(key===LEAGUE_KEY9)return validLeague9(x);if(!
 
 
 /* 0.10 — core simulation refinement; no additional minigames. */
-hub=function(){let t=fm?.unemployed14?null:fm?.teams?.[fm.club];return '<section class="career-hero hero8">'+(t?'<div class="hero-club8">'+clubBadge8(t,'feature-crest')+'</div>':iconHero8('fm'))+'<div><small>FUTEBOL · MODO CARREIRA</small><h1>'+(t?esc(t.name):'Seu time.')+'<br><span style="color:#ffc400">'+(fm?'Temporada '+fm.season:'Suas decisões.')+'</span></h1><p>'+(t?t.pts+' pontos · '+fm.round+' de 38 jogos':(fm?.unemployed14?'Sem clube · busque uma proposta':'Séries A a D · 100 clubes · Crie seu próprio clube'))+'</p><p><button class="primary" onclick="launch(slot)">'+(fm?'Continuar carreira':'Escolher clube')+'</button> <button onclick="go(\'saves\')">Carreiras</button></p></div></section><h2>Managers de e-sports</h2><div class="es-home es-home8">'+['cs','lol','val'].map(m=>'<button onclick="esOpen(\''+m+'\')">'+gameIcon8(m)+'<b>'+esNames[m]+'</b><small>Carreira competitiva</small></button>').join('')+'</div><h2>Para jogar em grupo</h2><div class="quick quick8">'+[['cup','Copa de Clubes','Monte seu XI e dispute o torneio','cupOpen()'],['pro','Da Base ao Topo','Viva a carreira de um atleta','proOpen()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div><details class="other-games10"><summary>Outros jogos e desafios</summary><div class="quick quick8">'+[['trail','Trajetória','Reconheça o jogador pelos clubes','careerStart()'],['world','Grandes ligas','Cinco duelos','leagueStart9()'],['challenge','Cinco rodadas','Desafie seus amigos',"go('group')"],['draft','Draft de futebol','Quatro posições, três confrontos','draftStart()'],['quiz','Quiz de futebol','Perguntas e revisão','start()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div></details><p class="hint">Versão 0.62.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>'}
+hub=function(){let t=fm?.unemployed14?null:fm?.teams?.[fm.club];return '<section class="career-hero hero8">'+(t?'<div class="hero-club8">'+clubBadge8(t,'feature-crest')+'</div>':iconHero8('fm'))+'<div><small>FUTEBOL · MODO CARREIRA</small><h1>'+(t?esc(t.name):'Seu time.')+'<br><span style="color:#ffc400">'+(fm?'Temporada '+fm.season:'Suas decisões.')+'</span></h1><p>'+(t?t.pts+' pontos · '+fm.round+' de 38 jogos':(fm?.unemployed14?'Sem clube · busque uma proposta':'Séries A a D · 100 clubes · Crie seu próprio clube'))+'</p><p><button class="primary" onclick="launch(slot)">'+(fm?'Continuar carreira':'Escolher clube')+'</button> <button onclick="go(\'saves\')">Carreiras</button></p></div></section><h2>Managers de e-sports</h2><div class="es-home es-home8">'+['cs','lol','val'].map(m=>'<button onclick="esOpen(\''+m+'\')">'+gameIcon8(m)+'<b>'+esNames[m]+'</b><small>Carreira competitiva</small></button>').join('')+'</div><h2>Para jogar em grupo</h2><div class="quick quick8">'+[['cup','Copa de Clubes','Monte seu XI e dispute o torneio','cupOpen()'],['pro','Da Base ao Topo','Viva a carreira de um atleta','proOpen()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div><details class="other-games10"><summary>Outros jogos e desafios</summary><div class="quick quick8">'+[['trail','Trajetória','Reconheça o jogador pelos clubes','careerStart()'],['world','Grandes ligas','Cinco duelos','leagueStart9()'],['challenge','Cinco rodadas','Desafie seus amigos',"go('group')"],['draft','Draft de futebol','Quatro posições, três confrontos','draftStart()'],['quiz','Quiz de futebol','Perguntas e revisão','start()']].map(([k,n,d,a])=>'<button onclick="'+a+'">'+gameIcon8(k)+'<strong>'+n+'</strong><small>'+d+'</small></button>').join('')+'</div></details><p class="hint">Versão 0.66.0 experimental · Progresso local + backup opcional · <button onclick="assetSources()">Dados e fontes</button></p>'}
 /* Football: individual involvement, attribute-weighted construction and real match action records. */
 function playerLine10(m,p,s){m.player10??={};return m.player10[p.id]||(m.player10[p.id]={id:p.id,name:p.name,side:s,mins:0,passes:0,complete:0,key:0,shots:0,on:0,goals:0,assists:0,tackles:0,saves:0,xg:0})}
 function selectWeighted10(a,weight){if(!a.length)return null;let w=a.map(p=>Math.max(.05,weight(p))),n=Math.random()*w.reduce((n,v)=>n+v,0);for(let i=0;i<a.length;i++){n-=w[i];if(n<=0)return a[i]}return a.at(-1)}
 function matchAction10(m,p,s,k,to){if(!p)return;m.action10={id:p.id,name:p.name,side:s,kind:k,receiver:to?.name??'',receiverId:to?.id??-1,min:m.min};m.actions10??=[];if(k!=='Passe'||m.min%5===0)m.actions10.unshift({...m.action10});m.actions10=m.actions10.slice(0,40)}
 function matchRating10(v){return clamp(Math.round((6.1+(v.complete-v.passes*.72)*.033+v.key*.18+v.goals*.95+v.assists*.62+v.saves*.2+v.tackles*.14+v.on*.08-(v.passes-v.complete)*.018)*10)/10,4,10)}
-function fmPositions10(m,team,s){let p=fmPlan6(),ownSide=s===m.side,hasBall=m.ball6===s,attack=s===0?1:-1,shift=hasBall?Math.min(12,m.build6*2.2):-(ownSide?p.press===2?0:4:3),width=ownSide?p.width:1;return roles.flatMap((role,k)=>{let a=team.filter(v=>(v.cover||v.role)===role);return a.map((v,i)=>{let base=[10,29,52,74][k],x=s===0?base:100-base;let posY=50+(((i+1)*100/(a.length+1))-50)*([.77,1,1.18][width]);let bx=m.zone6??50,by=m.y6??50,follow=k===0?.04:k===1?.13:k===2?.28:.32;let dx=attack*(k===0?0:shift)+(bx-x)*follow,dy=(by-posY)*(k===0?.04:.09);if(m.action10?.id===v.id){dx+=(bx-x-dx)*.5;dy+=(by-posY-dy)*.5}return {v,x:clamp(x+dx,5,95),y:clamp(posY+dy,7,93)}})})}
+function fmPositions10(m,team,s){let p=fmPlan6(),ownSide=s===m.side,hasBall=m.ball6===s,attack=s===0?1:-1,shift=hasBall?Math.min(12,m.build6*2.2):-(ownSide?p.press===2?0:4:3),width=ownSide?p.width:1;return roles.flatMap((role,k)=>{let a=team.filter(v=>(v.cover||v.role)===role);return a.map((v,i)=>{let anchor=ownSide?fm.pos30?.[v.id]:aiAnchor066(m,v,team),base=anchor?100-anchor.y:[10,29,52,74][k],x=s===0?base:100-base;let posY=50+((anchor?(s===0?anchor.x:100-anchor.x):(i+1)*100/(a.length+1))-50)*([.77,1,1.18][width]);let bx=m.zone6??50,by=m.y6??50,follow=k===0?.04:k===1?.13:k===2?.28:.32;let dx=attack*(k===0?0:shift)+(bx-x)*follow,dy=(by-posY)*(k===0?.04:.09);if(m.action10?.id===v.id){dx+=(bx-x-dx)*.5;dy+=(by-posY-dy)*.5}return {v,x:clamp(x+dx,5,95),y:clamp(posY+dy,7,93)}})})}
 footballLiveBoard=function(m){let a=liveTeam(),b=m.ai||roles.flatMap((r,i)=>rival().players.filter(p=>p.role===r).sort((x,y)=>y.skill-x.skill).slice(0,[1,4,4,2][i]));let ball=m.action10,marks=(team,s)=>fmPositions10(m,team,s).map(({v,x,y})=>'<span class="football-dot '+(s===m.side?'home':'away')+' '+(ball?.id===v.id?'active-player10':'')+'" style="left:'+x+'%;top:'+y+'%" data-unit059="'+s+'-'+v.id+'" title="'+esc(v.name)+'">'+shirt37(s===m.side?fm.teams[fm.club]:rival(),v)+'</span>').join('');return '<div class="football-arena dynamic-pitch10"><div class="center-circle"></div><div class="penalty-box left-box"></div><div class="penalty-box right-box"></div>'+marks(a,m.side)+marks(b,1-m.side)+'<span class="football-ball" style="left:'+(m.zone6??50)+'%;top:'+(m.y6??50)+'%"></span></div><div class="action-belt10">'+(ball?'<b>'+esc(ball.name)+'</b><span>'+esc(ball.kind)+(ball.receiver?' · '+esc(ball.receiver):'')+'</span>':'<span>Preparação das equipes</span>')+'</div>'}
 function fmReport10(m){let a=Object.values(m.player10||{}).filter(v=>v.side===m.side&&v.mins>0).sort((a,b)=>matchRating10(b)-matchRating10(a));if(!a.length)return '';return panel7('Desempenho individual','<div class="fixture highlight10">'+marker8(findPlayer(a[0].id)?.p||{name:a[0].name},'fm-photo')+'<div class="grow"><small>Destaque</small><b>'+esc(a[0].name)+'</b></div><strong>'+matchRating10(a[0]).toFixed(1)+'</strong></div><div class="tablewrap"><table><thead><tr><th>Atleta</th><th>Nota</th><th>Min</th><th>Passes</th><th>Chutes</th><th>G/A</th><th>Rec.</th></tr></thead><tbody>'+a.map(v=>'<tr><td>'+esc(v.name)+'</td><td><b>'+matchRating10(v).toFixed(1)+'</b></td><td>'+v.mins+'</td><td>'+v.complete+'/'+v.passes+'</td><td>'+v.on+'/'+v.shots+'</td><td>'+v.goals+'/'+v.assists+'</td><td>'+(v.tackles+v.saves)+'</td></tr>').join('')+'</tbody></table></div>')}
 const settle9=settle;settle=function(){let m=fm.half;if(m?.player10){for(let p of own()){let v=m.player10[p.id];if(!v?.mins)continue;let st=p.season10||(p.season10={games:0,mins:0,goals:0,assists:0,rating:0,passes:0,complete:0,tackles:0,saves:0,shots:0});st.games++;for(let k of ['mins','goals','assists','passes','complete','tackles','saves','shots'])st[k]+=v[k];st.rating=Math.round((st.rating+matchRating10(v))*10)/10}}settle9()}
@@ -4302,7 +4305,7 @@ tactic=function(){let p=fmPlan6(),keys=Object.keys(formations),styleIdx=fm.tacti
  let sel=(label,opts,val,fn)=>'<label>'+label+'<select onchange="'+fn+'">'+opts.map((o,k)=>'<option value="'+k+'" '+(k===val?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select></label>';
  let hint=[['Defensivo','Fecha espaços e finaliza menos.'],['Equilibrado','Ritmo normal, desgaste moderado.'],['Ofensivo','Mais finalizações; cansa mais e se expõe.'],['Contra-ataque','Defende baixo e acelera pelas pontas quando recupera.'],['Toque de bola','Constrói com paciência, por dentro.']][styleIdx]?.[1]||'';
  return '<div class="tactics19">'+sel('Estilo de jogo',['Defensivo','Equilibrado','Ofensivo','Contra-ataque','Toque de bola'],styleIdx,'setStyle19(+this.value)')+sel('Marcação',['Leve','Normal','Pesada'],p.press,"setPlan19('press',+this.value)")+sel('Concentrar ataques',['Pelo meio','Livre','Pelas laterais'],p.width,"setPlan19('width',+this.value)")+sel('Ritmo',['Cadenciado','Normal','Acelerado'],p.pace,"setPlan19('pace',+this.value)")+sel('Esquema',keys,keys.indexOf(fm.formation),'setForm19(this.selectedIndex)')+'</div><p class="hint">'+hint+(p.press===2?' Marcação pesada recupera mais bolas, mas rende mais cartões.':p.press===0?' Marcação leve poupa energia e cede mais posse.':'')+'</p>'};
-const minute19=minute;minute=function(quick){let m=fm?.half,r=minute19(quick);if(m&&fm.half===m&&fmPlan6().press===2&&m.min<90&&Math.random()<.007){let a=liveTeam().filter(x=>x.role!=='GOL'&&!m.red.includes(x.id));if(a.length>7)incident(chooseOne(a),false)}return r};
+const minute19=minute;minute=function(quick){let m=fm?.half,r=minute19(quick);if(m&&fm.half===m&&fmPlan6().press===2&&m.min<90&&Math.random()<.003){let a=liveTeam().filter(x=>x.role!=='GOL'&&!m.red.includes(x.id));if(a.length>7){let x=chooseOne(a);if(chance6(disciplineRisk064(x,m)))incident(x,false)}}return r};
 /* Notas ao vivo de cada jogador, dos dois times. */
 function ratings19(m){if(!m?.player10)return '';let row=(p,side)=>{let v=m.player10[p.id],r=v&&v.mins?matchRating10(v):null,card=m.red?.includes(p.id)?' 🟥':m.yellow?.includes(p.id)?' 🟨':'',out=m.out?.includes(p.id)?' <small>(saiu)</small>':'';
   return '<div class="r19"><span class="role19">'+esc(p.cover||p.role)+'</span><span class="n19">'+esc(p.name)+card+out+(v?.goals?' ⚽'.repeat(v.goals):'')+'</span><b class="'+(r==null?'':r>=7.5?'hi19':r<6?'lo19':'')+'">'+(r==null?'—':r.toFixed(1))+'</b></div>'};
@@ -4876,9 +4879,9 @@ const fmSeason2727=fmSeason;fmSeason=function(){if(fm?.round===38&&cont27On()&&f
 let contTab27='lib';
 function crest27(n){let t=team17(n);if(t&&!t.extra17)return clubBadge8(t,'realcrest');let cty=fm.cont27?.cty?.[n];return '<span class="fc27" title="'+esc(n)+'">'+(FLAG27[cty]||'🏳️')+'</span>'}
 function tie27(t,me){let ga=t.legs.reduce((s,l)=>s+l[0],0),gb=t.legs.reduce((s,l)=>s+l[1],0),done=!!t.win;return '<div class="tie27 '+((t.a===me||t.b===me)?'me':'')+'">'+[[t.a,ga],[t.b,gb]].map(([n,g])=>'<div class="'+(done&&t.win===n?'w':done?'l':'')+'">'+clubMark062(n)+'<span class="clubname62">'+esc(n)+'</span><b>'+(t.legs.length?g:'')+'</b></div>').join('')+(t.pens?'<small>pên. '+t.pens.join('–')+'</small>':'')+'</div>'}
-function contPanel27(){let c=cont27();if(!c)return '';let me=userName17(),comp=c[contTab27]||c.lib,C=CONT27[contTab27]||CONT27.lib;
- let status=comp.champion?'Campeão: '+comp.champion:comp.out&&comp.teams.includes(me)?'Você caiu: '+comp.out:comp.teams.includes(me)?'Você está vivo':'Você não disputa esta edição';
- let tabs='<div class="ct27">'+Object.entries(CONT27).map(([k,v])=>'<button class="'+(k===contTab27?'on':'')+'" style="--cc:'+v.color+'" onclick="contTab27=\''+k+'\';fmDraw()">'+v.name+'</button>').join('')+'<button class="'+(contTab27==='world'?'on':'')+'" style="--cc:#a78bfa" onclick="contTab27=\'world\';fmDraw()">Mundial</button></div>';
+function contPanel27(){if(fm.cupTab063&&['lib','sula','world'].includes(fm.cupTab063))contTab27=fm.cupTab063;let c=cont27();if(!c)return '';let me=userName17(),comp=c[contTab27]||c.lib,C=CONT27[contTab27]||CONT27.lib;
+ let status=contTab27==='world'?'':comp.champion?'Campeão: '+comp.champion:comp.out&&comp.teams.includes(me)?'Você caiu: '+comp.out:comp.teams.includes(me)?'Você está vivo':'Você não disputa esta edição';
+ let tabs='<div class="ct27">'+Object.entries(CONT27).map(([k,v])=>'<button class="'+(k===contTab27?'on':'')+'" style="--cc:'+v.color+'" onclick="fm.cupTab063=contTab27=\''+k+'\';fmSave();fmDraw()">'+v.name+'</button>').join('')+'<button class="'+(contTab27==='world'?'on':'')+'" style="--cc:#a78bfa" onclick="fm.cupTab063=contTab27=\'world\';fmSave();fmDraw()">Mundial</button></div>';
  if(contTab27==='world'){let w=c.world;return '<section class="cont27" style="--cc:#a78bfa">'+tabs+'<div class="bh25"><h2>Mundial de Clubes</h2><span>O campeão da Libertadores joga no fim da temporada</span></div>'+(w.length?w.map(r=>'<article class="wr27"><small>Temporada '+r.season+'</small><div>'+crest27(r.club)+'<b>'+esc(r.club)+'</b></div><p>Semifinal: '+r.semi.score.join(' × ')+' '+esc(r.semi.opp)+(r.semi.pens?' (pên. '+r.semi.pens.join('–')+')':'')+(r.final?' · Final: '+r.final.score.join(' × ')+' '+esc(r.final.opp)+(r.final.pens?' (pên. '+r.final.pens.join('–')+')':''):'')+'</p><h3>🏆 '+esc(r.champion||r.final?.opp||r.semi.opp)+'</h3></article>').join(''):'<p class="hint">Ainda não houve Mundial nesta carreira. Ele acontece depois da final da Libertadores.</p>')+(c.history.length?'<details><summary>Campeões anteriores</summary>'+c.history.map(h=>'<p>T'+h.season+' · Libertadores: '+esc(h.lib||'—')+' · Sul-Americana: '+esc(h.sula||'—')+' · Mundial: '+esc(h.world||'—')+'</p>').join('')+'</details>':'')+'</section>'}
  let groups='<div class="gg27">'+comp.groups.map((g,k)=>'<div class="grp27"><h4>Grupo '+'ABCDEFGH'[k]+'</h4>'+sortG27(comp,g).map((n,i)=>{let r=comp.table[n];return '<div class="gr27 '+(i<2&&comp.md>0?'q':'')+'">'+clubMark062(n)+'<span class="clubname62">'+esc(n)+'</span><small>'+(r.w+r.d+r.l)+'J</small><b>'+r.pts+'</b></div>'}).join('')+'</div>').join('')+'</div>';
  let rounds=[...comp.rounds.map(r=>({phase:r.phase,ties:r.ties})),...(comp.stage>=0&&!comp.champion?[{phase:KO27[comp.stage],ties:comp.ties}]:[])];
@@ -5307,7 +5310,7 @@ const finances32c=finances;finances=function(m){finances32c(m);if(fm.challenge)r
  for(let x of own()){let played=fm.line.includes(x.id);x.energy=clamp(Math.round(x.energy+rec+(played?0:4)),35,100);develop9(x,dev*(x.role==='GOL'?1+lvl32('gk')*.18:1)*((x.age13??25)<=23?1.25:1));
   if(x.reason==='Lesão'&&lvl32('med')>=3&&x.until>fm.round+1&&Math.random()<lvl32('med')*.12)x.until--}
  s.fam=clamp(s.fam+(p.foco==='Tático'?5*(1+lvl32('ana')*.1)*iMul:-1.2),20,100);
- if(p.int==='Intensa'&&Math.random()<Math.max(.02,.1-lvl32('fis')*.016)){let v=own().filter(x=>!unavailable(x));let x=v[Math.floor(Math.random()*v.length)];if(x){x.reason='Lesão';x.until=fm.round+rnd(1,2);letter25('aviso','Lesão no treino',x.name+' se machucou no treino intenso e desfalca por '+(x.until-fm.round)+' rodada(s).')}}};
+ if(p.int==='Intensa'&&Math.random()<Math.max(.008,.035-lvl32('fis')*.005)){let v=own().filter(x=>!unavailable(x));let x=v[Math.floor(Math.random()*v.length)];if(x){x.reason='Lesão';x.until=fm.round+rnd(1,2);letter25('aviso','Lesão no treino',x.name+' se machucou no treino intenso e desfalca por '+(x.until-fm.round)+' rodada(s).')}}};
 const crowd2932=crowd29;crowd29=function(m){return crowd2932(m)+((st32().fam-50)/50)*.008+lvl32('ana')*.0015};
 /* Painel: Gestão › Treino */
 function train32(){let s=st32(),p=s.plan,c=cands32();
@@ -7664,7 +7667,7 @@ function renderPrep057(){let a=PRE057;if(!a)return;let d=document.getElementById
  if(!d.open)d.showModal()
 }
 function cancelPrep057(){let d=document.getElementById('preflight057');if(d){d.close();d.remove()}PRE057=null}
-function confirmPrep057(){if(!prepReady057())return false;let a=PRE057;fm.formation=a.formation;fm.line=a.line.slice();fm.style=a.style;fm.plan6={...a.plan};fm.roles22=Object.fromEntries(Object.entries(a.roles).map(([k,v])=>[k,a.line.includes(v)?v:null]));fm.pos30=Object.fromEntries(formationSlots056(a.formation).map((s,i)=>[a.line[i],{x:s.x,y:s.y}]));apply30();fm.pre057={orders:{...a.orders},kits:{...a.kits}};if(a.kind==='cup')fm.cupXI16='Titulares';fmSave();cancelPrep057();launchPrep057=true;try{return a.kind==='cup'?startCup19(a.quick):startLive(a.quick)}finally{launchPrep057=false}}
+function confirmPrep057(){if(!prepReady057())return false;let a=PRE057;fm.formation=a.formation;fm.line=a.line.slice();fm.style=a.style;fm.plan6={...a.plan};fm.roles22=Object.fromEntries(Object.entries(a.roles).map(([k,v])=>[k,a.line.includes(v)?v:null]));fm.pos30=Object.fromEntries(prepSlots063(a).map((s,i)=>[a.line[i],{...s}]));fm.manual30=true;fm.custom063=!!a.custom063;fm.orders063={...a.orders};fm.mark063=a.mark063??1;apply30();fm.pre057={orders:{...a.orders},kits:{...a.kits}};if(a.kind==='cup')fm.cupXI16='Titulares';fmSave();cancelPrep057();launchPrep057=true;try{return a.kind==='cup'?startCup19(a.quick):startLive(a.quick)}finally{launchPrep057=false}}
 const oldInitial057=initial;initial=function(){let m=oldInitial057();if(fm.pre057){m.orders53={...fm.pre057.orders};m.kits057={...fm.pre057.kits};delete fm.pre057;if(fm.cup19?.real)delete fm.cup19.real.pre057}return m};
 const oldStartLive057=startLive,oldCupStart057=startCup19;
 startLive=function(quick=false){if(launchPrep057||fm?.cup19||fm?.challenge)return oldStartLive057(quick);if(matchPreview057('league',quick))renderPrep057()};
@@ -7743,25 +7746,25 @@ const oldFootballPhoto057=footballPhoto54;footballPhoto54=function(p){let r=FOOT
 const oldPosition057=positionList056;positionList056=function(p){let r=FOOT057[String(p?.espn14??'')];if(r&&p&&!p.custom8&&!p.positions056?.length&&!p.positions?.length&&norm(r.name)===norm(p.name))return r.positions.slice();return oldPosition057(p)};
 playerPositions541=positionList056;
 
-/* 0.62.0: original touch/drag preparation board. State belongs to PRE057. */
+/* 0.66.0: original touch/drag preparation board. State belongs to PRE057. */
 function prepFocus058(i){PRE057.focus058=i;PRE057.tab058='Elenco';renderPrep057()}
 function prepTab058(tab){PRE057.tab058=tab;renderPrep057()}
-function prepDrop058(e,i){e.preventDefault();const id=e.dataTransfer.getData('text/plain');if(id)prepPlayer057(i,id)}
+function prepDrop058(e,i){e.preventDefault();e.stopPropagation();const id=e.dataTransfer.getData('text/plain');if(id)prepPlayer057(i,id)}
 function prepDrag058(e){e.dataTransfer.setData('text/plain',e.currentTarget.dataset.pid);e.dataTransfer.effectAllowed='move'}
 function prepSelect058(el){prepPlayer057(PRE057.focus058??0,el.dataset.pid)}
 renderPrep057=function(){
  const a=PRE057;if(!a)return;let d=document.getElementById('preflight057');
  if(!d){d=document.createElement('dialog');d.id='preflight057';d.className='preflight057 pre058';d.addEventListener('cancel',()=>{PRE057=null;d.remove()});document.body.append(d)}
- const me=fm.teams[fm.club],S=formationSlots056(a.formation),xi=prepXI057(),pool=own(),focus=Math.min(a.focus058??0,S.length-1),sl=S[focus],tab=a.tab058||'Elenco';
+ const me=fm.teams[fm.club],S=prepSlots063(a),xi=prepXI057(),pool=own(),focus=Math.min(a.focus058??0,S.length-1),sl=S[focus],tab=a.tab058||'Elenco';
  const options=(v,s)=>v.map(([x,n])=>'<option value="'+esc(String(x))+'" '+(String(x)===String(s)?'selected':'')+'>'+esc(n)+'</option>').join('');
  const chooseKit=(team,k)=>'<div class="fixtureteam058">'+clubBadge8(team)+'<b>'+esc(team.name)+'</b>'+kitSvg32(teamKit057(team,a.kits[k]),42)+'<select aria-label="Uniforme '+esc(team.name)+'" onchange="kitChoose057(\''+k+'\',this.value)">'+kitOptions062(team,a.kits[k])+'</select>'+kitSource062(team,a.kits[k])+'</div>';
  const natural=(p,s)=>{let f=fitNatural056(p,s);return f===1?'Natural':f>=.6?'Adaptado':'Improvisado'};
  const pitch=S.map((s,i)=>{let p=xi[i],name=p?esc(p.name):'Vago';return '<button type="button" class="pitchslot058 '+(focus===i?'picked058':'')+'" style="left:'+s.x+'%;top:'+s.y+'%" onclick="prepFocus058('+i+')" ondragover="event.preventDefault()" ondrop="prepDrop058(event,'+i+')" '+(p?'draggable="true" data-pid="'+esc(String(p.id))+'" ondragstart="prepDrag058(event)"':'')+' aria-label="'+esc(s.s+' '+(p?.name||'Vago'))+'"><span>'+kitSvg32(teamKit057(me,a.kits.us),36)+'</span><small>'+s.s+(p?' · '+p.skill:'')+'</small><b>'+name+'</b></button>'}).join('');
- const form='<label>Formação<select onchange="prepForm057(this.value)">'+options(Object.keys(SHAPE056).map(x=>[x,x]),a.formation)+'</select></label>';
- const tactics='<div class="settings058"><label>Estilo<select onchange="PRE057.style=this.value">'+options(['Defesa','Equilíbrio','Ataque'].map(x=>[x,x]),a.style)+'</select></label>'+[['pace','Ritmo',['Paciente','Normal','Acelerado']],['width','Construção',['Por dentro','Mista','Pelos lados']],['press','Pressão',['Baixa','Moderada','Alta']]].map(([k,l,v])=>'<label>'+l+'<select onchange="prepPlan057(\''+k+'\',this.value)">'+options(v.map((s,i)=>[i,s]),a.plan[k])+'</select></label>').join('')+'</div><h3>Instrução individual · '+esc(xi[focus]?.name||sl.s)+'</h3>'+(xi[focus]?orderRow057(xi[focus],sl.s,a.orders[xi[focus].id]||0,'prepOrder057'):'Selecione um titular.')+'<small>Clique em um atleta no campo e depois abra esta aba para mudar sua instrução.</small>';
+ const form=formationControls063(a.formation,'prep');
+ const tactics='<div class="settings058"><label>Estilo<select onchange="prepStyle063(this.value)">'+options(['Defesa','Equilíbrio','Ataque','Contra-ataque','Toque de bola'].map(x=>[x,x]),a.tactic19||a.style)+'</select></label>'+[['pace','Ritmo',['Paciente','Normal','Acelerado']],['width','Construção',['Por dentro','Mista','Pelos lados']],['press','Pressão / marcação',['Leve','Normal','Pesada']]].map(([k,l,v])=>'<label>'+l+'<select onchange="prepPlan057(\''+k+'\',this.value)">'+options(v.map((s,i)=>[i,s]),a.plan[k])+'</select></label>').join('')+'</div><h3>Instrução individual · '+esc(xi[focus]?.name||sl.s)+'</h3>'+(xi[focus]?orderRow057(xi[focus],sl.s,a.orders[xi[focus].id]||0,'prepOrder057'):'Selecione um titular.')+'<small>Clique em um atleta no campo e depois abra esta aba para mudar sua instrução.</small>';
  const roles=Object.entries(ROLEDEF22).map(([k,[n]])=>'<label class="pre-role057">'+n+'<select onchange="prepRole057(\''+k+'\',this.value)">'+options([['','Automático'],...xi.filter(p=>p&&(p.role!=='GOL'||k==='cap')).map(p=>[p.id,p.name])],a.roles[k]??'')+'</select></label>').join('');
- const list='<div class="slothead058"><b>'+sl.s+' · '+esc(xi[focus]?.name||'Selecionar titular')+'</b><small>Reservas disponíveis. Toque ou arraste para substituir; arraste titulares pelo campo para trocar posições.</small></div><div class="pool058">'+pool.filter(p=>!a.line.includes(p.id)).sort((x,y)=>Number(unavailable(x))-Number(unavailable(y))||tacticalScore056(sl,y)-tacticalScore056(sl,x)).map(p=>'<button class="candidate058" '+(unavailable(p)?'disabled':'draggable="true" ondragstart="prepDrag058(event)"')+' data-pid="'+esc(String(p.id))+'" onclick="prepSelect058(this)">'+marker8(p,'contractphoto057')+'<span><b>'+esc(p.name)+'</b><small>'+esc(positionList056(p).join('/'))+' · '+(unavailable(p)?'Indisponível':natural(p,sl.s))+' · '+Math.round(p.energy??100)+'%</small></span><strong>'+p.skill+'</strong></button>').join('')+'</div>';
- d.innerHTML='<header><div><small>'+esc(a.kind==='cup'?fm.cups16?.pending19?.label||'Copa':leagues[fm.division]||'Liga')+' · '+fmtDate057(dateMarket057())+'</small><h2>Preparação da partida</h2></div><button onclick="cancelPrep057()">Fechar</button></header><div class="fixture058">'+chooseKit(me,'us')+'<span>×</span>'+chooseKit(a.opp,'them')+'</div>'+(contrastKit057(teamKit057(me,a.kits.us),teamKit057(a.opp,a.kits.them))<90?'<p class="warn057">Uniformes com pouco contraste.</p>':'')+'<div class="board058"><div><div class="boardtools058">'+form+'<button onclick="prepAuto057()">Escalar automaticamente</button></div><div class="pitch058"><i class="center058"></i><i class="box058 top058"></i><i class="box058 bottom058"></i>'+pitch+'</div></div><section class="side058"><nav>'+['Elenco','Tática','Funções'].map(x=>'<button class="'+(tab===x?'active':'')+'" onclick="prepTab058(\''+x+'\')">'+x+'</button>').join('')+'</nav>'+ (tab==='Elenco'?list:tab==='Tática'?tactics:roles)+'</section></div>'+matchKitEditor062(me)+'<footer><button onclick="cancelPrep057()">Voltar</button><span>'+xi.filter(Boolean).length+'/11 titulares</span><button class="primary" '+(!prepReady057()?'disabled':'')+' onclick="confirmPrep057()">'+(a.quick?'Confirmar e simular':'Confirmar e jogar')+'</button></footer>';
+ const list='<div class="slothead058"><b>'+sl.s+' · '+esc(xi[focus]?.name||'Selecionar titular')+'</b><small>Toque num titular e depois num espaço livre para reposicionar. Arraste sobre outro titular para trocar; escolha uma reserva para substituir.</small></div><div class="pool058">'+pool.filter(p=>!a.line.includes(p.id)).sort((x,y)=>Number(unavailable(x))-Number(unavailable(y))||tacticalScore056(sl,y)-tacticalScore056(sl,x)).map(p=>'<button class="candidate058" '+(unavailable(p)?'disabled':'draggable="true" ondragstart="prepDrag058(event)"')+' data-pid="'+esc(String(p.id))+'" onclick="prepSelect058(this)">'+marker8(p,'contractphoto057')+'<span><b>'+esc(p.name)+'</b><small>'+esc(positionList056(p).join('/'))+' · '+(unavailable(p)?'Indisponível':natural(p,sl.s))+' · '+Math.round(p.energy??100)+'%</small></span><strong>'+p.skill+'</strong></button>').join('')+'</div>';
+ d.innerHTML='<header><div><small>'+esc(a.kind==='cup'?fm.cups16?.pending19?.label||'Copa':leagues[fm.division]||'Liga')+' · '+fmtDate057(dateMarket057())+'</small><h2>Preparação da partida</h2></div><button onclick="cancelPrep057()">Fechar</button></header><div class="fixture058">'+chooseKit(me,'us')+'<span>×</span>'+chooseKit(a.opp,'them')+'</div>'+(contrastKit057(teamKit057(me,a.kits.us),teamKit057(a.opp,a.kits.them))<90?'<p class="warn057">Uniformes com pouco contraste.</p>':'')+'<div class="board058"><div><div class="boardtools058">'+form+'<button onclick="prepAuto057()">Escalar automaticamente</button></div><div class="pitch058" onclick="prepEmpty063(event)" ondragover="event.preventDefault()" ondrop="prepEmpty063(event)"><i class="center058"></i><i class="box058 top058"></i><i class="box058 bottom058"></i>'+pitch+'</div>'+presetPanel063(true)+'</div><section class="side058"><nav>'+['Elenco','Tática','Funções'].map(x=>'<button class="'+(tab===x?'active':'')+'" onclick="prepTab058(\''+x+'\')">'+x+'</button>').join('')+'</nav>'+ (tab==='Elenco'?list:tab==='Tática'?tactics:roles)+'</section></div>'+matchKitEditor062(me)+'<footer><button onclick="cancelPrep057()">Voltar</button><span>'+xi.filter(Boolean).length+'/11 titulares</span><button class="primary" '+(!prepReady057()?'disabled':'')+' onclick="confirmPrep057()">'+(a.quick?'Confirmar e simular':'Confirmar e jogar')+'</button></footer>';
  if(!d.open)d.showModal()
 };
 /* Compact/visual is a local preference, never part of a career save. */
@@ -7883,7 +7886,7 @@ const newCoach059=fmNew;fmNew=function(){let r=newCoach059.apply(this,arguments)
 const foundScene059=foundClub;foundClub=function(){let r=foundScene059.apply(this,arguments);if(r)coachScene059();return r};
 const acceptedScene059=acceptJob14;acceptJob14=function(){let was=fm?.unemployed14;let r=acceptedScene059.apply(this,arguments);if(was&&!fm.unemployed14)coachScene059();return r};
 
-/* 0.62.0 — market workspace, contract validation, navigation. All state below is UI-only. */
+/* 0.66.0 — market workspace, contract validation, navigation. All state below is UI-only. */
 let marketClub581='all',marketAge581='all';
 const marketPositions581=['Todos','GOL','ZAG','LD','LE','VOL','MC','MEI','MD','ME','PD','PE','CA','DEF','ATA'];
 function visiblePrice581(t,p,sale){if(sale){let b=bids13(p)[0];return {price:b?.fee??null,buyer:b?.t??null}}let c=club45(t,p);return {price:Math.max(c.ask,c.min),value:c.q.value}}
@@ -8203,6 +8206,486 @@ function existingKitEdit062(slot,key,val){let t=fm.teams[fm.club];if(!isCustom06
 function matchKitEditor062(t){if(!isCustom062(t))return '';let ks=customKits062(t);return '<details><summary>Editar os três uniformes personalizados</summary>'+ks.map((k,i)=>'<div class="kit62-tabs"><b>Camisa '+(i+1)+'</b>'+kitSvg32(k,48)+'<select aria-label="Modelo camisa '+(i+1)+'" onchange="existingKitEdit062('+i+',\'model\',this.value)">'+KITS32.map(([m,n])=>'<option value="'+m+'" '+(k.model===m?'selected':'')+'>'+n+'</option>').join('')+'</select>'+['c1','c2','c3'].map((x,j)=>'<label>'+['Principal','Secundária','Detalhe'][j]+' <input type="color" value="'+(k[x]||'#ffffff')+'" onchange="existingKitEdit062('+i+',\''+x+'\',this.value)"></label>').join('')+'</div>').join('')+'</details>'}
 function clubMark062(n){let t=team17(n),crest=t&&!t.extra17?clubBadge8(t,'realcrest'):asset('team:'+n,n,'realcrest')||asset('crest:'+n,n,'realcrest');let cty=fm.cont27?.cty?.[n];return '<span class="clubid62">'+(crest||'<span class="fc27">'+esc(cty||'—')+'</span>')+'</span>'}
 Object.keys(TI24).forEach(k=>TI24[k]='');
+
+/* 0.63 – a slot is a tactical assignment, not a player's natural position. Coordinates use the existing portrait pitch convention. */
+const BASE_FORMS063=Object.keys(SHAPE056);
+const EXTRA_FORMS063={
+ '4-3-2-1':[['GOL'],['LE','ZAG','ZAG','LD'],['MC','VOL','MC'],['MEI','MEI'],['CA']],
+ '3-4-1-2':[['GOL'],['ZAG','ZAG','ZAG'],['ME','VOL','MC','MD'],['MEI'],['CA','CA']],
+ '3-6-1':[['GOL'],['ZAG','ZAG','ZAG'],['VOL','VOL'],['ME','MC','MEI','MD'],['CA']],
+ '4-1-2-3':[['GOL'],['LE','ZAG','ZAG','LD'],['VOL'],['MC','MEI'],['PE','CA','PD']]
+};
+Object.assign(SHAPE056,EXTRA_FORMS063);BASE_FORMS063.push(...Object.keys(EXTRA_FORMS063));
+const VARIANTS063=['Equilibrada','Ofensiva','Defensiva'];
+function splitForm063(f){let [base,v]=String(f||'4-4-2').split(' · ');return [BASE_FORMS063.includes(base)?base:'4-4-2',VARIANTS063.includes(v)?v:'Equilibrada']}
+function formKey063(base,v){return v==='Equilibrada'?base:base+' · '+v}
+for(const base of BASE_FORMS063)for(const v of VARIANTS063){
+ let key=formKey063(base,v),rows=SHAPE056[base].map(r=>r.slice());
+ if(v==='Ofensiva')rows=rows.map(r=>r.map(s=>({VOL:'MC',MC:'MEI',ME:'PE',MD:'PD'})[s]||s));
+ if(v==='Defensiva')rows=rows.map(r=>r.map(s=>({MEI:'MC',MC:'VOL',PE:'ME',PD:'MD'})[s]||s));
+ SHAPE056[key]=rows;let group=rows.flat().map(s=>GROUP40[s]);
+ formations[key]=roles.map(r=>group.filter(g=>g===r).length);
+ // Legacy display code still expects conventional group counts.
+ let d=formations[key][1],mid=formations[key][2],a=formations[key][3];
+ SHAPES24[key]=[d,[mid],a];BLURB24[key]=v+' — '+base;
+}
+const ROLE_Y063={GOL:92,ZAG:75,LE:73,LD:73,VOL:60,MC:49,MEI:36,ME:48,MD:48,PE:20,PD:20,CA:15};
+const baseDepth063=(s,v)=>s==='GOL'?92:clamp(ROLE_Y063[s]+(v==='Ofensiva'?-4:v==='Defensiva'?5:0),9,83);
+formationSlots056=function(f){
+ let [b,v]=splitForm063(f),rows=SHAPE056[formKey063(b,v)],all=[];
+ for(let row of rows)row.forEach((s,j)=>{
+  let x=row.length===1?50:Math.round(14+j*72/(row.length-1));
+  if(['LE','ME','PE'].includes(s))x=14;
+  if(['LD','MD','PD'].includes(s))x=86;
+  let y=baseDepth063(s,v);
+  // Avoid identical positions when more than one line has the same role.
+  while(all.some(q=>Math.hypot(q.x-x,q.y-y)<9)){y=clamp(y-10,8,83);if(all.some(q=>Math.hypot(q.x-x,q.y-y)<9)&&y<=8){x=clamp(x+12,9,91);break}}
+  all.push({s,x,y});
+ });return all;
+};
+function roleAt063(x,y){if(y>=86)return 'GOL';if(y>=68)return x<29?'LE':x>71?'LD':'ZAG';if(y>=55)return x<27?'ME':x>73?'MD':'VOL';if(y>=42)return x<27?'ME':x>73?'MD':'MC';if(y>=30)return x<27?'ME':x>73?'MD':'MEI';return x<30?'PE':x>70?'PD':'CA'}
+const validPoint063=q=>q&&Number.isFinite(q.x)&&Number.isFinite(q.y)&&q.x>=0&&q.x<=100&&q.y>=0&&q.y<=100;
+const copy063=o=>JSON.parse(JSON.stringify(o));
+const legacyFit063=fit40, legacyAssign063=slotAssignment056;
+function alignPoints063(){
+ if(!fm?.line||!fm.teams?.[fm.club])return {};
+ let st=starters(),P=fm.pos30||(fm.pos30={});
+ const old=st.some(p=>!validPoint063(P[p.id])||!validPos056(P[p.id].s));
+ if(old){let list=legacyAssign063(st,fm.formation,false);for(let {slot:s,player:p} of list)if(p){
+  let q=P[p.id];if(!validPoint063(q))P[p.id]={...s};
+  else if(!validPos056(q.s))P[p.id]={x:q.x,y:q.y,s:fm.manual30?roleAt063(q.x,q.y):s.s};
+ }}
+ return P;
+}
+function ownFit063(xi,f,ai){return !ai&&fm?.teams?.[fm.club]&&xi.every(p=>fm.line.includes(p.id)&&own().some(q=>q===p||q.id===p.id))}
+fit40=function(xi,f,ai){if(!ownFit063(xi,f,ai))return legacyFit063(xi,f,ai);let P=alignPoints063();return Object.fromEntries(xi.map(p=>{let s=P[p.id]?.s||pos40(p);return [p.id,[s,fitNatural056(p,s)]]}))};
+function syncOrders063(P=fm.pos30){let O=fm.half?fm.half.orders53||(fm.half.orders53={}):fm.orders063||(fm.orders063={});for(let id of Object.keys(O))if(!fm.line.includes(Number(id))||!orderOptions057(P[id]?.s||'GOL').includes(O[id]))delete O[id]}
+apply30=function(){
+ if(!fm?.line)return;let P=alignPoints063(),st=starters();for(let id of Object.keys(P))if(!fm.line.includes(Number(id)))delete P[id];
+ const keep=st.find(p=>P[p.id]?.s==='GOL'&&positionList056(p).includes('GOL'))||st.find(p=>P[p.id]?.s==='GOL')||st.find(p=>positionList056(p).includes('GOL'))||st[0];
+ if(keep&&P[keep.id]?.s!=='GOL')P[keep.id]={x:50,y:92,s:'GOL'};
+ for(let p of st){let q=P[p.id];if(!q)continue;if(p!==keep&&q.s==='GOL'){q.y=75;q.s=roleAt063(q.x,q.y)}let g=GROUP40[q.s];if(g===p.role)delete p.cover;else p.cover=g}
+ for(let p of own())if(!fm.line.includes(p.id))delete p.cover;fm.f40=fit40(st,fm.formation,false);syncOrders063(P);
+};
+layout30=function(){let S=formationSlots056(fm.formation),L=assign056(S,starters(),tacticalScore056);fm.pos30=Object.fromEntries(L.flatMap((p,i)=>p?[[p.id,{...S[i]}]]:[]));fm.custom063=false;apply30()};
+const prevAuto063=fmAuto;
+fmAuto=function(){if(!fm?.manual30||A30||!fm.line?.length)return prevAuto063.apply(this,arguments);
+ let P=copy063(alignPoints063()),line=fm.line.slice(),pool=own().filter(p=>!unavailable(p));if(line.length!==11||pool.length<11)return prevAuto063.apply(this,arguments);
+ let keep=new Set(line.filter(id=>pool.some(p=>p.id===id)));
+ for(let i=0;i<line.length;i++){let id=line[i];if(keep.has(id))continue;let slot=P[id]||{x:50,y:49,s:'MC'},p=pool.filter(p=>!keep.has(p.id)).sort((a,b)=>tacticalScore056(slot,b)-tacticalScore056(slot,a))[0];if(!p)continue;line[i]=p.id;keep.add(p.id);P[p.id]=slot;delete P[id];if(fm.orders063?.[id]!=null){fm.orders063[p.id]=fm.orders063[id];delete fm.orders063[id]}}
+ fm.line=line;fm.pos30=P;apply30();
+};
+function formationControls063(f,where){let [base,v]=splitForm063(f),fn=where==='prep'?'prepFormChoice063':'boardFormChoice063';return '<div class="formcontrols063"><label>Esquema<select aria-label="Esquema" onchange="'+fn+'(this.value,\''+v+'\')">'+BASE_FORMS063.map(x=>'<option '+(x===base?'selected':'')+'>'+esc(x)+'</option>').join('')+'</select></label><div class="variants063">'+VARIANTS063.map(x=>'<button type="button" class="'+(v===x?'on063':'')+'" onclick="'+fn+'(\''+base+'\',\''+x+'\')">'+x+'</button>').join('')+'</div></div>'}
+function setStyle063(v,t){t.style=v==='Ofensiva'?'Ataque':v==='Defensiva'?'Defesa':'Equilíbrio';let p=t.plan||fmPlan6();p.press=v==='Ofensiva'?2:v==='Defensiva'?0:1;p.pace=v==='Ofensiva'?2:v==='Defensiva'?0:1;t.tactic19=''}
+function boardFormChoice063(b,v){setStyle063(v,fm);setFormation24(formKey063(b,v))}
+const lastSetForm063=setFormation24;setFormation24=function(f){if(!SHAPE056[f])return;fm.custom063=false;return lastSetForm063(f)};
+const actBase063=act30;
+act30=function(a,b,pt){
+ let P=alignPoints063(),p=own().find(x=>x.id===a);
+ if(pt&&P[a]&&p){if(fm.half&&(fm.half.red.includes(a)||fm.half.hurt.includes(a)))return;
+  let x=clamp(Math.round(pt.x),9,91),y=clamp(Math.round(pt.y),8,95),s=roleAt063(x,y);
+  if((P[a].s==='GOL')!==(s==='GOL')){toast30('O goleiro deve permanecer na área do gol; troque atletas para mudar o goleiro.');return done30()}
+  P[a]={x,y,s};fm.manual30=true;fm.custom063=true;apply30();toast30(p.name+' agora joga como '+s+'.');return done30()
+ }
+ let prev=fm.line.slice(),old=copy063(P),ord=copy063(fm.half?.orders53||fm.orders063||{}),res=actBase063(a,b,pt);
+ if(fm?.line&&prev.length===fm.line.length){let gone=prev.find(id=>!fm.line.includes(id)),added=fm.line.find(id=>!prev.includes(id));if(gone!=null&&added!=null){let O=fm.half?fm.half.orders53:fm.orders063;if(O&&orderOptions057(P[added]?.s||'GOL').includes(ord[gone])){O[added]=ord[gone];fmSave()}}}
+ return res;
+};
+const oldSub063=subIn;subIn=function(id,other){let m=fm.half,v=m?.orders53?.[id];oldSub063(id,other);if(m&&fm.line.includes(other)&&!fm.line.includes(id)&&orderOptions057(fm.pos30?.[other]?.s||'GOL').includes(v)){m.orders53??={};m.orders53[other]=v;delete m.orders53[id]}};
+function prepSlots063(a=PRE057){return a?.slots063||formationSlots056(a?.formation||fm.formation)}
+const priorPreview063=matchPreview057;
+matchPreview057=function(kind,quick){let ok=priorPreview063(kind,quick);if(!ok)return ok;let P=alignPoints063(),line=fm.line.slice(),slots=line.map(id=>P[id]).filter(validPoint063);
+ if(slots.length===11){let available=own().filter(p=>!unavailable(p)),used=new Set();PRE057.slots063=copy063(slots);PRE057.line=line.map((id,i)=>{let p=available.find(p=>p.id===id&&!used.has(id))||available.filter(p=>!used.has(p.id)&&!line.includes(p.id)).sort((a,b)=>tacticalScore056(slots[i],b)-tacticalScore056(slots[i],a))[0];if(p)used.add(p.id);return p?.id??null})}
+ PRE057.custom063=!!fm.custom063;PRE057.activePreset063=fm.activePreset063;PRE057.orders={...fm.orders063};PRE057.tactic19=fm.tactic19||'';PRE057.mark063=PRE057.plan.press;return ok
+};
+prepSlot057=i=>prepSlots063()[i]?.s||'MEI';
+prepAuto057=function(){if(!PRE057)return;let S=prepSlots063();PRE057.line=assign056(S,own().filter(p=>!unavailable(p)),tacticalScore056).map(p=>p?.id??null);PRE057.orders={};renderPrep057()};
+prepForm057=function(f){if(!SHAPE056[f])return;PRE057.formation=f;PRE057.slots063=formationSlots056(f);PRE057.custom063=false;prepAuto057()};
+function prepStyle063(v){let a=PRE057;if(!a)return;a.tactic19='';if(v==='Contra-ataque'){a.style='Defesa';a.tactic19=v;a.plan.pace=2;a.plan.width=2}else if(v==='Toque de bola'){a.style='Equilíbrio';a.tactic19=v;a.plan.pace=0;a.plan.width=0}else if(['Defesa','Equilíbrio','Ataque'].includes(v))a.style=v;renderPrep057()}
+function prepFormChoice063(b,v){setStyle063(v,PRE057);PRE057.mark063=PRE057.plan.press;prepForm057(formKey063(b,v))}
+function prepMove063(i,x,y){if(!PRE057||!PRE057.line[i])return false;let S=prepSlots063();x=clamp(Math.round(x),9,91);y=clamp(Math.round(y),8,95);let s=roleAt063(x,y);if((S[i].s==='GOL')!==(s==='GOL'))return false;PRE057.slots063=copy063(S);PRE057.slots063[i]={s,x,y};PRE057.custom063=true;let id=PRE057.line[i];if(!orderOptions057(s).includes(PRE057.orders[id]))delete PRE057.orders[id];renderPrep057();return true}
+function prepEmpty063(e){if(e.target.closest('.pitchslot058'))return;e.preventDefault();let r=e.currentTarget.getBoundingClientRect(),id=e.type==='drop'?e.dataTransfer.getData('text/plain'):String(PRE057.line[PRE057.focus058??0]),i=PRE057.line.findIndex(x=>String(x)===id);if(i>=0)prepMove063(i,(e.clientX-r.left)/r.width*100,(e.clientY-r.top)/r.height*100)}
+const oldPrepPlayer063=prepPlayer057;prepPlayer057=function(i,id){let a=PRE057,prev=a.line.slice(),old=a.orders[prev[i]];oldPrepPlayer063(i,id);if(a.line[i]!==prev[i]&&!a.line.includes(prev[i])){delete a.orders[prev[i]];if(orderOptions057(prepSlot057(i)).includes(old))a.orders[a.line[i]]=old;renderPrep057()}};
+const confirmBase063=confirmPrep057;confirmPrep057=function(){if(!prepReady057())return false;fm.tactic19=PRE057.tactic19||'';fm.activePreset063=PRE057.activePreset063;PRE057.plan.press=PRE057.mark063??PRE057.plan.press;return confirmBase063()};
+const oldPlan063=prepPlan057;prepPlan057=function(k,v){oldPlan063(k,v);if(k==='press')PRE057.mark063=Number(v)};
+/* Per-career tactical presets. Snapshot slot order, assigned athlete, individual slot instruction and role references. */
+function tacticState063(prep=false){
+ let a=prep?PRE057:null,L=a?a.line:fm.line,P=a?prepSlots063(a):L.map(id=>alignPoints063()[id]),O=a?a.orders:fm.half?.orders53||fm.orders063||{},roles=a?a.roles:roles22();
+ return {formation:a?a.formation:fm.formation,custom:!!(a?a.custom063:fm.custom063),style:a?a.style:fm.style,tactic:a?a.tactic19:fm.tactic19||'',plan:{...(a?a.plan:fmPlan6()),...(a?{press:a.mark063??a.plan.press}:{})},slots:L.map((id,i)=>({...P[i],id,order:O[id]||0})),roles:Object.fromEntries(Object.entries(roles).map(([k,id])=>[k,L.indexOf(id)]))};
+}
+function presets063(){let f=fm.cup19?.real||fm;if(!Array.isArray(f.presets063))f.presets063=[];f.presets063=f.presets063.filter(p=>validPreset063(p)&&typeof p.key==='string'&&/^t[a-z0-9]+$/i.test(p.key)&&typeof p.name==='string');return f.presets063}
+function validPreset063(p){return p&&SHAPE056[p.formation]&&p.slots?.length===11&&p.slots.every(s=>validPoint063(s)&&validPos056(s.s))&&p.slots.filter(s=>s.s==='GOL').length===1}
+function storePreset063(name,prep=false,key=null){let state=tacticState063(prep);if(!validPreset063(state))return false;let list=presets063(),entry=key&&list.find(p=>p.key===key),nm=String(name||'').trim().slice(0,48);if(!nm)nm=entry?.name||('Formação '+(list.reduce((m,p)=>Math.max(m,Number(/^Formação (\d+)$/.exec(p.name)?.[1]||0)),0)+1));let k=entry?.key||('t'+Date.now().toString(36)+Math.random().toString(36).slice(2,8));let obj={...copy063(state),name:nm,key:k};if(entry)list[list.indexOf(entry)]=obj;else list.push(obj);if(prep)PRE057.activePreset063=k;else fm.activePreset063=k;fmSave();return k}
+function renamePreset063(k,name){let p=presets063().find(x=>x.key===k),n=String(name||'').trim().slice(0,48);if(!p||!n)return false;p.name=n;fmSave();return true}
+function loadPreset063(k,prep=false){
+ let p=presets063().find(x=>x.key===k);if(!validPreset063(p))return false;if(fm.half&&!prep)return false;
+ let pool=own().filter(x=>!unavailable(x)),used=new Set(),L=p.slots.map(s=>{let q=pool.find(x=>x.id===s.id&&!used.has(x.id));if(q)used.add(q.id);return q?.id??null});
+ for(let i=0;i<L.length;i++)if(L[i]===null){let q=pool.filter(x=>!used.has(x.id)).sort((a,b)=>tacticalScore056(p.slots[i],b)-tacticalScore056(p.slots[i],a))[0];if(!q)return false;L[i]=q.id;used.add(q.id)}
+ let S=p.slots.map(({s,x,y})=>({s,x,y})),O=Object.fromEntries(p.slots.flatMap((s,i)=>orderOptions057(s.s).includes(s.order)?[[L[i],s.order]]:[])),R=Object.fromEntries(Object.entries(p.roles||{}).map(([k,i])=>[k,L[i]??null]));
+ if(prep){Object.assign(PRE057,{formation:p.formation,custom063:p.custom,style:p.style,tactic19:p.tactic,plan:copy063(p.plan),mark063:p.plan.press,slots063:S,line:L,orders:O,roles:R});}
+ else{Object.assign(fm,{formation:p.formation,custom063:p.custom,style:p.style,tactic19:p.tactic,plan6:copy063(p.plan),line:L,manual30:true,pos30:Object.fromEntries(L.map((id,i)=>[id,S[i]])),orders063:O,roles22:R});apply30()}
+ if(prep)PRE057.activePreset063=k;else fm.activePreset063=k;fmSave();return true
+}
+function presetAction063(action,k,prep){let p=presets063().find(x=>x.key===k),refresh=()=>prep?renderPrep057():fm.half?live():fmDraw();
+ if(action==='new'){let n=prompt('Nome da tática (opcional)','');if(n===null)return;storePreset063(n,prep)}
+ else if(action==='load'){if(!loadPreset063(k,prep))return alert('Tática indisponível: confira os atletas.')}
+ else if(action==='rename'){let n=prompt('Novo nome da tática',p.name);if(n===null)return;renamePreset063(k,n)}
+ else if(action==='replace'){if(!confirm('Atualizar '+p.name+' com as configurações atuais?'))return;storePreset063(p.name,prep,k)}
+ else if(action==='copy'){let q=copy063(p);q.key='t'+Date.now().toString(36)+Math.random().toString(36).slice(2,8);q.name=(q.name+' (cópia)').slice(0,48);presets063().push(q);fmSave()}
+ else if(action==='delete'){if(!confirm('Excluir a tática '+p.name+'?'))return;presets063().splice(presets063().indexOf(p),1);if(fm.activePreset063===k)delete fm.activePreset063;fmSave()}refresh()
+}
+function presetPanel063(prep){
+ let list=presets063(),active=list.find(p=>p.key===(prep?PRE057.activePreset063:fm.activePreset063)),cur=tacticState063(prep),dirty=active&&JSON.stringify(cur)!==JSON.stringify(Object.fromEntries(Object.keys(cur).map(k=>[k,active[k]])));
+ let btn=(label,act,k='',disabled=false)=>'<button type="button" '+(disabled?'disabled ':'')+'onclick="presetAction063(\''+act+'\',\''+k+'\','+prep+')">'+label+'</button>';
+ return '<section class="presets063"><header><div><h3>Táticas salvas</h3><small>'+ (active?esc(active.name)+(dirty?' · alterações não salvas':' · ativa'):'Salve e reutilize seus esquemas.')+'</small></div>'+btn('Salvar nova','new','',!!fm.half)+'</header>'+list.map(p=>'<article class="'+(p===active?'active063':'')+'"><div><b>'+esc(p.name)+'</b><small>'+esc(p.formation)+(p.custom?' · personalizada':'')+'</small></div><div>'+btn('Aplicar','load',p.key,!!fm.half)+btn('Renomear','rename',p.key)+btn('Atualizar','replace',p.key,!!fm.half)+btn('Duplicar','copy',p.key)+btn('Excluir','delete',p.key)+'</div></article>').join('')+'</section>'
+}
+const oldBoard063=board30;board30=function(liveMode){
+ let h=oldBoard063(liveMode);h=h.replace(/<details class="fd30">[\s\S]*?<\/details>/,formationControls063(fm.formation,'board')).replace(/<button class="fchip30"[^>]*>[\s\S]*?<\/button>/,'<span class="fchip30">'+esc(fm.formation)+'</span>').replace('🤖 ','');
+ if(!liveMode){h=h.replace('</section>',presetPanel063(false)+'</section>');h=h.replace('<span class="sb30">', '<span class="sb30">'+(fm.custom063?'Personalizada · ':'') )}
+ return h
+};
+const oldTactic063=tactic;tactic=function(){let h=oldTactic063();if(!fm.half)h+='<div class="individual063"><h3>Instruções individuais</h3>'+starters().filter(p=>fm.pos30?.[p.id]?.s!=='GOL').map(p=>orderRow057(p,slotFor057(p),fm.orders063?.[p.id]||0,'boardOrder063')).join('')+'</div>';return h};
+function boardOrder063(id,value){if(!fm.line.includes(Number(id))||!orderOptions057(fm.pos30?.[id]?.s).includes(Number(value)))return;fm.orders063??={};fm.orders063[id]=Number(value);fmSave();fmDraw()}
+/* League navigation grouped by country code; standings retain actual simulated tiebreaks. */
+const REGIONS063={bra:'América do Sul',arg:'América do Sul',chi:'América do Sul',col:'América do Sul',uru:'América do Sul',per:'América do Sul',ecu:'América do Sul',par:'América do Sul',bol:'América do Sul',ven:'América do Sul',usa:'América do Norte',mex:'América do Norte',can:'América do Norte',crc:'América do Norte',eng:'Europa',esp:'Europa',ger:'Europa',ita:'Europa',fra:'Europa',por:'Europa',ned:'Europa',bel:'Europa',sco:'Europa',tur:'Europa',gre:'Europa',aut:'Europa',sui:'Europa',den:'Europa',nor:'Europa',swe:'Europa',pol:'Europa',ukr:'Europa',rus:'Europa',rou:'Europa',cze:'Europa',srb:'Europa',cro:'Europa',jpn:'Ásia',kor:'Ásia',chn:'Ásia',ksa:'Ásia',aus:'Oceania',ind:'Ásia',qat:'Ásia',uae:'Ásia',rsa:'África',egy:'África'};
+let leagueRegion063='',leagueQuery063='';
+const oldWorldPanel063=worldPanel059;
+function leagueRegionOf063(l){return l.continent||REGIONS063[l.code.split('.')[0]]||'Outras ligas'}
+function leagueChoose063(code){worldChoice059=code;fm.leagueChoice063=code;fmSave();fmDraw()}
+function filterLeague063(txt){leagueQuery063=txt;let root=document.querySelector('.leagueList063');if(root)root.querySelectorAll('button[data-league]').forEach(b=>b.hidden=!norm(b.textContent).includes(norm(txt)))}
+worldPanel059=function(){
+ if(!fm.world059||!Object.keys(fm.world059.leagues).length)return oldWorldPanel063();
+ let leagues=Object.values(fm.world059.leagues),l=leagues.find(x=>x.code===fm.leagueChoice063)||leagues.find(x=>x.code===worldChoice059)||leagues[0],regions=[...new Set(leagues.map(leagueRegionOf063))].sort();
+ if(!regions.includes(leagueRegion063))leagueRegion063=leagueRegionOf063(l);
+ let h='<section class="hub059 league063"><h3>Ligas do mundo</h3><div class="regions063">'+regions.map(r=>'<button class="'+(r===leagueRegion063?'on063':'')+'" onclick="leagueRegion063=\''+esc(r)+'\';leagueQuery063=\'\';fmDraw()">'+esc(r)+'</button>').join('')+'</div><input aria-label="Pesquisar liga" placeholder="Pesquisar liga" value="'+esc(leagueQuery063)+'" oninput="filterLeague063(this.value)"><div class="leagueList063">'+leagues.filter(x=>leagueRegionOf063(x)===leagueRegion063).sort((a,b)=>a.name.localeCompare(b.name)).map(x=>'<button data-league="'+esc(x.code)+'" class="'+(x===l?'on063':'')+'" '+(!norm(x.name).includes(norm(leagueQuery063))?'hidden ':'')+'onclick="leagueChoose063(this.dataset.league)">'+esc(x.name)+'</button>').join('')+'</div><h3>'+esc(l.name)+'</h3><p>Rodada '+l.round+'/'+rr059(l.teams.length).length+(l.lastChampion?' · Último campeão: '+esc(l.lastChampion):'')+'</p>';
+ return h+'<div class="tablewrap"><table class="rank063"><thead><tr><th>#</th><th>Clube</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GP</th><th>GC</th><th>SG</th><th>PTS</th></tr></thead><tbody>'+rankBackground059(l).map((t,i)=>'<tr><td>'+(i+1)+'º</td><td>'+(/^https:\/\//.test(t.logo||'')?'<img class="worldcrest059" src="'+esc(t.logo)+'" alt="" loading="lazy" referrerpolicy="no-referrer">':'')+esc(t.name)+'</td><td>'+t.j+'</td><td>'+t.w+'</td><td>'+t.d+'</td><td>'+t.l+'</td><td>'+t.gf+'</td><td>'+t.ga+'</td><td>'+signed(t.gf-t.ga)+'</td><td><b>'+t.pts+'</b></td></tr>').join('')+'</tbody></table></div><small>Classificações simuladas na carreira; regulamentos paralelos simplificados.</small></section>'
+};
+/* Match the in-house CS save-card language without changing original storage keys or slot operations. */
+slotList=function(){return '<section class="svw49 footballSaves063"><div class="svt49"><div><small>Sacasfoot</small><h1>Seus saves</h1><p>Até três carreiras guardadas neste navegador.</p></div></div><div class="svg49">'+slots.map((s,i)=>{let t=s?.teams?.[s.club],rank=t?[...s.teams].sort((a,b)=>b.pts-a.pts||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf||a.name.localeCompare(b.name)).findIndex(x=>x.id===t.id)+1:0;return '<article class="sv49 '+(s?'':'empty')+' '+(slot===i&&s?'cur':'')+'"><small>Espaço '+(i+1)+(slot===i&&s?' · último jogado':'')+'</small>'+(s?'<div class="svh49">'+(t&&!s.unemployed14?clubBadge8(t,'svl49'):'<span class="svl49 txt">SF</span>')+'<div><h3>'+esc(s.unemployed14?'Sem clube':t?.name||'Carreira')+'</h3><p>'+esc(s.coach059?.name||t?.coach||'Treinador')+'</p></div></div><div class="svk49"><span><small>Temporada</small><b>'+s.season+'</b></span><span><small>Rodada</small><b>'+s.round+'/38</b></span><span><small>Classificação</small><b>'+(rank?rank+'º':'—')+'</b></span></div><p>'+(s.half?'Partida em andamento':s.challenge?'Desafio especial':'Carreira de futebol')+'</p><div class="svb49"><button class="primary" onclick="launch('+i+')">Continuar</button><button onclick="erase('+i+')">Apagar</button></div>':'<div class="sve49"><b>Espaço livre</b><p>Comece uma carreira, crie seu clube ou assuma uma equipe.</p></div><div class="svb49"><button class="primary" onclick="launch('+i+')">Novo jogo</button></div>')+'</article>'}).join('')+'</div><p class="hint">Seus saves continuam usando o armazenamento anterior. Exporte um backup antes de limpar os dados do navegador.</p></section>'};
+
+/* 0.64 — disciplina, desenvolvimento semanal e coletivas pós-jogo. */
+function disciplineRisk064(p,m){return m.yellow.includes(p.id)?.28:(p.yellow064||0)>=2?.64:1}
+function matchIncident064(m,a,b,quick){
+ const s=chance6(.5)?m.side:1-m.side,list=s===m.side?a:b;
+ if(list.length<=7||!chance6(.018))return false;
+ const candidates=list.filter(x=>x.role!=='GOL'&&!m.red.includes(x.id)&&!m.hurt.includes(x.id));
+ if(!candidates.length)return false;
+ const x=chooseOne(candidates),injury=chance6(.085);
+ if(!injury&&!chance6(disciplineRisk064(x,m)))return false;
+ const result=incident(x,injury);
+ if(result&&s!==m.side&&injury){
+  const y=rival().players.filter(p=>!m.ai.includes(p)&&!m.red.includes(p.id)&&!m.hurt.includes(p.id)&&!unavailable(p)).sort((a,b)=>(b.role===x.role)-(a.role===x.role)||b.skill-a.skill)[0];
+  if(y&&(m.aiSubs064||0)<5){m.ai=m.ai.map(p=>p.id===x.id?y:p);m.aiSubs064=(m.aiSubs064||0)+1;note(y.name+' substitui '+x.name+'.')}
+ }
+ if(result&&s===m.side&&injury&&quick&&replacement(x).length)subIn(x.id,replacement(x)[0].id);
+ return result;
+}
+const incident064old=incident;
+incident=function(p,injury){
+ let m=fm.half;if(!m||m.red.includes(p.id)||m.hurt.includes(p.id))return false;
+ if(injury){m.hurt.push(p.id);p.reason='Lesão';p.until=fm.round+(chance6(.12)?3:2);note('Lesão de '+p.name+'.');return true}
+ if(m.yellow.includes(p.id)||chance6(.025)){m.red.push(p.id);p.reason='Suspensão';p.until=fm.round+2;note('Vermelho para '+p.name+'.');return true}
+ m.yellow.push(p.id);note('Amarelo para '+p.name+'.');return false;
+};
+for(const k of ['pos','blame','fight','vet']){const f=EV45[k];EV45[k]=function(){if(fm.round<6||abs25()-(mb32().conf45??-100)<20||Math.random()>.22)return false;return f()}}
+const FOCUS064=['Automático','Técnica','Físico','Tática','Recuperação'];
+function trainState064(){return fm.training064??(fm.training064={delegate:false,focus:{},last:'',report:[]})}
+function focus064(p){let s=trainState064();return s.delegate?'Automático':s.focus[p.id]||'Automático'}
+function setTrain064(id,k){if(!fm||fm.half||!FOCUS064.includes(k)||!own().some(p=>p.id===id))return;trainState064().focus[id]=k;fmSave();fmDraw()}
+function delegateTrain064(){let s=trainState064();s.delegate=!s.delegate;fmSave();fmDraw()}
+function trainingWeek064(m){
+ if(fm.challenge||fm.unemployed14)return;
+ let s=trainState064(),key=fm.season+':'+fm.round;if(s.last===key)return;s.last=key;
+ s.report=own().map(p=>{
+  let f=focus064(p),before=p.skill,old=p.xp9||0,energy=p.energy;
+  if(!unavailable(p)){
+   if(f==='Recuperação')p.energy=clamp(p.energy+5,35,100);
+   else if(f==='Físico'){p.energy=clamp(p.energy+2,35,100);develop9(p,2)}
+   else if(f==='Tática'||f==='Técnica')develop9(p,(p.age13??25)<=23?5:3);
+  }
+  return {id:p.id,delta:p.skill-before,xp:(p.xp9||0)-old+(p.skill-before)*100,energy:p.energy-energy};
+ });
+}
+const finance064=finances;finances=function(m){let r=finance064(m);trainingWeek064(m);return r};
+function trainingPanel064(){let s=trainState064();return '<section class="tr064"><div class="bh25"><h2>Desenvolvimento individual</h2><button onclick="delegateTrain064()">'+(s.delegate?'Comissão responsável':'Delegar à comissão')+'</button></div><p class="hint">O plano coletivo continua ativo. Focos individuais dão pequenos ganhos semanais; recuperação prioriza energia. O potencial limita o overall.</p><div class="trainlist064">'+own().map(p=>{let v=s.report.find(x=>x.id===p.id);return '<article>'+marker8(p,'fm-photo')+'<div><b>'+esc(p.name)+'</b><small>'+pos40(p)+' · '+p.age13+' anos · OVR '+p.skill+' / '+cap9(p)+'</small>'+track9(p)+(v?'<small>Último foco: +'+Math.max(0,v.xp)+' XP · '+(v.energy>=0?'+':'')+v.energy+' energia</small>':'')+'</div><div class="focus064">'+FOCUS064.map(k=>'<button '+(s.delegate?'disabled ':'')+'class="'+(focus064(p)===k?'active':'')+'" onclick="setTrain064('+p.id+',\''+k+'\')">'+k+'</button>').join('')+'</div></article>'}).join('')+'</div></section>'}
+const draw064=fmDraw;fmDraw=function(){let r=draw064.apply(this,arguments);if(!fm||fm.half||fm.challenge||fm.unemployed14||page!=='fm')return r;let tabs=view.querySelector('.filters');if(tabs&&!tabs.querySelector('[data-tr064]'))tabs.insertAdjacentHTML('beforeend','<button data-tr064 class="'+(ft==='Treino'?'active':'')+'" onclick="ft=\'Treino\';neg=null;fmDraw()">Treino</button>');if(ft==='Treino')view.insertAdjacentHTML('beforeend',train32()+trainingPanel064());return r};
+const settle064=settle;
+settle=function(){
+ let m=fm?.half;if(!m)return settle064.apply(this,arguments);
+ const raw=fm.cup19?.real||fm, teams=fm.teams, t=teams[m.pair[m.side]],opp=teams[m.pair[1-m.side]],date=fm.season+':'+fm.round;
+ for(const team of [t,opp])for(const p of team.players){if(m.red.includes(p.id)){p.yellow064=0;}else if(m.yellow.includes(p.id)){p.yellow064=(p.yellow064||0)+1;if(p.yellow064>=3){p.yellow064=0;p.reason='Suspensão';p.until=Math.max(p.until||0,fm.round+2);}}}
+ if(!fm.challenge)raw.post064={key:date+':'+(raw.post064?.serial||0),serial:(raw.post064?.serial||0)+1,opp:opp.name,us:m.goals[m.side],them:m.goals[1-m.side],shots:m.shots?.[m.side]||0,competition:fm.cup19?.label||'Liga',name:t.name};
+ return settle064.apply(this,arguments);
+};
+function pressContext064(){let q=fm.post064;if(!q)return null;let R=q.us>q.them?'win':q.us<q.them?'loss':'draw',themes={win:['O que fez a diferença na vitória sobre '+q.opp+'?','Como manter o nível apresentado contra '+q.opp+'?','Qual foi a importância do grupo neste resultado?'],loss:['O que precisa mudar depois da derrota para '+q.opp+'?','Como recuperar a confiança do elenco após este placar?','O time finalizou '+q.shots+' vezes. O que faltou na partida?'],draw:['O empate com '+q.opp+' foi justo?','O que faltou para transformar este empate em vitória?','Como avalia o desempenho do grupo neste '+q.competition+'?']};return {...q,question:themes[R][q.serial%3]}}
+pressPanel059=function(){let q=pressContext064();if(!q||fm.press064===q.key)return '';return '<section class="hub059"><h3>Coletiva pós-jogo · opcional</h3><div class="press059">'+coach8(fm.teams[fm.club])+'<p><b>'+esc(q.name)+' '+q.us+' × '+q.them+' '+esc(q.opp)+'</b></p><p>'+esc(q.question)+'</p><button onclick="pressAnswer059(\'confidence\')">Assumir responsabilidade</button><button onclick="pressAnswer059(\'patience\')">Reconhecer pontos a melhorar</button><button onclick="pressAnswer059(\'team\')">Valorizar o grupo</button><button onclick="pressAnswer059(\'skip\')">Dispensar</button></div></section>'};
+pressAnswer059=function(choice){let q=pressContext064(),answers={confidence:'Assumo a responsabilidade pelo desempenho.',patience:'Vamos revisar os pontos que precisam melhorar.',team:'O trabalho de todo o grupo é fundamental.',skip:''};if(!q||fm.half||fm.press064===q.key||!Object.hasOwn(answers,choice))return false;fm.press064=q.key;if(choice!=='skip'){worldNews13('Coletiva após '+q.name+' '+q.us+' × '+q.them+' '+q.opp+': '+answers[choice],'coletiva');if(choice==='team')for(let x of own())x.morale7=clamp((x.morale7??76)+1,0,100)}fmSave();fmDraw();if(choice!=='skip'){let t=fm.teams[fm.club],c=fm.coach059;footballScene061('press','COLETIVA PÓS-JOGO',c?.name||t.coach,q.question,answers[choice],q.us+' × '+q.them,c?customImage8(c.photo,c.name,'s52-photo'):'')}return true};
+
+/* 0.66 — club navigation and kit editing. Uses the existing sections rather than duplicating their actions. */
+let clubTab066='Visão geral';
+function selectClub066(tab){if(!['Visão geral','Estádio','Finanças'].includes(tab))return;clubTab066=tab;fmDraw()}
+const club066old=club25Panel;
+club25Panel=function(){
+ let h=club066old().replace(/class="box25"><div class="bh25"><h2>([^<]+)<\/h2>/g,(m,t)=>'class="box25" data-club066="'+(t==='Ingresso'||t==='Obras no estádio'?'Estádio':t==='Patrocínio master'||t.startsWith('Balanço')?'Finanças':'Visão geral')+'"><div class="bh25"><h2>'+t+'</h2>');
+ return '<div class="clubnav066" data-tab066="'+clubTab066+'"><header><h2>Administração do clube</h2><div>'+['Visão geral','Estádio','Finanças'].map(t=>'<button aria-pressed="'+(clubTab066===t)+'" onclick="selectClub066(\''+t+'\')">'+t+'</button>').join('')+'</div></header>'+h+'</div>';
+};
+const draw066=fmDraw;fmDraw=function(){let r=draw066.apply(this,arguments);if(!fm||fm.half||fm.challenge||fm.unemployed14||page!=='fm')return r;if(ft==='Copas'&&fm.post064&&!view.querySelector('.press059')){let h=pressPanel059();if(h)view.insertAdjacentHTML('beforeend',h)}return r};
+const oldEditor066=kitEditor32;kitEditor32=function(){return oldEditor066().replace('class="kp32"','class="kp32 kitpreview066"').replace(/<input type="color" value="(#[0-9a-f]{6})"/gi,'<span class="hex066">$1</span><input type="color" value="$1"')};
+const catalog066={
+  "Beijing Guoan": "2052",
+  "Chengdu Rongcheng": "21355",
+  "Chongqing Tonglianglong": "131704",
+  "Dalian Yingbo": "22537",
+  "Henan": "8240",
+  "Liaoning Tieren": "131705",
+  "Qingdao Hainiu": "21910",
+  "Qingdao West Coast": "22198",
+  "Shandong Taishan": "7521",
+  "Shanghai Port FC": "15515",
+  "Shanghai Shenhua FC": "977",
+  "Shenzhen Xinpengcheng": "22199",
+  "Tianjin Jinmen Tiger": "8239",
+  "Wuhan Three Towns": "21506",
+  "Yunnan Yukun": "22536",
+  "Zhejiang Professional FC": "18203",
+  "Arezzo": "3345",
+  "Ascoli": "3346",
+  "Benevento": "4059",
+  "Carrarese": "3988",
+  "Catanzaro": "3257",
+  "Cesena": "3337",
+  "Cremonese": "4050",
+  "Empoli": "2574",
+  "Hellas Verona": "119",
+  "Juve Stabia": "3975",
+  "Mantova": "3991",
+  "Modena": "2573",
+  "Padova": "3952",
+  "Palermo": "2923",
+  "Pisa": "3956",
+  "Sampdoria": "2734",
+  "Sudtirol": "11139",
+  "US Avellino": "4055",
+  "Vicenza": "120",
+  "Virtus Entella": "11137",
+  "AEK Athens": "887",
+  "AS Roma": "104",
+  "Arsenal": "359",
+  "Aston Villa": "362",
+  "Atlético Madrid": "1068",
+  "Barcelona": "83",
+  "Bayern Munich": "132",
+  "Bodo/Glimt": "2980",
+  "Borussia Dortmund": "124",
+  "Club Brugge": "570",
+  "Como": "2572",
+  "FC Porto": "437",
+  "Fenerbahce": "436",
+  "Feyenoord Rotterdam": "142",
+  "Galatasaray": "432",
+  "Internazionale": "110",
+  "LASK Linz": "4411",
+  "Lens": "175",
+  "Lille": "166",
+  "Liverpool": "364",
+  "Manchester City": "382",
+  "Manchester United": "360",
+  "Napoli": "114",
+  "PSV Eindhoven": "148",
+  "Paris Saint-Germain": "160",
+  "RB Leipzig": "11420",
+  "Real Betis": "244",
+  "Real Madrid": "86",
+  "Sabah FK": "21922",
+  "Shakhtar Donetsk": "493",
+  "Slavia Prague": "494",
+  "Slovan Bratislava": "521",
+  "Sporting CP": "2250",
+  "VfB Stuttgart": "134",
+  "Viking FK": "510",
+  "Villarreal": "102",
+  "AS Nancy Lorraine": "3267",
+  "Annecy": "18066",
+  "Boulogne": "7869",
+  "Clermont Foot": "3171",
+  "Dijon FCO": "3170",
+  "Dunkerque": "7732",
+  "Grenoble": "6994",
+  "Guingamp": "171",
+  "Metz": "177",
+  "Montpellier": "274",
+  "Nantes": "165",
+  "Pau": "10678",
+  "Red Star FC 93": "11884",
+  "Rodez Aveyron": "7719",
+  "Saint-Étienne": "178",
+  "Sochaux": "272",
+  "Stade Laval": "3266",
+  "Stade de Reims": "3243",
+  "América Mineiro": "6154",
+  "Athletic": "20851",
+  "Atlético Goianiense": "10357",
+  "Avaí": "9966",
+  "Botafogo-SP": "10281",
+  "CRB": "9970",
+  "Ceará": "9969",
+  "Criciúma": "9971",
+  "Cuiabá": "17313",
+  "Fortaleza": "6272",
+  "Goiás": "3395",
+  "Juventude": "6270",
+  "Londrina": "17333",
+  "Novorizontino": "18127",
+  "Náutico": "7633",
+  "Operário PR": "18187",
+  "Ponte Preta": "3459",
+  "Sport": "7635",
+  "São Bernardo": "11268",
+  "Vila Nova": "9973",
+  "Birmingham City": "392",
+  "Blackburn Rovers": "365",
+  "Bolton Wanderers": "358",
+  "Bristol City": "333",
+  "Burnley": "379",
+  "Cardiff City": "347",
+  "Charlton Athletic": "372",
+  "Derby County": "374",
+  "Lincoln City": "314",
+  "Middlesbrough": "369",
+  "Millwall": "391",
+  "Norwich City": "381",
+  "Portsmouth": "385",
+  "Preston North End": "394",
+  "Queens Park Rangers": "334",
+  "Sheffield United": "398",
+  "Southampton": "376",
+  "Stoke City": "336",
+  "Swansea City": "318",
+  "Watford": "395",
+  "West Bromwich Albion": "383",
+  "West Ham United": "371",
+  "Wolverhampton Wanderers": "380",
+  "Wrexham": "352",
+  "Avispa Fukuoka": "7107",
+  "Cerezo Osaka": "7109",
+  "FC Tokyo": "3384",
+  "Fagiano Okayama": "22522",
+  "Gamba Osaka": "7102",
+  "JEF United Ichihara-Chiba": "7111",
+  "Kashima Antlers": "7115",
+  "Kashiwa Reysol": "7476",
+  "Kawasaki Frontale": "7112",
+  "Kyoto Sanga": "21361",
+  "Machida Zelvia": "22167",
+  "Mito Hollyhock": "131701",
+  "Nagoya Grampus": "7108",
+  "Sanfrecce Hiroshima": "7114",
+  "Shimizu S-Pulse": "7104",
+  "Tokyo Verdy 1969": "3393",
+  "Urawa Red Diamonds": "3385",
+  "V-Varen Nagasaki": "19001",
+  "Vissel Kobe": "7477",
+  "Yokohama F. Marinos": "7116",
+  "Birmingham Legion FC": "19405",
+  "Brooklyn FC": "131579",
+  "Charleston Battery": "9729",
+  "Colorado Springs Switchbacks FC": "17830",
+  "Detroit City FC": "19179",
+  "El Paso Locomotive FC": "19407",
+  "FC Tulsa": "18446",
+  "Hartford Athletic": "19411",
+  "Indy Eleven": "17360",
+  "Las Vegas Lights FC": "18987",
+  "Lexington": "21822",
+  "Loudoun United FC": "19410",
+  "Louisville City FC": "17832",
+  "Miami FC": "18159",
+  "Monterey Bay": "21370",
+  "New Mexico United": "19408",
+  "Oakland Roots": "20687",
+  "Orange County SC": "18455",
+  "Phoenix Rising FC": "17850",
+  "Pittsburgh Riverhounds": "17827",
+  "Rhode Island FC": "22164",
+  "Sacramento Republic FC": "17828",
+  "San Antonio FC": "18265",
+  "Sporting JAX": "131578",
+  "Tampa Bay Rowdies": "17361",
+  "AIK": "994",
+  "BK Häcken": "7834",
+  "Degerfors IF": "20856",
+  "Djurgården": "2339",
+  "GAIS": "8222",
+  "Halmstads BK": "3017",
+  "Hammarby IF": "2495",
+  "IF Brommapojkarna": "8221",
+  "IF Elfsborg": "529",
+  "IFK Göteborg": "2556",
+  "IK Sirius": "8547",
+  "Kalmar FF": "3052",
+  "Malmö FF": "2720",
+  "Mjällby AIF": "20301",
+  "Västerås SK": "22163",
+  "Örgryte IS": "131552",
+  "AJ Auxerre": "172",
+  "AS Monaco": "174",
+  "Angers": "7868",
+  "Brest": "6997",
+  "Le Havre AC": "3236",
+  "Le Mans": "2697",
+  "Lorient": "273",
+  "Lyon": "167",
+  "Marseille": "176",
+  "Nice": "2502",
+  "Paris FC": "6851",
+  "Stade Rennais": "169",
+  "Strasbourg": "180",
+  "Toulouse": "179",
+  "Troyes": "170",
+  "América": "227",
+  "Atlante": "226",
+  "Atlas": "216",
+  "Atlético de San Luis": "15720",
+  "Cruz Azul": "218",
+  "FC Juárez": "17851",
+  "Guadalajara": "219",
+  "León": "228",
+  "Monterrey": "220",
+  "Necaxa": "229",
+  "Pachuca": "234",
+  "Puebla": "231",
+  "Pumas UNAM": "233",
+  "Querétaro": "222",
+  "Tigres UANL": "232",
+  "Tijuana": "10125",
+  "Toluca": "223",
+  "Athletico-PR": "3458",
+  "Atlético-MG": "7632",
+  "Bahia": "9967",
+  "Botafogo": "6086",
+  "Chapecoense": "9318",
+  "Corinthians": "874",
+  "Coritiba": "3456",
+  "Cruzeiro": "2022",
+  "Flamengo": "819",
+  "Fluminense": "3445",
+  "Grêmio": "6273",
+  "Internacional": "1936",
+  "Mirassol": "9169",
+  "Palmeiras": "2029",
+  "Red Bull Bragantino": "6079",
+  "Remo": "4936",
+  "São Paulo": "2026",
+  "Vasco da Gama": "3454",
+  "Vitória": "3457"
+};
+const crest066old=crestSource54;
+crestSource54=function(n,cs){let r=crest066old(n,cs);if(r||cs)return r;if(Object.hasOwn(catalog066,n))return 'https://a.espncdn.com/i/teamlogos/soccer/500/'+catalog066[n]+'.png';return ''};
+const mark066old=clubMark062;clubMark062=function(n){let t=team17(n);if(t&&(t.custom||t.custom8))return mark066old(n);let url=crestSource54(n,false);return url?'<span class="clubid62">'+portraitHTML54(url,backupPhoto54(['team:'+n,'crest:'+n]),n,'realcrest')+'</span>':mark066old(n)};
+function aiAnchor066(m,v,team){
+ if(!m.anchors066){let S=formationSlots056('4-4-2'),players=assign056(S,team,tacticalScore056);m.anchors066=Object.fromEntries(players.flatMap((p,i)=>p?[[p.id,S[i]]]:[]))}
+ return m.anchors066[v.id]||formationSlots056('4-4-2').find(x=>x.s===pos40(v))||null;
+}
 
 const initialManager12=SACAS12.target!=='portal'?SACAS12.target:SACAS12.routeFor(location.hash);
 if(initialManager12)launchManager12(initialManager12);

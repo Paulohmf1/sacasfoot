@@ -1,7 +1,7 @@
 {
-  "version": "0.62.0",
+  "version": "0.66.0",
   "file": "game.html",
-  "sha256": "8f06efbea00ac1675b106a77d311229afbed42b72ee768c42ebd51b743567e64",
-  "size": 5201475,
-  "notes": "0.62.0 experimental — escalação, contraste, grupos, gol e uniformes."
+  "sha256": "d306fdf52cca42f0d8b744c3f5db64265527ab134f29a6503a0aec8a20b74f24",
+  "size": 5244826,
+  "notes": "0.66.0 experimental — checkpoints integrados e testados, veja HANDOFF_CLAUDE_0.66.md na branch de origem."
 }
