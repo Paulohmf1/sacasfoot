@@ -110,6 +110,12 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.82.0 — 24/12/2026 (Sacasfoot)
+- **Táticas salvas com aba própria**: Time › Elenco › Táticas. Cada tática aparece num cartão com campinho e nomes, esquema e estilo, e os botões Aplicar, Atualizar, Renomear, Duplicar e Excluir. A Escalação ganhou uma faixa de atalhos (aplicar com um toque, + Salvar atual, Gerenciar). Antes, o painel ficava escondido no meio da Escalação e da preparação pré-jogo.
+- **Fotos Wikimedia Commons**: 101 atletas que estavam sem foto, buscados pelo navegador do PC do Paulo em ritmo educado. Cada foto foi conferida por nome no título/arquivo e clube no texto, e 18 casos duvidosos foram retirados à mão. As fotos são servidas por Special:FilePath (330 px). O crédito está em Dados e fontes.
+- Testes: development/checkpoint-082/tests/test082.cjs; test070 OK (save 0.69, 18 telas, temporada completa).
+- Limitação: a busca de fotos continua (≈590 de 1.414 conferidos). Os próximos lotes entram em versões seguintes.
+
 ## 0.62.0 experimental – revisão Sacasfoot
 - Contraste de abas, reservas sem titulares, tática sem emojis, nomes de clubes e grupos sem corte, gol por 4,2s reais, três uniformes personalizados, 13 modelos. Catálogo parcial de 12 uniformes verificados em quatro clubes, sem inventar terceira camisa real; fontes e limitações no HANDOFF_CLAUDE_0.62.md.
 - CS: equipe de tier baixo sem competição — agendar auditoria do calendário, elegibilidade e qualificatórios reais. Não modificar agora. Negociação livre preservada. Testes check062, check061, career060 em ambos HTMLs; validação Windows/mobile pendente.

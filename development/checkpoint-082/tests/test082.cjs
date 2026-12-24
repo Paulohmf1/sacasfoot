@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1366,height:900}});let e=[];p.on('pageerror',x=>e.push(x.message));p.on('dialog',d=>d.accept(d.type()==='prompt'?'Titular 4-4-2':undefined));
+await p.goto('file://'+process.argv[2],{waitUntil:'load'});await p.waitForTimeout(1500);
+const r=await p.evaluate(()=>{page='fm';coachDraft059={name:'Paulo',pre:false,guide:false};fmNew(0);const t=fm.teams.find(x=>x.name==='Corinthians');fmNew(t.id);go070('Elenco');
+ const strip=!!view.querySelector('.strip082');presetAction063('new','',false);fm.formation='4-3-3';presetAction063('new','',false);
+ S27.Elenco='Táticas';fmDraw();const cards=view.querySelectorAll('.ttg082 article').length;const pitchHidden=!view.querySelector('section.board');
+ const allan=own().find(x=>x.id===1223437);const img=allan?person8(allan):'';
+ return {strip,cards,pitchHidden,presets:presets063().length,img:String(img).slice(0,140),subs:SUBS27.Elenco}});
+console.log(JSON.stringify(r));await p.screenshot({path:'o/t82.png'});
+await p.evaluate(()=>{S27.Elenco='Escalação';fmDraw()});await p.waitForTimeout(300);await p.screenshot({path:'o/t82b.png'});
+console.log(e);await b.close()})();
