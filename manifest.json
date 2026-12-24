@@ -1,7 +1,7 @@
 {
-  "version": "0.70.0",
+  "version": "0.72.0",
   "file": "game.html",
-  "sha256": "93235df3a4180973efe72c809f0a7bb4493519270c9ea1a9f040a3d7e7bebfe0",
-  "size": 6373624,
-  "notes": "0.70.0 — Sacasfoot: menu novo sem abas misturadas, Da Base ao Topo corrigido. HANDOFF_CLAUDE_0.70.md."
+  "sha256": "4510ed165fc5031d45cb5978b88f1aa3c00c0fc4b35dcd99410457f5dfe9bbe1",
+  "size": 6381090,
+  "notes": "0.72.0 — Sacasfoot: correções de layout, botões no lugar de menus, ao vivo sem empilhamento."
 }
