@@ -1,3 +1,13 @@
+# 0.71.0 experimental — CS Manager: rounds reais e economia CS2 (Claude, 24/12/2026)
+[Handoff técnico](HANDOFF_CLAUDE_0.71.md). Branch `claude-071` (inclui a 0.70 do Sacasfoot). Hub e CS standalone em 0.71.0.
+
+- Corrigido o "round acaba do nada": a defesa desarmava com TR vivo em cima da C4 (fumaça bloqueava a visão mesmo colado). Agora, a até 45 unidades, fumaça não impede contato; TR vivo a até 240 com visão interrompe o desarme; no pós-plant o ataque ocupa posições com visão da C4 e avança se o desarme começa fora da visão. Desarmes passaram de 46% para ~11% dos rounds, com ~0,3 TR vivo em média no momento do desarme (antes ~3).
+- Ritmo: deslocamento 1,8× por tick (rotação e retomada cabem nos 40 s da C4) e tick visual de 290 ms; duelos a cada tick com visão; vantagem para quem segura o ângulo (defesa antes do plant, ataque depois).
+- Save da defesa também por números (1×3, 2×5), além de retomada sem tempo.
+- Resultado típico (5 mapas, seeds variadas): ataque eliminado ~40%, defesa eliminada ~28%, C4 detonada ~19%, desarme ~11%; plant em ~56% dos rounds; ataque vence ~47%.
+- Economia no padrão CS2: vitória 3.250 (eliminação/tempo) ou 3.500 (C4 detonada/desarmada); derrota 1.400→1.900→2.400→2.900→3.400 com nível que cai 1 a cada vitória (não zera) e cada metade começa no nível 1 (perder o pistol rende 1.900); TR que planta e perde +800; TR vivo ao fim do tempo sem bônus; abate por arma (pistola 300, SMG 600, rifle 300, AWP 100, granada 300); planter/desarmador +300; teto 16.000; prorrogação 12.500. O log de cada round mostra quanto seu time recebeu.
+- Testes: checkpoint-071/tests (harness.cjs, econ071.cjs, rounds071.cjs); test070 do Sacasfoot ok no hub 0.71.
+
 # 0.70.0 experimental — Sacasfoot: base limpa (Claude, 24/12/2026)
 [Handoff técnico](HANDOFF_CLAUDE_0.70.md). Branch `claude-070`. CS standalone permanece 0.68.0 (próxima versão: 0.71 CS).
 

@@ -1,0 +1,2 @@
+const vm=require('vm'),load=require('./harness.cjs');const ctx=load(process.argv[2]);
+console.log(vm.runInContext(`CS_MAPS15.map(k=>{const g=arena50(k),sp=Math.round(11/g.S);const t=(a,b)=>routeTicks059(g,a,b,sp);return k+': A↔B '+t(g.sites[0],g.sites[2])+' · CT→A '+t(g.starts[1],g.sites[0])+' · CT→B '+t(g.starts[1],g.sites[2])+' · T→A '+t(g.starts[0],g.sites[0])+' · T→B '+t(g.starts[0],g.sites[2])+' · S='+g.S}).join('\\n')`,ctx));

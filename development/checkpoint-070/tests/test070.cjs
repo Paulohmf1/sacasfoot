@@ -10,7 +10,7 @@ const before=await p.evaluate(()=>{page='fm';coachDraft059={name:'Treinador Anti
 await p.close();
 // 2) mesmo armazenamento aberto na 0.70
 p=await open(process.argv[3]);
-const after=await p.evaluate(s=>{launch(s.slot);return {round:fm.round,cash:fm.cash,club:fm.teams[fm.club].name,coach:fm.coach059?.name,n:own().length,ver:document.body.innerHTML.includes('0.70.0')}},before);
+const after=await p.evaluate(s=>{launch(s.slot);return {round:fm.round,cash:fm.cash,club:fm.teams[fm.club].name,coach:fm.coach059?.name,n:own().length,ver:/0\.7\d\.0/.test(document.body.innerHTML)}},before);
 const {slot:_s,...b0}=before,{ver:_v,...a0}=after;assert.deepEqual(a0,b0);assert.ok(before.round===3,'0.69 jogou 3 rodadas');assert.ok(after.ver);
 // 3) cada tela: uma navegação, sem vazamentos
 const check=async()=>p.evaluate(()=>{let bad=[];for(const k of KEYS070){go070(k);
