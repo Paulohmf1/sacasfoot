@@ -1,7 +1,7 @@
 {
-  "version": "0.77.0",
+  "version": "0.78.0",
   "file": "game.html",
-  "sha256": "6b047ad21280d3d8b646ed010358854189c370905824e35acedb7ae17814b39d",
-  "size": 6469566,
-  "notes": "0.77.0 — Sacasfoot: coletiva nova, arte das notícias, campeonatos de base."
+  "sha256": "903183a36f8ae4fe39f5db7b52799612ed41c50232dad68284be136e57d7e626",
+  "size": 6488125,
+  "notes": "0.78.0 — Sacasfoot: mercado em cartas e negociação de contratos."
 }
