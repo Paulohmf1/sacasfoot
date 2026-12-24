@@ -1,3 +1,8 @@
+# 0.67.0 experimental — equilíbrio e circuito regional
+Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). Base 0.66 preservada; Claude mantém a liderança técnica, pode reformular ou remover o código após validar saves e regressões.
+
+Próximos: temporadas longas e dificuldade, dados/imagens reais, QA Windows e visual, IA de rivais. Pausas anteriores mantidas.
+
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 

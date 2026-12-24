@@ -33,3 +33,7 @@ Em 23/12/2026: portal e quatro canais confirmados em 0.56.1 experimental. Não e
 
 
 0.56.2: quatro manifestos e Sites versão 18 confirmados; QA lógica e backup local aprovados. Homologação visual/Windows pendente.
+
+
+## Checkpoint 0.67.0
+Origem: codex-067-experimental; canais game/game-beta e cs-game/cs-game-beta. Portal oficial permanece o mesmo.

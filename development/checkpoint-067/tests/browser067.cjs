@@ -1,0 +1,24 @@
+const {chromium}=require('playwright'),path=require('path'),fs=require('fs');
+(async()=>{
+ const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
+ const errors=[],out=path.resolve(__dirname,'../testlogs');const html=path.resolve(process.argv[2]||'checkpoint067/output/app/index.html');
+ let page=await browser.newPage({viewport:{width:1366,height:900}});page.on('pageerror',e=>errors.push(e.message));await page.route(/^https?:/,r=>r.abort());await page.goto('file://'+html);await page.waitForTimeout(200);
+ const initial=await page.title();
+ await page.evaluate(()=>{page='fm';coachDraft059={name:'Treinador Teste',photo:'',pre:false,guide:false};fmNew(0);ft='Clube';fmDraw()});
+ await page.waitForTimeout(200);await page.screenshot({path:out+'/club-desktop.png'});
+ if(!await page.locator('.clubnav066').count())throw Error('Club panel missing');
+ await page.getByRole('button',{name:'Estádio',exact:true}).first().click();
+ if(!await page.locator('[data-club066="Estádio"]').first().isVisible())throw Error('Stadium tab not visible');
+ await page.evaluate(()=>{ft='Elenco';fmDraw();matchPreview057('league',false);renderPrep057()});
+ await page.waitForTimeout(150);await page.screenshot({path:out+'/lineup-desktop.png'});
+ let rect=await page.locator('#preflight057').boundingBox();if(!rect||rect.width>1366)throw Error('preflight overflow');
+ await page.setViewportSize({width:390,height:844});await page.waitForTimeout(200);await page.screenshot({path:out+'/lineup-mobile.png'});
+ rect=await page.locator('#preflight057').boundingBox();if(!rect||rect.width>390.1)throw Error('mobile preflight width '+JSON.stringify(rect));
+ await page.evaluate(()=>{document.getElementById('preflight057')?.remove();PRE057=null;fm=null;page='es';es=esBuild('cs',organizations541().at(-1).index);syncCircuit055();esTab='Calendário';esDraw()});
+ await page.waitForTimeout(400);await page.screenshot({path:out+'/cs-mobile.png'});
+ if(!await page.locator('.circuit067').count())throw Error('regional panel missing');
+ const count=await page.locator('.divisions067 article').count();
+ await page.setViewportSize({width:1366,height:900});await page.waitForTimeout(150);await page.screenshot({path:out+'/cs-desktop.png'});
+ const result={initial,groups:count,pageErrors:errors,viewportMobile:390,viewportDesktop:1366};
+ console.log(JSON.stringify(result));await browser.close();if(errors.length)process.exitCode=1;
+})().catch(e=>{console.error(e);process.exit(1)});
