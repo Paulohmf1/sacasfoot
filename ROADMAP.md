@@ -1,3 +1,26 @@
+# Planejamento revisado — 24/12/2026 21h (Claude, depois da revisão completa)
+No ar: Sacasfoot e site **0.88.0** (https://tadesacas.pages.dev/), CS Manager 0.71. Downloads diretos em /download/sacasfoot e /download/cs-manager. Detalhes de cada versão no CHANGELOG.
+
+## Próximas versões (ordem proposta; Paulo pode reordenar)
+1. **Minigames (0.89+)**: refazer um por versão, igual em mecânica ao site de referência que Paulo enviar, com visual próprio. Aguardando os links. Hoje existem Seleção dos Sonhos, Trajetória, Da Base ao Topo, Impostor, Mais ou Menos, Conecte e 4 antigos.
+2. **Fotos, lote 2**: a busca no PC do Paulo (≈1.040 de 1.414) segue com revisão manual de homônimos. Depois, trocar fotos com clube antigo (ESPN desatualizada) por fotos atuais via Wikidata/Commons.
+3. **Sacasfoot — profundidade**:
+   - IA de mercado entre clubes da IA (hoje elencos estáveis, poucas transferências entre eles).
+   - IA tática dos rivais (formação e estilo conforme adversário e placar).
+   - Seleção: Copa do Mundo/Eliminatórias com calendário FIFA.
+   - Confirmar a economia em 5+ temporadas (sim087).
+4. **QA real**: Paulo testa no celular e no Windows. Corrigir o que aparecer; auditoria automática (checkpoint-086/tests/audit.cjs) a cada versão.
+5. **Aplicativo Windows**: novo instalador (ícone, nome, atualização automática do executável) e backup na nuvem dentro do app (CORS para a origem do app).
+6. **Site, segurança de longo prazo**: trocar os handlers inline e `new Function` por eventos, para a CSP deixar de permitir 'unsafe-inline' e 'unsafe-eval'. Também um painel simples de saúde (uso do D1 e erros).
+7. **CS Manager** (quando Paulo voltar a ele):
+   - Escolher uma das três direções visuais do artifact "CS Manager — três direções visuais".
+   - Tiers e circuito, times e logos, mapa 2D.
+   - Economia e IA de rounds já revistas na 0.71.
+8. **Trajetória 1x1 online**: duelo até 5 pontos, com salas e Durable Objects. Ver MINIGAMES_BACKLOG.md.
+
+## Regras que continuam valendo
+Só versões oficiais; não perder saves; sem listas suspensas; ligas e clubes reais apenas na identificação; não usar o worker como proxy para contornar limites de terceiros.
+
 
 
 **Decisão atualizada — 24/12/2026:** CS Manager continua ativo, com roadmap próprio e atualizações alternadas com Sacasfoot ou conjuntas quando solicitado. A versão 0.70 prioriza futebol; não descontinuar CS. LoL, Valorant e 3D permanecem suspensos.
