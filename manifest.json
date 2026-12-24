@@ -1,7 +1,7 @@
 {
-  "version": "0.73.0",
+  "version": "0.74.0",
   "file": "game.html",
-  "sha256": "4ebe053988d0a67f9dc28a34374d88125e915a2b952e68de38d2e9f243bf0faf",
-  "size": 6400814,
-  "notes": "0.73.0 — Sacasfoot: Centro de Treinamento novo."
+  "sha256": "19073f09f94a46b2f41b1ade87b2fabca1cc6a338fdbefc53896331553bb4f1d",
+  "size": 6418038,
+  "notes": "0.74.0 — Sacasfoot: coletiva em tela própria e Notícias refeitas."
 }
