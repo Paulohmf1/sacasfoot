@@ -1,3 +1,9 @@
+# 0.79.0 — Sacasfoot: competições do mundo, finanças dos clubes e transfer ban (Claude, 24/12/2026)
+- Competições › Mundo: 45 ligas por continente com busca; classificação (zonas em verde/vermelho) e rodadas navegáveis (‹ ›) com placares e escudos de cada jogo, inclusive rodadas já disputadas.
+- Fim de temporada: além da premiação por posição que já existia (Série A: (21−posição)×R$ 2,4 mi), cada clube rival ganha uma saúde financeira pela posição e pela folha. Clube endividado vende 15% mais barato ("precisa vender"); clube rico pede mais.
+- Transfer ban: clube rival muito endividado é proibido de registrar reforços por uma temporada (vira notícia). O seu clube, com caixa negativo por 6 rodadas seguidas, recebe transfer ban: vende, mas não contrata; aviso no Mercado e carta; encerra após 2 rodadas com caixa positivo.
+- Notícia da liga sub-20 sem "(liga simulada)".
+
 # 0.78.0 — Sacasfoot: mercado em cartas e negociação de contratos (Claude, 24/12/2026)
 - Mercado: atletas em cartas (OVR e posição no canto, foto, clube com escudo, idade, salário e pedido), cor da borda por nível (ouro 82+, prata 75+, bronze). Busca grande no topo, ordenação em botões e "Filtros" recolhível (posição, clube, idade, só dentro da verba) com contador de filtros ativos. Ficha do atleta fixa ao lado (no celular, acima). Datas da janela e sondagens viraram atalhos compactos.
 - Contratos: nova tela com vencimentos, folha mensal, moral e caixa; lista com salário, tempo restante e papel esperado/prometido; botão "Negociar" em qualquer atleta.
