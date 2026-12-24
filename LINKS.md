@@ -1,3 +1,5 @@
+> **24/12/2026 15:40 — publicado (Paulo: "sem beta, só versões oficiais"):** site oficial tadesacas.pages.dev = 0.71 (Sacasfoot 0.70 + CS 0.71); canal `game` = 0.70.0 (sha 93235df3…); canal `cs-game` = 0.71.0 (sha de385191…). Canais beta não são mais usados; `/beta` mostra o mesmo que o oficial.
+
 > **24/12/2026 — decisão de Paulo:** link oficial na **Cloudflare**: https://tadesacas.pages.dev/ (branch `portal`) e testes em https://tadesacas.pages.dev/beta (branch `portal-beta`). Publicar = mover a branch; ver hosting/cloudflare/README.md. O portal do ChatGPT Sites abaixo continua no ar até Paulo confirmar o desligamento.
 
 
