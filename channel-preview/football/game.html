@@ -9122,4 +9122,7 @@ const PAUSED070=['dado','trajetoria'];
 if(typeof fixedCards52==='function'&&typeof FIXED52!=='undefined'){const all070=FIXED52.slice(),fc070=fixedCards52;
  fixedCards52=function(){FIXED52.length=0;FIXED52.push(...all070.filter(x=>!PAUSED070.includes(x[0])));let h;try{h=fc070.apply(this,arguments)}finally{FIXED52.length=0;FIXED52.push(...all070)}
   return h.replace('<h2>Minigames</h2><span>Disponíveis a qualquer momento</span>','<h2>Carreira individual</h2><span>Minigames em reformulação · voltam em breve</span>').replace('class="fixed52"','class="fixed52 solo070"')}}
+/* A primeira tela é desenhada antes deste módulo: redesenha o início para aplicar o catálogo pausado. */
+try{if(typeof page!=='undefined'&&page==='home'&&typeof render==='function')render()}catch(e){}
+
 </script></body></html>
