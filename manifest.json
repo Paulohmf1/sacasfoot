@@ -1,7 +1,7 @@
 {
- "version": "0.87.0",
+ "version": "0.88.0",
  "file": "game.html",
- "sha256": "d0f4deaab7c3ee3b11e7ed704268a970d3a91bdd9171d71fa0f4d68de2e7d4cf",
- "size": 6601890,
- "notes": "Economia corrigida e elenco mínimo"
+ "sha256": "fd5d84c1903437fc00eb7c9b3fb85303f1fa88a78a09a241f8602c78e8c63565",
+ "size": 6605013,
+ "notes": "Página inicial e downloads"
 }
