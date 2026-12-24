@@ -1,7 +1,7 @@
 {
- "version": "0.86.0",
+ "version": "0.87.0",
  "file": "game.html",
- "sha256": "04ba8de7d247253d07a68b621a66ddc3df4083f698c56a5ab8e4515bb4c7580d",
- "size": 6598411,
- "notes": "Revisão de layout, cores e organização"
+ "sha256": "d0f4deaab7c3ee3b11e7ed704268a970d3a91bdd9171d71fa0f4d68de2e7d4cf",
+ "size": 6601890,
+ "notes": "Economia corrigida e elenco mínimo"
 }
