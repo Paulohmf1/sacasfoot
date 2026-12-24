@@ -1,0 +1,54 @@
+/* 0.69 — clean football shell, visible selected state, distinct visual hierarchy. */
+.football069{--panel069:#15191e;--line069:#30363e;--sub069:#aeb9c6;--accent069:#ffca25}
+.football069 .menu069{display:flex;flex-wrap:wrap;gap:6px;padding:9px;background:#111419;border:1px solid var(--line069);border-radius:12px;margin:16px 0}
+.football069 .menu069 button{font-weight:600;white-space:nowrap;flex:0 1 auto;min-height:42px;padding:9px 15px;background:transparent;border-color:transparent;color:#cbd3dd}
+.football069 .menu069 button.active,.football069 nav button.active,.football069 .filter.active,.football069 .on24,.football069 .fo32 button.on{background:#ffca25!important;color:#111!important;border-color:#ffca25!important}
+.football069 .fmhead{border:1px solid var(--line069);background:linear-gradient(120deg,#1d242c,#14171c);padding:19px;border-radius:12px}
+.football069 .fmhead h2,.football069 .team-id h1{overflow-wrap:anywhere;white-space:normal}
+.football069 .tablewrap{overflow:auto;max-width:100%}
+.football069 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.football069 th{color:var(--sub069);font-weight:600;font-size:12px;letter-spacing:.02em;text-align:left;background:#12161b}
+.football069 td,.football069 th{padding:10px 12px;border-bottom:1px solid #2a3038}
+.football069 td{white-space:normal;overflow-wrap:normal}
+.football069 select,.football069 input:not([type=color]){background:#12161b;color:#f1f4f8;border-color:#3a434e;min-height:37px;border-radius:7px}
+.football069 :is(.tr32,.training068,.clubHero068,.box25,.leaders068,.awards068,.news068,.history069,.rivals069,.nav068){background:#15191e;border:1px solid var(--line069);border-radius:12px;padding:16px;min-width:0;margin:14px 0}
+.football069 :is(.tr32,.training068,.clubHero068,.box25,.leaders068,.awards068,.news068,.history069,.rivals069) h2{font-size:20px;line-height:1.2}
+.football069 .summary069{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.summary069>div{padding:15px;background:#15191e;border:1px solid #30363e;border-radius:10px;display:flex;flex-direction:column;gap:7px}
+.summary069 small,.progress069{color:#b2bdc8;display:block}
+.summary069 strong{font-size:26px;color:#ffca25;font-variant-numeric:tabular-nums}
+.batch069{display:flex;flex-wrap:wrap;align-items:center;gap:7px;padding:12px 0}
+.batch069 span{flex:1 1 100%;color:#bac4cf;font-size:13px}
+.batch069 button{font-size:12px;min-height:34px}
+.progress069{font-size:11px;margin-top:5px}
+.football069 .training068 .ath068{min-width:145px}
+.football069 .training068 td select{min-width:125px}
+.football069 .newsroom069 .newsGrid068{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.football069 .newsroom069 .newsCard068{min-width:0;overflow:hidden;border:1px solid #30363e;border-radius:11px;background:#1b2027;animation:newsIn069 .35s ease both}
+.football069 .newsroom069 .newsCard068 h3{font-size:16px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+.football069 .newsroom069 .newsCard068 p{font-size:12px;color:#bbc5cf}
+.football069 .newsroom069 .lead068{grid-column:span 2}
+.football069 .newsroom069 .lead068 h3{font-size:23px}
+.newsroom069 .newsArt068{background:radial-gradient(ellipse at 70% 30%,#41412f,#1c242c 55%,#15191e);min-height:140px}
+.score069{display:flex;align-items:center;justify-content:center;gap:14px;width:100%;height:100%;position:relative}
+.score069 img,.score069 .realcrest{width:46px!important;height:46px!important;object-fit:contain}
+.score069 strong{font-size:36px;white-space:nowrap;color:#fff}
+.rivals069 article{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #30363e}
+.rivals069 article>div{flex:1;min-width:0}
+.rivals069 article b,.rivals069 article small{display:block;line-height:1.4}
+.rivals069 article small{color:#b0bac6}
+.rivals069 article img{width:35px;height:35px;object-fit:contain}
+#awardScene069{position:fixed;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.82);z-index:99999;padding:16px}
+#awardScene069 section{position:relative;max-width:520px;width:100%;max-height:calc(100dvh - 32px);overflow:auto;padding:30px;text-align:center;background:radial-gradient(ellipse at 50% 12%,#4a3c16 0,#191c21 45%,#101216 80%);border:1px solid #ae8836;border-radius:18px;box-shadow:0 20px 85px #0009;animation:awardIn069 .6s ease both;color:#fff}
+#awardScene069 section>small{display:block;color:#ffca25;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:28px 0 8px}
+#awardScene069 .sceneClose069{position:absolute;top:10px;right:10px}
+#awardScene069 h2{font-size:clamp(24px,4vw,38px);margin:10px 0;overflow-wrap:anywhere}
+#awardScene069 strong{font-size:24px;color:#ffca25;display:block}
+.awardVisual069{display:grid;place-items:center;min-height:145px;max-height:210px}
+.awardPortrait069{width:150px!important;height:180px!important;object-fit:contain!important;max-height:25vh;border-radius:12px}
+#awardScene069 footer{display:flex;justify-content:center;gap:10px;margin-top:22px}
+@keyframes awardIn069{from{opacity:0;transform:translateY(15px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes newsIn069{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.football069 .menu069{gap:4px}.football069 .menu069 button{padding:8px 10px;min-height:38px}.football069 .summary069{grid-template-columns:repeat(2,minmax(0,1fr))}.football069 .newsroom069 .newsGrid068{grid-template-columns:repeat(2,minmax(0,1fr))}.football069 td,.football069 th{padding:8px}.football069 :is(.tr32,.training068,.box25,.leaders068,.awards068,.news068,.history069,.rivals069){padding:12px}}
+@media(max-width:460px){.football069 .newsroom069 .newsGrid068{grid-template-columns:minmax(0,1fr)}.football069 .newsroom069 .lead068{grid-column:auto}.football069 .fmhead{padding:12px}.summary069 strong{font-size:22px}}
+@media(prefers-reduced-motion:reduce){#awardScene069 section,.football069 .newsCard068{animation:none!important}}

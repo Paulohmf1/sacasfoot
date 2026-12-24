@@ -1,5 +1,8 @@
 
 
+0.69.0: portal e Sacasfoot 0.69.0; CS 0.68.0. Mesmo endereço e instaladores. Ver manifestos e Handoff.
+
+
 # Tá de Sacas — endereços oficiais e distribuição
 
 Decisão de Paulo, 23/12/2026: manter **um único portal público** para jogar e compartilhar. Não criar novo domínio, site, artefato de publicação ou link de distribuição para cada versão.

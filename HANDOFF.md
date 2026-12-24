@@ -1,3 +1,6 @@
+# 0.69.0 experimental — Sacasfoot
+[Handoff técnico](HANDOFF_CLAUDE_0.69.md). Desenvolvimento individual, notícias, premiação 2D, rivais, 39 fotos oficiais e 48 escudos offline. CS standalone permanece 0.68.0; não retomar sem orientação de Paulo.
+
 # 0.68.0 experimental — Sacasfoot: calendário, gestão e premiações
 [Handoff técnico](HANDOFF_CLAUDE_0.68.md). CS sem mudanças de motor; Paulo solicitou que seu refinamento seja deixado para Claude posteriormente.
 
