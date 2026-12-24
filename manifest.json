@@ -1,7 +1,7 @@
 {
-  "version": "0.66.0",
+  "version": "0.67.0",
   "file": "game.html",
-  "sha256": "666694eabaf94f3daefc833e21b690591daa464c8316ede3acde2ec442fe5afe",
-  "size": 6869405,
-  "notes": "0.66.0 experimental — checkpoints integrados e testados, veja HANDOFF_CLAUDE_0.66.md na branch de origem."
+  "sha256": "cb9473630ee6836a42f0abee10749f774fe798dc9f8f17dcaff166ee5083947e",
+  "size": 6877716,
+  "notes": "0.67.0 experimental — equilíbrio e circuito regional; HANDOFF_CLAUDE_0.67.md na origem codex-067-experimental."
 }
