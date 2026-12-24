@@ -1,3 +1,5 @@
+> **24/12/2026 — decisão de Paulo:** o link oficial passará para a **Cloudflare** (fora dos domínios OpenAI/Claude). Até a migração ser confirmada por Paulo, o portal do ChatGPT Sites abaixo continua no ar. Ver HANDOFF_CLAUDE_0.70.md.
+
 
 
 0.69.0: portal e Sacasfoot 0.69.0; CS 0.68.0. Mesmo endereço e instaladores. Ver manifestos e Handoff.

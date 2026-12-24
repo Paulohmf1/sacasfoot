@@ -1,5 +1,7 @@
 # Tá de Sacas — instruções permanentes
 ## Endereço canônico e publicação
+- 24/12/2026: Paulo decidiu migrar o link oficial para a Cloudflare; ver LINKS.md. Enquanto não confirmada, vale o portal abaixo.
+- Minigames: pausados para reformulação (não descontinuados); ver MINIGAMES_BACKLOG.md.
 - Portal único: https://sacas-play.smallsquirrel6.chatgpt.site/ ; GitHub Releases para instaladores. Ler LINKS.md e sincronizar o mesmo Site após cada lançamento aprovado. Não criar outros domínios/artifacts de produção; manter D1, saves e histórico. Se a IA não tiver acesso, entregar checkpoint para o agente com acesso ao Site e indicar que a publicação ainda está pendente.
 ## Fonte da verdade e fluxo de trabalho
 - Repositório oficial: Paulohmf1/sacasfoot. Leia HANDOFF.md, ROADMAP.md, GAME_DESIGN.md e CHANGELOG.md antes de começar.

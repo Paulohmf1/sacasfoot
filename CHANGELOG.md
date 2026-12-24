@@ -1,3 +1,14 @@
+# 0.70.0 experimental — Sacasfoot: base limpa (Claude, 24/12/2026)
+[Handoff técnico](HANDOFF_CLAUDE_0.70.md). Branch `claude-070`. CS standalone permanece 0.68.0 (próxima versão: 0.71 CS).
+
+- Navegação nova em dois níveis (Time, Competições, Mercado, Clube, Notícias, Seleção → telas), sem menu suspenso; Salvar e Carreiras no cabeçalho; contador de mensagens preservado.
+- Causa raiz do vazamento removida: o fallback de `fmDraw()` só renderiza o bloco antigo em Gestão. Treino, Notícias, Prêmios e Rivais não mostram mais treino antigo, diretoria, histórico nem saves.
+- Duplicados retirados: Gestão › Treino (redireciona para Treino), Comissão sai do Treino e passa a reunir delegação + contratação; Finanças mensais só em Clube; Cenas da carreira e Perfil do treinador em Clube › Carreira; Histórico/saves fora da Diretoria.
+- Números crus (71.69999…, 67.2754…%) formatados.
+- Da Base ao Topo: rótulo pela competição gravada na temporada (Flamengo: Copa do Brasil/Série A/Libertadores/Intercontinental; Liverpool: FA Cup/Premier League/Champions/Intercontinental); saves antigos sem o campo resolvem pela região do clube daquele registro; Intercontinental contra clube do outro continente; nome do adversário e do clube gravados.
+- Hub: minigames pausados (não descontinuados) — Seleção dos Sonhos e Trajetória fora do catálogo e do menu; Da Base ao Topo mantido. Ideia guardada em MINIGAMES_BACKLOG.md.
+- Testes: development/checkpoint-070/tests/test070.cjs (save 0.69 → 0.70, 18 telas exclusivas, temporada completa + início da 2ª); check069.cjs ok.
+
 # 0.69.0 experimental — Sacasfoot
 [Handoff técnico](HANDOFF_CLAUDE_0.69.md). Desenvolvimento individual, notícias, premiação 2D, rivais, 39 fotos oficiais e 48 escudos offline. CS standalone permanece 0.68.0; não retomar sem orientação de Paulo.
 
