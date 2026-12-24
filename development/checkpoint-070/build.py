@@ -20,6 +20,8 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   s=rep(s,"r.events.map(e=>qEvent11(p,e))","r.events.map(e=>qEvent11(p,e,r))",2)
   # Panorama de gestão mostrava 71.69999999999999
   s=rep(s,"metric6('Salários mensais do elenco',income()-budget())","metric6('Salários mensais do elenco',money27(income()-budget()))")
+  # Link oficial na Cloudflare Pages (decisão de Paulo, 24/12): backup online e ranking também nesse endereço.
+  s=rep(s,"function online7(){return location.protocol==='https:'&&location.hostname==='sacas-play.smallsquirrel6.chatgpt.site'}","function online7(){return location.protocol==='https:'&&(location.hostname==='sacas-play.smallsquirrel6.chatgpt.site'||location.hostname==='tadesacas.pages.dev'||location.hostname.endsWith('.tadesacas.pages.dev'))}")
   s=s.replace('0.69.0','0.70.0')
   i=s.rfind('</body>');assert i>0
   s=s[:i]+'<style>'+css+'</style><script>'+js+'</script>'+s[i:]
