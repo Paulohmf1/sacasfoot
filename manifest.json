@@ -1,7 +1,7 @@
 {
-  "version": "0.78.0",
+  "version": "0.79.0",
   "file": "game.html",
-  "sha256": "903183a36f8ae4fe39f5db7b52799612ed41c50232dad68284be136e57d7e626",
-  "size": 6488125,
-  "notes": "0.78.0 — Sacasfoot: mercado em cartas e negociação de contratos."
+  "sha256": "95adad26a28ce6111c336409d95873b10a0f3a74659d7170634a9f5f1bd7e5ea",
+  "size": 6498014,
+  "notes": "0.79.0 — Sacasfoot: competições do mundo, finanças dos clubes, transfer ban."
 }
