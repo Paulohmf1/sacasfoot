@@ -1,3 +1,7 @@
+# 0.76.0 — Sacasfoot: elenco completo com imagem (Claude, 24/12/2026)
+- Atleta sem foto real agora aparece com a camisa do próprio clube e o número dele (mesmo desenho de uniforme do jogo), em Treino, Mercado, Elenco, Notícias e onde mais houver retrato. Iniciais só para quem não tem clube identificado.
+- Busca adicional no TheSportsDB para as Séries C e D (720 atletas): nenhuma foto disponível. Wikipédia/Commons recusou o acesso deste ambiente por limite de requisições (429); não foi contornado.
+
 # 0.75.0 — Sacasfoot: fotos (Claude, 24/12/2026)
 - Auditoria das fotos: das 1.757 vagas de atletas nas Séries A–D, só 80 fotos abriam; 957 apontavam para endereços que retornam 404 (ESPN sem foto do atleta) e 720 não tinham foto.
 - 263 fotos novas (quase todas Séries A e B) encontradas no TheSportsDB pelo nome **e** pelo clube do atleta; sem confirmação de clube, nada é usado. Versão reduzida (~50 KB) para não pesar.
