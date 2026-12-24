@@ -1,3 +1,6 @@
+# 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
+Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
+
 ## 0.62.0 experimental – revisão Sacasfoot
 - Contraste de abas, reservas sem titulares, tática sem emojis, nomes de clubes e grupos sem corte, gol por 4,2s reais, três uniformes personalizados, 13 modelos. Catálogo parcial de 12 uniformes verificados em quatro clubes, sem inventar terceira camisa real; fontes e limitações no HANDOFF_CLAUDE_0.62.md.
 - CS: equipe de tier baixo sem competição — agendar auditoria do calendário, elegibilidade e qualificatórios reais. Não modificar agora. Negociação livre preservada. Testes check062, check061, career060 em ambos HTMLs; validação Windows/mobile pendente.

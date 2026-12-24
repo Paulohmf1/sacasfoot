@@ -1,3 +1,6 @@
+# 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
+Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
+
 # Próximos checkpoints — retorno de Paulo (23/12/2026)
 **Planejamento, ainda não lançado.** Detalhes e critérios de aceitação em [FEEDBACK_PAULO_0.62_E_PROXIMOS_CHECKPOINTS.md](FEEDBACK_PAULO_0.62_E_PROXIMOS_CHECKPOINTS.md).
 - 0.63: prancheta livre com papéis reais no motor; variantes ofensiva/equilibrada/defensiva; múltiplas táticas salvas e renomeáveis, incluindo instruções; corrigir Copas, classificação/navegação das ligas e uniformizar interface de saves ao CS.
