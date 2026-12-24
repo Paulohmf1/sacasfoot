@@ -1,7 +1,7 @@
 {
-  "version": "0.69.0",
+  "version": "0.70.0",
   "file": "game.html",
-  "sha256": "02715f649ae363ca3752d51dd3f920cb79efadfac107965a9222c95b7c7ab533",
-  "size": 6362331,
-  "notes": "0.69.0 experimental — Sacasfoot: treinamento, notícias, prêmios, rivais e imagens. HANDOFF_CLAUDE_0.69.md."
+  "sha256": "93235df3a4180973efe72c809f0a7bb4493519270c9ea1a9f040a3d7e7bebfe0",
+  "size": 6373624,
+  "notes": "0.70.0 — Sacasfoot: menu novo sem abas misturadas, Da Base ao Topo corrigido. HANDOFF_CLAUDE_0.70.md."
 }
