@@ -1,7 +1,7 @@
 {
-  "version": "0.81.0",
-  "file": "game.html",
-  "sha256": "41f063f0da3b21551edd54f5d68da1e5be97bb14d45b1cf6879a4dbc6e807f7c",
-  "size": 6524676,
-  "notes": "0.81.0 — Sacasfoot: correções do feedback de 24/12."
+ "version": "0.82.0",
+ "file": "game.html",
+ "sha256": "85cb9e19c0fb2b530377f9c97f268c3cf7b1954f5519907342a2fbce86cd1430",
+ "size": 6536893,
+ "notes": "Aba Táticas salvas e fotos Wikimedia"
 }
