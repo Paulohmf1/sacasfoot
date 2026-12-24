@@ -1,3 +1,16 @@
+# 0.81.0 — Sacasfoot: correções do feedback de 24/12 (Claude)
+- Menu lateral não abre mais sozinho ao passar o mouse na borda; só pelo ☰.
+- Bolinha azul atrás de nomes (clube no cabeçalho, "André Ramalho" no elenco e nos contratos) removida: era um estilo de foto reserva aplicado ao texto vizinho de toda foto.
+- Uniformes: cores reais de casa/fora para 21 clubes da Série A (Corinthians branco/preto, São Paulo, Santos, Vasco, Botafogo, Atlético, Cruzeiro, Inter…). Corrigido o dourado que aparecia em camisas de clubes com cor curta (#111): virava "sem cor" e caía no amarelo.
+- Foto do treinador aceita PNG, JPG e WEBP (antes só PNG, por isso não dava para escolher a foto ao começar com um clube novo).
+- Clique direito (ou toque longo) num titular no campo: Capitão, Batedor de faltas, Batedor de escanteios, Batedor de pênaltis e Falso 9. As quatro primeiras usam o sistema de bola parada/liderança do motor; Falso 9 recua o atacante na partida (+passe/visão/drible, −finalização/cabeceio) e aparece no campo.
+- Contratação: valor digitado com separador de milhar (240.000); luvas em passos de 1% (0–20%) explicando o efeito no salário pedido; escolha do número da camisa entre os livres.
+- Renovação: luvas em passos com a expectativa do atleta (titulares esperam mais); oferecer abaixo da expectativa pesa contra.
+- Gol: comemoração de 7,5 s e relógio da partida parado por 4 s após cada gol; cenas da carreira de 6,5 s para 9 s.
+- Coletiva: painel sem a marca do jogo (só clube, patrocinador e "Coletiva de imprensa").
+- Notícias: assinatura de veículos esportivos fictícios (As Bolas do Dono, Gazeta da Pelota, Diário da Arquibancada, Placar Paralelo, Jornal do Apito, Revista Chuteira) e imagem em todas (foto do principal atleta do clube citado ou a camisa do clube).
+- Valores de caixa e mercado revisados: escala mantida (Flamengo R$ 150 mi, Corinthians R$ 20 mi, craques R$ 20–70 mi, salários R$ 100–700 mil/mês); a legibilidade foi o problema principal e foi corrigida.
+
 # 0.80.0 — Sacasfoot: Seleção em tela própria (Claude, 24/12/2026)
 - A aba Seleção mostra só a seleção: sem cabeçalho, próximo jogo ou blocos do clube; e nada da seleção aparece nas abas do clube (removido o botão "Seleção" que entrava em barras de outras telas). O clube continua sendo dirigido junto.
 - Sem seleção: reputação com barra, convite pendente em destaque com Aceitar/Recusar ali mesmo, lista de seleções que já podem chamar (com "Demonstrar interesse", até 3) e próximas ao alcance com quantos pontos faltam. Convites agora também podem chegar antes de cada data FIFA (rodadas 7, 15, 23, 31), além do meio e do fim da temporada.
