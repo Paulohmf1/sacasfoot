@@ -1,0 +1,4 @@
+.marketname058{display:flex!important;align-items:center;gap:10px;text-align:left}
+.marketname058 img,.marketname058 .contractphoto057{width:40px!important;height:40px!important;flex:0 0 40px;object-fit:cover;object-position:50% 12%;border-radius:50%;background:#1b1c20}
+.marketname058 span{min-width:0;display:grid}.marketname058 b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.marketname058>span:not([class]){width:auto!important;height:auto!important;background:none!important;border-radius:0!important;display:grid!important;place-items:start!important;padding:0!important}

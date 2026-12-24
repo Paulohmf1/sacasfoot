@@ -1,3 +1,10 @@
+# 0.75.0 — Sacasfoot: fotos (Claude, 24/12/2026)
+- Auditoria das fotos: das 1.757 vagas de atletas nas Séries A–D, só 80 fotos abriam; 957 apontavam para endereços que retornam 404 (ESPN sem foto do atleta) e 720 não tinham foto.
+- 263 fotos novas (quase todas Séries A e B) encontradas no TheSportsDB pelo nome **e** pelo clube do atleta; sem confirmação de clube, nada é usado. Versão reduzida (~50 KB) para não pesar.
+- As 694 fotos quebradas restantes deixam de ser carregadas: aparecem as iniciais, em vez de imagem quebrada. PNG enviado pelo usuário continua com prioridade.
+- Mercado: foto redonda e nome em uma linha (antes o nome quebrava sobre um círculo).
+- Fonte e script: development/checkpoint-075/research (status de cada URL, correspondências e gerador).
+
 # 0.74.0 — Sacasfoot: coletiva em tela própria e Notícias refeitas (Claude, 24/12/2026)
 - Coletiva pós-jogo abre sozinha depois da partida (liga ou copa, ao vivo ou simulada), em tela cheia: sala de imprensa 2D com cores e nome do clube, flashes, placar e foto do treinador (PNG enviado pelo usuário, ou iniciais). Pergunta baseada no jogo; 3 respostas que mudam conforme vitória, empate ou derrota, cada uma com a frase dita e o efeito (moral, diretoria, torcida). "Pular coletiva" ou Esc. Não aparece de novo para o mesmo jogo; não sai mais como cartão nas abas. Respeita redução de movimento.
 - A resposta vira notícia com a frase do treinador.
