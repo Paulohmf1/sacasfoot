@@ -110,6 +110,24 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.86.0 — 24/12/2026 (Sacasfoot)
+- **Cores**: os painéis azul-marinho viraram cinzas neutros de mesma luminosidade (recolor086.py). A identidade agora é preto, branco e amarelo em todas as telas.
+- **Layout**:
+  - Painéis que ficavam presos em 760 px (Copas, Finanças, Comissão, Diretoria) agora ocupam a largura toda.
+  - As abas de Copas ficaram no mesmo padrão das outras subabas.
+  - Botões pequenos ganharam área mínima de toque.
+- **Celular**:
+  - Menu principal em grade 3×2 com ícone e nome, sempre visível; Salvar e Carreiras ficam numa linha própria.
+  - Subabas quebram linha em vez de esconder opções e o menu deixa de ficar fixo no topo.
+  - Espaço reservado para a barra inferior do site.
+- **Organização**:
+  - Liga › "Brasil" virou "Outras divisões".
+  - A lista duplicada "Outras ligas do mundo" saiu da Liga (agora fica em Competições › Mundo).
+  - Só uma faixa de Táticas salvas por tela.
+  - Texto antigo dizendo que jogo de copa era só simulado foi corrigido.
+- **Fotos**: foto que não abre vira iniciais no mesmo lugar (antes sumia e desalinhava a linha da tabela de Contratos).
+- Testes: checkpoint-086/tests/audit.cjs percorre todas as telas no desktop (1366 px) e no celular (390 px), procurando erros, estouro, listas visíveis e botões pequenos. test070 OK.
+
 ## 0.85.0 — 24/12/2026 (Sacasfoot)
 - **Prêmios com os nomes reais** (pesquisados nas cerimônias de 2025/2026):
   - Bola de Ouro e troféus Kopa, Yashin, Gerd Müller e Johan Cruyff, mais Clube do Ano (France Football).

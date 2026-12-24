@@ -1,0 +1,358 @@
+[
+ [
+  "Elenco",
+  {
+   "over": [],
+   "sel": 1,
+   "small": 0,
+   "btn": 60,
+   "h": 1834,
+   "txt": 1649,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Escalação",
+  {
+   "over": [],
+   "sel": 1,
+   "small": 0,
+   "btn": 60,
+   "h": 1834,
+   "txt": 1649,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Táticas",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 23,
+   "h": 900,
+   "txt": 759,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Jogadores",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 26,
+   "h": 1920,
+   "txt": 2915,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Funções",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 22,
+   "h": 900,
+   "txt": 429,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Análise",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 22,
+   "h": 1279,
+   "txt": 838,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Treino",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 52,
+   "h": 2658,
+   "txt": 2738,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mensagens",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 17,
+   "h": 997,
+   "txt": 647,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 39,
+   "h": 2351,
+   "txt": 2426,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Classificação",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 39,
+   "h": 2351,
+   "txt": 2426,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Rodada",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 21,
+   "h": 2687,
+   "txt": 2963,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Desempenho",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 19,
+   "h": 2317,
+   "txt": 2238,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Outras divisões",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 22,
+   "h": 3325,
+   "txt": 3656,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Copas",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 23,
+   "h": 2248,
+   "txt": 2422,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Prêmios",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 19,
+   "h": 1285,
+   "txt": 1583,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Calendário",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 60,
+   "h": 1466,
+   "txt": 1385,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mundo",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 70,
+   "h": 1493,
+   "txt": 2093,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mercado",
+  {
+   "over": [],
+   "sel": 4,
+   "small": 0,
+   "btn": 132,
+   "h": 2185,
+   "txt": 3090,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Rivais",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 12,
+   "h": 900,
+   "txt": 537,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Clube",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 33,
+   "h": 1664,
+   "txt": 1573,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Contratos",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 42,
+   "h": 2299,
+   "txt": 3084,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Diretoria",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 16,
+   "h": 900,
+   "txt": 606,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Comissão",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 25,
+   "h": 1368,
+   "txt": 1275,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Base",
+  {
+   "over": [
+    "BUTTON.@1393",
+    "BUTTON.@1483",
+    "BUTTON.@1572",
+    "BUTTON.@1661"
+   ],
+   "sel": 1,
+   "small": 0,
+   "btn": 61,
+   "h": 2016,
+   "txt": 1823,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Carreira",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 19,
+   "h": 1164,
+   "txt": 836,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Notícias",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 16,
+   "h": 1703,
+   "txt": 1894,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Seleção",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 17,
+   "h": 933,
+   "txt": 1107,
+   "emp": 0,
+   "undef": null
+  }
+ ]
+]

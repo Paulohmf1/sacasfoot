@@ -1,0 +1,27 @@
+/* 0.86 — layout e organização */
+main .panel{max-width:none}
+/* Copas: abas como as demais subabas */
+.nav068{padding:0!important;background:none!important;border:0!important;margin:12px 0!important}.nav068 h2{display:none}
+.nav068 nav{display:flex;gap:6px;padding:4px;border-radius:14px;background:#1a1a1d;border:1px solid #2e2e33;overflow-x:auto}
+.nav068 nav button{flex:1;min-width:max-content;border:0;background:none;color:#d9d9de;font-weight:700;padding:10px 14px;border-radius:10px}
+.nav068 nav button.active{background:#ffc400;color:#111}
+/* botões pequenos: área mínima de toque */
+.mc085 button,.mm083 button,.ss085 button{min-height:32px}
+.cg085 button{min-height:34px}
+/* tabelas de liga e copas com cabeçalho fixo e linhas mais leves */
+main table th{position:sticky;top:0}
+/* celular */
+@media(max-width:700px){
+ .nav070{position:static}
+ .prim070{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;overflow:visible}
+ .prim070>button{justify-content:center;flex-direction:column;gap:3px;padding:8px 4px!important;font-size:12px!important;min-height:56px}
+ .prim070>button .bd070{position:absolute;margin:0 0 0 34px}
+ .prim070>button{position:relative}
+ .act070{grid-column:1/-1;margin:0;padding:4px 0 0;border-left:0;border-top:1px solid #2a2a2d;justify-content:space-around}
+ .act070 button span{display:inline!important}
+ .sec070{flex-wrap:wrap;overflow:visible}
+ .sub27{flex-wrap:wrap!important;overflow:visible!important}.sub27 button{flex:1 1 auto!important;min-width:0!important;padding:9px 10px!important}
+ .nav068 nav{flex-wrap:wrap}
+ main{padding-bottom:88px}
+}
+.ini086{display:inline-grid!important;place-items:center;background:#2a2a2f;color:#ffc400;font-weight:800;font-size:12px;border-radius:50%}

@@ -1,0 +1,483 @@
+[
+ [
+  "Elenco",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 1,
+   "small": 0,
+   "btn": 62,
+   "h": 2638,
+   "txt": 1677,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Escalação",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 1,
+   "small": 0,
+   "btn": 62,
+   "h": 2638,
+   "txt": 1677,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Táticas",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 23,
+   "h": 1254,
+   "txt": 744,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Jogadores",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 26,
+   "h": 3236,
+   "txt": 2902,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Funções",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 22,
+   "h": 900,
+   "txt": 414,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Elenco>Análise",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 22,
+   "h": 1482,
+   "txt": 823,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Treino",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 52,
+   "h": 4185,
+   "txt": 2713,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mensagens",
+  {
+   "over": [
+    "BUTTON.@460",
+    "svg.[object SVGAnimatedString]@405",
+    "path.[object SVGAnimatedString]@402",
+    "SPAN.@449"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 17,
+   "h": 1617,
+   "txt": 887,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Liga",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 18,
+   "btn": 69,
+   "h": 3669,
+   "txt": 2265,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Classificação",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 18,
+   "btn": 69,
+   "h": 3669,
+   "txt": 2265,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Rodada",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 51,
+   "h": 4367,
+   "txt": 2517,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Desempenho",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 49,
+   "h": 3716,
+   "txt": 2232,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Liga>Brasil",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 52,
+   "h": 5268,
+   "txt": 3656,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Copas",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 23,
+   "h": 3757,
+   "txt": 2452,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Prêmios",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 19,
+   "h": 2629,
+   "txt": 1531,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Calendário",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 12,
+   "btn": 60,
+   "h": 1854,
+   "txt": 1368,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mundo",
+  {
+   "over": [
+    "BUTTON.@479",
+    "svg.[object SVGAnimatedString]@424",
+    "path.[object SVGAnimatedString]@421",
+    "SPAN.@468"
+   ],
+   "sel": 0,
+   "small": 8,
+   "btn": 70,
+   "h": 1959,
+   "txt": 2078,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Mercado",
+  {
+   "over": [
+    "BUTTON.@430",
+    "SPAN.@419",
+    "BUTTON.@531",
+    "svg.[object SVGAnimatedString]@463"
+   ],
+   "sel": 4,
+   "small": 0,
+   "btn": 132,
+   "h": 5262,
+   "txt": 3075,
+   "emp": 1,
+   "undef": null
+  }
+ ],
+ [
+  "Rivais",
+  {
+   "over": [
+    "BUTTON.@430",
+    "SPAN.@419",
+    "BUTTON.@531",
+    "svg.[object SVGAnimatedString]@463"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 12,
+   "h": 910,
+   "txt": 521,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Clube",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 33,
+   "h": 2594,
+   "txt": 1553,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Contratos",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 42,
+   "h": 4384,
+   "txt": 3069,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Diretoria",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 16,
+   "h": 1054,
+   "txt": 591,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Comissão",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 25,
+   "h": 2227,
+   "txt": 1260,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Base",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 1,
+   "small": 0,
+   "btn": 61,
+   "h": 3231,
+   "txt": 1808,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Gestão:Carreira",
+  {
+   "over": [
+    "BUTTON.@435",
+    "SPAN.@424",
+    "SPAN.act070@534",
+    "BUTTON.@490"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 19,
+   "h": 1723,
+   "txt": 821,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Notícias",
+  {
+   "over": [
+    "SPAN.act070@438",
+    "BUTTON.@394",
+    "BUTTON.@438",
+    "svg.[object SVGAnimatedString]@427"
+   ],
+   "sel": 0,
+   "small": 0,
+   "btn": 16,
+   "h": 2751,
+   "txt": 1735,
+   "emp": 0,
+   "undef": null
+  }
+ ],
+ [
+  "Seleção",
+  {
+   "over": [],
+   "sel": 0,
+   "small": 0,
+   "btn": 17,
+   "h": 1693,
+   "txt": 1092,
+   "emp": 0,
+   "undef": null
+  }
+ ]
+]
