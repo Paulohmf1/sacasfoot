@@ -1,3 +1,11 @@
+# 0.74.0 — Sacasfoot: coletiva em tela própria e Notícias refeitas (Claude, 24/12/2026)
+- Coletiva pós-jogo abre sozinha depois da partida (liga ou copa, ao vivo ou simulada), em tela cheia: sala de imprensa 2D com cores e nome do clube, flashes, placar e foto do treinador (PNG enviado pelo usuário, ou iniciais). Pergunta baseada no jogo; 3 respostas que mudam conforme vitória, empate ou derrota, cada uma com a frase dita e o efeito (moral, diretoria, torcida). "Pular coletiva" ou Esc. Não aparece de novo para o mesmo jogo; não sai mais como cartão nas abas. Respeita redução de movimento.
+- A resposta vira notícia com a frase do treinador.
+- Notícias: manchete principal grande, 3 destaques e lista cronológica compacta; filtros Partidas, Mercado, Base, Técnicos, Entrevistas. Placar com escudos dos dois times pelo nome exato do jogo; transferência mostra origem → destino e valor; foto só quando existe foto real (sem quadrados com "?" ou iniciais); sem foto, ícone do tipo de notícia.
+- Escudo errado por nome parecido corrigido ("Fluminense de Feira" não recebe o escudo do Fluminense).
+- Valores "55 cr." nas notícias aparecem em reais.
+- Teste: tests/media074.cjs e test070.
+
 # 0.73.0 — Sacasfoot: Centro de Treinamento (Claude, 24/12/2026)
 - Treino virou uma tela única: condição do elenco, último treino, posições em aprendizado e entrosamento no topo; lista de atletas com plano, OVR/potencial e energia; painel do atleta ao lado (no celular, acima).
 - Planos por posição (2 por posição + Físico e Recuperação): ex. lateral "Lateral defensivo" ou "Ala de apoio", centroavante "Referência" ou "Profundidade". Cada plano evolui só os atributos dele.

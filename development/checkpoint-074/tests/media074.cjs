@@ -1,0 +1,15 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1366,height:900}});let e=[];p.on('pageerror',x=>e.push(x.message));p.on('dialog',d=>d.accept());await p.route('http*://**/*',r=>r.abort());
+await p.goto('file://'+process.argv[2],{waitUntil:'load'});await p.waitForTimeout(1000);
+await p.evaluate(()=>{page='fm';coachDraft059={name:'Paulo Teste',photo:'',pre:false,guide:false};fmNew(0);for(let i=0;fm.round<6&&i<20;i++){document.getElementById('press074')?.remove();press074=null;if(fm.line.length!==11)fmAuto();launchPrep057=true;try{fm.cups16?.pending19?startCup19(true):startLive(true)}finally{launchPrep057=false}};document.getElementById('press074')?.remove();fm.press064=null;go070('Elenco')});
+await p.waitForTimeout(900);const had=await p.evaluate(()=>!!document.getElementById('press074'));await p.screenshot({path:'o/press.png'});
+const before=await p.evaluate(()=>({mor:Math.round(avg(own().map(x=>x.morale7??76))*10)/10,board:fm.conf32?.board}));
+await p.evaluate(()=>answer074(0));await p.waitForTimeout(300);await p.screenshot({path:'o/press2.png'});
+const after=await p.evaluate(()=>({mor:Math.round(avg(own().map(x=>x.morale7??76))*10)/10,board:fm.conf32?.board,key:fm.press064,news:world13().news[0].text}));
+await p.evaluate(()=>{document.getElementById('press074')?.remove();go070('Notícias')});await p.waitForTimeout(400);
+const again=await p.evaluate(()=>!!document.getElementById('press074'));
+await p.screenshot({path:'o/news.png',fullPage:true});
+const fl=await p.evaluate(()=>{const all=allTeams26();return {feira:nameRe074('Fluminense').test('Copinha simulada: Fluminense de Feira é campeão'),flu:nameRe074('Fluminense').test('Thiago Silva · Fluminense → Vasco'),find:find074('Copinha simulada: Fluminense de Feira é campeão da edição',all)?.name||null}});
+await p.setViewportSize({width:390,height:844});await p.evaluate(()=>{fmDraw();scrollTo(0,250)});await p.screenshot({path:'o/news_m.png'});
+console.log({had,before,after,again,fl},e);await b.close()})();
