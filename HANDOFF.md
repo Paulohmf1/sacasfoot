@@ -1,3 +1,7 @@
+
+
+**Decisão atualizada — 24/12/2026:** CS Manager continua ativo, com roadmap próprio e atualizações alternadas com Sacasfoot ou conjuntas quando solicitado. A versão 0.70 prioriza futebol; não descontinuar CS. LoL, Valorant e 3D permanecem suspensos.
+
 # Retomada Claude — planejamento 0.70 (não publicado)
 Leia [HANDOFF_CLAUDE_RETOMADA_0.70.md](HANDOFF_CLAUDE_RETOMADA_0.70.md): feedback confirmado, prioridades P0/P1, referências EA, testes e continuidade. Fonte jogável permanece 0.69.0. Não há alteração executável neste checkpoint.
 
