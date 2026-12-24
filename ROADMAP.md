@@ -1,3 +1,6 @@
+# Retomada Claude — planejamento 0.70 (não publicado)
+Leia [HANDOFF_CLAUDE_RETOMADA_0.70.md](HANDOFF_CLAUDE_RETOMADA_0.70.md): feedback confirmado, prioridades P0/P1, referências EA, testes e continuidade. Fonte jogável permanece 0.69.0. Não há alteração executável neste checkpoint.
+
 # 0.69.0 experimental — Sacasfoot
 [Handoff técnico](HANDOFF_CLAUDE_0.69.md). Desenvolvimento individual, notícias, premiação 2D, rivais, 39 fotos oficiais e 48 escudos offline. CS standalone permanece 0.68.0; não retomar sem orientação de Paulo.
 
