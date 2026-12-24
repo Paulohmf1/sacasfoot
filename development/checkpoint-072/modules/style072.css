@@ -1,0 +1,22 @@
+.chips072{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.chips072.scroll072{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:4px}
+.chips072 button{flex:0 0 auto;background:#18181b;border:1px solid #2f2f34;color:#e9e9ec;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;min-height:32px;white-space:nowrap}
+.chips072 button.on{background:#ffc400;border-color:#ffc400;color:#111}
+.chips072 button:hover:not(.on):not(:disabled){border-color:#ffc400}
+.chips072 button:disabled{opacity:.4;cursor:not-allowed}
+.world072{margin-top:18px;background:#121315;border:1px solid #2a2a2d;border-radius:14px;padding:4px 14px}
+.world072>summary{cursor:pointer;padding:12px 2px;font-weight:700;color:#e9e9ec}
+.world072 .league063{margin:0 0 12px}
+.letters072{background:#121315;border:1px solid #2a2a2d;border-radius:14px;padding:16px;margin-top:16px}
+.letters072 header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}.letters072 h2{margin:0;font-size:18px}.letters072 header span{color:#9fa1a6;font-size:13px}
+.letters072 article{border-left:3px solid #ffc400;background:#18191c;border-radius:10px;padding:10px 12px;margin-top:8px}
+.letters072 article.proposta{border-left-color:#5bd17a}.letters072 article.aviso{border-left-color:#ff6b6b}
+.letters072 small{color:#9fa1a6}.letters072 b{display:block;margin:2px 0;color:#fff}.letters072 p{margin:0;color:#cfd0d4;font-size:14px}
+.sub27{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}.sub27::-webkit-scrollbar{display:none}.sub27 button{flex:0 0 auto}
+@media(max-width:650px){main{padding-bottom:96px!important}.nav070{top:0}.prim070 button{min-height:38px}}
+.marketfilters581:has(.chips072){display:flex!important;flex-direction:column;gap:10px}
+.marketfilters581:has(.chips072) label{display:grid!important;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:10px}
+.marketfilters581:has(.chips072) label:first-child{grid-template-columns:1fr}
+.preflight057 .chips072{margin:0}
+@media(max-width:650px){.marketfilters581:has(.chips072) label{grid-template-columns:1fr;gap:4px}}
+.preflight057 .chips072:not(.scroll072){flex-wrap:wrap;max-width:240px}.preflight057 .chips072.scroll072{flex-wrap:nowrap;max-width:min(100%,560px)}

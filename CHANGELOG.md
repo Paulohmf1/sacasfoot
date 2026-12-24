@@ -1,3 +1,13 @@
+# 0.72.0 — Sacasfoot: correções de layout e organização (Claude, 24/12/2026)
+- Ao vivo: os dois times não ficam mais empilhados (marcação ao lado do gol, afastamento mínimo entre companheiros).
+- Menus suspensos viram botões em Mercado (posição, clube, idade, ordem), Contratos, Base, Elenco e preparação da partida (camisas e esquema). O select continua por baixo, sem mudar a lógica.
+- Liga: seu campeonato primeiro; "Outras ligas do mundo" recolhido no fim; artilharia sem repetição.
+- Clube: sem medidores de diretoria/torcida duplicados; cartas da diretoria e propostas foram para Time › Mensagens; "Moral do elenco" com texto correto; valores de patrocínio sem casas decimais quebradas.
+- Coletiva sai de Elenco e Copas (fica em Notícias até ganhar tela própria na 0.74).
+- Celular: conteúdo não fica mais atrás da barra inferior; sub-abas roláveis sem corte.
+- Título da aba: "Tá de Sacas · versão" (sem "Prévia").
+- Teste: test070 (save 0.69, 18 telas, temporada completa) ok.
+
 # 0.71.0 experimental — CS Manager: rounds reais e economia CS2 (Claude, 24/12/2026)
 [Handoff técnico](HANDOFF_CLAUDE_0.71.md). Branch `claude-071` (inclui a 0.70 do Sacasfoot). Hub e CS standalone em 0.71.0.
 
