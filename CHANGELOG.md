@@ -1,3 +1,12 @@
+# 0.73.0 — Sacasfoot: Centro de Treinamento (Claude, 24/12/2026)
+- Treino virou uma tela única: condição do elenco, último treino, posições em aprendizado e entrosamento no topo; lista de atletas com plano, OVR/potencial e energia; painel do atleta ao lado (no celular, acima).
+- Planos por posição (2 por posição + Físico e Recuperação): ex. lateral "Lateral defensivo" ou "Ala de apoio", centroavante "Referência" ou "Profundidade". Cada plano evolui só os atributos dele.
+- Evolução por idade, potencial, desempenho (nota da temporada), comissão (auxiliar, preparador de goleiros) e carga; teto por atributo de +2 a +8 conforme idade e distância do potencial. Os ganhos valem no motor (encaixe, bola parada, fadiga).
+- Aprender nova posição: semanas pela proximidade tática (vizinha ~8, duas casas ~15, distante ~26; goleiro não), idade e analista; previsão em faixa; ao concluir vira posição sem improviso e chega carta em Mensagens. "Tornar principal" só depois de aprender, sem mudar idade nem atributos.
+- Delegar à comissão: ela escolhe o plano (e recuperação quando a energia cai). Preparação coletiva (carga e foco do grupo) com botões. Histórico recolhido no fim.
+- Sistemas antigos de treino saem da tela (dados preservados no save; foco antigo é ignorado sem apagar).
+- Teste: tests/train073.cjs (lateral treina cruzamento e aprende MD; centroavante treina cabeceio/força) e test070.
+
 # 0.72.0 — Sacasfoot: correções de layout e organização (Claude, 24/12/2026)
 - Ao vivo: os dois times não ficam mais empilhados (marcação ao lado do gol, afastamento mínimo entre companheiros).
 - Menus suspensos viram botões em Mercado (posição, clube, idade, ordem), Contratos, Base, Elenco e preparação da partida (camisas e esquema). O select continua por baixo, sem mudar a lógica.
