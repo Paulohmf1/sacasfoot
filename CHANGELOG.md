@@ -1,3 +1,9 @@
+# 0.78.0 — Sacasfoot: mercado em cartas e negociação de contratos (Claude, 24/12/2026)
+- Mercado: atletas em cartas (OVR e posição no canto, foto, clube com escudo, idade, salário e pedido), cor da borda por nível (ouro 82+, prata 75+, bronze). Busca grande no topo, ordenação em botões e "Filtros" recolhível (posição, clube, idade, só dentro da verba) com contador de filtros ativos. Ficha do atleta fixa ao lado (no celular, acima). Datas da janela e sondagens viraram atalhos compactos.
+- Contratos: nova tela com vencimentos, folha mensal, moral e caixa; lista com salário, tempo restante e papel esperado/prometido; botão "Negociar" em qualquer atleta.
+- Negociação: pedido do empresário calculado por nível no elenco, idade, potencial, tempo de contrato e moral. Você ajusta salário, duração (1–5 temporadas), luvas e papel prometido (Titular, Rotação, Reserva, Promessa). Até 3 rodadas: aceita, contraproposta ou recusa (moral cai e ele só volta a conversar em 5 rodadas). Veteranos preferem contratos longos; prometer papel acima do nível ajuda, abaixo atrapalha.
+- Promessas cobradas a cada 8 rodadas: prometido titular/rotação que joga pouco perde moral e chega carta em Mensagens.
+
 # 0.77.0 — Sacasfoot: coletiva 2, arte das notícias e campeonatos de base (Claude, 24/12/2026)
 - Coletiva: painel ao fundo com escudo e nome do clube, patrocinador master (quando assinado) e marca Tá de Sacas; bancada com patrocinador e clube; foto do treinador corrigida (usa a foto da carreira ou a do clube).
 - Perguntas variam conforme o jogo (vitória, goleada, empate, derrota, derrota pesada). 4 respostas sempre embaralhadas, sem mostrar efeito; sempre há uma resposta que critica publicamente um jogador (derruba moral e forma dele). Efeitos escondidos e variáveis: a mesma linha de resposta pode render coisas diferentes na próxima coletiva (ex.: elogiar o grupo após goleada pode gerar acomodação).

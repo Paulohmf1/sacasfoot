@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']});
+const p=await b.newPage({viewport:{width:1366,height:900}});let e=[];p.on('pageerror',x=>e.push(x.message));p.on('dialog',d=>d.accept());
+await p.goto('file://'+process.argv[2],{waitUntil:'load'});await p.waitForTimeout(1500);
+await p.evaluate(()=>{page='fm';coachDraft059={name:'T',photo:'',pre:false,guide:false};fmNew(0);go070('Mercado')});await p.waitForTimeout(3500);await p.screenshot({path:'o/mk78.png'});
+await p.evaluate(()=>{const c=view.querySelectorAll('.cb078')[2];c.click()});await p.waitForTimeout(2500);await p.screenshot({path:'o/mk78b.png'});
+await p.evaluate(()=>{flt078=true;fmDraw()});await p.waitForTimeout(800);await p.screenshot({path:'o/mk78c.png'});
+await p.evaluate(()=>go070('Gestão:Contratos'));await p.waitForTimeout(2000);await p.screenshot({path:'o/ct78.png'});
+const r=await p.evaluate(()=>{const pl=own().sort((a,b)=>b.skill-a.skill)[0];openNeg078(pl.id);const w0=pl.wage;setNeg078('years',4);setNeg078('wage',-1);sendNeg078();const m1=neg078.msg;neg078.wage=neg078.ask*1.05;sendNeg078();return {w0,w1:pl.wage,term:pl.term7,m1,m2:neg078.msg,promise:pl.promise078}});
+await p.screenshot({path:'o/neg78.png'});
+await p.setViewportSize({width:390,height:844});await p.evaluate(()=>{closeNeg078();go070('Mercado')});await p.waitForTimeout(2500);await p.screenshot({path:'o/mk78m.png'});
+console.log(JSON.stringify(r),e);await b.close()})();
