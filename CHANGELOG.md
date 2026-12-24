@@ -110,6 +110,22 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.85.0 — 24/12/2026 (Sacasfoot)
+- **Prêmios com os nomes reais** (pesquisados nas cerimônias de 2025/2026):
+  - Bola de Ouro e troféus Kopa, Yashin, Gerd Müller e Johan Cruyff, mais Clube do Ano (France Football).
+  - The Best FIFA: jogador, goleiro, técnico, Prêmio Puskás e World 11.
+  - Chuteira de Ouro europeia, Golden Boy e Rei da América.
+  - Prêmios nacionais por país:
+    - Brasil: Bola de Ouro e seleção Bola de Prata (ESPN), Craque do Brasileirão (CBF), revelação, técnico e gol mais bonito.
+    - Inglaterra: Premier League Player of the Season, Golden Boot e Golden Glove.
+    - Espanha: Pichichi e Zamora. Itália: Capocannoniere. Alemanha: Torjägerkanone. França: Trophées UNFP.
+- Os vencedores saem das estatísticas da carreira e o painel mostra parcial durante a temporada.
+- Novo layout com abas (Mundo, Prêmios nacionais, Seleção do ano em campinho, Por competição), foto e escudo dos vencedores e histórico por temporada.
+- O resultado é guardado no arquivo da temporada (fm.awards068[].c085).
+- **Mundo**: lista de ligas mais limpa, com busca por liga, país ou clube, filtro por continente, grupos por país e divisão indicada (1ª/2ª).
+- Correção: soma das estatísticas para os prêmios agora usa os registros brutos (antes a soma podia misturar resumos).
+- Testes: checkpoint-085/tests/test085.cjs; test070 OK.
+
 ## 0.84.0 — 24/12/2026 (Sacasfoot)
 - **Jogar em qualquer liga do mundo**: as 45 ligas carregadas, incluindo as segundas divisões (Championship, 2. Bundesliga, LaLiga 2, Serie B, Ligue 2, Eerste Divisie, Primera Nacional, Liga de Expansión, USL), podem ser escolhidas. Não existe mais "em breve".
 - **Liga com menos de 20 clubes**: completamos com a divisão de baixo quando ela está nos dados. Quando não está, entram clubes reais da divisão de acesso (lista do jogo, aproximada) com elenco gerado. O aviso aparece na escolha.
