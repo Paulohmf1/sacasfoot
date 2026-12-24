@@ -1,7 +1,7 @@
 {
-  "version": "0.61.0",
+  "version": "0.66.0",
   "file": "game.html",
-  "sha256": "e59b44e321b23c1ec25b86e159f62302106259101d494aea4bd54952bd0f90fd",
-  "size": 6864795,
-  "notes": "0.61.0 experimental — retratos oficiais, cenas 2D e IA de partida."
+  "sha256": "666694eabaf94f3daefc833e21b690591daa464c8316ede3acde2ec442fe5afe",
+  "size": 6869405,
+  "notes": "0.66.0 experimental — checkpoints integrados e testados, veja HANDOFF_CLAUDE_0.66.md na branch de origem."
 }
