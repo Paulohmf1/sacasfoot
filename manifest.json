@@ -1,7 +1,7 @@
 {
-  "version": "0.74.0",
+  "version": "0.75.0",
   "file": "game.html",
-  "sha256": "19073f09f94a46b2f41b1ade87b2fabca1cc6a338fdbefc53896331553bb4f1d",
-  "size": 6418038,
-  "notes": "0.74.0 — Sacasfoot: coletiva em tela própria e Notícias refeitas."
+  "sha256": "488cc11074c98409304d7f7e6d56a7d75b382eb7b643ffe58b6ee0ee35d4114d",
+  "size": 6450766,
+  "notes": "0.75.0 — Sacasfoot: 263 fotos novas e fim das fotos quebradas."
 }
