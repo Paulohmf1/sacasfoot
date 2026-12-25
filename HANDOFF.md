@@ -1,3 +1,6 @@
+# 0.92.0 — barra no topo e layout centralizado (Claude, 24/12/2026, publicado)
+Código: development/checkpoint-092 (top092.js/.css). O menu antigo (<aside>) continua no DOM, escondido: os botões da barra nova acionam os dele, para não duplicar a lógica de navegação. Build: `python3 development/checkpoint-092/build.py <pasta com a 0.91>`.
+
 # 0.91.0 — artes próprias do Placar Perfeito e página inicial nova (Claude, 24/12/2026, publicado)
 Código: development/checkpoint-091 (home091.js/.css; o placar continua em checkpoint-090/modules, já editado). Build: `python3 development/checkpoint-091/build.py <pasta com a 0.90>`. Pendência do Paulo: posições específicas no Placar Perfeito (ver MINIGAMES_BACKLOG). Próximo na cadência: Sacasfoot + CS.
 

@@ -110,6 +110,16 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.92.0 — 24/12/2026 (navegação no topo e layout centralizado)
+- O menu lateral (que aparecia por cima do conteúdo) e a barra fixa no rodapé do celular foram removidos. Agora há uma barra fina no topo: marca, Início, Carreira, Saves, Como jogar, Atualizações e Compartilhar. No celular, um botão ☰ abre a lista e ela fecha ao escolher, tocar fora ou apertar Esc.
+- O conteúdo fica centralizado (largura máxima de 1240 px). Antes ficava encostado à esquerda e sobrava espaço vazio à direita em telas largas.
+- A aba ativa acompanha a tela: dentro do Sacasfoot, do CS ou de um minigame, fica marcada "Carreira".
+- Página Carreira: "Football Manager" virou "Sacasfoot", com descrições corretas.
+- Listas com mais de 12 opções em faixa de rolagem (como os 32 grupos da Copinha) viraram um seletor ‹ Grupo N de 32 ›.
+- Notícias no celular: o escudo do adversário não fica mais cortado.
+- CS Manager › Seus saves: botões alinhados.
+- Revisão: auditoria de todas as telas e subabas da carreira em 1366 px e 390 px, sem erros; regressão test070 OK.
+
 ## 0.91.0 — 24/12/2026 (artes próprias e página inicial nova)
 - **Placar Perfeito**: as figurinhas creme com faixa colorida (parecidas com as do 7a0) viraram cartões próprios, escuros, com ícone por tipo de competição (troféu, estrela, escudo, globo, tabela), meta em vitórias seguidas, barra do seu melhor resultado e selo de status (Em disputa, Falta no seu álbum, Melhor: X de N, Você foi campeão, Placar perfeito). A abertura e o topo da configuração seguem o mesmo visual.
 - **Página inicial refeita**: chamada principal com o botão de jogar ou continuar, e um painel da carreira atual (escudo, temporada, posição, pontos e rodada). Abaixo, os dois jogos lado a lado (Sacasfoot e CS Manager, cada um com Jogar e Baixar .exe), os minigames em cartões com capa (placar luminoso próprio no Placar Perfeito), o download para Windows num bloco compacto e um rodapé com versão, Saves e Dados e fontes. No aplicativo de Windows, os botões de download não aparecem.
