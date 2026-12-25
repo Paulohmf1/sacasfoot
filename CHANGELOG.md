@@ -1,3 +1,16 @@
+# 1.1.0 — Leilão refeito do zero (Claude, 25/12/2026)
+Mecânica da referência (100pracada), visual e código próprios; por liga, só elencos atuais (Brasileirão Série A, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga Argentina).
+- Sala: campeonato, 5 ou 11 em campo, pontos corridos / mata-mata / os dois, pênaltis 3 ou 5, 1–15 bots, jogadores por técnico (5–14 no 5 em campo; 11–22 no 11), mercado sim/não, overall à mostra ou escondido, formação.
+- Leilão ao vivo: R$ 100 por técnico, 10 s por jogador, lance no fim devolve 3 s ("Dou-lhe uma… duas… três"), relógio em anel, histórico de lances, campo do seu time sendo montado, adversários com vagas e dinheiro. Lance digitado + atalhos +1/+5/+10/Tudo/Passar (teclas 1, 2, 3, T, P). Teto de lance guarda R$ 1 por vaga aberta. Bots dão lances em tempo real conforme necessidade e valor.
+- Fim do leilão: vagas vazias completadas de graça com sobras.
+- Mercado (opcional): 3 rodadas de 3 leilões simultâneos de 30 s; você escolhe quem sai do seu time em cada card.
+- Escalação: troca por toque, formação e estilo (defensivo/equilibrado/ofensivo).
+- Campeonato: tabela, mata-mata com pênaltis, seu jogo ao vivo (1×/2×/4×) com troca de estilo durante a partida; demais jogos simulados.
+- Final: campeão, "Quem gastou melhor", "Pechincha do leilão", tabela e os times de todos. Recordes por liga mantidos (mesma chave sacas.leilao100, mesmo formato).
+- Correção: o painel lateral (resumo da sala, tabela do campeonato) usava <aside>, escondido pela barra do topo da 0.92; virou div.
+- Equilíbrio do placar: gols esperados com teto/piso (evita goleadas absurdas de time incompleto).
+Testes: development/checkpoint-110/tests/lei110.cjs (relógio simulado: leilão completo com lances, mercado, campeonato até o fim em 5 e 11 em campo, desktop e celular; sem erros) e fbmx110.cjs; regressão 0.70 (save 0.69), 0.91, 0.93, 0.94, 0.96, 0.97, 0.98, csaudit100 aprovados. Fotos ESPN não testadas offline (o sandbox não acessa a CDN). Pendente: leilão online com amigos; tema claro.
+
 # 0.81.0 — Sacasfoot: correções do feedback de 24/12 (Claude)
 - Menu lateral não abre mais sozinho ao passar o mouse na borda; só pelo ☰.
 - Bolinha azul atrás de nomes (clube no cabeçalho, "André Ramalho" no elenco e nos contratos) removida: era um estilo de foto reserva aplicado ao texto vizinho de toda foto.

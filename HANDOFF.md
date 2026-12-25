@@ -1,3 +1,6 @@
+# 1.1.0 — Leilão refeito (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-110/build.py <pasta com a 1.0.0>` (troca o bloco `<script>/* leilao100 */` por modules/leilao110.js + lei110.css). API window.s100 inclui ajudantes de teste (_t, _mk, _lv, st, skipAuction, skipMarket). CS: sem mudanças de motor nesta versão; Paulo aceitou deixar a próxima grande atualização do CS (e o CS.exe) para depois, com os mapas marcados junto com ele. Não usar <aside> em telas novas (top092 esconde).
+
 # 1.0.0 — grande atualização (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-100/build.py <pasta com a 0.99.1>`. Módulos: fb100 (relatos), cs100 (KF100 ícones, MAPX100 dados de mapa, mapx100 editor), leilao_src.js (substitui o bloco do leilão), sf100 (faixa 1.0 e CSS), clubs100.json (nomes curtos). Patches no motor do CS: lista CS em build.py (grid expõe w/h/ox/oy/floor; duelos usam MAPX100; attack registra wpn100/hs100/as100/wb100). Relatos: D1 tadesacas, tabela feedback (ler com `SELECT id,created,kind,game,screen,text FROM feedback ORDER BY id DESC`). Dados oficiais de mapa: preencher window.MAPX_OFFICIAL100 com o que o Paulo enviar pelo editor (texto "MAPA X | cover:... | vara:... | cego:...", índices em base 36). CS.exe (branch cs-game 0.71) não recebeu a 1.0: precisa de aprovação do Paulo.
 
