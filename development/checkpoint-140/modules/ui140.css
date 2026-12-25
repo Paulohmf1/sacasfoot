@@ -1,0 +1,20 @@
+/* 1.4 — acabamento do site e dos minigames: tipografia de verdade (Barlow 400–800, títulos em Barlow Condensed), sem negrito sintético,
+   botões com transição e foco visível, e tema claro/escuro (html[data-tema]). Só vale no site e nos minigames (html.mg140) e na barra do topo. */
+html.mg140 body,.bar92{font-family:'Barlow',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+html.mg140 body :where(button,input,textarea,select){font-family:inherit}
+html.mg140 body :where(h1,h2,h3,.lg090,.nt110,.tm110 strong,.go089,.mh110 span,.lvh110 strong,.rs110>b,.ah110 b,.on110c){font-family:'Barlow Condensed','Barlow',sans-serif;letter-spacing:.01em}
+html.mg140 body :where(.nt110,.tm110 strong,.mkt110 strong,.oph110 span,.mh110 span,.lvh110 strong,.sp110 strong){font-variant-numeric:tabular-nums}
+html.mg140 body :where(button){transition:background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease,transform .08s ease}
+html.mg140 body :where(button:not(:disabled):active){transform:translateY(1px)}
+html.mg140 body :where(button:focus-visible,input:focus-visible){outline:2px solid #ffc400;outline-offset:2px}
+html.mg140 body :where(img){image-rendering:auto}
+.th140{display:inline-grid;place-items:center;width:38px;height:38px;min-height:0;padding:0;border-radius:10px;font-size:17px;line-height:1}
+html:not(.mg140) .th140{display:none}
+/* tema claro: superfícies, textos e linhas viram variáveis (o build troca as cores fixas dos módulos por var(--…, cor escura)) */
+html.mg140[data-tema=claro]{color-scheme:light;--s0:#f3f2ee;--s1:#ffffff;--s2:#f7f6f2;--s3:#ebe9e3;--line:#dbd8cf;--tx:#141416;--mut:#54545c;--mut2:#6c6c74;--act:#946800;--act2:#7a5600;--acbg:#fff0bd;--ok:#15803d;--bg:#f3f2ee}
+html.mg140[data-tema=claro] body{background:#f3f2ee;color:#141416}
+:where(html.mg140[data-tema=claro]) button{background:#fff;color:#141416;border:1px solid #dbd8cf}
+:where(html.mg140[data-tema=claro]) button:hover{border-color:#c9a000}
+:where(html.mg140[data-tema=claro]) :is(input,textarea){background:#fff;color:#141416;border-color:#cfccc2}
+html.mg140[data-tema=claro] .bar92{background:#ffffffee;border-color:#e2dfd6}
+html.mg140[data-tema=claro] body :where(.pt089,.lp110){color:#fff}

@@ -8,6 +8,16 @@ const WC=PP90.wc.cups,CL=PP90.cl,KEY='sacas.placar090',OLD='sacas.sonhos089';
 const ACC_G={GOL:'G',LD:'D',ZAG:'D',LE:'D',VOL:'DM',MC:'M',MEI:'MF',MD:'M',ME:'M',PD:'FM',PE:'FM',CA:'F'};
 const POS={GOL:'G',LD:'D',ZAG:'D',LE:'D',VOL:'M',MC:'M',MEI:'M',MD:'M',ME:'M',PD:'F',CA:'F',PE:'F'};
 const FORMS={'4-3-3':['GOL','LD','ZAG','ZAG','LE','VOL','MC','MEI','PD','CA','PE'],'4-4-2':['GOL','LD','ZAG','ZAG','LE','MD','VOL','MC','ME','CA','CA'],'4-2-3-1':['GOL','LD','ZAG','ZAG','LE','VOL','VOL','MD','MEI','ME','CA'],'4-2-4':['GOL','LD','ZAG','ZAG','LE','VOL','MC','PD','CA','CA','PE'],'3-5-2':['GOL','ZAG','ZAG','ZAG','MD','VOL','MC','MEI','ME','CA','CA'],'5-3-2':['GOL','LD','ZAG','ZAG','ZAG','LE','VOL','MC','MEI','CA','CA'],'4-5-1':['GOL','LD','ZAG','ZAG','LE','MD','VOL','MC','MEI','ME','CA'],'3-4-3':['GOL','ZAG','ZAG','ZAG','MD','VOL','MC','ME','PD','CA','PE']};
+/* 1.4: o estilo muda as funções, não só a altura das linhas (pedido do Paulo): defensivo ganha volante, ofensivo troca volante por meia/ponta. */
+const VAR={'4-3-3':{Defensivo:['GOL','LD','ZAG','ZAG','LE','VOL','VOL','MEI','PD','CA','PE'],Ofensivo:['GOL','LD','ZAG','ZAG','LE','VOL','MEI','MEI','PD','CA','PE']},
+ '4-4-2':{Defensivo:['GOL','LD','ZAG','ZAG','LE','MD','VOL','VOL','ME','CA','CA'],Ofensivo:['GOL','LD','ZAG','ZAG','LE','MD','MC','MEI','ME','CA','CA']},
+ '4-2-3-1':{Defensivo:['GOL','LD','ZAG','ZAG','LE','VOL','VOL','MD','MC','ME','CA'],Ofensivo:['GOL','LD','ZAG','ZAG','LE','VOL','MC','PD','MEI','PE','CA']},
+ '4-2-4':{Defensivo:['GOL','LD','ZAG','ZAG','LE','VOL','VOL','PD','CA','CA','PE'],Ofensivo:['GOL','LD','ZAG','ZAG','LE','MC','MEI','PD','CA','CA','PE']},
+ '3-5-2':{Defensivo:['GOL','ZAG','ZAG','ZAG','MD','VOL','VOL','MC','ME','CA','CA'],Ofensivo:['GOL','ZAG','ZAG','ZAG','MD','VOL','MEI','MEI','ME','CA','CA']},
+ '5-3-2':{Defensivo:['GOL','LD','ZAG','ZAG','ZAG','LE','VOL','VOL','MC','CA','CA'],Ofensivo:['GOL','LD','ZAG','ZAG','ZAG','LE','VOL','MEI','MEI','CA','CA']},
+ '4-5-1':{Defensivo:['GOL','LD','ZAG','ZAG','LE','MD','VOL','VOL','MC','ME','CA'],Ofensivo:['GOL','LD','ZAG','ZAG','LE','PD','VOL','MC','MEI','PE','CA']},
+ '3-4-3':{Defensivo:['GOL','ZAG','ZAG','ZAG','MD','VOL','VOL','ME','PD','CA','PE'],Ofensivo:['GOL','ZAG','ZAG','ZAG','MD','MC','MEI','ME','PD','CA','PE']}};
+const FS=(form,style)=>(VAR[form]&&VAR[form][style])||FORMS[form];
 const ROWY={GOL:90,LD:70,ZAG:76,LE:70,VOL:62,MC:48,MD:45,ME:45,MEI:34,PD:19,PE:19,CA:12},SIDE={LE:12,ME:12,PE:16,LD:88,MD:88,PD:84};
 const DIFF={facil:['Fácil',5],normal:['Normal',3],dificil:['Difícil',1]};
 const COMPS=[
@@ -46,7 +56,7 @@ function loadA(){try{A=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}i
 function save(){if(!A)loadA();A.run=S;try{localStorage.setItem(KEY,JSON.stringify({...A,run:null}))}catch(e){}}
 function newRun(ck,o){const c=comp(ck);return {ck,mode:o.mode,diff:o.diff,form:o.form,style:o.style,daily:o.daily||null,rerolls:DIFF[o.diff][1],roll:null,xi:Array(11).fill(null),sel:null,mv:null,phase:'draft',res:[],speed:c.fmt==='L'?'rapido':'normal',calls:0}}
 function rngFor(){if(S.daily){const r=mul(hash('pp'+S.daily+'#'+S.calls));S.calls++;return r}return Math.random}
-const slots=()=>FORMS[S.form];
+const slots=()=>FS(S.form,S.style);
 function openFor(p){return slots().map((s,k)=>!S.xi[k]&&fits(s,p)?k:-1).filter(k=>k>=0)}
 function used(p,u){return S.xi.some(x=>x&&x.n===p.n)}
 function okU(u){const t=team(u);return t.players.some(p=>!used(p,t)&&openFor(p).length)}
@@ -60,7 +70,7 @@ function cur(){return S.roll?team(S.roll):null}
 function choose(i){const t=cur(),p=t.players[i];if(!p||used(p,t))return;const op=openFor(p);if(!op.length)return;if(op.length===1)return place(op[0],i);S.sel=i;draw()}
 function place(k,i){i=i??S.sel;const t=cur(),p=t.players[i];if(!p||S.xi[k]||!fits(slots()[k],p))return;S.xi[k]={no:p.no,g:p.g,n:p.n,r:p.r,s:p.s,ok:p.ok,y:t.y,t:t.name,f:t.flag,src:t.src};S.sel=null;S.roll=null;save();draw()}
 function move(k){if(S.phase!=='draft')return;if(S.mv==null){if(S.xi[k])S.mv=k}else{const a=S.mv,b=k,F=slots(),pa=S.xi[a],pb=S.xi[b];if(a!==b&&fits(F[b],pa)&&(!pb||fits(F[a],pb))){S.xi[b]=pa;S.xi[a]=pb}S.mv=null}save();draw()}
-function setForm(v){const old=S.xi.filter(Boolean),nx=Array(11).fill(null),F=FORMS[v];for(const p of old){let k=F.findIndex((s,j)=>!nx[j]&&fits(s,p));if(k<0)k=F.findIndex((s,j)=>!nx[j]&&(s==='GOL')===(p.g==='G'));if(k>=0)nx[k]=p}S.xi=nx;S.form=v}
+function setForm(v){const old=S.xi.filter(Boolean),nx=Array(11).fill(null),F=FS(v,S.style);for(const p of old){let k=F.findIndex((s,j)=>!nx[j]&&fits(s,p));if(k<0)k=F.findIndex((s,j)=>!nx[j]&&(s==='GOL')===(p.g==='G'));if(k>=0)nx[k]=p}S.xi=nx;S.form=v}
 function box(){const xi=S.xi.filter(Boolean),F=slots(),avg=a=>a.length?Math.round(a.reduce((x,y)=>x+y,0)/a.length):0;
  const att=S.xi.map((p,k)=>p&&'MF'.includes(POS[F[k]])?p.r:null).filter(x=>x!=null),def=S.xi.map((p,k)=>p&&('GD'.includes(POS[F[k]])||F[k]==='VOL')?p.r:null).filter(x=>x!=null);
  return {ovr:avg(xi.map(p=>p.r)),att:avg(att),def:avg(def),n:xi.length}}
@@ -140,10 +150,10 @@ const LAY={'4-3-3':[[50,90],[84,71],[62,75],[38,75],[16,71],[50,58],[31,45],[69,
  '4-5-1':[[50,90],[84,71],[62,75],[38,75],[16,71],[86,44],[50,58],[33,46],[67,40],[14,44],[50,16]],
  '3-4-3':[[50,90],[73,74],[50,76],[27,74],[86,48],[38,52],[62,52],[14,48],[82,22],[50,16],[18,22]]};
 const SHIFT={Defensivo:5,Equilibrado:0,Ofensivo:-5};
-function posOf(F,style){const key=Object.keys(FORMS).find(k=>FORMS[k]===F)||S?.form,L=LAY[key]||LAY['4-3-3'],d=SHIFT[style]||0;
+function posOf(F,style){const key=Object.keys(FORMS).find(k=>FORMS[k]===F||Object.values(VAR[k]||{}).includes(F))||S?.form,L=LAY[key]||LAY['4-3-3'],d=SHIFT[style]||0;
  return L.map(([x,y],k)=>k===0?[x,y]:[x,Math.max(10,Math.min(80,y+d*(y>65?.5:1)))])}
 const MARK='<svg class="mk091" viewBox="0 0 68 90" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#ffffff38" stroke-width=".45"><rect x="2" y="2" width="64" height="86" rx="1"/><path d="M2 45h64"/><circle cx="34" cy="45" r="8.5"/><rect x="17" y="2" width="34" height="13"/><rect x="25.5" y="2" width="17" height="5"/><rect x="17" y="75" width="34" height="13"/><rect x="25.5" y="83" width="17" height="5"/><path d="M28 15a7 7 0 0 0 12 0M28 75a7 7 0 0 1 12 0"/></g><circle cx="34" cy="45" r=".7" fill="#ffffff55"/></svg>';
-function board91(form,style){const F=FORMS[form],pos=posOf(F,style),tag=style==='Ofensivo'?'Linhas adiantadas':style==='Defensivo'?'Linhas recuadas':'Linhas no meio';
+function board91(form,style){const F=FS(form,style),pos=posOf(F,style),tag=style==='Ofensivo'?'Linhas adiantadas · meias no lugar de volante':style==='Defensivo'?'Linhas recuadas · volante a mais':'Linhas no meio';
  return '<div class="bd091"><div class="bdh091"><b>'+form+'</b><span>'+style+'</span></div><div class="pt089 pv091">'+MARK+F.map((s,k)=>'<span class="dt091" style="left:'+pos[k][0]+'%;top:'+pos[k][1]+'%">'+s+'</span>').join('')+'</div><p class="bdf091">'+tag+' · o campo do rascunho segue esta formação</p></div>'}
 function gnote(){if(S.ck!=='copa48')return '<p class="gn091">Os 2 primeiros avançam às oitavas.</p>';return '<p class="gn091">Os 2 primeiros e os 8 melhores terceiros (de 12 grupos) avançam aos 16 avos.'+(S.third===true?' <b>Você passou entre os melhores terceiros.</b>':S.third===false?' <b>Seu 3º lugar não bastou.</b>':'')+'</p>'+(S.thirds?'<div class="th097"><small>RANKING DOS TERCEIROS · 8 AVANÇAM</small>'+tableHtml(S.thirds.map(t=>({...t,name:(t.q?'✓ ':'✗ ')+t.name})),[['P','p'],['SG','sg']])+'</div>':'')}
 function pitch(){const F=slots(),pos=posOf(F,S.style);
@@ -174,13 +184,13 @@ function draw(){if(page!=='s89')return;if(VIEW==='lobby'){view.innerHTML=lobby()
   (L?leagueGrid()+(S.phase==='sim'&&S.shown<S.res.length?matchHtml(S.res[S.shown],S.shown):'')+(S.phase==='done'?tableHtml(S.table,[['P','p'],['V','w'],['E','d'],['D','l'],['SG','sg']]):''):
    S.res.slice(0,S.phase==='done'?S.res.length:S.shown+1).map((m,i)=>(i===3&&S.group&&(S.phase==='done'||S.shown>=3)?'<div class="gp090"><small>GRUPO</small>'+tableHtml(S.group,[['P','p'],['SG','sg']])+gnote()+'</div>':'')+matchHtml(m,i)).join('')+(S.phase==='done'&&S.res.length===3&&S.group?'<div class="gp090"><small>GRUPO</small>'+tableHtml(S.group,[['P','p'],['SG','sg']])+gnote()+'</div>':''))+
   (S.phase==='done'?cardHtml():'')+'</div></section>'}}
-window.PPK={FORMS,posOf,MARK,board91,fits,strength,game,pick:a=>a[Math.floor(Math.random()*a.length)],tableHtml,ico91,ACC_G,POS,esc:s=>esc(s)};
+window.PPK={FORMS,FS,VAR,posOf,MARK,board91,fits,strength,game,pick:a=>a[Math.floor(Math.random()*a.length)],tableHtml,ico91,ACC_G,POS,esc:s=>esc(s)};
 window.s89={open(){try{stop()}catch(e){}loadA();page='s89';VIEW='lobby';document.querySelectorAll('[data-page]').forEach(b=>b.classList.remove('active'));scrollTo(0,0);draw()},
  lobby(){clearInterval(TIMER);VIEW='lobby';draw();scrollTo(0,0)},resume(){S=A.run;if(S.phase==='sim')finish();VIEW='game';draw()},
  setup(k,daily){SETUP={ck:k,mode:'classic',diff:'normal',form:'4-3-3',style:'Equilibrado',daily:daily||null};VIEW='setup';draw();scrollTo(0,0)},
  daily(){const d=today();if(A.daily[d])return toast('Você já jogou o desafio de hoje.');s89.setup('copa48',d)},
  so(k,v){SETUP[k]=v;draw()},start(){S=newRun(SETUP.ck,SETUP);if(S.daily&&!A.daily[S.daily])A.daily[S.daily]={started:1};VIEW='game';save();draw();scrollTo(0,0)},
- roll,choose,place,move,form(v){setForm(v);save();draw()},style(v){S.style=v;save();draw()},sortT(){S.sort=!S.sort;draw()},
+ roll,choose,place,move,form(v){setForm(v);save();draw()},style(v){S.style=v;if(S.xi)setForm(S.form);save();draw()},sortT(){S.sort=!S.sort;draw()},
  sim:simulate,share,speed(v){S.speed=v;save();if(S.phase==='sim')reveal();draw()},exit(){clearInterval(TIMER);page='home';render()}};
 })();
 /* entrada na página inicial */

@@ -3,3 +3,4 @@ dist/
 out/
 development/*/.code
 development/checkpoint-090/research/clubs_raw.json
+development/checkpoint-*/output/

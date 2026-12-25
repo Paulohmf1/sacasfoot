@@ -20,21 +20,21 @@ export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('
  return J({error:'não encontrado'},404,o)}};
 
 /* ---------- jogos ---------- */
-const GAMES={leilao:null};
+const GAMES={leilao:true,rastro:true};
 const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)],avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0;
 const BOTN=['Bot Catimba','Bot Chapéu','Bot Caneta','Bot Lençol','Bot Trivela','Bot Elástico','Bot Carretilha','Bot Pedalada','Bot Letra','Bot Cavadinha','Bot Rabona','Bot Bicicleta','Bot Peixinho','Bot Voleio','Bot Folha Seca','Bot Lambreta','Bot Chaleira','Bot Drible da Vaca','Bot Gaúcha'];
 const MINT={liga:4,ambos:6,mata:2},MAXT=20;
 
 export class Sala extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.socks=new Map();this.S=null;this.timer=null;this.ready=ctx.blockConcurrencyWhile(async()=>{this.S=await ctx.storage.get('S')||null})}
- async criar(jogo,code){await this.ready;if(this.S)return {ok:false};this.S={jogo,code,created:Date.now(),phase:'lobby',host:null,people:[],cfg:{league:'bra',size:5,format:'ambos',bots:5,market:'sim',overall:'show'},parts:[],v:0};await this.save();await this.ctx.storage.setAlarm(Date.now()+6*3600e3);return {ok:true}}
+ async criar(jogo,code){await this.ready;if(this.S)return {ok:false};this.S={jogo,code,created:Date.now(),phase:'lobby',host:null,people:[],cfg:jogo==='rastro'?{lvl:'facil'}:{league:'bra',size:5,format:'ambos',bots:5,market:'sim',overall:'show'},parts:[],v:0};await this.save();await this.ctx.storage.setAlarm(Date.now()+6*3600e3);return {ok:true}}
  async info(){await this.ready;const S=this.S;if(!S)return {exists:false};return {exists:true,jogo:S.jogo,phase:S.phase,people:S.people.length,cfg:S.cfg}}
  async alarm(){/* salas somem 6 h depois de criadas */for(const ws of this.socks.keys()){try{ws.close(1000,'sala encerrada')}catch{}}this.S=null;await this.ctx.storage.deleteAll()}
  async save(){if(this.S)await this.ctx.storage.put('S',this.S)}
  async fetch(req){await this.ready;const u=new URL(req.url),S=this.S;if(!S)return new Response('sala não existe',{status:404});
   const pid=(u.searchParams.get('pid')||'').slice(0,40),nome=(u.searchParams.get('nome')||'Técnico').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';if(!/^[a-z0-9-]{8,40}$/i.test(pid))return new Response('pid inválido',{status:400});
   let me=S.people.find(p=>p.pid===pid);
-  if(!me){if(S.phase!=='lobby')return new Response('a sala já começou',{status:409});if(S.people.length>=MAXT)return new Response('sala cheia',{status:409});me={pid,nome,seat:null};S.people.push(me);if(!S.host)S.host=pid}
+  if(!me){if(S.phase!=='lobby')return new Response('a sala já começou',{status:409});if(S.people.length>=(S.jogo==='rastro'?2:MAXT))return new Response('sala cheia',{status:409});me={pid,nome,seat:null};S.people.push(me);if(!S.host)S.host=pid}
   else me.nome=nome;
   const [c,s]=Object.values(new WebSocketPair());s.accept();this.socks.set(s,pid);me.on=true;me.away=false;
   s.addEventListener('message',e=>{try{if(typeof e.data!=='string'||e.data.length>300000)return;this.onMsg(pid,JSON.parse(e.data))}catch(err){this.send(s,{t:'erro',msg:String(err.message||err).slice(0,200)})}});
@@ -43,12 +43,12 @@ export class Sala extends DurableObject{
   this.push();return new Response(null,{status:101,webSocket:c})}
  send(ws,o){try{ws.send(JSON.stringify(o))}catch{}}
  /* estado para cada um: o lote vem com relógio do servidor */
- view(pid){const S=this.S;return {t:'st',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,seat:p.seat,ready:!!p.ready})),
+ view(pid){const S=this.S;if(S.jogo==='rastro')return this.rView(pid);return {t:'st',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,seat:p.seat,ready:!!p.ready})),
   parts:S.parts,lot:S.lot?{...S.lot,out:[...(S.lot.out||[])],vals:undefined,bp:undefined}:null,li:S.li||0,mkt:S.mkt||[],deals:(S.deals||[]).slice(0,12),offers:(S.offers||[]).filter(o=>o.to===pid||o.from===pid),
   rounds:S.rounds||[],ri:S.ri||0,alive:S.alive||null,champ:S.champ??null,best:S.best??null,steal:S.steal||null,v:++S.v}}
  push(){const S=this.S;if(!S)return;for(const [ws,pid] of this.socks)this.send(ws,this.view(pid));this.dirty=true;if(!this.saving){this.saving=setTimeout(()=>{this.saving=null;this.save()},1500)}}
  seatOf(pid){return this.S.parts.findIndex(p=>p.pid===pid)}
- onMsg(pid,m){const S=this.S,isHost=S.host===pid,si=this.seatOf(pid),P=S.parts[si];
+ onMsg(pid,m){const S=this.S;if(S.jogo==='rastro')return this.rMsg(pid,m);const isHost=S.host===pid,si=this.seatOf(pid),P=S.parts[si];
   switch(m.t){
   case 'cfg':if(!isHost||S.phase!=='lobby')return;{const c=S.cfg,n=m.cfg||{};if(['bra','eng.1','esp.1','ita.1','ger.1','fra.1','arg.1'].includes(n.league))c.league=n.league;if([5,11].includes(n.size))c.size=n.size;if(MINT[n.format])c.format=n.format;if(['sim','nao'].includes(n.market))c.market=n.market;if(['show','hide'].includes(n.overall))c.overall=n.overall;
    const humans=S.people.length;c.bots=Math.max(0,Math.min(MAXT-humans,Math.round(+n.bots||0)));if(humans+c.bots<MINT[c.format])c.bots=MINT[c.format]-humans;this.push();return}
@@ -79,7 +79,8 @@ export class Sala extends DurableObject{
   const fk=Object.keys(S.forms);if(!fk.length)throw new Error('formações inválidas');
   S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);
   const names=BOTN.slice().sort(()=>Math.random()-.5);
-  S.parts=[...S.people.map(p=>({pid:p.pid,name:p.nome,budget:100,form:S.forms[p.form]?p.form:fk[0],xi:[],style:'Equilibrado',taste:1,idle:0})),...Array.from({length:c.bots},(_,i)=>({bot:1,name:names[i%names.length],budget:100,form:pick(fk),xi:[],taste:.85+Math.random()*.3,kind:pick(['craque','equilibrado','equilibrado','economico']),style:pick(['Defensivo','Equilibrado','Equilibrado','Ofensivo'])}))];
+  const pf=f=>S.forms[f]?f:S.forms[f+'|Equilibrado']?f+'|Equilibrado':fk[0],sty=f=>String(f).split('|')[1]||pick(['Defensivo','Equilibrado','Equilibrado','Ofensivo']);
+  S.parts=[...S.people.map(p=>({pid:p.pid,name:p.nome,budget:100,form:pf(p.form),xi:[],style:'Equilibrado',taste:1,idle:0})),...Array.from({length:c.bots},(_,i)=>{const f=pick(fk);return {bot:1,name:names[i%names.length],budget:100,form:f,xi:[],taste:.85+Math.random()*.3,kind:pick(['craque','equilibrado','equilibrado','economico']),style:sty(f)}})];
   S.parts.forEach(pt=>pt.xi=Array(this.slots(pt).length).fill(null));S.people.forEach((p,i)=>{p.seat=i;p.ready=false});
   S.phase='auction';S.li=0;this.nextLot();clearInterval(this.timer);this.timer=setInterval(()=>this.tick(),250)}
  nextLot(){const S=this.S;if(S.li>=S.lots.length||S.parts.every(pt=>!this.left(pt)))return this.endAuction();
@@ -149,5 +150,36 @@ export class Sala extends DurableObject{
   R.done=true;S.ri++;this.push()}
  finish(){const S=this.S;clearInterval(this.timer);this.timer=null;S.phase='done';const eff=S.parts.map((pt,i)=>({i,v:this.str(pt).ovr/Math.max(1,100-pt.budget)})).sort((a,b)=>b.v-a.v);S.best=eff[0].i;
   S.steal=S.parts.flatMap((pt,i)=>pt.xi.filter(Boolean).map(x=>({n:x.n,r:x.r,paid:x.paid,by:i}))).sort((a,b)=>(b.r/Math.max(1,b.paid))-(a.r/Math.max(1,a.paid)))[0]||null;this.push();this.save()}
+ /* ---------- Rastro: quem é o jogador pelos clubes, 1x1, primeiro a 5 ---------- */
+ async rDB(){if(RDB)return RDB;for(const b of ['portal','claude-140']){try{const r=await fetch('https://raw.githubusercontent.com/Paulohmf1/sacasfoot/'+b+'/hosting/salas/rastro.json',{cf:{cacheTtl:600}});if(r.ok){RDB=await r.json();return RDB}}catch(e){}}throw new Error('banco do Rastro indisponível')}
+ rView(pid){const S=this.S,R=S.r,cur=R?.cur,DB=RDB,step=cur?cur.step:-1;
+  const clubs=cur&&DB?DB.players[cur.pi][6].slice(0,cur.done?99:step+1).map((c,k)=>[...DB.clubs[c],DB.players[cur.pi][7][k]]):[];
+  const ans=cur&&cur.done&&DB?{n:DB.players[cur.pi][0],img:DB.players[cur.pi][5],pos:DB.players[cur.pi][3],c:DB.players[cur.pi][4]}:null;
+  return {t:'st',jogo:'rastro',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,ready:!!p.ready})),
+   pts:R?R.pts:{},goal:5,round:R?R.n:0,cur:cur?{step,end:cur.end,done:!!cur.done,clubs,more:!cur.done&&step+1<DB.players[cur.pi][6].length,ans,res:cur.res||null,
+    g:Object.fromEntries(Object.entries(cur.g).map(([k,v])=>[k,k===pid||cur.stepDone?v:{hid:1}])),hist:cur.hist}:null,winner:R?.winner||null,v:++S.v}}
+ rNorm(s){return String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/-/g,' ').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
+ rMsg(pid,m){const S=this.S,isHost=S.host===pid;
+  switch(m.t){
+  case 'cfg':if(!isHost||S.phase!=='lobby')return;if(['facil','medio','dificil'].includes(m.cfg?.lvl))S.cfg.lvl=m.cfg.lvl;this.push();return;
+  case 'nome':{const p=S.people.find(x=>x.pid===pid);if(p)p.nome=String(m.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||p.nome;this.push();return}
+  case 'start':if(!isHost||(S.phase!=='lobby'&&S.phase!=='over'))return;if(S.people.length<2){this.tellPid(pid,'Espere o outro jogador entrar na sala.');return}return this.rStart();
+  case 'guess':return this.rGuess(pid,m.txt);
+  case 'ping':return;}}
+ tellPid(pid,msg){for(const [ws,p] of this.socks)if(p===pid)this.send(ws,{t:'msg',msg})}
+ async rStart(){const S=this.S,DB=await this.rDB(),min={facil:90,medio:65,dificil:0}[S.cfg.lvl]??90;
+  const idx=DB.players.map((p,i)=>[p,i]).filter(([p])=>p[1]>=min).map(x=>x[1]).sort(()=>Math.random()-.5);
+  S.r={pts:Object.fromEntries(S.people.map(p=>[p.pid,0])),deck:idx,n:0,cur:null,winner:null};S.phase='play';this.rNext()}
+ rNext(){const S=this.S,R=S.r;clearTimeout(this.rt);if(!R.deck.length)R.deck=RDB.players.map((_,i)=>i).sort(()=>Math.random()-.5);
+  R.n++;R.cur={pi:R.deck.shift(),step:0,end:Date.now()+20000,g:{},hist:[],done:false};this.push();this.rt=setTimeout(()=>this.rResolve(),20000)}
+ rGuess(pid,txt){const S=this.S,cur=S.r?.cur;if(S.phase!=='play'||!cur||cur.done||cur.g[pid]||!S.r.pts.hasOwnProperty(pid))return;const t=String(txt||'').slice(0,60).trim();if(!t)return;
+  const ok=RDB.players[cur.pi][8].includes(this.rNorm(t));cur.g[pid]={txt:t,ok};this.push();if(S.people.every(p=>cur.g[p.pid]||!p.on)){clearTimeout(this.rt);this.rt=setTimeout(()=>this.rResolve(),700)}}
+ rResolve(){const S=this.S,R=S.r,cur=R?.cur;if(!cur||cur.done)return;const P=RDB.players[cur.pi],right=Object.entries(cur.g).filter(([,v])=>v.ok).map(([k])=>k);
+  cur.stepDone=true;cur.hist.push({step:cur.step,g:{...cur.g}});const name=p=>S.people.find(x=>x.pid===p)?.nome||'?';
+  if(right.length>=2){cur.res={kind:'anulado',txt:'Os dois acertaram no mesmo escudo: ponto anulado.'}}
+  else if(right.length===1){R.pts[right[0]]++;cur.res={kind:'ponto',who:right[0],txt:name(right[0])+' acertou e marca o ponto.'}}
+  else if(cur.step+1<P[6].length){cur.step++;cur.g={};cur.stepDone=false;cur.end=Date.now()+20000;this.push();this.rt=setTimeout(()=>this.rResolve(),20000);return}
+  else cur.res={kind:'ninguem',txt:'Ninguém acertou. Era '+P[0]+'.'};
+  cur.done=true;const win=Object.entries(R.pts).find(([,v])=>v>=5);if(win){R.winner=win[0];S.phase='over'}this.push();if(!win)this.rt=setTimeout(()=>this.rNext(),6500)}
 }
-GAMES.leilao=true;
+let RDB=null;
