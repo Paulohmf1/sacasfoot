@@ -1,3 +1,6 @@
+# 0.96.0 — Sacasfoot + CS (Claude, 25/12/2026, publicado)
+Código: development/checkpoint-096 (sf096.js/.css: AIF096 = formação do rival, cache em fm.aif096; aiMarket096 = mercado da IA, log em fm.aimkt096; fillAI completa elencos da IA; formationSlots056 redefinida por linhas; fm.lay096 recalcula layout uma vez. cs096.js: emblem096). O build troca 8 trechos '4-4-2' fixos da IA por AIF096 (lista REP em build.py). Build: `python3 development/checkpoint-096/build.py <pasta com a 0.95>`.
+
 # 0.94.0 — Placar Perfeito: sem travar, quadro tático e duas Copas (Claude, 25/12/2026, publicado)
 Build em development/checkpoint-094 (re-embute checkpoint-090/modules sobre a 0.93). O critério de melhor terceiro na Copa 2026 é aproximado (sem simular os outros grupos); está anotado no CHANGELOG.
 

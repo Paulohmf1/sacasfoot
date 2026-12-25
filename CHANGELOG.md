@@ -110,6 +110,17 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.96.0 — 25/12/2026 (Sacasfoot + CS Manager)
+**Sacasfoot**
+- Rivais montam a formação conforme o próprio elenco e a força do seu time: o jogo testa 4-4-2, 4-3-3, 4-2-3-1, 4-5-1, 5-3-2 e 3-5-2, encaixa os jogadores e escolhe a melhor (mais fechada contra um time mais forte, mais aberta contra um mais fraco, com estilo próprio de cada técnico). A escolha vale no motor da partida (funções, posições no campo 2D, análise pré-jogo), e o técnico avisa no início do jogo ("arma o time no 5-3-2"). Antes era sempre 4-4-2. A mudança de postura pelo placar no segundo tempo continua.
+- Mercado entre clubes da IA: com a janela aberta, os clubes da Série A reforçam a posição mais fraca contratando de clubes de força igual ou menor, sem desmontar o vendedor (mínimo por posição e 18 atletas no elenco). Gera notícias de Mercado, e um painel "Movimentações entre clubes" aparece em Mercado. Jogadores emprestados ou em negociação com você não entram.
+- Correção: clubes da IA de divisões inferiores chegavam a ficar com 16 atletas (contratos vencendo). Agora completam o elenco com atletas sem clube.
+- Quadro tático: as posições passam a ser montadas por linha, centralizadas e simétricas. A dupla de ataque não vai mais para as pontas, o volante não desce sozinho no 4-4-2, e o trio ou o quinteto do meio formam triângulo. Saves antigos têm as posições recalculadas uma vez; prancheta personalizada não é alterada.
+- Listas de opções em faixa (como os 17 esquemas) quebram em linhas em vez de rolar para o lado cortando o item selecionado.
+**CS Manager**
+- Organização sem logo verificado ganha um emblema próprio, gerado pelo nome (forma, cores e iniciais). Antes aparecia "—" ou "?". Logos reais verificados continuam onde existem.
+**Testes**: test096.cjs (26 rodadas: formações variadas, 27 negociações, nenhum jogador duplicado, todos os elencos válidos, notícias e painel; emblemas do CS), formations096.cjs (8 esquemas no quadro), auditoria de telas em 390 px sem erros, regressão test070 OK. A economia em 5 temporadas não foi re-verificada nesta versão.
+
 ## 0.95.0 — 25/12/2026 (Placar Perfeito: quadro tático redesenhado)
 - O quadro tático agora tem posições fixas e simétricas para cada uma das 8 formações. Antes as posições eram calculadas por linha, e por isso alguns jogadores ficavam colados ou fora do lugar.
 - Campo com as marcações completas (grande área, pequena área, meia-lua, círculo central, linha do meio) e faixas de grama discretas. O mesmo desenho vale na configuração e no rascunho.
