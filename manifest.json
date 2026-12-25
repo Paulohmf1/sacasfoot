@@ -1,7 +1,7 @@
 {
- "version": "1.4.1",
+ "version": "1.5.0",
  "file": "game.html",
- "sha256": "3120f3fd1d170ad7ab1ac6927bb1a6a283e93bde83ed3e3b40950243f8bb0693",
- "size": 9934231,
- "notes": "1.4.1: Rastro (novo minigame), estilo que muda funções, tema claro e acabamento visual."
+ "sha256": "eccf3fc19d813d44f3a1e1b4a58b2aeae14b49019f78bf6ec63768b91f2655ef",
+ "size": 10289865,
+ "notes": "1.5.0: posições reais, tática que pesa, uniformes e fotos revisados, estádio novo, aporte e finanças."
 }
