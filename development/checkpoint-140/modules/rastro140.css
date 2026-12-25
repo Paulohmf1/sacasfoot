@@ -18,3 +18,16 @@
 .ov140{margin-bottom:14px;text-align:center}.ov140 h2{font-size:42px;margin:4px 0}.sc140s{font-size:22px;font-weight:800}.ov140 .ps110{margin-top:8px}
 .m91.ras140 .mv91{display:grid;place-items:center}.rt140a{display:flex;align-items:center;gap:8px}.rt140a i{width:34px;height:34px;border-radius:10px;background:#ffffff14;border:1px solid #ffffff2a}.rt140a i:nth-child(2){background:#ffc40033}.rt140a b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#ffc400;color:#111;font-size:24px}
 @media(max-width:820px){.rx140,.rm140{grid-template-columns:1fr}.bd140{flex-direction:column;align-items:stretch}.bd140 .tm140{margin:0 auto}.tr140{justify-content:center}.cr140{width:86px}.cb140{width:64px;height:64px}.cr140.big .cb140{width:86px;height:86px}.rv140{flex-direction:column;text-align:center}}
+.sk140{display:flex;justify-content:flex-end;margin:-4px 0 8px}.sk140 button{min-height:36px;padding:0 14px;border-radius:999px;font-weight:800;font-size:13px}
+.nx140{margin-top:10px}
+/* 1.6 */
+.rt140a{gap:6px}.rt140a i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#ffffff10;border:1px solid #ffffff22;overflow:hidden}
+.rt140a i img{width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 1px 2px #0008)}.rt140a i:nth-child(2){background:#ffffff10}
+.rt140a em{font-style:normal;color:#ffc400;font-weight:900;font-size:18px;opacity:.8}.rt140a b{width:50px;height:50px;font-size:26px;box-shadow:0 0 0 6px #ffc40026}
+.sd140{background:#151517;border:1px solid #2a2a2f;border-radius:16px;padding:16px;position:sticky;top:84px}.sd140 h3{margin:0 0 12px!important}
+.sdt140{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}.sdr140{animation:sd140 .5s var(--d) both}
+.sdr140 .cr140{display:flex;flex-direction:row;align-items:center;gap:12px;width:auto;text-align:left}.sdr140 .cb140{width:44px;height:44px;flex:none}.sdr140 .cr140 b{font-size:14px}.sdr140 .cr140 small{margin-left:auto}
+@keyframes sd140{from{opacity:0;transform:translateY(6px)}}
+@media(max-width:860px){.rx140{grid-template-columns:1fr}.sd140{position:static}}
+.cb140 img~i{visibility:hidden}.cb140:has(img){background:#f4f4f5;border-color:#ffffff33}
+.bd140 .tr140{flex:1;justify-content:center}

@@ -1,0 +1,27 @@
+/* 1.6 — página inicial e minigames: grade de 4, faixa de versão nos dois temas, cartões mais firmes */
+html.mg140 .mg91{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:1180px){html.mg140 .mg91{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){html.mg140 .mg91{grid-template-columns:1fr}}
+html.mg140 .m91{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+html.mg140 .m91:hover{transform:translateY(-3px);border-color:#ffc40088;box-shadow:0 14px 30px -18px #000c}
+html.mg140 .m91 .mv91{height:150px}
+html.mg140 .m91 .mt91 b{font-size:19px}
+html.mg140 .m91 .mt91>span{font-size:13.5px;line-height:1.45}
+html.mg140 .ras140 .mv91{background:radial-gradient(circle at 50% 120%,#3a2f0a,#0d0d0f 70%)}
+html.mg140 .v100{background:linear-gradient(100deg,#2a220a,var(--s1,#151517) 60%)}
+html.mg140 .v100 a{color:#ffc400;font-weight:800;text-decoration:none;white-space:nowrap;cursor:pointer}
+html.mg140[data-tema=claro] .v100{background:linear-gradient(100deg,#fff4cc,#fff 60%);border-color:#ecd78a}
+html.mg140[data-tema=claro] .v100 span{color:#3f3f46}
+html.mg140[data-tema=claro] .v100 a{color:#8a6500}
+html.mg140[data-tema=claro] .v100 button{background:#fff;border:1px solid #d6d3cb;color:#18181b}
+html.mg140[data-tema=claro] .ras140 .mv91{background:radial-gradient(circle at 50% 120%,#3a2f0a,#141416 70%)}
+/* minigames: cabeçalho e segmentos */
+html.mg140 .lh110 h1.lg090{letter-spacing:-.01em}
+html.mg140 .on110t{justify-content:flex-start;margin:-4px 0 18px;padding:4px;border-radius:14px;background:var(--s1,#151517);border:1px solid var(--line,#2a2a2f);width:max-content;max-width:100%}
+html.mg140 .on110t button{min-height:38px;padding:0 16px;border-radius:10px;border:0;background:transparent;color:var(--mut,#a1a1aa);font-weight:800}
+html.mg140 .on110t button.on{background:#ffc400;color:#111}
+html.mg140[data-tema=claro] .sd140{background:#fff;border-color:#e2dfd6}
+html.mg140[data-tema=claro] .rt140a i{background:#ffffff14}
+.cr110{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-right:5px}
+html.mg140[data-tema=claro] .m91.pp .mv91{background:repeating-linear-gradient(90deg,#0f0f11 0 22px,#17171a 22px 44px)}
+@media(max-width:620px){html.mg140 .lh110{flex-direction:column;align-items:flex-start;gap:10px}html.mg140 .lh110 .bk089{flex-direction:row;gap:6px;min-height:38px;padding:0 12px}html.mg140 .r140 .sg110{grid-template-columns:1fr}}

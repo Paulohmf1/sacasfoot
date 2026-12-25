@@ -1,3 +1,11 @@
+# 1.6.0 — Minigames: escudos de todos os clubes, pular tempo no Rastro, visual revisado (Claude, 25/12/2026)
+- **Escudos:** Rastro agora tem escudo em 1.541 dos 1.604 clubes (antes 410): Commons quando há e, nos outros, a imagem do artigo do clube na Wikipédia (en/pt/es/it/de/fr/nl/ar). Os 63 restantes seguem com o escudo próprio de iniciais. No Leilão, o escudo do clube aparece ao lado do nome do jogador (lote, mercado, elencos): Brasil pelo mesmo escudo do Sacasfoot, ligas do mundo pela base de ligas.
+- **Rastro contra o bot:** botão "⏩ Pular tempo" fecha o escudo na hora; o bot ainda dá o chute dele (acerta, erra ou passa) antes de resolver. Depois de cada ponto, "Próximo jogador →" para seguir sem esperar. A foto na revelação saiu (regra de fotos).
+- **Fotos do Leilão pela regra do Paulo:** só as aprovadas (PHOTO150 do Sacasfoot: rosto, atual, camisa do clube atual); sem foto aprovada, silhueta limpa. Saíram as do Commons/Wikidata, que podiam ser de clube antigo. Hoje as aprovadas cobrem só elencos brasileiros; ligas do mundo ficam em silhueta até haver fotos revisadas.
+- **Página inicial:** minigames em grade de 4 (2 no tablet, 1 no celular), sem cartão sobrando; cartão do Rastro com escudos reais; faixa de versão mostra a versão atual e respeita o tema claro; arte do Placar fica escura no tema claro.
+- **Minigames:** menu do topo marca "Início" (antes marcava "Carreira"); Leilão com título antes do seletor "Contra bots / Online" e sem a frase "Jogar com amigos: em breve"; Rastro com painel "Como fica na partida" ao lado e cabeçalho empilhado no celular.
+Testes: checkpoint-160/tests/skip160.cjs (pular tempo: fecha o escudo, bot responde), rastro140, rastro_online140 (servidor real), lei110, online130, test090 e 0.70 (save da 1.5.0 aberto na 1.6.0 + temporada completa).
+
 # 1.4.1 — ajuste (Claude, 25/12/2026)
 - A tela de entrada (só a marca, para o menu antigo não piscar no F5) agora some assim que a página monta, mesmo com a aba em segundo plano; antes podia esperar até 9 s.
 

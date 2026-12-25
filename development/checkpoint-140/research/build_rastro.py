@@ -45,9 +45,17 @@ last=Counter(nz(p['n']).split()[-1] for p in players if nz(p['n']))
 for p in players:
   t=nz(p['n']).split()
   if t and len(t[-1])>=4 and last[t[-1]]==1 and t[-1] not in p['a']:p['a'].append(t[-1])
+import os
+CL=json.load(open(D+'/cl.json'))['backup']['data']['cl'] if os.path.exists(D+'/cl.json') else {}
+def wlogo(t):
+  if t not in CL:return ''
+  u,n=CL[t];ext=n.rsplit('.',1)[-1].lower()
+  if ext in('jpg','jpeg') and not re.search(r'(logo|crest|badge|escudo|emblem|shield|wappen|stemma|blason|insignia|wapen)',n,re.I):return ''
+  return u
 ids={t:i for i,t in enumerate(clubs)}
-out={'v':1,'fonte':'Wikidata (P54 membro de equipe esportiva, com data de início); escudos: Wikimedia Commons (P154)','clubs':[[clubs[t]['n'],best(clubs[t]['logos'])] for t in clubs],
+out={'v':1,'fonte':'Wikidata (P54 membro de equipe esportiva, com data de início); escudos: Wikimedia Commons (P154)','clubs':[[clubs[t]['n'],wlogo(t) or best(clubs[t]['logos'])] for t in clubs],
  'players':[[p['n'],p['f'],p['b'],p['pos'],p['c'],p['img'],[ids[t] for t in p['k']],p['y'],p['a']] for p in sorted(players,key=lambda p:-p['f'])]}
 json.dump(out,open(sys.argv[2] if len(sys.argv)>2 else 'rastro.json','w'),ensure_ascii=False,separators=(',',':'))
-print('jogadores',len(players),'clubes',len(clubs),'com escudo',sum(1 for t in clubs if clubs[t]['logos']))
+json.dump(list(clubs),open(D+'/clubs_qids.json','w'))
+print('jogadores',len(players),'clubes',len(clubs),'com escudo',sum(1 for t in clubs if wlogo(t) or clubs[t]['logos']))
 for p in sorted(players,key=lambda p:-p['f'])[:6]:print(p['n'],'→',' → '.join(clubs[t]['n'] for t in p['k']))
