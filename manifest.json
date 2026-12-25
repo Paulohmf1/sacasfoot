@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "file": "game.html",
- "sha256": "23bd697a3f880c2af0bbb8c0f3d1d5136ddf58758fdd1abc34902b0cc90cf8d2",
- "size": 10560913,
- "notes": "1.6.0: minigames — escudos de todos os clubes, pular tempo no Rastro contra o bot, fotos do Leilão pela regra, página inicial revisada."
+ "sha256": "4f6d92a9d2b0a8dae6dd71e25b621b405666e2697bb2ae7298399abf8f5921dc",
+ "size": 14014983,
+ "notes": "1.7.0: fotos, escudos e camisas refeitos no Sacasfoot; correções de telas, moeda e notícias."
 }
