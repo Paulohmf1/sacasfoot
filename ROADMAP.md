@@ -6,8 +6,9 @@ Alternar: **Sacasfoot + CS juntos**, depois **um minigame**, e repetir. Um minig
 - CS Manager: tiers e circuito, times e logos próprios, mapa 2D. A direção visual depende da escolha do Paulo entre as três do artifact.
 ## 0.97 — Placar Perfeito (publicada)
 ## 0.98 — Sacasfoot + CS (publicada)
-## Próxima: 0.99 — Placar Perfeito (online/leilão ou polimento, conforme Paulo)
-## Depois: 1.00 — Sacasfoot + CS (mapa 2D e direção visual do CS)
+## 0.99 — Placar Perfeito: Leilão contra bots (publicada)
+## Próxima: 1.00 — Sacasfoot + CS (mapa 2D e direção visual do CS; apelidos curtos dos jogadores de clubes no Placar)
+## Depois: Placar Perfeito online (salas com amigos)
 ## Antigo item do Placar
 - Posições específicas (VOL, MC, MEI, MD, PD...) com fontes de escalação; simular os outros grupos para os melhores terceiros da Copa 2026; online e leilão mais tarde.
 

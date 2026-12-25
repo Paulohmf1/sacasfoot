@@ -1,3 +1,6 @@
+# 0.99.0 — Placar Perfeito: Leilão (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-099/build.py <pasta com a 0.98>` (re-embute checkpoint-090/modules/placar090.js, onde está o bloco do leilão: AU, aLot, aBots, aClose, aLeague, AUAPI). Recorde em A.auc (localStorage sacas.placar090).
+
 # 0.98.0 — Sacasfoot + CS (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-098/build.py <pasta com a 0.97>` (sf098.js fillMe098; cs098.js destaques do calendário e emblema no erro de imagem). Atenção nos testes: `browser.newPage()` cria contexto novo, sem o localStorage; para recarregar, use `ctx.newPage()`.
 

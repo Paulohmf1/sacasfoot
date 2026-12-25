@@ -110,6 +110,14 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.99.0 — 25/12/2026 (Placar Perfeito: Leilão)
+- Novo modo **Leilão** (na tela do Placar Perfeito). Antes de começar, você escolhe de onde vêm os jogadores (qualquer competição do álbum), contra 1, 2 ou 3 bots, o modo (Clássico ou Almanaque) e a formação.
+- Cada lote é um jogador sorteado. Você dá lances de +R$ 1, +R$ 5 ou +R$ 10, ou passa; os bots respondem, e quem der o maior lance leva. Todos começam com R$ 100 e precisam guardar pelo menos R$ 1 para cada vaga aberta, então ninguém fica sem completar os 11. Lotes que não servem para nenhuma vaga sua passam sozinhos.
+- Os bots avaliam pela força do jogador, pelo dinheiro que sobra por vaga e por um gosto próprio de cada um. Quando só um precisa de jogador, ele aceita pagar o que tiver.
+- Fim: liga em turno e returno entre todos os participantes, com tabela, seus resultados e os 11 de cada um no campo. O lobby mostra quantos leilões você ganhou.
+- Online com amigos continua para depois (precisa de salas em tempo real).
+- Testes: test099.cjs (leilão completo em desktop e celular, todos com 11, nenhum orçamento negativo), test093, stuck094, test091.
+
 ## 0.98.0 — 25/12/2026 (Sacasfoot + CS Manager)
 **Sacasfoot**
 - Economia conferida em 5 temporadas no automático (sim098.cjs, recarregando a página entre temporadas como um jogador faria). Caixa do Corinthians: R$ 200 mil → 1,4 mi → 2,7 mi; depois cai devagar após rebaixamento e demissão no automático, sem renovar contratos. Força média da liga estável (72–73), idade média estável (26–28), 2,5–2,8 gols por jogo e 11 a 29 negociações por temporada entre clubes da IA. Sem erros.
