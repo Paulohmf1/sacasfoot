@@ -1,7 +1,7 @@
 {
  "version": "1.1.0",
  "file": "game.html",
- "sha256": "549d963bbe44dc0577716d33cd5ef8d9215bfbcbc2b44ebc8e46ef08484e6375",
- "size": 9278083,
- "notes": "1.1.0: Leilão refeito do zero (sala, leilão ao vivo, mercado, escalação e campeonato ao vivo)."
+ "sha256": "7c584031baa4d554319fc0c507ea9e7cfc62c8fd22350bcde2c46e9118dcffb2",
+ "size": 9409213,
+ "notes": "1.1.0: Leilão refeito do zero (sala, leilão ao vivo, mercado, escalação e campeonato ao vivo) com fotos."
 }
