@@ -1,3 +1,12 @@
+# 1.9.0 — Sacasfoot: metas, investidor que cobra, olheiros, conversas e planos; CS Manager: metas e aplicativo atualizado (Claude, 25/12/2026)
+- **Metas da diretoria** (Clube › Diretoria, tela refeita): liga, copas, estadual, caixa e jovens, conforme a força do elenco. Até a 2ª rodada dá para negociar (cauteloso, equilibrado, ambicioso com verba extra). Cada meta decidida mexe na confiança; no fim do ano há balanço e bônus.
+- **Investidor:** mostra o que vai cobrar antes de fechar. Cumprindo, coloca mais 25%; falhando, retira até 15% e pode ir embora. Pode ser procurado no começo de cada temporada.
+- **Olheiros** (Mercado › Olheiros): até três, com nível e salário; missão por região, posição e perfil; relatório com nota, faixa de força e potencial (margem de erro) e proposta dali mesmo, inclusive para outras divisões e outros países.
+- **Conversa com jogador insatisfeito** (Mensagens): motivos reais (minutos, posição, salário, resultados, promessa quebrada), personalidade, duas etapas e promessas que o jogo cobra. Dá para chamar quem está com a moral baixa.
+- **Planos de evolução** (Treino): mudança de posição por etapas (perde 30%, 16%, 7% e nada), com sugestões da comissão. A preparação da partida mostra quanto cada improvisado perde.
+- **Finanças de fora do Brasil:** o custo fixo quebrava os clubes estrangeiros (Fulham perdia £ 940 mi no ano). Recalibrado pelo porte do clube.
+- **CS Manager:** metas da organização na temporada, com confiança dos donos, bônus e corte de verba. O aplicativo do CS, parado na 0.71, passa a usar o mesmo jogo do site; saves antigos abrem sem perda.
+
 # 1.8.0 — Minigames: escudos no Placar, Placar online, fotos das ligas de fora no Leilão (Claude, 25/12/2026)
 - **Placar Perfeito com escudos:** escudo do clube ao lado do time sorteado, dos adversários, do box score e do cartão final (134 clubes: ESPN e Wikipédia, conferidos um a um); seleções seguem com bandeira.
 - **Placar Perfeito online (pronto; liga quando o servidor de salas for atualizado):** sala de 2 a 8 pessoas com código/link no mesmo servidor do Leilão e do Rastro. O dono escolhe competição, modo e dificuldade; todos recebem a mesma semente (mesmos sorteios), cada um escolhe formação e estilo, monta o XI e simula; a sala mostra a classificação (placar perfeito > campeão > vitórias > derrotas > saldo > overall), com empate quando tudo bate, e "Jogar outra rodada". A rodada da sala não conta como desafio do dia. O cartão "Online com amigos" só aparece quando o servidor responde que tem o Placar.
