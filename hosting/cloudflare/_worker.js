@@ -130,8 +130,11 @@ export default {
     // O jogo vem direto do GitHub: publicar = atualizar a branch do canal. Cache de borda de 5 minutos.
     const canal = u.pathname.replace(/\/+$/, '') === '/beta' ? 'portal-beta' : (u.pathname === '/' || u.pathname === '/index.html') ? 'portal' : null;
     if (!canal) return Response.redirect(u.origin + '/', 302);
-    const src = `https://raw.githubusercontent.com/${REPO}/${canal}/app/index.html`;
-    const g = await fetch(src, { cf: { cacheTtl: 300, cacheEverything: true } });
+    // 1.4: busca a versão pelo commit exato do canal (muda na hora em que se publica); se a API do GitHub falhar, usa a branch com cache de 60 s.
+    let sha = null;
+    try { const r = await fetch(`https://api.github.com/repos/${REPO}/commits/${canal}`, { headers: { 'user-agent': 'tadesacas-portal', accept: 'application/vnd.github.sha' }, cf: { cacheTtl: 60, cacheEverything: true } }); if (r.ok) { const t = (await r.text()).trim(); if (/^[0-9a-f]{40}$/.test(t)) sha = t; } } catch {}
+    const src = `https://raw.githubusercontent.com/${REPO}/${sha || canal}/app/index.html`;
+    const g = await fetch(src, { cf: { cacheTtl: sha ? 86400 : 60, cacheEverything: true } });
     if (!g.ok) return new Response('Portal temporariamente indisponível. Tente novamente em instantes.', { status: 503, headers: withSec({ 'content-type': 'text/plain; charset=utf-8' }) });
     return new Response(g.body, { status: 200, headers: withSec({ 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-cache', 'content-security-policy': CSP, 'x-sacas-canal': canal }) });
   }

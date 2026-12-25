@@ -31,7 +31,7 @@ export class Sala extends DurableObject{
  async info(){await this.ready;const S=this.S;if(!S)return {exists:false};return {exists:true,jogo:S.jogo,phase:S.phase,people:S.people.length,cfg:S.cfg}}
  async alarm(){/* salas somem 6 h depois de criadas */for(const ws of this.socks.keys()){try{ws.close(1000,'sala encerrada')}catch{}}this.S=null;await this.ctx.storage.deleteAll()}
  async save(){if(this.S)await this.ctx.storage.put('S',this.S)}
- async fetch(req){await this.ready;const u=new URL(req.url),S=this.S;if(!S)return new Response('sala não existe',{status:404});
+ async fetch(req){await this.ready;const u=new URL(req.url),S=this.S;if(!S)return new Response('sala não existe',{status:404});if(S.jogo==='rastro'&&S.r){try{await this.rDB()}catch(e){}}
   const pid=(u.searchParams.get('pid')||'').slice(0,40),nome=(u.searchParams.get('nome')||'Técnico').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';if(!/^[a-z0-9-]{8,40}$/i.test(pid))return new Response('pid inválido',{status:400});
   let me=S.people.find(p=>p.pid===pid);
   if(!me){if(S.phase!=='lobby')return new Response('a sala já começou',{status:409});if(S.people.length>=(S.jogo==='rastro'?2:MAXT))return new Response('sala cheia',{status:409});me={pid,nome,seat:null};S.people.push(me);if(!S.host)S.host=pid}
@@ -53,7 +53,7 @@ export class Sala extends DurableObject{
   case 'cfg':if(!isHost||S.phase!=='lobby')return;{const c=S.cfg,n=m.cfg||{};if(['bra','eng.1','esp.1','ita.1','ger.1','fra.1','arg.1'].includes(n.league))c.league=n.league;if([5,11].includes(n.size))c.size=n.size;if(MINT[n.format])c.format=n.format;if(['sim','nao'].includes(n.market))c.market=n.market;if(['show','hide'].includes(n.overall))c.overall=n.overall;
    const humans=S.people.length;c.bots=Math.max(0,Math.min(MAXT-humans,Math.round(+n.bots||0)));if(humans+c.bots<MINT[c.format])c.bots=MINT[c.format]-humans;this.push();return}
   case 'nome':{const p=S.people.find(x=>x.pid===pid);if(p)p.nome=String(m.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||p.nome;this.push();return}
-  case 'form':{if(S.phase==='lobby'){const p=S.people.find(x=>x.pid===pid);if(p&&typeof m.form==='string')p.form=m.form.slice(0,8);this.push();return}
+  case 'form':{if(S.phase==='lobby'){const p=S.people.find(x=>x.pid===pid);if(p&&typeof m.form==='string')p.form=m.form.slice(0,24);this.push();return}
    if(P&&(S.phase==='lineup'||S.phase==='cup'||S.phase==='auction')&&S.forms[m.form]){P.form=m.form;this.refit(P);this.push()}return}
   case 'start':if(!isHost||S.phase!=='lobby')return;return this.start(m);
   case 'bid':if(S.phase!=='auction'||!P)return;P.idle=0;P.auto=false;this.bidBy(si,Math.floor(+m.v));this.push();return;
@@ -75,7 +75,7 @@ export class Sala extends DurableObject{
  refit(pt){const sl=this.slots(pt),old=pt.xi.filter(Boolean).sort((a,b)=>b.r-a.r);pt.xi=Array(sl.length).fill(null);old.forEach(x=>{const k=sl.findIndex((s,i)=>!pt.xi[i]&&this.fits(s,x));if(k>=0)pt.xi[k]=x;else{const j=pt.xi.findIndex(v=>!v);if(j>=0)pt.xi[j]=x}})}
  start(m){const S=this.S,c=S.cfg;if(!m||!Array.isArray(m.lots)||!m.forms||!m.pos)throw new Error('dados do leilão incompletos');
   const clean=p=>({n:String(p.n).slice(0,60),t:String(p.t||'').slice(0,40),g:'GDMF'.includes(p.g)?p.g:'M',r:Math.max(30,Math.min(99,p.r|0)),pos:p.pos?String(p.pos).slice(0,4):null,age:p.age|0||null,ph:typeof p.ph==='string'&&/^https:\/\//.test(p.ph)?p.ph.slice(0,300):null,fit:Array.isArray(p.fit)?p.fit.map(x=>String(x).slice(0,4)).slice(0,20):[]});
-  S.forms={};for(const [k,v] of Object.entries(m.forms).slice(0,40))if(Array.isArray(v)&&v.length===c.size)S.forms[String(k).slice(0,8)]=v.map(x=>String(x).slice(0,4));S.pos={};for(const [k,v] of Object.entries(m.pos).slice(0,40))S.pos[String(k).slice(0,4)]='GDMF'.includes(v)?v:'M';
+  S.forms={};for(const [k,v] of Object.entries(m.forms).slice(0,40))if(Array.isArray(v)&&v.length===c.size)S.forms[String(k).slice(0,24)]=v.map(x=>String(x).slice(0,4));S.pos={};for(const [k,v] of Object.entries(m.pos).slice(0,40))S.pos[String(k).slice(0,4)]='GDMF'.includes(v)?v:'M';
   const fk=Object.keys(S.forms);if(!fk.length)throw new Error('formações inválidas');
   S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);
   const names=BOTN.slice().sort(()=>Math.random()-.5);
@@ -157,13 +157,13 @@ export class Sala extends DurableObject{
   const ans=cur&&cur.done&&DB?{n:DB.players[cur.pi][0],img:DB.players[cur.pi][5],pos:DB.players[cur.pi][3],c:DB.players[cur.pi][4]}:null;
   return {t:'st',jogo:'rastro',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,ready:!!p.ready})),
    pts:R?R.pts:{},goal:5,round:R?R.n:0,cur:cur?{step,end:cur.end,done:!!cur.done,clubs,more:!cur.done&&step+1<DB.players[cur.pi][6].length,ans,res:cur.res||null,
-    g:Object.fromEntries(Object.entries(cur.g).map(([k,v])=>[k,k===pid||cur.stepDone?v:{hid:1}])),hist:cur.hist}:null,winner:R?.winner||null,v:++S.v}}
+    g:Object.fromEntries(Object.entries(cur.g).map(([k,v])=>[k,cur.stepDone?v:k===pid?{txt:v.txt}:{hid:1}])),hist:cur.hist}:null,winner:R?.winner||null,v:++S.v}}
  rNorm(s){return String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/-/g,' ').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
  rMsg(pid,m){const S=this.S,isHost=S.host===pid;
   switch(m.t){
   case 'cfg':if(!isHost||S.phase!=='lobby')return;if(['facil','medio','dificil'].includes(m.cfg?.lvl))S.cfg.lvl=m.cfg.lvl;this.push();return;
   case 'nome':{const p=S.people.find(x=>x.pid===pid);if(p)p.nome=String(m.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||p.nome;this.push();return}
-  case 'start':if(!isHost||(S.phase!=='lobby'&&S.phase!=='over'))return;if(S.people.length<2){this.tellPid(pid,'Espere o outro jogador entrar na sala.');return}return this.rStart();
+  case 'start':if(!isHost||(S.phase!=='lobby'&&S.phase!=='over'))return;if(S.people.length<2){this.tellPid(pid,'Espere o outro jogador entrar na sala.');return}this.rStart().catch(e=>this.tellPid(pid,'Não deu para começar: '+e.message));return;
   case 'guess':return this.rGuess(pid,m.txt);
   case 'ping':return;}}
  tellPid(pid,msg){for(const [ws,p] of this.socks)if(p===pid)this.send(ws,{t:'msg',msg})}
