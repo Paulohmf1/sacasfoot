@@ -1,4 +1,7 @@
-# 1.4.0 — Minigames: Rastro, estilo que muda funções, tema claro e acabamento (Claude, 25/12/2026, aguardando publicação)
+# 1.4.1 — ajuste (Claude, 25/12/2026)
+- A tela de entrada (só a marca, para o menu antigo não piscar no F5) agora some assim que a página monta, mesmo com a aba em segundo plano; antes podia esperar até 9 s.
+
+# 1.4.0 — Minigames: Rastro, estilo que muda funções, tema claro e acabamento (Claude, 25/12/2026, publicado)
 - **Rastro (novo, nome provisório):** 1x1, primeiro a 5. Escudos aparecem um por vez, na ordem da carreira; 20 s por escudo para os dois chutarem ao mesmo tempo. Os dois acertam = anulado; um acerta = ponto; ninguém = próximo clube. Sugestões de nome enquanto digita (aceita apelidos e sobrenome único). Contra o Bot Matador ou online 1x1 (sala com código/link no mesmo servidor do Leilão; o nome do jogador só chega ao navegador depois da revelação). Níveis Fácil (45 craques), Médio (233) e Difícil (1.444). Banco: Wikidata (clubes com data de início, sem seleções/base, só masculino); escudos do Commons quando há (410 de 1.604 clubes; os outros ganham um escudo próprio com iniciais).
 - **Estilo muda funções (Placar Perfeito e Leilão 11 em campo):** defensivo põe volante a mais, ofensivo troca volante por meia/ponta (ex.: 4-3-3 defensivo = 2 volantes + meia; ofensivo = 1 volante + 2 meias). Trocar o estilo reorganiza o time nas vagas novas; online a sala guarda "formação|estilo".
 - **Acabamento:** Barlow 400–800 de verdade (antes 700–900 eram negrito sintético) e títulos em Barlow Condensed, sem "font-synthesis", botões com transição/foco visível, números tabulares. Vale no site e nos minigames; Sacasfoot e CS não mudam.

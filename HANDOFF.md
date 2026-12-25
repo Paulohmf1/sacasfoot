@@ -1,4 +1,4 @@
-# 1.4.0 — minigames (Claude, 25/12/2026, NÃO publicado: aguardando aprovação do Paulo para portal/portal-beta/game e para o deploy do worker do portal)
+# 1.4.0 — minigames (Claude, 25/12/2026, publicado como 1.4.1; worker do portal com busca por commit publicado (deploy Pages 0c7e640d))
 Build: `python3 development/checkpoint-140/build.py <pasta com a 1.3.1>` (re-embute placar090.js mantendo PP90, leilao110 + lei110.css, adiciona RASTRO_DB + rastro140, fonts140/ui140 e o cabeçalho pre140; theme140.py troca cores dos módulos do site/minigames por var(--x,cor)). Servidor de salas já publicado com o Rastro (lê hosting/salas/rastro.json do GitHub: portal, depois claude-140). Banco do Rastro: development/checkpoint-140/research/build_rastro.py (dumps coletados no navegador do Paulo via SPARQL). Este chat cuida só dos minigames.
 
 # 1.3.0 — Leilão online (Claude, 25/12/2026, publicado)
