@@ -110,6 +110,13 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.94.0 — 25/12/2026 (Placar Perfeito: sem travar, quadro tático e duas Copas)
+- O rascunho não trava mais. Cada sorteio, e cada re-sorteio de time ou de ano, só traz um time que tenha pelo menos um jogador livre para alguma vaga aberta. Se mesmo assim nenhum servir, aparece "Sortear outro (grátis)", que não gasta re-sorteio. Teste com 120 campanhas (todas as competições, dificuldade difícil, escolhas e re-sorteios ao acaso): todas completaram o XI.
+- Na configuração, formação e estilo aparecem num quadro ao lado (no celular, abaixo), atualizado a cada toque. Defensivo recua as linhas e Ofensivo adianta; o mesmo deslocamento aparece no campo durante o rascunho.
+- Copa do Mundo em dois cartões. **Copa do Mundo 2026**: 48 seleções em 12 grupos de 4; avançam os 2 primeiros e os 8 melhores terceiros; depois 16 avos, oitavas, quartas, semi e final; placar perfeito 8–0. **Copa do Mundo até 2022**: 32 seleções em 8 grupos de 4; avançam os 2 primeiros; depois oitavas, quartas, semi e final; placar perfeito 7–0. A regra aparece abaixo da tabela do grupo, e a escolha de formato dentro da configuração saiu.
+- Melhor terceiro na Copa 2026: o jogo não simula os outros 11 grupos. Um 3º lugar passa com 4 pontos ou mais, ou com 3 pontos e saldo de gols zero ou positivo (aproximação).
+- Testes: stuck094.cjs, test093, test091, regressão test070 OK.
+
 ## 0.93.0 — 24/12/2026 (Placar Perfeito: sem save de campanha, Copa 2026 e emblemas)
 - Recarregar a página zera a campanha em andamento. Ela só vale enquanto a página está aberta; álbum, recordes e desafios continuam salvos. Saves antigos que tinham campanha gravada são limpos ao abrir.
 - Desafio do dia: a tentativa conta assim que a partida começa; recarregar no meio mostra "Não concluído" e não libera outra tentativa.

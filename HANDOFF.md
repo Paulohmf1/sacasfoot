@@ -1,3 +1,6 @@
+# 0.94.0 — Placar Perfeito: sem travar, quadro tático e duas Copas (Claude, 25/12/2026, publicado)
+Build em development/checkpoint-094 (re-embute checkpoint-090/modules sobre a 0.93). O critério de melhor terceiro na Copa 2026 é aproximado (sem simular os outros grupos); está anotado no CHANGELOG.
+
 # 0.93.0 — Placar Perfeito sem save de campanha, Copa 2026 e emblemas (Claude, 24/12/2026, publicado)
 Código: checkpoint-090/modules (placar090.js e style090.css, editados); build em development/checkpoint-093 (`python3 development/checkpoint-093/build.py <pasta com a 0.92>`). A campanha (A.run) fica só na memória; o localStorage 'sacas.placar090' guarda run:null.
 
