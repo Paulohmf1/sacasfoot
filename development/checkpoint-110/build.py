@@ -8,7 +8,7 @@ MODS=['sf110','cs110']
 for rel in ['app/index.html','channel-preview/football/game.html']:
   s=(base/rel).read_text();assert '1.0.0' in s and 'leilao110' not in s, 'use a 1.0.0 como base'
   a0=s.index('<script>/* leilao100 */');b0=s.index('</script>',a0)+9
-  s=s[:a0]+'<script>/* leilao110 */'+(d/'modules/leilao110.js').read_text()+'</script><style>'+(d/'modules/lei110.css').read_text()+'</style>'+s[b0:]
+  s=s[:a0]+'<script>window.PHOTOS110='+(d/'modules/photos110.json').read_text()+';</script><script>/* leilao110 */'+(d/'modules/leilao110.js').read_text()+'</script><style>'+(d/'modules/lei110.css').read_text()+'</style>'+s[b0:]
   s=s.replace('1.0.0','1.1.0')
   add=''
   for m in MODS:

@@ -2,6 +2,8 @@
 Mecânica da referência (100pracada), visual e código próprios; por liga, só elencos atuais (Brasileirão Série A, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga Argentina).
 - Sala: campeonato, 5 ou 11 em campo, pontos corridos / mata-mata / os dois, pênaltis 3 ou 5, 1–15 bots, jogadores por técnico (5–14 no 5 em campo; 11–22 no 11), mercado sim/não, overall à mostra ou escondido, formação.
 - Leilão ao vivo: R$ 100 por técnico, 10 s por jogador, lance no fim devolve 3 s ("Dou-lhe uma… duas… três"), relógio em anel, histórico de lances, campo do seu time sendo montado, adversários com vagas e dinheiro. Lance digitado + atalhos +1/+5/+10/Tudo/Passar (teclas 1, 2, 3, T, P). Teto de lance guarda R$ 1 por vaga aberta. Bots dão lances em tempo real conforme necessidade e valor.
+- Fotos: as da ESPN só existiam para ~7% dos jogadores. Agora 1.818 fotos livres do Wikimedia Commons (Wikidata + Wikipedia en/pt/es, conferidas por nome e clube; módulo photos110.json), com a ESPN como reserva e iniciais quando não há nenhuma. Cobertura: Premier 85%, Bundesliga 56%, Ligue 1 52%, Serie A 55%, La Liga 52%, Brasileirão 39%, Argentina 19%. Apelidos de uma palavra (Pedro, Vitão…) ainda sem foto.
+- O cartão do jogador não é mais redesenhado a cada 0,2 s (a foto piscava e não carregava).
 - Fim do leilão: vagas vazias completadas de graça com sobras.
 - Mercado (opcional): 3 rodadas de 3 leilões simultâneos de 30 s; você escolhe quem sai do seu time em cada card.
 - Escalação: troca por toque, formação e estilo (defensivo/equilibrado/ofensivo).

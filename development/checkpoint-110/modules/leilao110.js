@@ -112,7 +112,8 @@ function finish(){clearInterval(MT);S.phase='done';const st=load(),r=st[S.cfg.le
  const buys=S.parts.flatMap((pt,i)=>pt.xi.filter(Boolean).map(x=>({...x,by:i}))).sort((a,b)=>(b.r/Math.max(1,b.paid))-(a.r/Math.max(1,a.paid)));S.steal=buys[0];draw()}
 /* ---------- telas ---------- */
 const ini=n=>String(n).split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join('').toUpperCase();
-const photo=(p,cls)=>'<span class="ph110 '+(cls||'')+'"><b>'+esc(ini(p.n))+'</b>'+(p.ph?'<img src="'+esc(p.ph)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'</span>';
+const PH110=window.PHOTOS110||{};const cm=f=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width=240';
+const photo=(p,cls)=>{const w=PH110[p.n+'|'+p.t],a=w?cm(w):p.ph,b=w&&p.ph?p.ph:'';return '<span class="ph110 '+(cls||'')+'"><b>'+esc(ini(p.n))+'</b>'+(a?'<img src="'+esc(a)+'" alt="" loading="lazy" referrerpolicy="no-referrer" data-b="'+esc(b)+'" onerror="if(this.dataset.b){this.src=this.dataset.b;this.dataset.b=\'\'}else this.remove()">':'')+'</span>'};
 const hideR=()=>S.cfg.overall==='hide'&&S.phase!=='done';
 function pitch(pt,big){const sl=slotsOf(pt),pos=S.cfg.size===5?L5[pt.form]:K().posOf(sl,'Equilibrado');
  return '<div class="pt089 pv091 lp110'+(big?' big':'')+'">'+K().MARK+sl.map((s,k)=>{const x=pt.xi[k];return '<span class="sl110'+(x?' on':'')+'" style="left:'+pos[k][0]+'%;top:'+pos[k][1]+'%">'+(x?photo(x,'sm')+'<b>'+esc(x.n.split(' ').slice(-1)[0]).slice(0,11)+'</b>'+(hideR()?'':'<i>'+x.r+'</i>'):'<em>+</em><small>'+s+'</small>')+'</span>'}).join('')+'</div>'}
@@ -146,7 +147,9 @@ function lotHtml(){const L=S.lot;if(!L)return '';const p=L.p,me=S.parts[0],left_
   '<p class="hn110">'+(L.leader===0?'Você lidera. Segure até o fim do relógio.':!open(me,p).length?'Nenhuma vaga sua serve para este jogador.':L.out.has(0)?'Você passou este jogador.':'Sem dinheiro para cobrir.')+'</p>'))}
 function paintLot(){const el=document.getElementById('lot110');if(!el||!S.lot)return;const act=document.activeElement,typing=act&&act.id==='bv110',val=typing?act.value:null;
  if(typing){const tm=el.querySelector('.tm110'),bl=el.querySelector('.bl110');const tmp=document.createElement('div');tmp.innerHTML=lotHtml();if(tm)tm.replaceWith(tmp.querySelector('.tm110'));if(bl)bl.replaceWith(tmp.querySelector('.bl110'));return}
- el.innerHTML=lotHtml();document.querySelectorAll('.op110').forEach((o,k)=>{const n=document.createElement('div');n.innerHTML=oppCard(S.parts[k+1],k+1);o.replaceWith(n.firstChild)});const lix=document.getElementById('lix110');if(lix)lix.textContent=S.li}
+ const key=S.li+'|'+S.lot.p.n,tmp=document.createElement('div');tmp.innerHTML=lotHtml();
+ if(el.dataset.k===key&&el.children.length===tmp.children.length){[...tmp.children].forEach((c,k)=>{const o=el.children[k];if(c.classList.contains('pc110')&&o.classList.contains('pc110'))return;if(o.outerHTML!==c.outerHTML)o.replaceWith(c.cloneNode(true))})}else{el.innerHTML=tmp.innerHTML;el.dataset.k=key}
+ document.querySelectorAll('.op110').forEach((o,k)=>{const n=document.createElement('div');n.innerHTML=oppCard(S.parts[k+1],k+1);o.replaceWith(n.firstChild)});const lix=document.getElementById('lix110');if(lix)lix.textContent=S.li}
 function lineup(){const me=S.parts[0],o=teamStr(me);return '<section class="le110">'+phases()+'<div class="ln110g"><div><h2>Sua escalação</h2><p class="hs090">Toque num jogador e depois noutra vaga para trocar. Dá para mudar a formação agora e durante os jogos. Vaga vazia joga como um reserva fraco.</p>'+formsRow(me,'s100.f')+pitch(me,true)+'</div>'+
  '<div class="rs110"><b>Resumo</b><span><small>Força do time</small><em>'+(hideR()?'?':o.ovr)+'</em></span><span><small>Gasto</small><em>R$ '+(100-me.budget)+'</em></span><span><small>Sobra (não vale no campeonato)</small><em>R$ '+me.budget+'</em></span><span><small>Vagas</small><em>'+(slotsOf(me).length-left(me))+'/'+slotsOf(me).length+'</em></span>'+
  '<h3>Estilo</h3><div class="sg110 col">'+['Defensivo','Equilibrado','Ofensivo'].map(s=>'<button class="'+((me.style||'Equilibrado')===s?'on':'')+'" onclick="s100.sty(\''+s+'\')"><b>'+s+'</b></button>').join('')+'</div><button class="go089" onclick="s100.cup()">Confirmar e começar o campeonato</button></div></div></section>'}
@@ -183,7 +186,7 @@ window.s100={open(){clearInterval(TICK);clearInterval(MT);page='s100';S={phase:'
  cup(){startCup()},next(){nextAfterLive()},spd(v){S.speed=v;if(S.live&&!S.live.done){clearInterval(MT);MT=setInterval(liveTick,Math.round(140/v))}draw()},
  skipAuction(){/* para testes */while(S.phase==='auction'&&S.lot){S.lot.end=0;tick();if(S.lot&&S.lot.sold)nextLot()}},
  skipMarket(){let g=0;while(S.phase==='market'&&g++<5){S.mk.forEach(L=>L.end=0);mkTick();if(S.phase==='market'&&S.mk.every(L=>L.sold)){clearTimeout();startMarket()}}},
- _t(){tick()},_mk(){mkTick()},_lv(){liveTick()},st(){return S},
+ pool(c){return c==='bra'?poolBra():poolWorld(c)},_t(){tick()},_mk(){mkTick()},_lv(){liveTick()},st(){return S},
  exit(){clearInterval(TICK);clearInterval(MT);page='home';render()}};
 const rd=render;render=function(){const r=rd.apply(this,arguments);try{if(page==='home'){const mg=view.querySelector('.mg91');if(mg&&!mg.querySelector('.lei100')){
   const pp=mg.querySelector('.m91.pp .mv91');if(pp)pp.innerHTML='<span class="rec100"><span><b>7</b><small>V</small></span><span class="z"><b>0</b><small>E</small></span><span class="z"><b>0</b><small>D</small></span></span>';
