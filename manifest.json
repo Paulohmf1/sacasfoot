@@ -1,7 +1,7 @@
 {
- "version": "0.99.0",
+ "version": "0.99.1",
  "file": "game.html",
- "sha256": "9320f597962d674f99d61e5e74d7cf2a5e60728bc2838009b475bebef28f929a",
- "size": 9248109,
- "notes": "Placar Perfeito: modo Leilão contra bots."
+ "sha256": "444d0ac679bf7cc2c78c5917408a6974768604955361063650f4b01ad5f6e060",
+ "size": 9253622,
+ "notes": "Leilão como minigame próprio por liga; arte do Placar Perfeito."
 }
