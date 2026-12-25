@@ -110,6 +110,23 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.89.0 — 24/12/2026 (minigame Seleção dos Sonhos refeito)
+- **Seleção dos Sonhos (7 a 0 / 8 a 0)**: mesma mecânica do jogo de referência que o Paulo enviou (7a0.com.br), com visual próprio.
+  - Role: sorteia uma seleção e uma Copa.
+  - Escale um jogador daquele elenco numa vaga compatível: as vagas possíveis piscam e é possível trocar de vaga depois.
+  - 3 re-sorteios no total: "Outra seleção" (mesma Copa) e "Outra Copa" (mesma seleção, outro ano).
+  - Formação (8), estilo (3) e modo Clássico (vê a força) ou Almanaque (às cegas).
+  - Box score com overall, ataque e defesa.
+- **Formatos**: Copa clássica com 7 jogos (3 de grupo + oitavas, quartas, semi e final) e Copa de 48 com 8 jogos (+ 16-avos). Os adversários são elencos reais de outras Copas, mais fortes a cada fase. Empate no mata-mata vai para pênaltis.
+- **Revelação**: jogo a jogo, com relógio, gols e minutos, em velocidade Lenta, Normal, Rápida ou Instantânea.
+- **Cartão final**: campanha V-D, gols pró e sofridos, overall, Chuteira de Ouro e os 11 com seleção, ano e força. As estrelas aparecem em dourado.
+- **Dados**: 20 Copas (1950–2026), 11.317 jogadores. Elencos da Wikipédia (páginas "YYYY FIFA World Cup squads"), lidos pelo navegador do PC do Paulo. A transferência passou por um backup temporário do próprio site, que foi apagado em seguida.
+- **Força**: modelo próprio (research/build_data.py). Usa a campanha da seleção naquela Copa, a hierarquia por convocações, a idade, os gols dos atacantes e uma lista própria de 250 craques (research/stars.txt; estrela = força 90+). A base do outro site não foi copiada.
+- **Limitações**:
+  - Posições vêm só como GOL/DEF/MEI/ATA (a fonte não tem LD/ZAG/VOL…). A compatibilidade de vagas é por setor.
+  - Formatos de clubes (Champions, Libertadores, ligas 38-0) e o online ficam para as próximas versões.
+- Testes: checkpoint-089/tests/test089.cjs (desktop e celular, partida completa até o cartão); test070 OK.
+
 ## 0.88.0 — 24/12/2026 (site e segurança)
 - **Download direto**: o portal serve os instaladores pelo próprio domínio, sem levar o visitante ao GitHub. Ele busca o instalador mais recente nas Releases e transmite o arquivo.
   - https://tadesacas.pages.dev/download/sacasfoot

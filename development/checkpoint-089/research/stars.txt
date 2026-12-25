@@ -1,0 +1,267 @@
+# nome|seleção (nome em inglês da Wikipédia)|de|até|força — lista própria de craques (estrelas). Ajustável.
+Pelé|Brazil|1958|1970|98
+Garrincha|Brazil|1958|1966|96
+Didi|Brazil|1954|1962|93
+Nílton Santos|Brazil|1950|1962|92
+Djalma Santos|Brazil|1954|1966|91
+Vavá|Brazil|1958|1962|89
+Zito|Brazil|1958|1966|88
+Gilmar|Brazil|1958|1966|89
+Zizinho|Brazil|1950|1950|92
+Ademir|Brazil|1950|1950|91
+Jairzinho|Brazil|1966|1974|92
+Rivellino|Brazil|1970|1978|92
+Tostão|Brazil|1970|1970|91
+Gérson|Brazil|1966|1970|91
+Carlos Alberto|Brazil|1970|1970|91
+Clodoaldo|Brazil|1970|1970|88
+Zico|Brazil|1978|1986|95
+Sócrates|Brazil|1982|1986|93
+Falcão|Brazil|1982|1986|92
+Júnior|Brazil|1982|1986|90
+Éder|Brazil|1982|1982|88
+Careca|Brazil|1986|1990|90
+Branco|Brazil|1990|1994|87
+Romário|Brazil|1990|1994|95
+Bebeto|Brazil|1994|1998|89
+Taffarel|Brazil|1990|1998|88
+Dunga|Brazil|1990|1998|88
+Aldair|Brazil|1990|1998|87
+Ronaldo|Brazil|1998|2006|97
+Rivaldo|Brazil|1998|2002|93
+Ronaldinho|Brazil|2002|2006|94
+Roberto Carlos|Brazil|1998|2006|91
+Cafu|Brazil|1994|2006|91
+Kaká|Brazil|2002|2010|92
+Lúcio|Brazil|2002|2010|89
+Thiago Silva|Brazil|2010|2022|91
+Neymar|Brazil|2014|2022|93
+Marcelo|Brazil|2014|2018|89
+Casemiro|Brazil|2018|2026|90
+Alisson|Brazil|2018|2026|91
+Marquinhos|Brazil|2018|2026|90
+Vinícius Júnior|Brazil|2022|2026|93
+Raphinha|Brazil|2022|2026|89
+Obdulio Varela|Uruguay|1950|1954|91
+Juan Alberto Schiaffino|Uruguay|1950|1954|93
+Alcides Ghiggia|Uruguay|1950|1950|91
+Enzo Francescoli|Uruguay|1986|1990|91
+Diego Forlán|Uruguay|2002|2014|90
+Luis Suárez|Uruguay|2010|2022|92
+Edinson Cavani|Uruguay|2010|2022|90
+Diego Godín|Uruguay|2010|2022|89
+Federico Valverde|Uruguay|2022|2026|90
+Mario Kempes|Argentina|1974|1982|93
+Daniel Passarella|Argentina|1978|1986|91
+Osvaldo Ardiles|Argentina|1978|1982|88
+Ubaldo Fillol|Argentina|1974|1982|89
+Diego Maradona|Argentina|1982|1994|99
+Jorge Valdano|Argentina|1986|1986|89
+Jorge Burruchaga|Argentina|1986|1990|88
+Claudio Caniggia|Argentina|1990|2002|89
+Gabriel Batistuta|Argentina|1994|2002|92
+Juan Sebastián Verón|Argentina|1998|2010|89
+Javier Zanetti|Argentina|1998|2002|89
+Hernán Crespo|Argentina|1998|2006|89
+Juan Román Riquelme|Argentina|2006|2006|91
+Lionel Messi|Argentina|2006|2026|99
+Javier Mascherano|Argentina|2006|2018|89
+Sergio Agüero|Argentina|2010|2018|91
+Ángel Di María|Argentina|2010|2022|90
+Emiliano Martínez|Argentina|2022|2026|90
+Lautaro Martínez|Argentina|2018|2026|90
+Julián Álvarez|Argentina|2022|2026|89
+Enzo Fernández|Argentina|2022|2026|88
+Alexis Mac Allister|Argentina|2022|2026|88
+Ferenc Puskás|Hungary|1954|1954|97
+Sándor Kocsis|Hungary|1954|1954|93
+Nándor Hidegkuti|Hungary|1954|1958|91
+József Bozsik|Hungary|1954|1958|90
+Flórián Albert|Hungary|1962|1966|90
+Fritz Walter|West Germany|1954|1958|91
+Helmut Rahn|West Germany|1954|1958|89
+Uwe Seeler|West Germany|1958|1970|91
+Franz Beckenbauer|Germany|1966|1974|98
+Gerd Müller|Germany|1970|1974|96
+Sepp Maier|Germany|1970|1978|91
+Wolfgang Overath|Germany|1966|1974|89
+Paul Breitner|Germany|1974|1982|90
+Berti Vogts|Germany|1970|1978|88
+Karl-Heinz Rummenigge|Germany|1978|1986|92
+Lothar Matthäus|Germany|1982|1998|94
+Andreas Brehme|Germany|1986|1994|89
+Rudi Völler|Germany|1986|1994|90
+Jürgen Klinsmann|Germany|1990|1998|90
+Jürgen Kohler|Germany|1990|1998|88
+Oliver Kahn|Germany|1998|2006|92
+Michael Ballack|Germany|2002|2006|90
+Miroslav Klose|Germany|2002|2014|91
+Philipp Lahm|Germany|2006|2014|91
+Bastian Schweinsteiger|Germany|2006|2014|90
+Thomas Müller|Germany|2010|2022|90
+Manuel Neuer|Germany|2010|2022|93
+Toni Kroos|Germany|2010|2018|92
+Mesut Özil|Germany|2010|2018|90
+Jamal Musiala|Germany|2022|2026|90
+Florian Wirtz|Germany|2026|2026|90
+Gordon Banks|England|1966|1970|92
+Bobby Moore|England|1962|1970|93
+Bobby Charlton|England|1962|1970|94
+Geoff Hurst|England|1966|1970|89
+Gary Lineker|England|1986|1990|90
+Paul Gascoigne|England|1990|1990|89
+Alan Shearer|England|1998|1998|89
+David Beckham|England|1998|2006|89
+Michael Owen|England|1998|2006|89
+Steven Gerrard|England|2006|2014|89
+Frank Lampard|England|2006|2010|89
+Wayne Rooney|England|2006|2014|90
+Harry Kane|England|2018|2026|92
+Jude Bellingham|England|2022|2026|92
+Bukayo Saka|England|2022|2026|90
+Just Fontaine|France|1958|1958|92
+Raymond Kopa|France|1958|1958|93
+Michel Platini|France|1978|1986|96
+Alain Giresse|France|1982|1986|89
+Jean Tigana|France|1982|1986|89
+Zinedine Zidane|France|1998|2006|97
+Thierry Henry|France|1998|2010|93
+Marcel Desailly|France|1998|2002|90
+Lilian Thuram|France|1998|2006|90
+Patrick Vieira|France|1998|2006|90
+Fabien Barthez|France|1998|2006|88
+Franck Ribéry|France|2006|2014|90
+Hugo Lloris|France|2010|2022|89
+Antoine Griezmann|France|2014|2022|92
+Paul Pogba|France|2014|2018|89
+N'Golo Kanté|France|2018|2026|90
+Kylian Mbappé|France|2018|2026|96
+Raphaël Varane|France|2014|2022|89
+Ousmane Dembélé|France|2018|2026|91
+Dino Zoff|Italy|1970|1982|93
+Giacinto Facchetti|Italy|1966|1974|91
+Gianni Rivera|Italy|1962|1974|91
+Luigi Riva|Italy|1970|1974|91
+Sandro Mazzola|Italy|1966|1974|90
+Paolo Rossi|Italy|1978|1982|92
+Gaetano Scirea|Italy|1978|1986|91
+Franco Baresi|Italy|1982|1994|93
+Paolo Maldini|Italy|1990|2002|94
+Roberto Baggio|Italy|1990|1998|94
+Alessandro Nesta|Italy|1998|2006|91
+Fabio Cannavaro|Italy|1998|2010|92
+Andrea Pirlo|Italy|2006|2014|92
+Francesco Totti|Italy|2002|2006|91
+Alessandro Del Piero|Italy|1998|2006|91
+Gianluigi Buffon|Italy|2002|2014|93
+Johan Cruyff|Netherlands|1974|1974|98
+Johan Neeskens|Netherlands|1974|1978|91
+Ruud Krol|Netherlands|1974|1978|90
+Johnny Rep|Netherlands|1974|1978|88
+Rob Rensenbrink|Netherlands|1974|1978|90
+Marco van Basten|Netherlands|1990|1990|94
+Ruud Gullit|Netherlands|1990|1990|93
+Frank Rijkaard|Netherlands|1990|1994|92
+Dennis Bergkamp|Netherlands|1994|1998|92
+Edgar Davids|Netherlands|1998|2006|89
+Clarence Seedorf|Netherlands|1998|1998|89
+Patrick Kluivert|Netherlands|1998|1998|89
+Edwin van der Sar|Netherlands|1994|2006|89
+Arjen Robben|Netherlands|2006|2014|92
+Wesley Sneijder|Netherlands|2006|2014|91
+Robin van Persie|Netherlands|2006|2014|90
+Virgil van Dijk|Netherlands|2022|2026|92
+Frenkie de Jong|Netherlands|2022|2026|89
+Eusébio|Portugal|1966|1966|95
+Luís Figo|Portugal|2002|2006|92
+Rui Costa|Portugal|2002|2002|89
+Cristiano Ronaldo|Portugal|2006|2026|96
+Pepe|Portugal|2010|2022|88
+Bruno Fernandes|Portugal|2018|2026|89
+Bernardo Silva|Portugal|2018|2026|89
+Rúben Dias|Portugal|2022|2026|89
+Iker Casillas|Spain|2002|2014|93
+Carles Puyol|Spain|2002|2010|90
+Fernando Hierro|Spain|1990|2002|89
+Raúl|Spain|1998|2006|90
+Xavi|Spain|2002|2014|93
+Andrés Iniesta|Spain|2006|2018|94
+Xabi Alonso|Spain|2006|2014|89
+Sergio Ramos|Spain|2006|2018|92
+Gerard Piqué|Spain|2010|2018|90
+Sergio Busquets|Spain|2010|2022|91
+David Villa|Spain|2006|2014|91
+Fernando Torres|Spain|2006|2014|90
+David Silva|Spain|2010|2018|90
+Rodri|Spain|2022|2026|93
+Pedri|Spain|2022|2026|90
+Lamine Yamal|Spain|2026|2026|93
+Nico Williams|Spain|2026|2026|89
+Lev Yashin|Soviet Union|1958|1970|96
+Oleg Blokhin|Soviet Union|1982|1986|90
+Rinat Dasayev|Soviet Union|1982|1990|90
+Igor Belanov|Soviet Union|1986|1986|89
+Kazimierz Deyna|Poland|1974|1978|89
+Grzegorz Lato|Poland|1974|1982|89
+Zbigniew Boniek|Poland|1978|1986|90
+Robert Lewandowski|Poland|2018|2022|93
+Josef Masopust|Czechoslovakia|1958|1962|91
+Dragan Džajić|Yugoslavia|1974|1974|89
+Dragan Stojković|Yugoslavia|1990|1998|90
+Hristo Stoichkov|Bulgaria|1994|1998|93
+Gheorghe Hagi|Romania|1990|1998|92
+Michael Laudrup|Denmark|1986|1998|91
+Brian Laudrup|Denmark|1998|1998|89
+Peter Schmeichel|Denmark|1998|1998|91
+Kevin De Bruyne|Belgium|2014|2022|92
+Eden Hazard|Belgium|2014|2022|91
+Thibaut Courtois|Belgium|2014|2026|91
+Romelu Lukaku|Belgium|2014|2022|89
+Enzo Scifo|Belgium|1986|1998|89
+Jean-Marie Pfaff|Belgium|1982|1986|88
+Davor Šuker|Croatia|1998|2002|91
+Zvonimir Boban|Croatia|1998|1998|89
+Robert Prosinečki|Croatia|1998|2002|88
+Luka Modrić|Croatia|2006|2026|93
+Ivan Perišić|Croatia|2014|2022|88
+Ivan Rakitić|Croatia|2014|2018|88
+Joško Gvardiol|Croatia|2022|2026|89
+Zlatan Ibrahimović|Sweden|2002|2006|92
+Henrik Larsson|Sweden|1994|2006|89
+Tomas Brolin|Sweden|1994|1994|88
+Gunnar Gren|Sweden|1950|1958|90
+Nils Liedholm|Sweden|1958|1958|91
+Roger Milla|Cameroon|1982|1994|89
+Samuel Eto'o|Cameroon|1998|2014|91
+Didier Drogba|Ivory Coast|2006|2014|90
+Yaya Touré|Ivory Coast|2006|2014|89
+Jay-Jay Okocha|Nigeria|1994|2002|89
+Nwankwo Kanu|Nigeria|1998|2010|88
+Mohamed Salah|Egypt|2018|2018|91
+Sadio Mané|Senegal|2018|2026|90
+Achraf Hakimi|Morocco|2018|2026|89
+Hakim Ziyech|Morocco|2018|2022|88
+Son Heung-min|South Korea|2014|2026|90
+Park Ji-sung|South Korea|2002|2010|87
+Hidetoshi Nakata|Japan|1998|2006|87
+Hugo Sánchez|Mexico|1978|1994|91
+Rafael Márquez|Mexico|2002|2018|88
+Carlos Valderrama|Colombia|1990|1998|90
+René Higuita|Colombia|1990|1990|87
+James Rodríguez|Colombia|2014|2018|90
+Radamel Falcao|Colombia|2018|2018|89
+Luis Díaz|Colombia|2026|2026|89
+Elías Figueroa|Chile|1966|1982|90
+Iván Zamorano|Chile|1998|1998|89
+Marcelo Salas|Chile|1998|1998|89
+Alexis Sánchez|Chile|2010|2014|89
+Arturo Vidal|Chile|2010|2014|88
+Teófilo Cubillas|Peru|1970|1982|91
+Erling Haaland|Norway|2026|2026|95
+Martin Ødegaard|Norway|2026|2026|90
+Christian Pulisic|United States|2022|2026|88
+Landon Donovan|United States|2002|2010|87
+Hakan Şükür|Turkey|2002|2002|88
+Andriy Shevchenko|Ukraine|2006|2006|92
+Kenny Dalglish|Scotland|1974|1982|91
+George Best|Northern Ireland|1958|1958|85
