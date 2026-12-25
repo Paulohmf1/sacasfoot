@@ -17,3 +17,20 @@ Ideia de Paulo (24/12/2026), inspirada no formato de disputas entre influenciado
 - **Visual próprio**, sem copiar a identidade dos vídeos de referência.
 
 Status: guardado. Retomar quando Sacasfoot e CS estiverem prontos para jogar.
+
+## Seleção dos Sonhos (7 a 0) — pedidos do Paulo para a próxima rodada (24/12/2026, 21h30)
+Publicado na 0.89 o formato básico (Copa 7 jogos e Copa de 48 com 8 jogos). Paulo aprovou como "razoável" e pediu, **para uma atualização futura** (não fazer agora):
+1. **Nome novo**: curto, fácil de falar e de lembrar, como "7a0". Sem copiar. Levar opções ao Paulo antes.
+2. **Escolha antes de começar**: tela de configuração antes do primeiro sorteio, com formato/competição, modo Clássico × Almanaque (às cegas) e dificuldade (no 7a0 a dificuldade muda o número de re-sorteios). Hoje está tudo junto na tela do campo.
+3. **Competições de clubes** com placar perfeito próprio, como no 7a0 (print enviado): Champions League 15–0, Libertadores 13–0, Brasileirão 38–0, Premier League 38–0, La Liga 38–0, Bundesliga 34–0, Campeonato Argentino 38–0, mais o Mundial de Clubes. Cada uma com "figurinha" (cartão colorido + 3 escudos), selo "Em disputa", "Falta no seu álbum"/"Você foi campeão" e "Desafio de hoje". Nas ligas, o jogo simula as 38 rodadas e mostra a posição final.
+4. **Álbum/progresso** por competição, **desafio do dia** (mesmo sorteio para todos, fecha num horário fixo, missão bônus), artilharia, perfil, ranking (geral, força, eficiência).
+5. **Online depois**: modo com amigos (sala); leilão/draft com R$ 100 contra bot ou amigos, em que o jogo completa o elenco de quem ficar sem dinheiro (só referência, não é o 7a0).
+6. **Rework total do site**: está feio e bagunçado. Pesquisar o que prende atenção em grandes sites de jogos de navegador e trazer para a nossa realidade (e depois para os .exe). Criar um **tema claro** opcional, além do escuro.
+7. **Dados**: o 7a0 diz usar "base curada" com força subjetiva e não informa as fontes. Fontes abertas encontradas para ampliar a nossa:
+   - Fjelstul World Cup Database (github.com/jfjelstul/worldcup, também no datahub.io; 1930–2022, jogadores e escalações; licença aberta PDDL via DataHub).
+   - stiles/world-cup (coleta de endpoints públicos da FIFA; elencos de 1930 a 2026).
+   - openfootball/worldcup.json (escalações e jogos, domínio público).
+   - Wikipédia (elencos por Copa, já usada na 0.89).
+   - Para clubes: openfootball (ligas por temporada) e transfermarkt-datasets (dcaribou). Ver a licença de cada um antes de usar.
+   - A posição detalhada (LD/ZAG/VOL) pode vir das escalações por jogo (Fjelstul/FIFA) ou da Wikidata.
+   - Um artigo no TabNews faz engenharia reversa do 7a0: ele usa gerador aleatório com semente (seed) por partida.
