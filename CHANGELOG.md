@@ -110,6 +110,13 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.93.0 — 24/12/2026 (Placar Perfeito: sem save de campanha, Copa 2026 e emblemas)
+- Recarregar a página zera a campanha em andamento. Ela só vale enquanto a página está aberta; álbum, recordes e desafios continuam salvos. Saves antigos que tinham campanha gravada são limpos ao abrir.
+- Desafio do dia: a tentativa conta assim que a partida começa; recarregar no meio mostra "Não concluído" e não libera outra tentativa.
+- O cartão "Copa de 48" saiu. A Copa do Mundo agora começa no formato de 2026 (48 seleções: grupos, 16 avos, oitavas, quartas, semi e final; 8–0), com a opção "Clássico" (32 seleções, 7–0) na tela de configuração. O desafio do dia usa a Copa de 2026. Os recordes das duas versões aparecem juntos no cartão da Copa.
+- Emblemas próprios por competição, em vez de ícones genéricos (nenhum é logo oficial): troféu com globo (Copa), taça de alças grandes (Champions), louros com bola (Libertadores), globo com órbita (Mundial), escudo com estrela (Brasileirão), coroa (Premier League), torre de castelo (La Liga), salva (Bundesliga) e sol (Argentino), em placas com a cor de cada competição. O mesmo emblema aparece no topo da configuração.
+- Testes: test093.cjs (recarregar, álbum, desafio do dia), test091 (Copa 2026 e clássica, Brasileirão, Champions, Libertadores; desktop e mobile), regressão test070 OK.
+
 ## 0.92.0 — 24/12/2026 (navegação no topo e layout centralizado)
 - O menu lateral (que aparecia por cima do conteúdo) e a barra fixa no rodapé do celular foram removidos. Agora há uma barra fina no topo: marca, Início, Carreira, Saves, Como jogar, Atualizações e Compartilhar. No celular, um botão ☰ abre a lista e ela fecha ao escolher, tocar fora ou apertar Esc.
 - O conteúdo fica centralizado (largura máxima de 1240 px). Antes ficava encostado à esquerda e sobrava espaço vazio à direita em telas largas.

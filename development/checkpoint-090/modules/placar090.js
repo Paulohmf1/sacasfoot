@@ -1,6 +1,6 @@
 /* 0.90 — Placar Perfeito (antes "Seleção dos Sonhos"). Mecânica do jogo de referência que o Paulo enviou (7a0.com.br), com visual e nome próprios.
    Fluxo: Competições (figurinhas e álbum) → Configuração (modo, dificuldade, formação, estilo) → Draft (rolar, re-sortear, escalar) → Simulação → Cartão.
-   Competições: Copa do Mundo 7–0, Copa de 48 8–0, Champions 15–0, Libertadores 13–0, Mundial de Clubes 7–0, Brasileirão/Premier/La Liga/Argentino 38–0, Bundesliga 34–0.
+   Competições: Copa do Mundo 7–0 ou 8–0 na Copa, Champions 15–0, Libertadores 13–0, Mundial de Clubes 7–0, Brasileirão/Premier/La Liga/Argentino 38–0, Bundesliga 34–0.
    Desafio do dia: mesma sequência de sorteios para todos (semente pela data de Brasília), uma tentativa por dia.
    Dados: Copas pela Wikipédia; clubes pela Wikidata (passagens por clube com datas, posições e notoriedade). Força: modelo do jogo. */
 (function(){
@@ -11,8 +11,8 @@ const FORMS={'4-3-3':['GOL','LD','ZAG','ZAG','LE','VOL','MC','MEI','PD','CA','PE
 const ROWY={GOL:90,LD:70,ZAG:76,LE:70,VOL:62,MC:48,MD:45,ME:45,MEI:34,PD:19,PE:19,CA:12},SIDE={LE:12,ME:12,PE:16,LD:88,MD:88,PD:84};
 const DIFF={facil:['Fácil',5],normal:['Normal',3],dificil:['Difícil',1]};
 const COMPS=[
- {k:'copa',n:'Copa do Mundo',f:'cup',fmt:'g3k1111',goal:7,c:'#1f6f43',tag:'seleções 1950–2026'},
- {k:'copa48',n:'Copa de 48',f:'cup',fmt:'g3k11111',goal:8,c:'#14532d',tag:'formato novo, 8 jogos'},
+ {k:'copa',n:'Copa do Mundo',f:'cup',fmt:'g3k1111',goal:7,c:'#1f6f43',tag:'formato clássico · 32 seleções',alt:1},
+ {k:'copa48',n:'Copa do Mundo',f:'cup',fmt:'g3k11111',goal:8,c:'#1f6f43',tag:'formato 2026 · 48 seleções'},
  {k:'ucl',n:'Champions League',f:'club',pool:['ucl','eng','esp','ger'],fmt:'g6k2222f',goal:15,c:'#1e3a8a',tag:'clubes da Europa'},
  {k:'lib',n:'Libertadores',f:'club',pool:['lib','bra','arg'],fmt:'g6k222f',goal:13,c:'#a16207',tag:'clubes da América do Sul'},
  {k:'mun',n:'Mundial de Clubes',f:'club',pool:['ucl','eng','esp','ger','lib','bra','arg'],fmt:'g3k1111',goal:7,c:'#7c2d12',tag:'o mundo inteiro'},
@@ -42,8 +42,8 @@ function strength(t){const b=g=>t.players.filter(p=>p.g===g).map(p=>p.r).sort((a
  return {att:avg(f)*.6+avg(m)*.4,def:avg(d)*.6+g*.25+avg(m)*.15,ovr:(g+[...d,...m,...f].reduce((a,c)=>a+c,0))/(1+d.length+m.length+f.length)}}
 let STR={};function strU(u){const k=u.src+u.y+'|'+u.i;return STR[k]??=strength(team(u))}
 /* ---------- estado ---------- */
-function loadA(){try{A=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}if(!A){A={v:1,album:{},daily:{},run:null};try{const o=JSON.parse(localStorage.getItem(OLD)||'null');if(o?.best)A.album.copa={best:Math.max(...Object.values(o.best).filter(Number.isFinite),0)}}catch(e){}}}
-function save(){if(!A)loadA();A.run=S;try{localStorage.setItem(KEY,JSON.stringify(A))}catch(e){}}
+function loadA(){try{A=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}if(A)A.run=null;if(!A){A={v:1,album:{},daily:{},run:null};try{const o=JSON.parse(localStorage.getItem(OLD)||'null');if(o?.best)A.album.copa={best:Math.max(...Object.values(o.best).filter(Number.isFinite),0)}}catch(e){}}}
+function save(){if(!A)loadA();A.run=S;try{localStorage.setItem(KEY,JSON.stringify({...A,run:null}))}catch(e){}}
 function newRun(ck,o){const c=comp(ck);return {ck,mode:o.mode,diff:o.diff,form:o.form,style:o.style,daily:o.daily||null,rerolls:DIFF[o.diff][1],roll:null,xi:Array(11).fill(null),sel:null,mv:null,phase:'draft',res:[],speed:c.fmt==='L'?'rapido':'normal',calls:0}}
 function rngFor(){if(S.daily){const r=mul(hash('pp'+S.daily+'#'+S.calls));S.calls++;return r}return Math.random}
 const slots=()=>FORMS[S.form];
@@ -103,18 +103,27 @@ let VIEW='lobby',SETUP=null;const hide=()=>S?.mode==='almanaque';
 function lobby(){const d=today(),dd=A.daily[d];
  return '<section class="pp90"><div class="pph90"><button class="bk089" onclick="s89.exit()">← Início</button><small class="ey091">MINIGAME</small><h1 class="lg090">Placar Perfeito</h1><p>Role o dado, monte o seu XI com craques de todas as épocas e vença <b>todos</b> os jogos.</p></div>'+
  (A.run&&A.run.phase!=='done'?'<button class="cont090" onclick="s89.resume()"><span>Continuar campanha</span><b>'+esc(comp(A.run.ck).n)+' · '+A.run.xi.filter(Boolean).length+'/11 escalados</b></button>':'')+
- '<div class="day090"><div><small>DESAFIO DO DIA · '+d.split('-').reverse().join('/')+'</small><h3>Copa do Mundo · mesmos sorteios para todos</h3><p>Modo Clássico, dificuldade Normal, uma tentativa por dia.</p></div>'+(dd?'<b class="dd090">'+(dd.perfect?'7–0 ✓':dd.w+'-'+dd.l)+'</b>':'<button onclick="s89.daily()">Jogar o desafio →</button>')+'</div>'+
- '<h2 class="hc090">Competições</h2><p class="hs090">Escolha onde buscar a campanha perfeita.</p><div class="fig090">'+COMPS.map(card91).join('')+'</div>'+
+ '<div class="day090"><div><small>DESAFIO DO DIA · '+d.split('-').reverse().join('/')+'</small><h3>Copa do Mundo 2026 · mesmos sorteios para todos</h3><p>Modo Clássico, dificuldade Normal, uma tentativa por dia.</p></div>'+(dd?'<b class="dd090">'+(dd.perfect?'8–0 ✓':dd.w==null?(A.run&&A.run.daily===d&&A.run.phase!=='done'?'Em disputa':'Não concluído'):dd.w+'-'+dd.l)+'</b>':'<button onclick="s89.daily()">Jogar o desafio →</button>')+'</div>'+
+ '<h2 class="hc090">Competições</h2><p class="hs090">Escolha onde buscar a campanha perfeita.</p><div class="fig090">'+COMPS.filter(c=>!c.alt).map(card91).join('')+'</div>'+
  '<p class="src089">Elencos: Copas pela Wikipédia; clubes pela Wikidata (passagens por clube). Força calculada pelo jogo. Sem afiliação com FIFA, Conmebol, UEFA, ligas ou clubes.</p></section>'}
-const ICO91={cup:'<path d="M7 4h10v4a5 5 0 0 1-10 0z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 13v4M8 20h8"/>',star:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',shield:'<path d="M12 3l8 3v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',table:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M4 14h16M9 9v11"/>'};
-const icoOf=c=>c.k==='ucl'?'star':c.k==='lib'?'shield':c.k==='mun'?'globe':c.fmt==='L'?'table':'cup';
-function ico91(c){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+ICO91[icoOf(c)]+'</svg>'}
-function card91(c){const al=A.album[c.k]||{},live=A.run&&A.run.ck===c.k&&A.run.phase!=='done',best=Math.min(al.best||0,c.goal),cls=al.perfect?' perfect':al.champ?' champ':'';
+const ICO91={copa:'<circle cx="12" cy="6.5" r="3.6"/><path d="M8.6 8.5c.6 3 1.8 4.6 2.2 6.5h2.4c.4-1.9 1.6-3.5 2.2-6.5M9.5 15h5l1 3.2h-7zM7.5 20.5h9"/><path d="M10.2 4.2c1 1.2 1 3.6 0 4.6M13.8 4.2c-1 1.2-1 3.6 0 4.6" stroke-width="1.2"/>',
+ ucl:'<path d="M8.5 4h7v4.5a3.5 3.5 0 0 1-7 0z"/><path d="M8.5 5.2C3.5 4.5 3.2 11.5 9 11M15.5 5.2c5-.7 5.3 6.3-.5 5.8M12 12v4.5M9 20.5h6M10 16.5h4v4h-4z"/>',
+ lib:'<circle cx="12" cy="11" r="4"/><path d="M12 7l1.5 2.5-1.5 1.5-1.5-1.5zM5.5 6c-2.5 4-1.5 9.5 3 12.5M18.5 6c2.5 4 1.5 9.5-3 12.5"/><path d="M4.6 9.5l1.9.4M4.5 13.2l2-.1M6 16.4l1.8-.7M19.4 9.5l-1.9.4M19.5 13.2l-2-.1M18 16.4l-1.8-.7M10 20.5h4" stroke-width="1.4"/>',
+ mun:'<circle cx="12" cy="12" r="6.5"/><path d="M5.5 12h13M12 5.5c2.2 2.4 2.2 10.6 0 13M12 5.5c-2.2 2.4-2.2 10.6 0 13"/><ellipse cx="12" cy="12" rx="10.5" ry="3.6" transform="rotate(-25 12 12)" stroke-width="1.3"/>',
+ bra:'<path d="M12 3l7.5 2.8v5.7c0 4.6-3.2 7.9-7.5 9.5-4.3-1.6-7.5-4.9-7.5-9.5V5.8z"/><path d="M5.2 14.6L18.6 8.2"/><path d="M9.2 8.3l.7 1.4 1.5.2-1.1 1 .3 1.5-1.4-.7-1.3.7.3-1.5-1.1-1 1.5-.2z" stroke-width="1"/>',
+ eng:'<path d="M4 17.5L5.6 8l4.2 4.3L12 5.5l2.2 6.8L18.4 8l1.6 9.5z"/><path d="M4 20.5h16"/><circle cx="5.6" cy="7" r=".9"/><circle cx="12" cy="4.4" r=".9"/><circle cx="18.4" cy="7" r=".9"/>',
+ esp:'<path d="M5.5 20.5V9.5h2.3V6.5h2.1v3h4.2v-3h2.1v3h2.3v11z"/><path d="M10.3 20.5v-3.8a1.7 1.7 0 0 1 3.4 0v3.8M8 12.5h1.6M14.4 12.5H16"/>',
+ ger:'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.6"/><circle cx="12" cy="12" r="2.4"/><path d="M12 3.5v2.9M12 17.6v2.9M3.5 12h2.9M17.6 12h2.9" stroke-width="1.2"/>',
+ arg:'<circle cx="12" cy="12" r="4"/><path d="M12 2.8v3.4M12 17.8v3.4M2.8 12h3.4M17.8 12h3.4M5.5 5.5l2.4 2.4M16.1 16.1l2.4 2.4M5.5 18.5l2.4-2.4M16.1 7.9l2.4-2.4"/>'};
+const icoOf=c=>c.k==='copa48'?'copa':c.k;
+function ico91(c){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(ICO91[icoOf(c)]||ICO91.copa)+'</svg>'}
+function alb91(c){if(c.k!=='copa48')return A.album[c.k]||{};const x=A.album.copa48||{},y=A.album.copa||{};return {perfect:(x.perfect||0)+(y.perfect||0),champ:(x.champ||0)+(y.champ||0),played:(x.played||0)+(y.played||0),best:Math.max(x.best||0,Math.round((y.best||0)*8/7))}}
+function card91(c){const al=alb91(c),live=A.run&&(A.run.ck===c.k||(c.k==='copa48'&&A.run.ck==='copa'))&&A.run.phase!=='done',best=Math.min(al.best||0,c.goal),cls=al.perfect?' perfect':al.champ?' champ':'';
  const st=live?['live','Em disputa']:al.perfect?['perfect','Placar perfeito ×'+al.perfect]:al.champ?['champ','Você foi campeão ×'+al.champ]:al.played?['best','Melhor: '+best+' de '+c.goal]:['none','Falta no seu álbum'];
  return '<button class="fg090'+cls+(live?' live':'')+'" style="--c:'+c.c+'" onclick="s89.setup(\''+c.k+'\')"><span class="fgt091"><i>'+ico91(c)+'</i><b>'+esc(c.n)+'</b></span><span class="fgs091"><strong>'+c.goal+'</strong><small>vitórias<br>sem perder</small></span><span class="fgp091"><i style="width:'+(100*best/c.goal).toFixed(1)+'%"></i></span><span class="fgf091"><small>'+esc(c.tag)+'</small><em class="'+st[0]+'">'+st[1]+'</em></span></button>'}
 function setupView(){const c=comp(SETUP.ck),o=SETUP;const row=(k,list)=>'<div class="so090">'+list.map(([v,n,d])=>'<button class="'+(o[k]===v?'on':'')+'" onclick="s89.so(\''+k+'\',\''+v+'\')"><b>'+n+'</b>'+(d?'<small>'+d+'</small>':'')+'</button>').join('')+'</div>';
- return '<section class="pp90 st090"><button class="bk089" onclick="s89.lobby()">← Competições</button><div class="sth090" style="--c:'+c.c+'"><small>'+(o.daily?'DESAFIO DO DIA':'NOVA CAMPANHA')+'</small><h2>'+esc(c.n)+'</h2><b>'+c.goal+'–0</b></div>'+
- '<h3>Modo</h3>'+(o.daily?'<p class="hs090">Clássico (fixo no desafio do dia).</p>':row('mode',[['classic','Clássico','vê a força de cada jogador'],['almanaque','Almanaque','às cegas: só nome e posição']]))+
+ return '<section class="pp90 st090"><button class="bk089" onclick="s89.lobby()">← Competições</button><div class="sth090" style="--c:'+c.c+'"><i>'+ico91(c)+'</i><div><small>'+(o.daily?'DESAFIO DO DIA':'NOVA CAMPANHA')+'</small><h2>'+esc(c.n)+'</h2></div><span><strong>'+c.goal+'</strong><small>vitórias para o placar perfeito</small></span></div>'+
+ (c.f==='cup'&&!o.daily?'<h3>Formato</h3>'+row('ck',[['copa48','Copa de 2026','48 seleções · 8 jogos'],['copa','Clássico','32 seleções · 7 jogos']]):'')+'<h3>Modo</h3>'+(o.daily?'<p class="hs090">Clássico (fixo no desafio do dia).</p>':row('mode',[['classic','Clássico','vê a força de cada jogador'],['almanaque','Almanaque','às cegas: só nome e posição']]))+
  '<h3>Dificuldade</h3>'+(o.daily?'<p class="hs090">Normal · 3 re-sorteios.</p>':row('diff',Object.entries(DIFF).map(([k,[n,r]])=>[k,n,r+' re-sorteio'+(r>1?'s':'')])))+
  '<h3>Formação</h3>'+row('form',Object.keys(FORMS).map(f=>[f,f]))+'<h3>Estilo</h3>'+row('style',[['Defensivo','Defensivo'],['Equilibrado','Equilibrado'],['Ofensivo','Ofensivo']])+
  '<button class="go089" onclick="s89.start()">Começar →</button><p class="hs090">'+(c.fmt==='L'?'Você enfrenta '+(c.goal/2)+' times em turno e returno. Ser campeão é terminar em 1º; placar perfeito é vencer as '+c.goal+' partidas.':'Fase de grupos e mata-mata. Placar perfeito é vencer as '+c.goal+' partidas (pênaltis contam como vitória).')+'</p></section>'}
@@ -149,8 +158,8 @@ function draw(){if(page!=='s89')return;if(VIEW==='lobby'){view.innerHTML=lobby()
 window.s89={open(){try{stop()}catch(e){}loadA();page='s89';VIEW='lobby';document.querySelectorAll('[data-page]').forEach(b=>b.classList.remove('active'));scrollTo(0,0);draw()},
  lobby(){clearInterval(TIMER);VIEW='lobby';draw();scrollTo(0,0)},resume(){S=A.run;if(S.phase==='sim')finish();VIEW='game';draw()},
  setup(k,daily){SETUP={ck:k,mode:'classic',diff:'normal',form:'4-3-3',style:'Equilibrado',daily:daily||null};VIEW='setup';draw();scrollTo(0,0)},
- daily(){const d=today();if(A.daily[d])return toast('Você já jogou o desafio de hoje.');s89.setup('copa',d)},
- so(k,v){SETUP[k]=v;draw()},start(){S=newRun(SETUP.ck,SETUP);VIEW='game';save();draw();scrollTo(0,0)},
+ daily(){const d=today();if(A.daily[d])return toast('Você já jogou o desafio de hoje.');s89.setup('copa48',d)},
+ so(k,v){SETUP[k]=v;draw()},start(){S=newRun(SETUP.ck,SETUP);if(S.daily&&!A.daily[S.daily])A.daily[S.daily]={started:1};VIEW='game';save();draw();scrollTo(0,0)},
  roll,choose,place,move,form(v){setForm(v);save();draw()},style(v){S.style=v;save();draw()},sortT(){S.sort=!S.sort;draw()},
  sim:simulate,share,speed(v){S.speed=v;save();if(S.phase==='sim')reveal();draw()},exit(){clearInterval(TIMER);page='home';render()}};
 })();

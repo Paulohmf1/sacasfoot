@@ -1,3 +1,6 @@
+# 0.93.0 — Placar Perfeito sem save de campanha, Copa 2026 e emblemas (Claude, 24/12/2026, publicado)
+Código: checkpoint-090/modules (placar090.js e style090.css, editados); build em development/checkpoint-093 (`python3 development/checkpoint-093/build.py <pasta com a 0.92>`). A campanha (A.run) fica só na memória; o localStorage 'sacas.placar090' guarda run:null.
+
 # 0.92.0 — barra no topo e layout centralizado (Claude, 24/12/2026, publicado)
 Código: development/checkpoint-092 (top092.js/.css). O menu antigo (<aside>) continua no DOM, escondido: os botões da barra nova acionam os dele, para não duplicar a lógica de navegação. Build: `python3 development/checkpoint-092/build.py <pasta com a 0.91>`.
 
