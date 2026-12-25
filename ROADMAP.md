@@ -7,7 +7,12 @@ Alternar: **Sacasfoot + CS juntos**, depois **um minigame**, e repetir. Um minig
 ## 0.97 — Placar Perfeito (publicada)
 ## 0.98 — Sacasfoot + CS (publicada)
 ## 0.99 — Placar Perfeito: Leilão contra bots (publicada)
-## Próxima: 1.00 — Sacasfoot + CS (mapa 2D e direção visual do CS; apelidos curtos dos jogadores de clubes no Placar)
+## Próxima: 1.00 — Sacasfoot + CS (pedidos do Paulo, 25/12 02:00)
+- CS, mapa 2D com regras reais de cada mapa: covers, pontos que dá para "varar" (a bala atravessa o objeto) e lugares fechados que bloqueiam a visão. Montar mapa por mapa junto com o Paulo: um editor em grade no próprio jogo, onde ele marca cover, varado e ponto cego, e a gente salva como dado do mapa.
+- CS, IA de round que usa esses dados (segura ângulo em cover, vara parede conhecida, usa ponto cego e rotação) em vez de "dado jogado para cima". Cada decisão precisa ter motivo visível no log.
+- CS, killfeed com ícones como no jogo: arma de cada abate (AK-47, M4, AWP, pistolas, faca), headshot, assistência, utilitária na cabeça (granada, molotov, flash) e abate pela parede. Ícones desenhados por nós.
+- Site, Sacasfoot.exe e CS.exe: canal "Relatar bug / sugestão" em todos os jogos e minigames. Texto, print (imagem), jogo, versão e tela atual, gravados no backend (D1 + armazenamento de imagens). Lista protegida por código para Paulo, Claude e Codex lerem e responderem.
+- Placar: apelidos curtos dos jogadores de clubes (hoje o nome completo da Wikidata).
 ## Depois: Placar Perfeito online (salas com amigos)
 ## Antigo item do Placar
 - Posições específicas (VOL, MC, MEI, MD, PD...) com fontes de escalação; simular os outros grupos para os melhores terceiros da Copa 2026; online e leilão mais tarde.
