@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
+ "version": "1.4.1",
  "file": "game.html",
- "sha256": "2ac1e7725870edc9566800fd88534fcfc090f7184c6661ffffc12bc9185fadd9",
- "size": 9934258,
- "notes": "1.4.0: Rastro (novo minigame), estilo que muda funções, tema claro e acabamento visual."
+ "sha256": "3120f3fd1d170ad7ab1ac6927bb1a6a283e93bde83ed3e3b40950243f8bb0693",
+ "size": 9934231,
+ "notes": "1.4.1: Rastro (novo minigame), estilo que muda funções, tema claro e acabamento visual."
 }
