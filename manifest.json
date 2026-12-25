@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "file": "game.html",
- "sha256": "aae612d5d4f3fdd10aba33a9db719c4b5dfd0d51f20ee9c632bef097d9796432",
- "size": 9420770,
- "notes": "1.2.0: fotos reais do Wikimedia Commons em todo o Sacasfoot."
+ "sha256": "52da771936c50ec609c89e0b69671c1a03bce61fec44e1eae4c4f1e13c93a495",
+ "size": 9422749,
+ "notes": "1.2.1: Leilão com pênaltis fixos, times exatos, mercado de compra direta e trocas."
 }
