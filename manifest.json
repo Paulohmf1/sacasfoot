@@ -1,7 +1,7 @@
 {
- "version": "1.7.1",
+ "version": "1.8.0",
  "file": "game.html",
- "sha256": "850f9bd81c1d2b558fbb84fc97ed4d25c05703de777b2d8ab3b0c080288b120c",
- "size": 14016994,
- "notes": "1.7.1: fotos, escudos e camisas refeitos no Sacasfoot; correções de telas, moeda e notícias."
+ "sha256": "e84e1d3c8f86321f2fb867e710d79c1f9664e2e740c49fe12ca8ea6eb9a00e12",
+ "size": 14199716,
+ "notes": "1.8.0: minigames — escudos no Placar Perfeito, fotos das ligas de fora no Leilão e Placar online (liga quando o servidor de salas for atualizado)."
 }
