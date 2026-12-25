@@ -1,7 +1,7 @@
 {
- "version": "0.96.0",
+ "version": "0.97.0",
  "file": "game.html",
- "sha256": "e14126bb1b19e8890e06a261372ac47b56e74db5179c348135e6cbcb1f2df7a0",
- "size": 9161730,
- "notes": "Rivais com formação própria, mercado entre clubes da IA, quadro tático corrigido, emblemas do CS."
+ "sha256": "b9e47909ab5002bf9c57b57d6a1c586ec0084360017dd43c10d7dc7f97a8ad03",
+ "size": 9231234,
+ "notes": "Placar Perfeito: posições e terceiros; funções marcadas no campo."
 }
