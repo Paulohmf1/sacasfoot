@@ -110,6 +110,12 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.95.0 — 25/12/2026 (Placar Perfeito: quadro tático redesenhado)
+- O quadro tático agora tem posições fixas e simétricas para cada uma das 8 formações. Antes as posições eram calculadas por linha, e por isso alguns jogadores ficavam colados ou fora do lugar.
+- Campo com as marcações completas (grande área, pequena área, meia-lua, círculo central, linha do meio) e faixas de grama discretas. O mesmo desenho vale na configuração e no rascunho.
+- Configuração: botões em grade, com larguras iguais (Modo 2, Dificuldade 3, Formação 4, Estilo 3). "Equilibrado" ganhou a legenda "padrão". O quadro mostra a formação e o estilo num selo.
+- Testes: stuck094, test093, test091 e regressão test070 OK.
+
 ## 0.94.0 — 25/12/2026 (Placar Perfeito: sem travar, quadro tático e duas Copas)
 - O rascunho não trava mais. Cada sorteio, e cada re-sorteio de time ou de ano, só traz um time que tenha pelo menos um jogador livre para alguma vaga aberta. Se mesmo assim nenhum servir, aparece "Sortear outro (grátis)", que não gasta re-sorteio. Teste com 120 campanhas (todas as competições, dificuldade difícil, escolhas e re-sorteios ao acaso): todas completaram o XI.
 - Na configuração, formação e estilo aparecem num quadro ao lado (no celular, abaixo), atualizado a cada toque. Defensivo recua as linhas e Ofensivo adianta; o mesmo deslocamento aparece no campo durante o rascunho.
