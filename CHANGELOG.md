@@ -4,6 +4,7 @@
 - O servidor é dono do relógio, dos lances, dos bots, do mercado e do campeonato: todos veem o mesmo segundo. Lance digitado e atalhos iguais ao modo contra bots. Quem ficar parado por 4 jogadores seguidos (ou cair) é conduzido por um bot até voltar; quem cair reconecta pelo mesmo link e recupera o time.
 - Mercado online: compra direta das sobras (quem pedir primeiro leva) e propostas de troca entre pessoas, com Aceitar/Recusar do outro lado; trocas com bots respondem na hora. Cada um marca "Terminei"; quem criou a sala pode seguir sem esperar.
 - Campeonato online: uma rodada a cada 7 s para a sala toda, estilo mudável entre rodadas; mata-mata com 5 pênaltis e alternadas. Tela final mostra o chaveamento quando é só mata-mata.
+- Site: a política de segurança (CSP) do worker do portal passou a liberar só o WebSocket do servidor de salas (deploy Pages 864d5247); sem isso o navegador bloqueava a conexão.
 - Salas somem 6 h depois de criadas; limite de 20 salas por IP a cada 10 min; só o site oficial (e o app) podem abrir salas.
 Testes: hosting/salas/tests/sim.mjs (servidor simulado: 2 pessoas + 4 bots até o fim) e checkpoint-110/tests/online130.cjs (duas pessoas reais no servidor publicado: sala, lance digitado visto pelo outro, leilão, troca proposta e aceita, campeonato e final, sem erros); regressão lei110 e 0.70.
 
