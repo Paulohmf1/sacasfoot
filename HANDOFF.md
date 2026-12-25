@@ -1,3 +1,6 @@
+# 0.99.1 — Leilão separado (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-0991/build.py <pasta com a 0.99>`. leilao100.js (página 's100', window.s100) usa window.PPK, exportado pelo placar090.js. O pedido do Paulo é refazer o leilão igual à referência: ainda falta o link do site de referência para conferir a mecânica.
+
 # 0.99.0 — Placar Perfeito: Leilão (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-099/build.py <pasta com a 0.98>` (re-embute checkpoint-090/modules/placar090.js, onde está o bloco do leilão: AU, aLot, aBots, aClose, aLeague, AUAPI). Recorde em A.auc (localStorage sacas.placar090).
 

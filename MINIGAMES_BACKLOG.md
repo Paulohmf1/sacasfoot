@@ -38,3 +38,7 @@ Publicado na 0.89 o formato básico (Copa 7 jogos e Copa de 48 com 8 jogos). Pau
 ## Placar Perfeito — pedido do Paulo (24/12/2026, 22:28)
 - Próxima atualização do minigame: corrigir as posições específicas (GOL, LD, ZAG, LE, VOL, MC, MEI, MD, ME, PD, PE, CA). Hoje os jogadores das Copas só têm setor (G/D/M/F), e os dos clubes vêm das posições genéricas da Wikidata ("midfielder", "forward"). Fontes possíveis: escalações por jogo (Fjelstul worldcup DB / FIFA) e posições da Wikipédia em pt/en.
 - Regra reforçada: do 7a0 copiamos só a mecânica e o que afeta a jogabilidade. Artes, cartões, cores e layout são nossos (0.91 trocou as figurinhas por cartões próprios).
+
+## Leilão (Paulo, 25/12/2026, 01:57)
+- É um minigame próprio, separado do Placar Perfeito. Por liga, só o elenco atual: Brasileirão Série A (sem divisões menores), La Liga, Premier League etc. Não mistura épocas, ligas nem seleções.
+- "Não quero adaptar, quero refazer o jogo": falta o link do site de referência do leilão para copiar a mecânica exata (o 7a0 não tem leilão). Com amigos fica para depois.

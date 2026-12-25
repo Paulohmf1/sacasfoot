@@ -110,6 +110,11 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.99.1 — 25/12/2026 (Leilão separado; arte do Placar Perfeito)
+- **Leilão virou um minigame próprio**, com cartão na página inicial, e saiu do Placar Perfeito. Funciona por liga e só com o elenco atual dela (sem jogadores antigos, de outras ligas ou de seleções): Brasileirão Série A, Premier League, La Liga, Serie A (Itália), Bundesliga, Ligue 1 e Liga Argentina. O Brasileirão usa os elencos e as forças do Sacasfoot; as outras ligas usam os elencos atuais do banco mundial do Sacasfoot, com força calculada pelo jogo (campanha do clube, titularidade e idade). Lances, orçamento de R$ 100 e liga final como na 0.99. O recorde fica por liga (chave sacas.leilao100).
+- **Arte do Placar Perfeito**: o placar "você 7 × 0 rival" foi trocado por um painel de campanha, 7 V · 0 E · 0 D, já que o objetivo é a campanha perfeita no campeonato. O texto do cartão segue a mesma ideia.
+- Testes: test0991.cjs (leilão do Brasileirão, da Premier League e de La Liga; todos com 11; Placar sem leilão; cartões na inicial; desktop e celular), test093, test091.
+
 ## 0.99.0 — 25/12/2026 (Placar Perfeito: Leilão)
 - Novo modo **Leilão** (na tela do Placar Perfeito). Antes de começar, você escolhe de onde vêm os jogadores (qualquer competição do álbum), contra 1, 2 ou 3 bots, o modo (Clássico ou Almanaque) e a formação.
 - Cada lote é um jogador sorteado. Você dá lances de +R$ 1, +R$ 5 ou +R$ 10, ou passa; os bots respondem, e quem der o maior lance leva. Todos começam com R$ 100 e precisam guardar pelo menos R$ 1 para cada vaga aberta, então ninguém fica sem completar os 11. Lotes que não servem para nenhuma vaga sua passam sozinhos.
