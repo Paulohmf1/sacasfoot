@@ -1,3 +1,10 @@
+# Leilão online (proposta, 25/12/2026 — aguardando o Paulo)
+- Salas com código de 6 letras e link para compartilhar; o criador configura a sala (liga, 5/11, formato, mercado, overall) e quem entra escolhe apelido e escudo; cadeiras vazias viram bots.
+- Servidor dono da verdade: um Durable Object por sala (Worker próprio, "tadesacas-salas", ligado ao site), com WebSocket. O relógio, os lances, o sorteio, o mercado e o campeonato rodam no servidor; o navegador só mostra e envia ações. Isso evita trapaça e mantém todos no mesmo segundo.
+- Regras de rede: quem cair volta à sala pelo mesmo link e recupera o time; técnico parado por 2 lotes passa a ser conduzido por um bot até voltar (como na referência). Partidas do campeonato ao vivo para todos ao mesmo tempo, com cada técnico mudando o próprio estilo.
+- Sem cadastro na primeira versão; limites de criação de salas por IP; salas somem 2 h depois de terminar.
+- Etapas: 1) sala + leilão ao vivo online; 2) mercado (compras e trocas entre pessoas, com aceite do outro lado); 3) campeonato ao vivo sincronizado; 4) depois, o mesmo servidor serve o Placar Perfeito online.
+
 # Depois da 1.0 (25/12/2026)
 - Mapas do CS com o Paulo: marcar Mirage, Inferno, Dust II... no editor e transformar em dado oficial (MAPX_OFFICIAL100). IA de rotação e utilitária usando esses dados.
 - CS.exe: levar a 1.0 (relatos, killfeed, editor) para o aplicativo do CS (branch cs-game), com aprovação.

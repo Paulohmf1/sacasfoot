@@ -1,3 +1,10 @@
+# 1.2.1 — Leilão: ajustes pedidos pelo Paulo (Claude, 25/12/2026)
+- Pênaltis fixos: 5 cobranças e, se seguir empatado, alternadas. A opção 3/5 saiu da sala.
+- "Jogadores por técnico" saiu. Todo time termina com exatamente 5 (ou 11): o leilão sorteia as vagas de todos os técnicos + 1,5 jogador por técnico (2 técnicos no 11 em campo = 25 jogadores), respeitando as posições das formações; ninguém dá lance sem vaga e quem ficar com vaga aberta recebe sobras de graça.
+- Bots: de 1 até 19 (20 técnicos). Mínimos por formato: pontos corridos 4 técnicos; pontos corridos + mata-mata 6; mata-mata 2. A sala ajusta sozinha ao trocar de formato.
+- Mercado pós-leilão refeito, sem leilões simultâneos: compra direta das sobras do leilão por preço fixo (escolhendo quem sai) e propostas de troca a qualquer rival, com dinheiro junto opcional; o bot aceita ou recusa explicando o motivo. Ao fechar o mercado, os bots também compram sobras.
+Teste: checkpoint-110/tests/lei110.cjs (compra, troca aceita, times com exatamente 5/11 antes e depois do mercado, campeonato até o fim em 3 formatos).
+
 # 1.2.0 — Sacasfoot + CS (Claude, 25/12/2026)
 **Sacasfoot**
 - Fotos em todo o jogo (elenco, mercado, cenas, notícias): a ESPN não tem foto da maioria dos jogadores; agora o jogo usa fotos livres do Wikimedia Commons, conferidas por nome e clube, e só cai na ESPN quando não há outra. Base ampliada para 1.923 fotos (Série A 45%, Série B 56%, Série C 12%, ligas europeias 52–85%). O catálogo antigo verificado continua com prioridade.
