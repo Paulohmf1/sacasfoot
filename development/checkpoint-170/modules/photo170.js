@@ -1,0 +1,3 @@
+/* 1.7 — fotos embutidas: rosto recortado no mesmo enquadramento, camisa atual do clube, sem depender de internet. PHOTO170: id ESPN → webp 112×112. */
+(function(){const D=window.PHOTO170,P=window.PHOTO150;if(!D||!P)return;const U=P.url||(P.url={});for(const k in D)U[k]='data:image/webp;base64,'+D[k];
+const f0=footballPhoto54;footballPhoto54=function(p){const k=p&&String(p.espn14??'');return k&&D[k]&&typeof page!=='undefined'&&page==='fm'&&!p.photo8&&!p.custom8?U[k]:f0.apply(this,arguments)};const p0=person8;person8=function(){const h=p0.apply(this,arguments);return h&&h.includes('src="data:')?h.replace(' loading="lazy"',''):h};})();
