@@ -1,7 +1,7 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "file": "game.html",
- "sha256": "2fa9b0e843b1df4c4784ad88fda6aa1e415cbd4c58701e7d1512aadacd2d744b",
- "size": 9243472,
- "notes": "Versão 1.0: relatos de bugs, Leilão com lance digitado e fotos, ajustes gerais."
+ "sha256": "549d963bbe44dc0577716d33cd5ef8d9215bfbcbc2b44ebc8e46ef08484e6375",
+ "size": 9278083,
+ "notes": "1.1.0: Leilão refeito do zero (sala, leilão ao vivo, mercado, escalação e campeonato ao vivo)."
 }
