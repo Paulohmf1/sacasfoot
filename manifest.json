@@ -1,7 +1,7 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "file": "game.html",
- "sha256": "7c584031baa4d554319fc0c507ea9e7cfc62c8fd22350bcde2c46e9118dcffb2",
- "size": 9409213,
- "notes": "1.1.0: Leilão refeito do zero (sala, leilão ao vivo, mercado, escalação e campeonato ao vivo) com fotos."
+ "sha256": "aae612d5d4f3fdd10aba33a9db719c4b5dfd0d51f20ee9c632bef097d9796432",
+ "size": 9420770,
+ "notes": "1.2.0: fotos reais do Wikimedia Commons em todo o Sacasfoot."
 }
