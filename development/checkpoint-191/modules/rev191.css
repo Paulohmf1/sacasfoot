@@ -1,0 +1,80 @@
+/* 1.9.1 — revisão geral: uma só base visual para as telas da carreira */
+/* cabeçalhos internos que body.match escondia (abas do Clube, títulos de Liga, Rivais e Mensagens) */
+body.match #view .clubnav066>header,body.match #view .leaders068>header,body.match #view .rivals069>header,body.match #view .letters072>header{display:flex!important;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:0;position:static;background:none;border:0}
+#view .leaders068>header h2,#view .rivals069>header h2,#view .letters072>header h2,#view .letters072>header h3{margin:0}
+#view .clubnav066>header{padding:12px 16px!important;border:1px solid #2a2b2f!important;border-radius:14px;background:#17181b!important}
+#view .clubnav066>header h2{font-size:19px;margin:0}
+#view .clubnav066>header button{min-height:40px;padding:0 16px;border-radius:10px;background:#232428;border:1px solid #36373c;color:#f1f1f2;font-weight:700}
+#view .clubnav066>header button[aria-pressed=true]{background:#ffc400;border-color:#ffc400;color:#141414}
+#view .clubnav066:not([data-tab066="Visão geral"]) .edcta27{display:none}
+#view .clubnav066[data-tab066="Finanças"] .ho150{display:none}
+#view:has(.clubnav066:not([data-tab066="Finanças"]))>.payroll056{display:none}
+#view .ho150:after{background:linear-gradient(0deg,#0b0d12 0,#0b0d12e6 30%,#0b0d1200 62%)}
+/* mesmo fundo, borda, canto e respiro em todos os blocos */
+#view:has(>.nav070)>:is(.panel,.board,.tt082,.ib32,.letters072,.tab27,.leaders068,.comp058,.aw085,.cal083,.rivals069,.clubHero068,.markethead058,.tr32,.ac32,.hub059,.car29,.s52-menu,.result,details:not([class]),.cd190),
+#view :is(.clubnav066 .bx150,.clubnav066 .cf32,.clubnav066 .box25,.coach070 .hub059,.wrap20>.side20,.ls079,.ob190 .cd190,.sc190 .cd190,.tc073>section,.adp40,.bb30>.adp40){background:#17181b!important;border:1px solid #2a2b2f!important;border-radius:14px!important}
+#view:has(>.nav070)>:is(.panel,.tt082,.ib32,.letters072,.tab27,.leaders068,.comp058,.aw085,.cal083,.rivals069,.clubHero068,.markethead058,.tr32,.ac32,.hub059,.car29,.s52-menu,.cd190),#view .clubnav066 :is(.bx150,.cf32,.box25){padding:16px!important}
+#view:has(>.nav070)>.nav070~*:not(dialog){margin-top:14px!important;margin-bottom:0!important}
+#view:has(>.nav070)>:is(section,div) h2,#view:has(>.nav070)>section.panel>h3{font-size:19px;line-height:1.25}
+#view:has(>.nav070)>.fmhead h2{font-size:21px}#view:has(>.nav070)>.nt080 h1,#view:has(>.nav070)>.nt080 h2:first-child{font-size:24px}
+#view:has(>.nav070)>section.panel>:is(h2,h3):first-child,#view:has(>.nav070)>section.panel>div:first-child>:is(h2,h3){margin-top:0}
+#view:has(>.nav070)>section.panel>:last-child{margin-bottom:0}
+#view .clubnav066>*+*{margin-top:14px}#view .clubnav066 :is(.ho150,.edcta27,.club25,.grid25){margin:0}#view .clubnav066 .club25>*+*{margin-top:14px}
+#view .clubnav066 .grid25{gap:14px}
+/* azulado e verde antigos dentro dos blocos */
+#view :is(.leaders068 article,.ac085,.car29 .kpi26>span){background:#1f2024!important;border-color:#303136!important}
+#view .tb40 tbody tr:nth-child(even){background:#1b1c1f!important}#view .tb40 tbody tr:nth-child(odd){background:#17181b!important}#view .tb40 tbody tr:hover{background:#26272b!important}
+#view .side20 .hint,#view .side20 p{font-size:13px;margin:0}
+#view .board18{background:#17181b!important;border:1px solid #2a2b2f!important;border-radius:14px!important;padding:14px!important}
+#view .panel .board18{padding:0!important;border:0!important}
+#view .board18 .row18{background:#1f2024}#view .board18 .row18 :is(.home18,.away18){background:#2a2b30}
+#view .board18 .row18.user18{background:#3a2f0a;outline-color:#ffc400}#view .board18 .row18.user18 :is(.home18,.away18){background:#5a470c}
+#view .variants063 button:not(.on063),#view .seg24>div>button:not(.on24),#view .tactical068 nav button:not(.active){background:#232428!important;border-color:#36373c!important}
+#view input:not([type=range]):not([type=checkbox]):not([type=radio]){background-color:#111214}
+#view input[type=file]::file-selector-button{background:#2a2b30;color:#f1f1f2;border:1px solid #3c3d43;border-radius:8px;padding:6px 10px;margin-right:10px;font:inherit}
+/* contratos: amarelo só para quem está vencendo */
+#view .crow078.ok button{background:#232428;color:#f1f1f2;border:1px solid #3c3d43}
+#view .crow078.ok button:hover{border-color:#ffc400}
+#view .lg097{margin-top:10px}
+#view .roles191{padding:0}
+@media(max-width:760px){
+ #view .crow078{grid-template-columns:44px minmax(0,1fr) auto!important;gap:8px 12px;padding:12px}
+ #view .crow078>:is(img,.ph150,.fm-photo){grid-area:1/1}
+ #view .crow078>.n073{grid-area:1/2}
+ #view .crow078>button{grid-area:1/3;padding:0 14px;min-height:42px}
+ #view .crow078>span:not(.n073):not(.ph150):not(.fm-photo){grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid #26272b;padding-top:7px}
+ #view .crow078>span:not(.n073):not(.ph150):not(.fm-photo) small{order:-1;font-size:13px}
+ #view .prim070>button{flex-direction:row!important;gap:6px!important;min-height:44px!important;padding:6px 4px!important}
+ #view .prim070>button svg{width:16px;height:16px;flex:none}
+ #view .prim070>button .bd070{position:absolute;top:2px;right:4px;margin:0!important}
+ #view .act070 button{min-height:40px;padding:4px 10px}
+ #view .sub27{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ #view .sub27 button{min-width:0;padding:9px 4px;font-size:13.5px;white-space:normal}
+ #view .car29 .cp29{flex-wrap:wrap}#view .car29 .cp29>div:nth-child(2){flex:1 1 180px}#view .car29 .cp29>:last-child{flex:1 1 100%}
+ #view .clubnav066>header>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+ #view .clubnav066>header button{padding:0 4px;font-size:14px}
+ #view .aw085 button{min-width:0;white-space:normal}
+ #view .rs19 b,#view .score19{white-space:nowrap}
+}
+/* CS */
+.cs35 .c35:empty{display:none}
+#view .evt191{margin-bottom:14px}
+#view .tag098{color:#141414!important;background:#ffc400!important}
+/* ajustes finos */
+#view .clubnav066 .ho150 h2{font-size:clamp(26px,4vw,40px)!important}
+#view .clubnav066 .club25 .ho150{margin:14px 0 0!important}#view .clubnav066 .club25>.grid25{margin-top:14px!important}
+#view .roles23{background:#17181b!important;border-color:#2a2b2f!important;border-radius:14px!important;padding:16px!important}
+@media(max-width:760px){
+ #view .crow078>span:not(.n073):not(.ph150):not(.fm-photo){display:flex!important;flex-direction:row!important;flex-wrap:nowrap}
+ #view .crow078>span:not(.n073):not(.ph150):not(.fm-photo)>*{display:block;flex:none}
+ #view .ct078 .top073 b{font-size:20px;white-space:nowrap}
+ #view .tb085{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}#view .tb085 button{width:100%;padding:10px 6px}
+ #view .sub27:has(>button:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* CS: respiro entre blocos, sem azulado e lista de times legível no celular */
+#view .cs35 .b35m>*+*{margin-top:14px!important}#view .cs35 .b35m>.panel{margin-bottom:0!important}
+#view .circuit067 .divisions067 article{background:#1b1d21!important;border-color:#2e3036!important}
+#view .circuit055>p{margin:0 0 8px}#view .circuit055>.mut35{margin-bottom:12px}
+#view .org055>button{background:#15171b!important;border-color:#2a2b2f!important}
+@media(max-width:700px){#view .org055{grid-template-columns:minmax(0,1fr)!important}#view .org055>button{min-height:0!important;padding:12px!important}
+ #view .cs35 .t35{padding-top:0;gap:8px}#view .cs35 .t35id small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#view .cs35 .t35n button{padding-inline:4px}}

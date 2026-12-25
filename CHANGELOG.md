@@ -1,3 +1,11 @@
+# 1.9.1 — revisão geral das telas e mapas do CS marcados pelo Paulo (Claude, 25/12/2026)
+- **Clube:** as abas Visão geral, Estádio e Finanças estavam escondidas; voltaram. Ingresso, carga do visitante, obras, patrocínio e balanço abrem de novo, com os valores no formato certo.
+- **Elenco › Funções** abria vazia; capitão e batedores aparecem. **Análise** sem avisos antigos de improviso.
+- **Contratos** no celular não sobrepõe mais; amarelo só para quem vence nesta temporada. **Prêmios** não estoura a largura.
+- Mesmo fundo, borda, canto, título e espaço em todas as telas da carreira. Menu do celular mais baixo. Textos corrigidos.
+- **CS, mapas:** Inferno, Mirage e Dust II com a cobertura, vara, ponto cego e ângulos marcados pelo Paulo. A defesa segura os ângulos, larga quando o ataque entra no bomb; o ataque se prepara neles e os usa depois do plant. Equilíbrio CT/TR conferido em simulação.
+- **CS:** saiu o botão Editor de mapas; relógio do round menor e fora do mapa; lista de organizações sem recados internos e legível no celular; torneio sem vaga não mostra mais "Entrar".
+
 # 1.9.0 — Sacasfoot: metas, investidor que cobra, olheiros, conversas e planos; CS Manager: metas e aplicativo atualizado (Claude, 25/12/2026)
 - **Metas da diretoria** (Clube › Diretoria, tela refeita): liga, copas, estadual, caixa e jovens, conforme a força do elenco. Até a 2ª rodada dá para negociar (cauteloso, equilibrado, ambicioso com verba extra). Cada meta decidida mexe na confiança; no fim do ano há balanço e bônus.
 - **Investidor:** mostra o que vai cobrar antes de fechar. Cumprindo, coloca mais 25%; falhando, retira até 15% e pode ir embora. Pode ser procurado no começo de cada temporada.
