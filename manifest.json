@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
+ "version": "1.9.1",
  "file": "game.html",
- "sha256": "34d52dbab8296658bb6a739fe203e331f6f3ea76dc93bedf90b2af5cb493c79b",
- "size": 14260613,
- "notes": "1.9.0: metas da diretoria, investidor que cobra resultado, olheiros, conversa com jogador e planos de evolução."
+ "sha256": "6d342856dd94b1d1e17f1edbdc58a80de9ffda4192d8d869c84f8220c112532c",
+ "size": 14276270,
+ "notes": "1.9.1: revisão geral das telas; Estádio, Finanças e Funções de volta; Contratos arrumado no celular."
 }
