@@ -168,6 +168,18 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 1.5.0 — Sacasfoot (pronto, não publicado)
+- **Aplicativos Windows (Sacasfoot e CS Manager)**: o Alt não abre mais nada. Era o menu padrão do Electron (Arquivo, Editar, Exibir, com ferramentas de desenvolvedor). F12, Ctrl+Shift+I/J/C, Ctrl+U, F5 e Ctrl+R também não fazem nada. F11 alterna a tela cheia. Exige instalador novo.
+- **Preparação da partida**: a janela cabe na tela de 900×600 a 1920×1080 e no celular. Título, "Fechar" e "Salvar nova" voltaram (uma regra antiga escondia todo cabeçalho durante a partida). Táticas salvas foram para a aba Tática.
+- **Posições reais**: 759 dos 1.037 atletas das Séries A e B e 3.764 de ligas do mundo têm posição de fonte, com secundárias. Antes, quem não era conhecido recebia posição sorteada.
+- **Fora de posição pesa**: vale o atributo da função exercida e um desconto (adaptado 7%, mesmo setor 16%, improvisado 30%). A escalação mostra a força real em cada vaga e se um reserva renderia mais.
+- **Tática com custo**: linha alta, bloco baixo, contra-ataque, posse, pressão, laterais e meio-campo têm ganho e preço. O rival escolhe a postura pela diferença de força, e não mais pelo nome do técnico.
+- **Fotos**: todas as fotos do futebol brasileiro foram revisadas uma a uma. Saíram fotos em carro, entrevista, jogo antigo e com camisa de outro clube. Sem foto aprovada, aparece uma silhueta com a camisa do clube.
+- **Uniformes**: camisas 1, 2 e 3 em todos os clubes. 936 com o desenho real; as que não existem publicadas são montadas com as cores do clube.
+- **Estádio**: arte nova, bilheteria com preço, carga do visitante (jogos normais e clássicos) e ingresso do visitante, no automático ou manual, com efeito em renda, apoio em campo e relação com a torcida.
+- **Finanças**: custos na escala de cada divisão, patrocínio assinado pela diretoria se você não escolher até a 2ª rodada e painel Saúde financeira com projeção. Corrigidos valores como "R$ 24,3 mi.2" e ingresso em milhões.
+- **Aporte de investidor** ao começar a carreira ou criar clube: de R$ 10 mi a R$ 1 bi.
+
 ## 1.0.0 — 25/12/2026 (grande atualização: todos os jogos)
 **Para todos (site, Sacasfoot, CS, minigames, aplicativo do Sacasfoot)**
 - Botão "⚑ Relatar" na barra do topo, em todas as telas. Tipo (bug, sugestão ou opinião), texto, contato opcional e print (anexar ou colar com Ctrl+V; a imagem é comprimida até 900 KB). Jogo, tela, versão e plataforma vão junto, e a pessoa recebe um número de protocolo.

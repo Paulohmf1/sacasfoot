@@ -1,0 +1,8 @@
+.fo150{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-top:12px;font-size:14px}.fo150 b{font-size:22px;margin-left:4px}
+.dn150{color:#f08a7a;font-weight:700}.up150{color:#5bd17a}
+.im150{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}.im150 li{display:grid;grid-template-columns:minmax(80px,auto) 38px auto minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 10px;border-radius:8px;background:#0c1117;font-size:13px}
+.im150 i{font-style:normal;color:#ffc400;font-weight:700}.im150 em{font-style:normal;color:#ffc400}.im150 em.ok{color:#a3a3ab}
+.rd150{margin:10px 0 0;font-size:13px;line-height:1.5;color:#c9c9cf}.rd150 b{color:#fff}
+@media(max-width:560px){.im150 li{grid-template-columns:1fr auto auto}.im150 em{grid-column:1/-1}}
+.ps150{display:block;margin-top:3px;font-size:10px;font-weight:600;color:#b5b6bd;white-space:nowrap;letter-spacing:.01em}
+.football069 table td{white-space:normal}.football069 table td:has(>.ok){white-space:nowrap}

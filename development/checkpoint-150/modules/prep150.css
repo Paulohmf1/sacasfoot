@@ -1,0 +1,45 @@
+/* Preparação da partida: tudo cabe na tela; campo e lista rolam por dentro */
+.preflight057 header,.goalscene060 header{display:flex!important}
+#preflight057.pre058{width:min(1240px,97vw);height:min(94dvh,900px);max-height:94dvh;max-width:none;padding:0;overflow:hidden;border-radius:16px;background:#121418;border:1px solid #33343a}
+#preflight057.pre058[open]{display:flex;flex-direction:column}
+#preflight057>header{padding:12px 18px;border-bottom:1px solid #26272c;flex:none}#preflight057>header h2{margin:0;font-size:18px;line-height:1.2}#preflight057>header small{font-size:12px}
+#preflight057>.fixture058{flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:center;padding:10px 18px;margin:0;background:#17191e;border-radius:0;border-bottom:1px solid #26272c}
+#preflight057>.warn057{flex:none;margin:0;padding:6px 18px;font-size:13px}
+#preflight057 .fixtureteam058{display:grid;grid-template-columns:34px minmax(0,1fr) 46px auto;gap:4px 10px;align-items:center;padding:0;background:none;border:0}
+#preflight057 .fixtureteam058>b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:16px;overflow-wrap:normal}
+#preflight057 .fixtureteam058 .realcrest,#preflight057 .fixtureteam058 .club-marker8{width:34px;height:34px;object-fit:contain}
+#preflight057 .fixtureteam058 .chips072{display:flex;flex-wrap:nowrap;max-width:none;gap:4px}#preflight057 .fixtureteam058 .chips072 button{min-height:34px;padding:4px 10px;font-size:13px;white-space:nowrap}
+#preflight057 .fixtureteam058 .kit62-source{display:none}
+#preflight057>.board058{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(320px,1fr);gap:16px;margin:0;padding:12px 18px}
+#preflight057>.board058>div:first-child{display:flex;flex-direction:column;min-height:0;min-width:0;gap:8px}
+#preflight057 .boardtools058{flex:none;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}
+#preflight057 .formcontrols063{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;width:100%;min-width:0}
+#preflight057 .formcontrols063>label{flex:1 1 100%;min-width:0;display:block;font-size:0}
+#preflight057 .formcontrols063 .chips072{display:flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;gap:5px;padding-bottom:4px;scrollbar-width:thin;scrollbar-color:#4a4b52 transparent}
+#preflight057 .formcontrols063 .chips072 button{flex:none;min-height:32px;padding:4px 11px;font-size:13px}
+#preflight057 .variants063{display:flex;gap:5px;margin:0}#preflight057 .variants063 button{min-height:34px;padding:4px 12px;font-size:13px}
+#preflight057 .auto150{min-height:34px;padding:4px 12px;font-size:13px;margin-left:auto}
+#preflight057 .pitch058{flex:1 1 auto;height:auto;min-height:260px;border-radius:12px;border:0;background:repeating-linear-gradient(0deg,#1f6b40 0 10%,#23744a 10% 20%);box-shadow:inset 0 0 0 2px #ffffff40}
+#preflight057 .pitchslot058{padding:2px 6px;min-width:76px;max-width:112px;background:none;border-radius:10px;text-shadow:0 1px 3px #000c}
+#preflight057 .pitchslot058.picked058{background:#0008;box-shadow:0 0 0 2px #ffc400}
+#preflight057 .pitchslot058 small{font-size:11px;font-weight:700;line-height:1.25}#preflight057 .pitchslot058 b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block;overflow-wrap:normal}
+#preflight057 .pitchslot058 .sub150{color:#ffb3a5}
+#preflight057 .side058{display:flex;flex-direction:column;min-height:0;min-width:0;padding:10px;overflow:hidden}
+#preflight057 .side058>nav{flex:none}#preflight057 .side058>.sc150{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-right:4px;scrollbar-width:thin;scrollbar-color:#4a4b52 transparent}
+#preflight057 .pool058{max-height:none;overflow:visible}
+#preflight057 .side058 .chips072:not(.scroll072){max-width:none}
+#preflight057 .saved068{margin:14px 0 0}
+#preflight057>footer{flex:none;position:static;margin:0;padding:10px 18px;border-top:1px solid #26272c;background:#121418}
+#preflight057 .st150{color:#c9c9cf;font-size:14px}#preflight057 .st150 b{color:#ffc400}
+@media(max-height:700px) and (min-width:861px){#preflight057>header{padding:7px 18px}#preflight057>.fixture058{padding:6px 18px}#preflight057>.board058{padding:8px 18px}#preflight057>footer{padding:7px 18px}#preflight057 .pitchslot058 span svg{width:28px;height:28px}#preflight057 .pitchslot058 small,#preflight057 .pitchslot058 b{font-size:11px}#preflight057 .pitch058{min-height:200px}}
+@media(max-width:1080px) and (min-width:861px){#preflight057 .fixtureteam058{grid-template-columns:30px minmax(0,1fr) 40px}#preflight057 .fixtureteam058 .chips072{grid-column:1/-1}}
+@media(max-width:860px){#preflight057.pre058{width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0}#preflight057.pre058[open]{display:block;overflow-y:auto}
+ #preflight057>.fixture058{grid-template-columns:1fr;gap:8px}#preflight057>.fixture058>span{display:none}#preflight057 .fixtureteam058{grid-template-columns:30px minmax(0,1fr) 38px auto}#preflight057 .fixtureteam058 .chips072 button{padding:4px 8px;font-size:12px}
+ #preflight057>.board058{grid-template-columns:minmax(0,1fr);padding:10px}#preflight057 .pitch058{height:min(118vw,520px);min-height:0;flex:none}#preflight057 .side058{overflow:visible}#preflight057 .side058>.sc150{overflow:visible}
+ #preflight057>footer{position:sticky;bottom:0;padding:10px}#preflight057 .pitchslot058{min-width:60px;max-width:84px;padding:2px}#preflight057 .auto150{margin-left:0}}
+
+#preflight057>header button{display:inline-flex!important;align-items:center;min-height:34px;padding:4px 14px}
+#preflight057>.fixture058{margin:0!important}#preflight057 .fixtureteam058>*{max-width:none}#preflight057 .nb150{width:34px;height:34px;display:grid;place-items:center;border-radius:8px;background:#26272c;font-size:11px;font-weight:800;color:#c9c9cf}
+#preflight057 .chips072:not(.scroll072){max-width:none}#preflight057 .formcontrols063 .chips072.scroll072{flex-wrap:nowrap!important;max-width:100%!important}
+#preflight057 .pitchslot058.low150{transform:translate(-50%,-56%)}
+#preflight057>header{margin:0!important}#preflight057 .formcontrols063>label{overflow:hidden}@media(max-width:860px){#preflight057 .fixtureteam058>b{font-size:14px}#preflight057 .fixtureteam058{grid-template-columns:28px minmax(56px,1fr) 34px auto;gap:4px 6px}#preflight057 .fixtureteam058 .chips072 button{font-size:0;padding:4px 11px}#preflight057 .fixtureteam058 .chips072 button::after{content:attr(data-n150);font-size:13px}}
