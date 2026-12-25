@@ -1,7 +1,7 @@
 {
   "name": "cs-manager",
   "productName": "CS Manager",
-  "version": "0.47.0",
+  "version": "0.71.1",
   "description": "CS Manager · manager de Counter-Strike do Tá de Sacas",
   "author": "Tá de Sacas",
   "main": "main.js",
