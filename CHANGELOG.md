@@ -1,3 +1,12 @@
+# 1.3.0 — Leilão online com amigos (Claude, 25/12/2026)
+- Novo servidor de salas: Worker "tadesacas-salas" (https://tadesacas-salas.nossavi.workers.dev) com um Durable Object por sala. É um servidor só para todos os minigames online: cada sala guarda qual jogo roda; o próximo (o jogo da trajetória) entra no mesmo servidor.
+- Leilão › "Online com amigos": seu nome, Criar sala (código de 6 letras + link ?sala=CÓDIGO) ou Entrar com código. Quem cria escolhe liga, 5/11, formato, bots, mercado e overall; cada um escolhe a própria formação.
+- O servidor é dono do relógio, dos lances, dos bots, do mercado e do campeonato: todos veem o mesmo segundo. Lance digitado e atalhos iguais ao modo contra bots. Quem ficar parado por 4 jogadores seguidos (ou cair) é conduzido por um bot até voltar; quem cair reconecta pelo mesmo link e recupera o time.
+- Mercado online: compra direta das sobras (quem pedir primeiro leva) e propostas de troca entre pessoas, com Aceitar/Recusar do outro lado; trocas com bots respondem na hora. Cada um marca "Terminei"; quem criou a sala pode seguir sem esperar.
+- Campeonato online: uma rodada a cada 7 s para a sala toda, estilo mudável entre rodadas; mata-mata com 5 pênaltis e alternadas. Tela final mostra o chaveamento quando é só mata-mata.
+- Salas somem 6 h depois de criadas; limite de 20 salas por IP a cada 10 min; só o site oficial (e o app) podem abrir salas.
+Testes: hosting/salas/tests/sim.mjs (servidor simulado: 2 pessoas + 4 bots até o fim) e checkpoint-110/tests/online130.cjs (duas pessoas reais no servidor publicado: sala, lance digitado visto pelo outro, leilão, troca proposta e aceita, campeonato e final, sem erros); regressão lei110 e 0.70.
+
 # 1.2.1 — Leilão: ajustes pedidos pelo Paulo (Claude, 25/12/2026)
 - Pênaltis fixos: 5 cobranças e, se seguir empatado, alternadas. A opção 3/5 saiu da sala.
 - "Jogadores por técnico" saiu. Todo time termina com exatamente 5 (ou 11): o leilão sorteia as vagas de todos os técnicos + 1,5 jogador por técnico (2 técnicos no 11 em campo = 25 jogadores), respeitando as posições das formações; ninguém dá lance sem vaga e quem ficar com vaga aberta recebe sobras de graça.

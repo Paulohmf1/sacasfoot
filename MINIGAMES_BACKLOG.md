@@ -1,3 +1,6 @@
+# Próximo online (pedido do Paulo, 25/12): jogo da trajetória — nome novo a definir
+Duas pessoas, primeiro a 5 pontos. Sorteia um jogador; aparecem os escudos dos clubes um por vez, na ordem da carreira (ex.: Sporting → Manchester United → Real Madrid → Juventus → Manchester United → Al Nassr). A cada escudo, 20 s para os dois chutarem ao mesmo tempo; se os dois acertam no mesmo escudo, anula; quem acerta sozinho pontua. Roda no mesmo servidor de salas do Leilão.
+
 # Minigames — projetos guardados (pausados)
 
 Decisão de Paulo, 24/12/2026: minigames **não foram descontinuados**. Ficam fora do hub enquanto Sacasfoot e CS Manager são finalizados, porque ainda estão crus e longe do pedido original. Código e saves preservados.

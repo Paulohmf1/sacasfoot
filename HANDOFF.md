@@ -1,3 +1,8 @@
+# 1.3.0 — Leilão online (Claude, 25/12/2026, publicado)
+**A partir de 25/12 este chat do Claude cuida só dos minigames; Sacasfoot e CS seguem em outro chat.**
+Servidor: hosting/salas/worker.js, publicado como Worker "tadesacas-salas" na conta Cloudflare (binding SALAS → classe Sala, migração v1 new_sqlite_classes, plano gratuito). Publicar de novo: PUT /accounts/{id}/workers/scripts/tadesacas-salas (multipart, main_module worker.js, mesma binding; nova migração só se criar classe nova); conferir o sha256 com hosting/salas/DEPLOYED_SHA256. Novos jogos online: acrescentar em GAMES e no switch de onMsg (o protocolo é {t:...} por WebSocket; o servidor manda {t:'st'} com o estado de cada pessoa).
+Cliente: bloco ON dentro de checkpoint-110/modules/leilao110.js (o seu time vira índice 0; S.on guarda ws/estado). Build: `python3 development/checkpoint-121/build.py <pasta com a 1.2.0>` e trocar 1.2.1→1.3.0 (feito assim nesta versão). Testes: node hosting/salas/tests/sim.mjs; checkpoint-110/tests/online130.cjs (usa o servidor real).
+
 # 1.2.0 — Sacasfoot + CS (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-120/build.py <pasta com a 1.1.0>` (re-embute photos110.json, adiciona sf120.js — embrulha footballPhoto54 — e cs120.js — embrulha csRound15 para guardar compra e finishStep10 para escrever a leitura no log; r.read120 fica em cs15.rounds). Coleta das fotos das Séries B–E: SPARQL de clubes com P17=Brasil, cruzada por development/checkpoint-110/research/match2.py. Próximo na cadência: um minigame.
 
