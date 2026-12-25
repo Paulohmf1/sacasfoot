@@ -1,0 +1,20 @@
+// Placar online no servidor (sem Cloudflare): sala, configuração, semente igual para todos, resultados e fim.
+import fs from 'fs';import assert from 'node:assert/strict';
+const src=fs.readFileSync(new URL('../worker.js',import.meta.url),'utf8').replace('import { DurableObject } from "cloudflare:workers";','class DurableObject{constructor(c,e){this.ctx=c;this.env=e}}');
+fs.writeFileSync('/tmp/w_pp.mjs',src);const {Sala}=await import('/tmp/w_pp.mjs');
+const store=new Map(),ctx={storage:{get:async k=>store.get(k),put:async(k,v)=>store.set(k,v),setAlarm:async()=>{},deleteAll:async()=>store.clear()},blockConcurrencyWhile:f=>f()};
+const D=new Sala(ctx,{});await D.ready;await D.criar('placar','PPPPPP');
+const msgs={a:[],b:[],c:[]};const sock=w=>({send:s=>msgs[w].push(JSON.parse(s)),close(){}});
+D.S.people.push({pid:'aaaaaaaa1',nome:'Paulo',on:true},{pid:'bbbbbbbb2',nome:'Amigo',on:true},{pid:'cccccccc3',nome:'Outro',on:true});D.S.host='aaaaaaaa1';
+D.socks.set(sock('a'),'aaaaaaaa1');D.socks.set(sock('b'),'bbbbbbbb2');D.socks.set(sock('c'),'cccccccc3');
+D.onMsg('bbbbbbbb2',{t:'cfg',cfg:{ck:'ucl'}});assert.equal(D.S.cfg.ck,'bra','só o dono configura');
+D.onMsg('aaaaaaaa1',{t:'cfg',cfg:{ck:'ucl',mode:'almanaque',diff:'dificil'}});assert.deepEqual(D.S.cfg,{ck:'ucl',mode:'almanaque',diff:'dificil'});
+assert.equal(msgs.a.at(-1).seed,null,'semente escondida no lobby');
+D.onMsg('aaaaaaaa1',{t:'start'});const sa=msgs.a.at(-1).seed,sb=msgs.b.at(-1).seed;assert.ok(sa&&sa===sb,'mesma semente');assert.equal(D.S.phase,'play');
+D.onMsg('aaaaaaaa1',{t:'res',res:{w:12,d:0,l:1,gf:30,ga:8,champ:true,perfect:false,ovr:84,xi:['A','B<script>']}});
+D.onMsg('aaaaaaaa1',{t:'res',res:{w:15}});assert.equal(D.S.people[0].res.w,12,'só um resultado por rodada');assert.ok(!D.S.people[0].res.xi[1].includes('<'));
+D.onMsg('bbbbbbbb2',{t:'res',res:{w:15,d:0,l:0,champ:true,perfect:true,ovr:88}});assert.equal(D.S.phase,'play');
+D.S.people[2].on=false;D.onMsg('bbbbbbbb2',{t:'ping'});D.onMsg('bbbbbbbb2',{t:'nome',nome:'Amigo 2'});
+D.onMsg('aaaaaaaa1',{t:'fim'});assert.equal(D.S.phase,'done');
+D.onMsg('aaaaaaaa1',{t:'start'});assert.equal(D.S.phase,'play');assert.ok(D.S.people.every(p=>!p.res));assert.notEqual(msgs.a.at(-1).seed,sa);
+console.log('OK placar online no servidor');

@@ -1,3 +1,10 @@
+# 1.8.0 — Minigames: escudos no Placar, Placar online, fotos das ligas de fora no Leilão (Claude, 25/12/2026)
+- **Placar Perfeito com escudos:** escudo do clube ao lado do time sorteado, dos adversários, do box score e do cartão final (134 clubes: ESPN e Wikipédia, conferidos um a um); seleções seguem com bandeira.
+- **Placar Perfeito online (pronto; liga quando o servidor de salas for atualizado):** sala de 2 a 8 pessoas com código/link no mesmo servidor do Leilão e do Rastro. O dono escolhe competição, modo e dificuldade; todos recebem a mesma semente (mesmos sorteios), cada um escolhe formação e estilo, monta o XI e simula; a sala mostra a classificação (placar perfeito > campeão > vitórias > derrotas > saldo > overall), com empate quando tudo bate, e "Jogar outra rodada". A rodada da sala não conta como desafio do dia. O cartão "Online com amigos" só aparece quando o servidor responde que tem o Placar.
+- **Fotos das ligas de fora no Leilão:** usa a base de imagens do Sacasfoot (PHOTO170 e pacotes por liga do branch fotos, que já descartam camisa de clube anterior) e, onde ela ainda não chega, 1.707 recortes do TheSportsDB casados pelo clube atual do jogador (Premier League, La Liga, Serie A, Bundesliga, Ligue 1 e Argentina). Sem foto aprovada continua a silhueta.
+- Menu do topo marca "Início" também na sala online do Placar; tema claro vale nela.
+Testes: checkpoint-160/tests/pon170.cjs (duas pessoas, servidor de salas rodando localmente ligado ao WebSocket do navegador: mesma semente e mesmo primeiro sorteio, classificação fecha, desafio do dia intacto), hosting/salas/tests/placar.mjs e sim.mjs, skip160, rastro140, lei110, test090, 0.70 (save da 1.7.1 na 1.8.0) e auditoria do Sacasfoot (checkpoint-170/tests/audit.cjs) sem erros.
+
 # 1.7.1 — Sacasfoot: camisa sem textura deixa de ser lisa (Claude, 25/12/2026)
 - Quando a textura original não carrega, a camisa sai com gola, punhos, barra e estampa nas cores do clube (na 1.7.0 podia sair toda lisa).
 

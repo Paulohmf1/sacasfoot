@@ -1,7 +1,7 @@
 /* 1.6 — página inicial: faixa com a versão atual (lida do próprio site) e menu do topo marca Início nos minigames */
 (function(){
 const ver=(document.querySelector('meta[name="sacas-versao"]')||{}).content||'';
-const MG={s89:1,s100:1,r140:1};
+const MG={s89:1,s100:1,r140:1,p170:1};
 function fix(){try{
  if(typeof page==='undefined'||!view)return;
  if(page==='home'){const v=view.querySelector('.v100');if(v&&!v.dataset.v160){v.dataset.v160=1;const b=v.querySelector('b'),sp=v.querySelector('span');

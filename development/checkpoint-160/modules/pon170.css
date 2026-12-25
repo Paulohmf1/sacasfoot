@@ -1,0 +1,19 @@
+/* 1.7 — Placar online */
+.p170{max-width:1100px;margin:0 auto}
+.pe170{max-width:860px}
+.on170{background:linear-gradient(100deg,#0e2a1a,#151517 60%);border-color:#1f5134}
+.on170 small{color:#4ade80}
+.cp170{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.pl170{display:flex;flex-direction:column;gap:6px}
+.pl170>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;background:#151517;border:1px solid #2a2a2f}
+.pl170>div.me{border-color:#ffc40066}
+.pl170 b{font-size:14px}.pl170 b small{font-size:10px;font-weight:800;color:#111;background:#ffc400;border-radius:999px;padding:1px 6px;margin-left:4px;vertical-align:2px}
+.pl170 span{color:#a1a1aa;font-size:13px;text-align:right}
+.rk170{display:flex;flex-direction:column;gap:8px}
+.rk170>div{display:flex;gap:14px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:#151517;border:1px solid #2a2a2f}
+.rk170>div.w{border-color:#ffc400;box-shadow:0 0 0 3px #ffc40022}.rk170>div.me b{color:#ffc400}
+.rk170 strong{font-family:'Barlow Condensed',sans-serif;font-size:28px;line-height:1;min-width:40px;color:#ffc400}
+.rk170 span{display:flex;flex-direction:column;gap:3px;min-width:0}.rk170 small{color:#a1a1aa;font-size:12.5px}.rk170 em{font-style:normal;color:#8e8e96;font-size:12px;line-height:1.4}
+.wn170{display:flex;flex-direction:column;align-items:center;gap:4px;padding:20px;margin:4px 0 18px;border-radius:18px;background:radial-gradient(circle at 50% 0,#3a2f0a,#151517 70%);border:1px solid #ffc40055;text-align:center}
+.wn170 small{color:#ffc400;font-weight:800;letter-spacing:.08em;font-size:11px}.wn170 b{font-family:'Barlow Condensed',sans-serif;font-size:40px;line-height:1}.wn170 span{color:#d4d4d8}
+@media(max-width:860px){.p170 .rx140{grid-template-columns:1fr}}

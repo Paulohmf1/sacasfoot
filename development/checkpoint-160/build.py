@@ -6,13 +6,16 @@ import sys,re
 d=Path(__file__).resolve().parent;R=d.parent
 sys.path.insert(0,str(R/'checkpoint-140'))
 from theme140 import transform
-base=Path(sys.argv[1]);out=Path(sys.argv[2]);ver=sys.argv[3];OLD='1.5.0'
+base=Path(sys.argv[1]);out=Path(sys.argv[2]);ver=sys.argv[3];OLD=sys.argv[4] if len(sys.argv)>4 else '1.5.0'
 def rd(p):return (R/p).read_text()
 for rel in ['app/index.html','channel-preview/football/game.html']:
   s=(base/rel).read_text();assert 'content="'+OLD+'"' in s
   # placar
   a=s.index('<script>/* placar090 */');nl=s.index('\n',a)+1;b=s.index('</script>',nl)
   s=s[:nl]+rd('checkpoint-090/modules/placar090.js')+s[b:]
+  if '<script>window.CRESTS_PP=' not in s:s=s.replace('<script>/* placar090 */','<script>window.CRESTS_PP='+rd('checkpoint-090/modules/crests_pp.json')+';</script><script>/* placar090 */',1)
+  else:
+    a=s.index('<script>window.CRESTS_PP=');b=s.index('</script>',a)+9;s=s[:a]+'<script>window.CRESTS_PP='+rd('checkpoint-090/modules/crests_pp.json')+';</script>'+s[b:]
   # leilão (js + css com tema)
   a=s.index('<script>/* leilao110 */');b=s.index('</style>',s.index('</script>',a))+8
   s=s[:a]+'<script>/* leilao110 */'+rd('checkpoint-110/modules/leilao110.js')+'</script><style>'+transform(rd('checkpoint-110/modules/lei110.css'))+'</style>'+s[b:]
@@ -20,8 +23,17 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   a=s.index('<script>window.RASTRO_DB=');b=s.index('</script>',s.index('<script>/* rastro140 */',a))+9
   M=R/'checkpoint-140/modules'
   s=s[:a]+'<script>window.RASTRO_DB='+(M/'rastro140.json').read_text()+';</script><style>'+transform((M/'rastro140.css').read_text())+'</style><script>/* rastro140 */'+(M/'rastro140.js').read_text()+'</script>'+s[b:]
+  s=s.replace("const MG=['home','s100','s89','r140']","const MG=['home','s100','s89','r140','p170']")
+  if '<script>window.PHOTOTS160=' not in s:s=s.replace('<script>/* leilao110 */','<script>window.PHOTOTS160='+(d/'modules/phototsdb160.json').read_text()+';</script><script>/* leilao110 */',1)
   # página inicial / minigames
-  s=s.replace('</body>','<style>'+(d/'modules/home160.css').read_text()+'</style><script>/* home160 */'+(d/'modules/home160.js').read_text()+'</script></body>')
+  def block(mark,css,js):
+    global s
+    new='<style>'+css+'</style><script>/* '+mark+' */'+js+'</script>'
+    k=s.find('<script>/* '+mark+' */')
+    if k<0:s=s.replace('</body>',new+'</body>');return
+    a0=s.rfind('<style>',0,k);b0=s.index('</script>',k)+9;s=s[:a0]+new+s[b0:]
+  block('home160',(d/'modules/home160.css').read_text(),(d/'modules/home160.js').read_text())
+  block('pon170',transform((d/'modules/pon170.css').read_text()),(d/'modules/pon170.js').read_text())
   # versão (só nos lugares que mostram a versão do site)
   for x,y in [('content="'+OLD+'"','content="'+ver+'"'),('Tá de Sacas · '+OLD,'Tá de Sacas · '+ver),('"version":"'+OLD+'"','"version":"'+ver+'"'),('Versão '+OLD+' ·','Versão '+ver+' ·')]:
     assert x in s,(rel,x);s=s.replace(x,y)
