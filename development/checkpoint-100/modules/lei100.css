@@ -1,0 +1,9 @@
+.lh100{display:flex;gap:14px;align-items:center}.lh100 h3{margin:4px 0 6px}
+.ph100{position:relative;display:grid;place-items:center;flex:none;overflow:hidden;border-radius:50%;background:#26262b;color:#a1a1aa;font-weight:900}
+.ph100 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.ph100.big{width:84px;height:84px;font-size:24px;border:2px solid #ffc40055}.ph100.sm{width:26px;height:26px;font-size:10px;margin-bottom:2px}
+.bf100{display:flex;gap:8px;margin-top:4px}.bf100 label{flex:1;display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:12px;border:1px solid #3a3a40;background:#0f0f11}.bf100 label span{color:#8e8e96;font-weight:800}
+.bf100 input{flex:1;min-width:0;border:0;background:none;color:#f4f4f5;font-size:24px;font-weight:900;padding:10px 0;outline:none}.bf100 button{min-height:54px;padding:0 22px;border-radius:12px;font-weight:900;font-size:16px;background:#ffc400;color:#111;border:0}
+.bq100{display:flex;gap:6px;margin:8px 0}.bq100 button{min-height:36px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:800}
+.ps100{width:100%;min-height:46px;margin-top:6px;border-radius:12px;font-weight:800}
+.ap099 .dt091.on{padding-top:3px}

@@ -1,0 +1,7 @@
+.v100{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 18px;border-radius:14px;background:linear-gradient(100deg,#2a220a,#151517 60%);border:1px solid #3a3215}
+.v100 b{padding:4px 10px;border-radius:999px;background:#ffc400;color:#111;font-size:12px;font-weight:900}.v100 span{flex:1;min-width:240px;color:#d4d4d8;font-size:14px}.v100 button{min-height:40px;padding:0 14px;border-radius:10px;font-weight:800}
+/* CS: cabeçalho da organização sem quebrar o nome */
+.t35id{flex-shrink:0;min-width:0;max-width:260px}.t35id>div{min-width:140px}.t35id b,.t35id strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.t35{flex-wrap:wrap;row-gap:8px}.t35n{flex-wrap:wrap;min-width:0}
+@media(max-width:700px){.t35n{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;width:100%;overflow:visible!important}.t35n button{min-width:0;padding:8px 4px!important;font-size:13px!important;white-space:nowrap}.t35r{width:100%;justify-content:space-between}}
+.tb085{flex-wrap:wrap!important;overflow:visible!important}.tb085 button{white-space:normal!important;text-align:center}

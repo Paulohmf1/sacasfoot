@@ -1,0 +1,9 @@
+ // kill feed (1.0: ícones de arma, tiro na cabeça, pela parede, assistência e utilitárias)
+ for(let e of m.events||[])if(e.kind==='shot'&&e.victim16>=0&&!st.seen.has(e)){st.seen.add(e);if(!playing)continue;let s=e.side16,sd=s^def,k=d.loadout?.[s]?.[e.player16]?.kit??2,ty=e.wpn100,util=ty==='HE'?'he':ty==='incendiária'?'molly':null;st.feed.push({a:unitName10(s,e.player16),v:unitName10(1-s,e.victim16),as:e.as100!=null?unitName10(s,e.as100):null,sd,w:util?(util==='he'?'HE':'Molotov'):(GUN33[sd][k]||'Rifle'),util,hs:!!e.hs100,wb:!!e.wb100,at:rw})}
+ st.feed=st.feed.filter(f=>rw-f.at<6.5).slice(-5);
+ let y=58;for(let f of st.feed){c.font='700 13px system-ui';const wa=c.measureText(f.a).width,wv=c.measureText(f.v).width,was=f.as?c.measureText('+ '+f.as).width+8:0,ic=window.KF100?KF100.width(f):60,W=wa+was+ic+wv+34,x=946-W,al=Math.min(1,(6.5-(rw-f.at))*2,(rw-f.at)*6);
+  c.globalAlpha=al;rr(x,y,W,26,5,f.sd===def?'#2a1d0ad9':'#0b0f14d9');c.strokeStyle=f.sd===def?'#ffdc4299':'#ffffff22';c.lineWidth=1.5;c.beginPath();c.roundRect?c.roundRect(x,y,W,26,5):c.rect(x,y,W,26);c.stroke();
+  c.textAlign='left';let cx=x+8;c.font='700 13px system-ui';c.fillStyle=colors[f.sd];c.fillText(f.a,cx,y+17);cx+=wa+6;
+  if(f.as){c.font='600 12px system-ui';c.fillStyle='#b8c0ca';c.fillText('+ '+f.as,cx,y+17);cx+=was}
+  if(window.KF100)cx=KF100.draw(c,f,cx+4,y+6)+6;else{c.fillStyle='#e9edf2';c.fillText(f.w,cx,y+17);cx+=60}
+  c.font='700 13px system-ui';c.fillStyle=colors[1-f.sd];c.fillText(f.v,cx,y+17);c.globalAlpha=1;y+=30}

@@ -1,0 +1,13 @@
+.rp100{background:none;border:1px solid #34343a;border-radius:9px;padding:8px 12px;color:#e4e4e7;font-weight:700;font-size:13px;cursor:pointer;min-height:0;white-space:nowrap}.rp100:hover{border-color:#ffc400;color:#ffc400}
+@media(max-width:860px){.rp100{padding:8px 10px;font-size:12px}}
+.fb100{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:16px;background:#000a;backdrop-filter:blur(4px)}
+.fbb100{width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:20px;border-radius:18px;background:#141416;border:1px solid #2a2a2f;box-shadow:0 30px 60px #000a;color:#f4f4f5}
+.fbt100{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.fbt100 h2{margin:0;font-size:20px}.x100{background:none;border:0;color:#a1a1aa;font-size:28px;line-height:1;cursor:pointer;min-height:0;padding:0 4px}
+.fbk100{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}.fbk100 button{min-height:40px;border-radius:10px}.fbk100 button.on{background:#ffc400;color:#111;border-color:#ffc400}
+.fbl100{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:13px;font-weight:700;color:#d4d4d8}.fbl100 small{color:#71717a;font-weight:500}
+.fbl100 textarea,.fbl100 input{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid #34343a;background:#0f0f11;color:#f4f4f5;font:inherit;font-weight:400;resize:vertical}
+.fbp100{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.fbp100 small{color:#8e8e96;font-size:12px}.fbf100{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;border:1px dashed #52525b;cursor:pointer;font-weight:700;font-size:13px}.fbf100 input{display:none}
+.pv100{margin:10px 0}.pv100 img{display:block;max-width:100%;max-height:180px;border-radius:10px;border:1px solid #2a2a2f}.pv100 button{margin-top:6px;min-height:0;padding:6px 10px;font-size:12px}
+.fbi100{margin:6px 0 14px;color:#8e8e96;font-size:12px;line-height:1.5}.fbi100 b{color:#d4d4d8}
+.fba100{display:flex;justify-content:flex-end;gap:8px}.fba100 button{min-height:44px;padding:0 18px;border-radius:12px;font-weight:800}.fba100 .primary{background:#ffc400;color:#111;border:0}
+.fbm100{margin:10px 0 0;color:#fca5a5;font-size:13px;min-height:1em}.fbok100{text-align:center;padding:16px 4px}.fbok100 b{font-size:20px;color:#ffc400}.fbok100 p{color:#a1a1aa}.fbok100 button{min-height:44px;padding:0 22px;border-radius:12px;font-weight:800;background:#ffc400;color:#111;border:0}

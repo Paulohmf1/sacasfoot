@@ -1,3 +1,9 @@
+# Depois da 1.0 (25/12/2026)
+- Mapas do CS com o Paulo: marcar Mirage, Inferno, Dust II... no editor e transformar em dado oficial (MAPX_OFFICIAL100). IA de rotação e utilitária usando esses dados.
+- CS.exe: levar a 1.0 (relatos, killfeed, editor) para o aplicativo do CS (branch cs-game), com aprovação.
+- Leilão: referência exata (link do site) e modo com amigos. Placar Perfeito: apelidos exatos, online.
+- Tema claro opcional; trocar handlers inline para endurecer a CSP.
+
 # Cadência combinada com Paulo (24/12/2026)
 Alternar: **Sacasfoot + CS juntos**, depois **um minigame**, e repetir. Um minigame por vez, até a forma final. Minigame atual: **Placar Perfeito** (0.89–0.95 no ar).
 

@@ -42,8 +42,28 @@ async function limit(db, req) {
   if (Math.random() < 0.02) await db.prepare('DELETE FROM rl WHERE t<?').bind(min - 5).run();
   if (r && r.n > WRITES_PER_MIN) throw new HttpError('Muitas tentativas. Aguarde um minuto.', 429);
 }
+// 1.0: canal de bugs e sugestões (site, aplicativos e minigames). Só grava; a leitura é feita pelo painel da Cloudflare (D1), sem código no site.
+const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' };
+let fbReady = false;
+async function feedback(req, db) {
+  if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: withSec(CORS) });
+  if (req.method !== 'POST') return fail('Método não suportado.', 405);
+  await limit(db, req);
+  const b = await body(req);
+  const kind = ['bug', 'sugestao', 'opiniao'].includes(b.kind) ? b.kind : 'bug';
+  const text = clean(b.text || '').slice(0, 4000);
+  if (text.length < 4) return fail('Escreva o que aconteceu ou a sua sugestão.');
+  let img = null;
+  if (typeof b.img === 'string' && b.img) { if (!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(b.img) || b.img.length > 1_200_000) return fail('Imagem inválida ou acima de 900 KB.'); img = b.img; }
+  const f = k => clean(b[k] || '').slice(0, 160);
+  if (!fbReady) { await db.prepare('CREATE TABLE IF NOT EXISTS feedback (id INTEGER PRIMARY KEY AUTOINCREMENT, created TEXT NOT NULL, kind TEXT, game TEXT, version TEXT, screen TEXT, platform TEXT, contact TEXT, text TEXT NOT NULL, img TEXT, status TEXT DEFAULT \'novo\')').run(); fbReady = true; }
+  const now = new Date().toISOString();
+  const r = await db.prepare('INSERT INTO feedback(created,kind,game,version,screen,platform,contact,text,img) VALUES(?,?,?,?,?,?,?,?,?) RETURNING id').bind(now, kind, f('game'), f('version'), f('screen'), f('platform'), f('contact'), text, img).first();
+  return new Response(JSON.stringify({ ok: true, id: r?.id ?? null }), { status: 200, headers: withSec({ ...CORS, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }) });
+}
 async function api(req, env, path) {
   const db = env.DB, now = new Date().toISOString();
+  if (path === 'feedback') return feedback(req, db);
   if (path === 'ranking' && req.method === 'GET') {
     const r = await db.prepare('SELECT name,pts,gf,ga,card,updated FROM ranking ORDER BY pts DESC, (gf-ga) DESC, gf DESC LIMIT 50').all();
     return json({ rows: r.results.map(x => { let c = {}; try { c = JSON.parse(x.card) || {}; } catch {} return { ...c, name: x.name, pts: x.pts, gf: x.gf, ga: x.ga, updated: x.updated }; }) });

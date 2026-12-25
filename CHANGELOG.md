@@ -110,6 +110,27 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 1.0.0 — 25/12/2026 (grande atualização: todos os jogos)
+**Para todos (site, Sacasfoot, CS, minigames, aplicativo do Sacasfoot)**
+- Botão "⚑ Relatar" na barra do topo, em todas as telas. Tipo (bug, sugestão ou opinião), texto, contato opcional e print (anexar ou colar com Ctrl+V; a imagem é comprimida até 900 KB). Jogo, tela, versão e plataforma vão junto, e a pessoa recebe um número de protocolo.
+- Servidor: rota /api/feedback no worker (deploy c2076a34), tabela feedback no D1 "tadesacas", com limite de envios por IP e validação de imagem. A rota só grava; a leitura é pelo painel da Cloudflare ou pelo Claude via API, sem senha no site.
+- Página inicial: faixa "Versão 1.0" com atalho para relatar.
+**CS Manager**
+- Killfeed com ícones desenhados por nós: AK-47, M4A1-S, AWP, Glock, USP-S, MAC-10, MP9, HE e molotov. Mostra também tiro na cabeça, assistência (+ nome) e abate pela parede. O motor passou a registrar a arma, o HS, quem ajudou e se a bala atravessou.
+- Dados de mapa usados pela IA: cover dá vantagem a quem está nele (sem dados marcados, os cantos e becos detectados no radar contam como cover); paredes marcadas como "vara" permitem duelo através delas, com dano reduzido; quem está em ponto cego só é visto de perto. O motivo aparece no registro do lance ("do cover", "pela parede").
+- Editor de mapas (Calendário › Editor de mapas): os 7 mapas, com callouts, sites e bases. Ferramentas Cover, Vara, Ponto cego e Borracha, três tamanhos de pincel. "Salvar" já vale nas suas partidas; "Enviar para a equipe" manda os dados pelo canal de relatos para virarem o dado oficial.
+- Layout: cabeçalho da organização não quebra mais o nome; no celular as abas ficam em duas linhas, sem cortar.
+- Correção de erro de script quando o logo de uma organização não carregava no ranking.
+**Leilão**
+- Lance digitado: campo com o valor e "Dar lance", mais atalhos +1, Dobrar e Tudo, e Passar. Avisa quando o valor passa do seu máximo.
+- Fotos dos jogadores (ESPN): no lote em destaque e no seu campo; quando não há foto, aparecem as iniciais.
+**Placar Perfeito**
+- Nomes dos jogadores de clubes encurtados (3.603 nomes completos da Wikidata viraram nome + sobrenome; ex.: "Allan Marques Loureiro" → "Allan Loureiro"). Apelidos exatos ficam para uma próxima versão.
+**Sacasfoot**
+- Prêmios: as abas (Mundo, ESPN/CBF, Seleção do ano, Por competição) quebram em linhas no celular em vez de cortar o texto.
+- Canal de relatos também dentro da carreira (a tela atual vai junto, ex.: "carreira › Mercado").
+**Testes**: fbmx100 (relato com envio simulado e editor, desktop e celular), cs100 (19 rounds: 126 abates com arma, 46 HS, 71 assistências, 20 "do cover"; teste de estresse de paredes varáveis), csaudit100 (todas as abas do CS em 1366 e 390 px, sem erros), auditoria das telas da carreira do Sacasfoot (sem erros), lei100, test093, stuck094, test091, roles097, test096 e test070v1 (save antigo preservado). Rota /api/feedback testada no ar (envio, CORS e validação); o registro de teste foi apagado.
+
 ## 0.99.1 — 25/12/2026 (Leilão separado; arte do Placar Perfeito)
 - **Leilão virou um minigame próprio**, com cartão na página inicial, e saiu do Placar Perfeito. Funciona por liga e só com o elenco atual dela (sem jogadores antigos, de outras ligas ou de seleções): Brasileirão Série A, Premier League, La Liga, Serie A (Itália), Bundesliga, Ligue 1 e Liga Argentina. O Brasileirão usa os elencos e as forças do Sacasfoot; as outras ligas usam os elencos atuais do banco mundial do Sacasfoot, com força calculada pelo jogo (campanha do clube, titularidade e idade). Lances, orçamento de R$ 100 e liga final como na 0.99. O recorde fica por liga (chave sacas.leilao100).
 - **Arte do Placar Perfeito**: o placar "você 7 × 0 rival" foi trocado por um painel de campanha, 7 V · 0 E · 0 D, já que o objetivo é a campanha perfeita no campeonato. O texto do cartão segue a mesma ideia.
