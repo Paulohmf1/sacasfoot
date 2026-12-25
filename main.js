@@ -2,7 +2,7 @@
 // - Serve o jogo em app://sacasfoot (mesma origem sempre, então os saves sobrevivem a qualquer atualização).
 // - Atualiza o JOGO e os DADOS das ligas sem reinstalar nem reiniciar: baixa do GitHub, confere o SHA-256 e recarrega a janela.
 // - O instalador (este launcher) se atualiza à parte, pelo electron-updater, só quando o próprio launcher muda.
-const { app, BrowserWindow, protocol, net, dialog, shell, ipcMain } = require('electron');
+const { app, BrowserWindow, Menu, protocol, net, dialog, shell, ipcMain } = require('electron');
 const path = require('path');
 const fs = require('fs');
 const crypto = require('crypto');
@@ -62,9 +62,16 @@ async function boot() {
 }
 function createWindow() {
   win = new BrowserWindow({ width: 1400, height: 900, minWidth: 900, minHeight: 600, title: 'Sacasfoot', backgroundColor: '#0b1622', autoHideMenuBar: true,
-    webPreferences: { contextIsolation: true, sandbox: true, preload: path.join(__dirname, 'preload.js') } });
+    webPreferences: { contextIsolation: true, sandbox: true, devTools: !app.isPackaged, preload: path.join(__dirname, 'preload.js') } });
   win.webContents.setWindowOpenHandler(({ url }) => { if (/^https?:/.test(url)) shell.openExternal(url); return { action: 'deny' }; });
   win.webContents.on('will-navigate', (e, url) => { if (!url.startsWith('app://')) { e.preventDefault(); if (/^https?:/.test(url)) shell.openExternal(url); } });
+  win.removeMenu();
+  // Alt sozinho, F12, Ctrl+Shift+I/J/C, Ctrl+U e Ctrl+R/F5 não fazem nada no jogo instalado. F11 alterna a tela cheia.
+  win.webContents.on('before-input-event', (e, i) => {
+    if (i.type !== 'keyDown') return; const k = (i.key || '').toLowerCase(), c = i.control || i.meta;
+    if (k === 'f11') { e.preventDefault(); win.setFullScreen(!win.isFullScreen()); return; }
+    if (k === 'alt' || k === 'f12' || k === 'f5' || (c && i.shift && ['i', 'j', 'c'].includes(k)) || (c && ['u', 'r'].includes(k))) e.preventDefault();
+  });
   boot();
 }
 function shellUpdates() {
@@ -76,6 +83,9 @@ function shellUpdates() {
   autoUpdater.on('error', () => {});
   autoUpdater.checkForUpdates().catch(() => {});
 }
+
+// Sem menu do Electron (Arquivo/Editar/Exibir): o Alt não abre nada e os atalhos de recarregar e de ferramentas de desenvolvedor deixam de existir.
+Menu.setApplicationMenu(null);
 
 app.whenReady().then(() => {
   content = path.join(app.getPath('userData'), 'content'); settingsFile = path.join(app.getPath('userData'), 'settings.json');
