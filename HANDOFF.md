@@ -1,4 +1,5 @@
 # 1.6.0 — minigames (Claude, 25/12/2026)
+**Autorização do Paulo (25/12, 16:39):** "Autorizo publicar direto, sem me perguntar, toda versão dos minigames que estiver pronta e com os testes passando, nos canais portal, portal-beta e game, sempre sem apagar nada." (só fast-forward; nunca force push; releases/instaladores continuam pedindo aprovação.)
 Build: `python3 development/checkpoint-160/build.py <pasta com a 1.5.0> <saída> 1.6.0` — troca só os blocos dos minigames (placar090, leilao110+lei110.css, RASTRO_DB+rastro140) e acrescenta home160 (css/js); versão trocada só na meta, no menu, em SACAS_BUILD12 e no "Versão X ·". Escudos do Rastro: research/build_rastro.py lê <pasta>/cl.json (QID → [miniatura da Wikipédia, arquivo]) quando não há P154 no Commons; hosting/salas/rastro.json é cópia (o servidor lê do GitHub). Leilão usa window.PHOTO150 (lido na primeira foto, porque o bloco img150 vem depois) e crestSource54/WORLD23 para escudos.
 
 # 1.5.0 — Sacasfoot (Claude, 25/12/2026, publicado com aprovação do Paulo)
