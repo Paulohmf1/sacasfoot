@@ -1,7 +1,7 @@
 {
- "version": "0.92.0",
+ "version": "0.93.0",
  "file": "game.html",
- "sha256": "de7b6a480fb273285cd988324139e64135028fb814a3a8b3ac83fde8975eafe8",
- "size": 9140628,
- "notes": "Navegação no topo, layout centralizado e ajustes de revisão."
+ "sha256": "edb3fea315ce1dad5c8f8d451069734fd0f11d6bb17d43ccb0a9093951214d76",
+ "size": 9142867,
+ "notes": "Placar Perfeito: campanha zera ao recarregar, Copa 2026 e emblemas próprios."
 }
