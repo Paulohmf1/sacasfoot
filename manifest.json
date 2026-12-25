@@ -1,7 +1,7 @@
 {
- "version": "1.9.0",
+ "version": "1.9.1",
  "file": "game.html",
- "sha256": "45476441dd44138e40b83aca973ffa93c7f3aecf9869bf159672030fd2bf112b",
- "size": 17892601,
- "notes": "1.9.0: aplicativo no mesmo jogo do site, com metas da temporada. Seus saves continuam."
+ "sha256": "58bc65c6d3e4f31fd7a2f74af48e5a27cdcc954614e21d9a4232257af0e874b4",
+ "size": 17908902,
+ "notes": "1.9.1: Inferno, Mirage e Dust II com coberturas e ângulos marcados; telas revisadas."
 }
