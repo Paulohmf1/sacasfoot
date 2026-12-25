@@ -1,3 +1,6 @@
+# 0.90.0 — Placar Perfeito (Claude, 24/12/2026, publicado)
+Código: development/checkpoint-090 (modules/placar090.js, style090.css, clubs090.json; research/build_clubs.py; clubs.json). O dado bruto da Wikidata (research/clubs_raw.json) é ignorado pelo git: ele é gerado no navegador e baixado temporariamente via /api/save, e os saves temporários já foram apagados. Próximo na cadência: atualização conjunta de Sacasfoot e CS, depois o próximo update do Placar Perfeito (tema claro/rework do site, posições detalhadas das Copas, online).
+
 
 
 **Decisão atualizada — 24/12/2026:** CS Manager continua ativo, com roadmap próprio e atualizações alternadas com Sacasfoot ou conjuntas quando solicitado. A versão 0.70 prioriza futebol; não descontinuar CS. LoL, Valorant e 3D permanecem suspensos.

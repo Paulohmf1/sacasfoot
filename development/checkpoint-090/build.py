@@ -1,0 +1,16 @@
+"""Checkpoint 0.90.0 — Placar Perfeito: competições de clubes, configuração antes da partida, álbum e desafio do dia. Base: 0.89."""
+from pathlib import Path
+import sys
+d=Path(__file__).resolve().parent
+base=Path(sys.argv[1]) if len(sys.argv)>1 else d.parents[1]
+out=Path(sys.argv[2]) if len(sys.argv)>2 else d/'output'
+js='const PP90={wc:'+(d/'modules/wc089.json').read_text()+',cl:'+(d/'modules/clubs090.json').read_text()+'};\n'+(d/'modules/placar090.js').read_text()
+css=(d.parent/'checkpoint-089/modules/style089.css').read_text()+(d/'modules/style090.css').read_text()
+for rel in ['app/index.html','channel-preview/football/game.html']:
+  s=(base/rel).read_text();assert 'placar090' not in s and '0.89.0' in s
+  a=s.index('<script>/* sonhos089 */');b=s.index('</script>',a)+9
+  s=s[:a]+'<script>/* placar090 */'+js+'</script>'+s[b:]
+  a=s.index('.g089{max-width:1280px');a=s.rindex('<style>',0,a);b=s.index('</style>',a)+8
+  s=s[:a]+'<style>'+css+'</style>'+s[b:]
+  s=s.replace('0.89.0','0.90.0')
+  p=out/rel;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s);print(rel,len(s))

@@ -110,6 +110,16 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.90.0 — 24/12/2026 (minigame Placar Perfeito)
+- **Placar Perfeito** (novo nome da Seleção dos Sonhos). Cada competição é uma figurinha do álbum, com três estados: "Em disputa", "Falta no seu álbum" e "Você foi campeão"; o placar perfeito fica dourado.
+- **Configuração antes de jogar**: modo Clássico ou Almanaque, dificuldade (Fácil: 5 re-sorteios e rivais mais fracos; Normal: 3; Difícil: 1 e rivais mais fortes), formação e estilo.
+- **Competições**: Copa do Mundo 7–0, Copa de 48 8–0, Champions League 15–0 (fase de grupos + mata-mata ida/volta + final), Libertadores 13–0, Mundial de Clubes 7–0, Brasileirão / Premier League / La Liga / Campeonato Argentino 38–0 e Bundesliga 34–0 (tabela completa, rivais jogando entre si).
+- **Elencos de clubes**: 138 clubes e 24.900 jogadores, por temporada desde 1945, a partir das passagens por clube na Wikidata (posições, ano de entrada/saída). A força é estimada pelo jogo (notoriedade + idade). Não é cópia de base da EA.
+- **Desafio do dia**: os mesmos sorteios para todos no dia (horário de Brasília), uma tentativa.
+- Um jogador não pode aparecer duas vezes no mesmo XI, mesmo vindo de anos diferentes. A partida em andamento é retomada pelo lobby. O recorde da 0.89 é migrado para o álbum (chave sacas.placar090).
+- Testes: development/checkpoint-090/tests/test090.cjs (desktop e mobile, Copa, Copa de 48, Brasileirão, Champions, Libertadores, sem erros); 15 campanhas por competição para calibrar a dificuldade (Fácil com escolhas ótimas: ~50% de 7–0 na Copa; Normal: raro); regressão test070 OK.
+- Limitações: força dos clubes é estimativa; alguns elencos antigos ficam incompletos na Wikidata; jogadores das Copas não têm posição detalhada (só setor). Online e leilão ficam para depois.
+
 ## 0.89.0 — 24/12/2026 (minigame Seleção dos Sonhos refeito)
 - **Seleção dos Sonhos (7 a 0 / 8 a 0)**: mesma mecânica do jogo de referência que o Paulo enviou (7a0.com.br), com visual próprio.
   - Role: sorteia uma seleção e uma Copa.

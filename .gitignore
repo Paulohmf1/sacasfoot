@@ -1,3 +1,5 @@
 node_modules
 dist/
 out/
+development/*/.code
+development/checkpoint-090/research/clubs_raw.json
