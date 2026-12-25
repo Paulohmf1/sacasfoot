@@ -1,7 +1,7 @@
 {
- "version": "1.2.1",
+ "version": "1.3.0",
  "file": "game.html",
- "sha256": "52da771936c50ec609c89e0b69671c1a03bce61fec44e1eae4c4f1e13c93a495",
- "size": 9422749,
- "notes": "1.2.1: Leilão com pênaltis fixos, times exatos, mercado de compra direta e trocas."
+ "sha256": "e3ced5b26afd54361ea17510ac44a6ae0f690c78d7681b86e80e5264fef1a0fe",
+ "size": 9437917,
+ "notes": "1.3.0: Leilão online com amigos."
 }
