@@ -1,7 +1,7 @@
 {
- "version": "0.97.0",
+ "version": "0.98.0",
  "file": "game.html",
- "sha256": "b9e47909ab5002bf9c57b57d6a1c586ec0084360017dd43c10d7dc7f97a8ad03",
- "size": 9231234,
- "notes": "Placar Perfeito: posições e terceiros; funções marcadas no campo."
+ "sha256": "ffc052b6d9952dc115c4d6e85739149aca6176084479e8be252b26f48658bd0d",
+ "size": 9236214,
+ "notes": "Elenco mínimo do jogador, economia conferida, calendário do CS."
 }
