@@ -44,7 +44,7 @@ export class Sala extends DurableObject{
  send(ws,o){try{ws.send(JSON.stringify(o))}catch{}}
  /* estado para cada um: o lote vem com relógio do servidor */
  view(pid){const S=this.S;return {t:'st',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,seat:p.seat,ready:!!p.ready})),
-  parts:S.parts,lot:S.lot?{...S.lot,out:[...(S.lot.out||[])],vals:undefined}:null,li:S.li||0,nlots:(S.lots||[]).length,mkt:S.mkt||[],deals:(S.deals||[]).slice(0,12),offers:(S.offers||[]).filter(o=>o.to===pid||o.from===pid),
+  parts:S.parts,lot:S.lot?{...S.lot,out:[...(S.lot.out||[])],vals:undefined,bp:undefined}:null,li:S.li||0,mkt:S.mkt||[],deals:(S.deals||[]).slice(0,12),offers:(S.offers||[]).filter(o=>o.to===pid||o.from===pid),
   rounds:S.rounds||[],ri:S.ri||0,alive:S.alive||null,champ:S.champ??null,best:S.best??null,steal:S.steal||null,v:++S.v}}
  push(){const S=this.S;if(!S)return;for(const [ws,pid] of this.socks)this.send(ws,this.view(pid));this.dirty=true;if(!this.saving){this.saving=setTimeout(()=>{this.saving=null;this.save()},1500)}}
  seatOf(pid){return this.S.parts.findIndex(p=>p.pid===pid)}
@@ -79,7 +79,7 @@ export class Sala extends DurableObject{
   const fk=Object.keys(S.forms);if(!fk.length)throw new Error('formações inválidas');
   S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);
   const names=BOTN.slice().sort(()=>Math.random()-.5);
-  S.parts=[...S.people.map(p=>({pid:p.pid,name:p.nome,budget:100,form:S.forms[p.form]?p.form:fk[0],xi:[],style:'Equilibrado',taste:1,idle:0})),...Array.from({length:c.bots},(_,i)=>({bot:1,name:names[i%names.length],budget:100,form:pick(fk),xi:[],taste:.82+Math.random()*.4,style:pick(['Defensivo','Equilibrado','Equilibrado','Ofensivo'])}))];
+  S.parts=[...S.people.map(p=>({pid:p.pid,name:p.nome,budget:100,form:S.forms[p.form]?p.form:fk[0],xi:[],style:'Equilibrado',taste:1,idle:0})),...Array.from({length:c.bots},(_,i)=>({bot:1,name:names[i%names.length],budget:100,form:pick(fk),xi:[],taste:.85+Math.random()*.3,kind:pick(['craque','equilibrado','equilibrado','economico']),style:pick(['Defensivo','Equilibrado','Equilibrado','Ofensivo'])}))];
   S.parts.forEach(pt=>pt.xi=Array(this.slots(pt).length).fill(null));S.people.forEach((p,i)=>{p.seat=i;p.ready=false});
   S.phase='auction';S.li=0;this.nextLot();clearInterval(this.timer);this.timer=setInterval(()=>this.tick(),250)}
  nextLot(){const S=this.S;if(S.li>=S.lots.length||S.parts.every(pt=>!this.left(pt)))return this.endAuction();
@@ -87,13 +87,23 @@ export class Sala extends DurableObject{
   S.parts.forEach((pt,i)=>{if(!this.open(pt,p).length)S.lot.out.push(i)});
   /* técnico humano parado em 2 lotes seguidos passa para o bot até voltar */
   S.parts.forEach((pt,i)=>{if(pt.pid&&!S.lot.out.includes(i)){pt.idle=(pt.idle||0)+1;const on=S.people.find(x=>x.pid===pt.pid)?.on;if(pt.idle>3||!on)pt.auto=true}});this.push()}
- bidBy(i,v){const S=this.S,L=S.lot,pt=S.parts[i];if(!L||L.sold||!(v>L.price)||v>this.maxBid(pt)||!this.open(pt,L.p).length)return false;L.price=v;L.leader=i;L.log.unshift([i,v]);L.log=L.log.slice(0,6);L.out=L.out.filter(x=>x!==i);if(L.end-Date.now()<3000)L.end=Date.now()+3000;return true}
- botValue(i,p){const S=this.S,pt=S.parts[i],l=this.left(pt);if(!l)return 0;const a=avg(S.lots.map(x=>x.r)),per=pt.budget/l;let v=per*Math.pow(1.13,p.r-a)*(pt.taste||1);if(l===1)v=pt.budget;return Math.max(1,Math.min(this.maxBid(pt),Math.round(v)))}
+ bidBy(i,v){const S=this.S,L=S.lot,pt=S.parts[i];if(!L||L.sold||!(v>L.price)||v>this.maxBid(pt)||!this.open(pt,L.p).length)return false;L.price=v;L.leader=i;L.log.unshift([i,v]);L.log=L.log.slice(0,6);L.out=L.out.filter(x=>x!==i);if(L.end-Date.now()<3000)L.end=Date.now()+3000;if(L.bp){const now=Date.now(),late=(L.end-now)<2600;Object.entries(L.bp).forEach(([j,o])=>{if(+j!==i)o.next=Math.max(o.next,now+(late?rnd(250,900):rnd(600,2200)))})}return true}
+ botValue(i,p){const S=this.S,pt=S.parts[i],l=this.left(pt);if(!l)return 0;const a=avg(S.lots.map(x=>x.r)),per=pt.budget/l;let v=per*Math.pow(1.13,p.r-a)*(pt.taste||1);const star=p.r>=a+6;
+  if(pt.kind==='craque')v*=star?1.55:.8;else if(pt.kind==='economico')v*=star?.75:1.05;
+  const ks=this.open(pt,p);if(ks.length){const sl=this.slots(pt),rest=S.lots.slice(S.li).filter(x=>ks.some(k=>this.fits(sl[k],x))).length;if(rest<ks.length+1)v*=1.6;else if(rest<ks.length*2+2)v*=1.2}
+  if(l===1)v=Math.max(v,pt.budget*.9);return Math.max(1,Math.min(this.maxBid(pt),Math.round(v)))}
+ /* bots: só os 3 mais interessados disputam; abrem com lance de verdade e respondem com tempo de reação de gente */
+ botPlan(L){const S=this.S,now=Date.now();L.bp={};S.parts.forEach((pt,i)=>{if(pt.pid&&!pt.auto)return;const v=this.open(pt,L.p).length?this.botValue(i,L.p):0;L.bp[i]={v,next:now+rnd(900,3200)}});
+  Object.entries(L.bp).sort((a,b)=>b[1].v-a[1].v).forEach(([i,b],k)=>{if(k>=3||b.v<2)b.quit=now+rnd(1500,4500)})}
  maybeFast(){const S=this.S,L=S.lot;if(L&&!L.sold&&S.parts.every((pt,i)=>i===L.leader||L.out.includes(i)))L.end=Math.min(L.end,Date.now()+900)}
- tick(){const S=this.S;if(!S||S.phase!=='auction'||!S.lot)return;const L=S.lot,now=Date.now();if(L.sold)return;let ch=false;L.vals??={};
-  S.parts.forEach((pt,i)=>{if((pt.pid&&!pt.auto)||L.leader===i||L.out.includes(i))return;if(!this.open(pt,L.p).length||this.maxBid(pt)<=L.price){L.out.push(i);ch=true;return}
-   const v=L.vals[i]??(L.vals[i]=this.botValue(i,L.p));if(v<=L.price){if(Math.random()<.2){L.out.push(i);ch=true}return}
-   if(Math.random()<((L.end-now)<2500?.4:.07)){if(this.bidBy(i,Math.min(v,this.maxBid(pt),L.price+(L.price<6?1:pick([1,1,2,2,3,5])))))ch=true}});
+ tick(){const S=this.S;if(!S||S.phase!=='auction'||!S.lot)return;const L=S.lot,now=Date.now();if(L.sold)return;let ch=false;if(!L.bp)this.botPlan(L);
+  /* humano que virou "auto" entra no plano do bot */
+  S.parts.forEach((pt,i)=>{if(pt.auto&&!L.bp[i])L.bp[i]={v:this.open(pt,L.p).length?this.botValue(i,L.p):0,next:now+rnd(900,2500)}});
+  for(const [k,b] of Object.entries(L.bp)){const i=+k,pt=S.parts[i];if((pt.pid&&!pt.auto)||L.out.includes(i)||L.leader===i)continue;
+   if(b.quit){if(now>=b.quit){L.out.push(i);ch=true}continue}
+   if(!this.open(pt,L.p).length||this.maxBid(pt)<=L.price||b.v<=L.price){b.gone??=now+rnd(600,1800);if(now>=b.gone){L.out.push(i);ch=true}continue}
+   if(now<b.next)continue;const gap=b.v-L.price,inc=L.price===0?Math.max(1,Math.round(b.v*rnd(.25,.45))):gap>8?Math.max(2,Math.round(gap*rnd(.25,.45))):gap>3?pick([1,2,2,3]):1;
+   if(this.bidBy(i,Math.min(b.v,this.maxBid(pt),L.price+inc)))ch=true;else b.next=now+800}
   this.maybeFast();
   if(now>=L.end){L.sold=true;if(L.leader==null)L.res='Ninguém deu lance';else{const pt=S.parts[L.leader],k=this.open(pt,L.p).sort((a,b)=>a-b)[0];pt.xi[k]={...L.p,paid:L.price};pt.budget-=L.price;L.res=pt.name+' leva por R$ '+L.price}
    ch=true;setTimeout(()=>{if(this.S?.phase==='auction')this.nextLot()},1500)}

@@ -1,3 +1,10 @@
+# 1.3.1 — Leilão: relógio fluido, bots com estratégia, fotos revisadas (Claude, 25/12/2026)
+- Relógio do lote desenhado a cada quadro da tela (antes pulava de 0,2 em 0,2 s) e o cartão, os lances e os rivais só são redesenhados quando algo muda: some o "travado".
+- Não aparece mais quantos jogadores vão a leilão nem quantos faltam (nem a estimativa de tempo na sala). Os técnicos da sala continuam visíveis, com nome.
+- Bots novos (offline e online): cada um tem estilo (craque, equilibrado, econômico), valoriza posição escassa e planeja o dinheiro por vaga. Só os 3 mais interessados disputam cada jogador; abrem com lance de verdade, respondem quando são cobertos com tempo de reação de gente (0,6–2,2 s; mais rápido no fim) e desistem no próprio teto. Medição em 75 lotes: 3,1 lances e 1,6 interessados por jogador (antes, enxurrada de +1); quando você cobre um lance, o bot responde em 9 de 12 casos, em ~1,2 s, se ainda vale para ele.
+- Fotos: removidas as associadas só pelo nome na Wikipedia (origem das fotos de outra pessoa); ficam as do Wikidata conferidas por nome e clube. Base: 1.173 fotos.
+- Servidor de salas atualizado com os mesmos bots e sem enviar a quantidade de lotes.
+
 # 1.3.0 — Leilão online com amigos (Claude, 25/12/2026)
 - Novo servidor de salas: Worker "tadesacas-salas" (https://tadesacas-salas.nossavi.workers.dev) com um Durable Object por sala. É um servidor só para todos os minigames online: cada sala guarda qual jogo roda; o próximo (o jogo da trajetória) entra no mesmo servidor.
 - Leilão › "Online com amigos": seu nome, Criar sala (código de 6 letras + link ?sala=CÓDIGO) ou Entrar com código. Quem cria escolhe liga, 5/11, formato, bots, mercado e overall; cada um escolhe a própria formação.
