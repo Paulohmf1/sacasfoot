@@ -1,3 +1,6 @@
+# 0.97.0 — Placar Perfeito: posições e terceiros; funções no campo (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-097/build.py <pasta com a 0.96>`. Posições das Copas: research/wcpos.json (coletado no navegador do Paulo) → research/build_wcpos.py → modules/wc097.json (6º campo 'ok'). sf097.js marca as funções (tok30) e a legenda (board30).
+
 # 0.96.0 — Sacasfoot + CS (Claude, 25/12/2026, publicado)
 Código: development/checkpoint-096 (sf096.js/.css: AIF096 = formação do rival, cache em fm.aif096; aiMarket096 = mercado da IA, log em fm.aimkt096; fillAI completa elencos da IA; formationSlots056 redefinida por linhas; fm.lay096 recalcula layout uma vez. cs096.js: emblem096). O build troca 8 trechos '4-4-2' fixos da IA por AIF096 (lista REP em build.py). Build: `python3 development/checkpoint-096/build.py <pasta com a 0.95>`.
 

@@ -4,7 +4,9 @@ Alternar: **Sacasfoot + CS juntos**, depois **um minigame**, e repetir. Um minig
 ## 0.96 — Sacasfoot + CS Manager (publicada; pendente: economia em 5 temporadas, divisões/circuito e mapa 2D do CS, direção visual do CS)
 - Sacasfoot: IA de mercado entre clubes da IA; IA tática dos rivais (formação e estilo conforme adversário e placar); confirmar a economia em 5 temporadas.
 - CS Manager: tiers e circuito, times e logos próprios, mapa 2D. A direção visual depende da escolha do Paulo entre as três do artifact.
-## Próxima: 0.97 — Placar Perfeito
+## 0.97 — Placar Perfeito (publicada)
+## Próxima: 0.98 — Sacasfoot + CS Manager (economia em 5 temporadas; divisões e circuito do CS; mapa 2D; direção visual do CS)
+## Antigo item do Placar
 - Posições específicas (VOL, MC, MEI, MD, PD...) com fontes de escalação; simular os outros grupos para os melhores terceiros da Copa 2026; online e leilão mais tarde.
 
 # Planejamento revisado — 24/12/2026 21h (Claude, depois da revisão completa)

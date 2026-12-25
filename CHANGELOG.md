@@ -110,6 +110,16 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.97.0 — 25/12/2026 (Placar Perfeito + ajustes do quadro do Sacasfoot)
+**Placar Perfeito**
+- Posições específicas para os jogadores das Copas: 3.712 atletas agora têm posição detalhada (LD, ZAG, VOL, MEI, PD, CA...) vinda da Wikidata, pelos links dos artigos de elencos da Wikipédia. Só entram nas vagas dessas posições. Os demais, com posição genérica ou não encontrada, seguem pelo setor (GOL/DEF/MEI/ATA).
+- Copa do Mundo 2026: os outros 11 grupos são simulados de verdade. Os 12 terceiros colocados são ordenados por pontos e saldo, e os 8 melhores avançam; o ranking aparece abaixo da tabela do grupo. Fim da regra aproximada da 0.94.
+**Sacasfoot**
+- Funções marcadas no campo, ao lado da camisa: C (capitão), F (faltas), E (escanteios), P (pênaltis) e F9 (falso 9). Amarelo cheio é escolha sua; contorno é a escolha automática do jogo (quem bate quando você não definiu).
+- Legenda das cores da posição abaixo do campo: verde é a posição natural, amarelo é adaptada (perde um pouco) e vermelho é fora de posição (perde bastante). Era o caso do Neymar de CA: ele é ponta e joga adaptado de centroavante.
+- Falso 9 liberado também para o meia central (quem joga de MC ou MEI no esquema), além de atacantes e meias ofensivos.
+- Testes: roles097.cjs, thirds097.cjs, stuck094, test093, test091 e regressão test070 OK.
+
 ## 0.96.0 — 25/12/2026 (Sacasfoot + CS Manager)
 **Sacasfoot**
 - Rivais montam a formação conforme o próprio elenco e a força do seu time: o jogo testa 4-4-2, 4-3-3, 4-2-3-1, 4-5-1, 5-3-2 e 3-5-2, encaixa os jogadores e escolhe a melhor (mais fechada contra um time mais forte, mais aberta contra um mais fraco, com estilo próprio de cada técnico). A escolha vale no motor da partida (funções, posições no campo 2D, análise pré-jogo), e o técnico avisa no início do jogo ("arma o time no 5-3-2"). Antes era sempre 4-4-2. A mudança de postura pelo placar no segundo tempo continua.
