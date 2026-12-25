@@ -34,3 +34,7 @@ Publicado na 0.89 o formato básico (Copa 7 jogos e Copa de 48 com 8 jogos). Pau
    - Para clubes: openfootball (ligas por temporada) e transfermarkt-datasets (dcaribou). Ver a licença de cada um antes de usar.
    - A posição detalhada (LD/ZAG/VOL) pode vir das escalações por jogo (Fjelstul/FIFA) ou da Wikidata.
    - Um artigo no TabNews faz engenharia reversa do 7a0: ele usa gerador aleatório com semente (seed) por partida.
+
+## Placar Perfeito — pedido do Paulo (24/12/2026, 22:28)
+- Próxima atualização do minigame: corrigir as posições específicas (GOL, LD, ZAG, LE, VOL, MC, MEI, MD, ME, PD, PE, CA). Hoje os jogadores das Copas só têm setor (G/D/M/F), e os dos clubes vêm das posições genéricas da Wikidata ("midfielder", "forward"). Fontes possíveis: escalações por jogo (Fjelstul worldcup DB / FIFA) e posições da Wikipédia em pt/en.
+- Regra reforçada: do 7a0 copiamos só a mecânica e o que afeta a jogabilidade. Artes, cartões, cores e layout são nossos (0.91 trocou as figurinhas por cartões próprios).

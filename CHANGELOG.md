@@ -110,6 +110,11 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.91.0 — 24/12/2026 (artes próprias e página inicial nova)
+- **Placar Perfeito**: as figurinhas creme com faixa colorida (parecidas com as do 7a0) viraram cartões próprios, escuros, com ícone por tipo de competição (troféu, estrela, escudo, globo, tabela), meta em vitórias seguidas, barra do seu melhor resultado e selo de status (Em disputa, Falta no seu álbum, Melhor: X de N, Você foi campeão, Placar perfeito). A abertura e o topo da configuração seguem o mesmo visual.
+- **Página inicial refeita**: chamada principal com o botão de jogar ou continuar, e um painel da carreira atual (escudo, temporada, posição, pontos e rodada). Abaixo, os dois jogos lado a lado (Sacasfoot e CS Manager, cada um com Jogar e Baixar .exe), os minigames em cartões com capa (placar luminoso próprio no Placar Perfeito), o download para Windows num bloco compacto e um rodapé com versão, Saves e Dados e fontes. No aplicativo de Windows, os botões de download não aparecem.
+- Testes: test091.cjs (desktop e mobile, 5 competições jogadas, sem erros), capturas da página inicial com e sem carreira, regressão test070 OK.
+
 ## 0.90.0 — 24/12/2026 (minigame Placar Perfeito)
 - **Placar Perfeito** (novo nome da Seleção dos Sonhos). Cada competição é uma figurinha do álbum, com três estados: "Em disputa", "Falta no seu álbum" e "Você foi campeão"; o placar perfeito fica dourado.
 - **Configuração antes de jogar**: modo Clássico ou Almanaque, dificuldade (Fácil: 5 re-sorteios e rivais mais fracos; Normal: 3; Difícil: 1 e rivais mais fortes), formação e estilo.

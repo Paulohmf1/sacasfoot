@@ -1,3 +1,6 @@
+# 0.91.0 — artes próprias do Placar Perfeito e página inicial nova (Claude, 24/12/2026, publicado)
+Código: development/checkpoint-091 (home091.js/.css; o placar continua em checkpoint-090/modules, já editado). Build: `python3 development/checkpoint-091/build.py <pasta com a 0.90>`. Pendência do Paulo: posições específicas no Placar Perfeito (ver MINIGAMES_BACKLOG). Próximo na cadência: Sacasfoot + CS.
+
 # 0.90.0 — Placar Perfeito (Claude, 24/12/2026, publicado)
 Código: development/checkpoint-090 (modules/placar090.js, style090.css, clubs090.json; research/build_clubs.py; clubs.json). O dado bruto da Wikidata (research/clubs_raw.json) é ignorado pelo git: ele é gerado no navegador e baixado temporariamente via /api/save, e os saves temporários já foram apagados. Próximo na cadência: atualização conjunta de Sacasfoot e CS, depois o próximo update do Placar Perfeito (tema claro/rework do site, posições detalhadas das Copas, online).
 
