@@ -1,7 +1,7 @@
 {
- "version": "0.95.0",
+ "version": "0.96.0",
  "file": "game.html",
- "sha256": "a1dec5146b26ec7b9c661bad9f0b3acd6be08fc217e439e56b0377fa5ece509a",
- "size": 9148458,
- "notes": "Placar Perfeito: quadro tático redesenhado."
+ "sha256": "e14126bb1b19e8890e06a261372ac47b56e74db5179c348135e6cbcb1f2df7a0",
+ "size": 9161730,
+ "notes": "Rivais com formação própria, mercado entre clubes da IA, quadro tático corrigido, emblemas do CS."
 }
