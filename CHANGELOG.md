@@ -1,3 +1,6 @@
+# 1.7.1 — Sacasfoot: camisa sem textura deixa de ser lisa (Claude, 25/12/2026)
+- Quando a textura original não carrega, a camisa sai com gola, punhos, barra e estampa nas cores do clube (na 1.7.0 podia sair toda lisa).
+
 # 1.7.0 — Sacasfoot e CS: fotos, escudos e uniformes refeitos (Claude, 25/12/2026)
 - **Fotos do futebol:** 504 atletas das Séries A e B com foto oficial recortada no rosto, mesmo enquadramento e embutida (abre sem internet). Ligas de fora por pacotes baixados só quando a liga aparece (branch `fotos`): Premier League 524, La Liga 456, Serie A italiana 332 (em andamento) e as próximas entram sem atualizar o jogo.
 - **Escudos:** todos os clubes brasileiros (Séries A a D e estaduais) e 846 do mundo com escudo real; os 6 sem escudo publicado ganham um brasão nas cores do clube. Saiu a placa branca de trás; escudos escuros usam versão clara ou contorno. Escudo também no Estadual, na próxima partida, nas movimentações e nas notícias.

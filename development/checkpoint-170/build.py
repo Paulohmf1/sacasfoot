@@ -2,7 +2,7 @@
 Uso: python3 development/checkpoint-170/build.py <pasta base> [saída] [versão antiga]"""
 from pathlib import Path
 import sys,re
-V='1.7.0'
+V='1.7.1'
 d=Path(__file__).resolve().parent;M=d/'modules'
 base=Path(sys.argv[1]);out=Path(sys.argv[2]) if len(sys.argv)>2 else d/'output'
 old=sys.argv[3] if len(sys.argv)>3 else '1.6.0'
