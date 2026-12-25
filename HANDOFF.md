@@ -1,3 +1,6 @@
+# 0.98.0 — Sacasfoot + CS (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-098/build.py <pasta com a 0.97>` (sf098.js fillMe098; cs098.js destaques do calendário e emblema no erro de imagem). Atenção nos testes: `browser.newPage()` cria contexto novo, sem o localStorage; para recarregar, use `ctx.newPage()`.
+
 # 0.97.0 — Placar Perfeito: posições e terceiros; funções no campo (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-097/build.py <pasta com a 0.96>`. Posições das Copas: research/wcpos.json (coletado no navegador do Paulo) → research/build_wcpos.py → modules/wc097.json (6º campo 'ok'). sf097.js marca as funções (tok30) e a legenda (board30).
 

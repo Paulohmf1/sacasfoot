@@ -110,6 +110,16 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
+## 0.98.0 — 25/12/2026 (Sacasfoot + CS Manager)
+**Sacasfoot**
+- Economia conferida em 5 temporadas no automático (sim098.cjs, recarregando a página entre temporadas como um jogador faria). Caixa do Corinthians: R$ 200 mil → 1,4 mi → 2,7 mi; depois cai devagar após rebaixamento e demissão no automático, sem renovar contratos. Força média da liga estável (72–73), idade média estável (26–28), 2,5–2,8 gols por jogo e 11 a 29 negociações por temporada entre clubes da IA. Sem erros.
+- O elenco do jogador não fica mais abaixo de 18 atletas quando contratos vencem no meio da temporada: a comissão completa com a base e com atletas sem clube, e você recebe uma carta. Antes só era conferido na virada da temporada.
+**CS Manager**
+- Calendário: a sua divisão aparece destacada ("SUA DIVISÃO") no circuito de acesso. Se a organização é da elite, uma linha explica que ela entra nos eventos pelo ranking. O próximo evento do Circuito 2027 aparece marcado como "PRÓXIMO".
+- Quando o logo de uma organização não carrega (no cabeçalho ou no ranking), aparece o emblema próprio da 0.96 no lugar das iniciais.
+- Testes: sim098 (5 temporadas), fill098, cscal098, test096, regressão test070 OK.
+- Pendente: mapa 2D do CS e a direção visual (escolha do Paulo).
+
 ## 0.97.0 — 25/12/2026 (Placar Perfeito + ajustes do quadro do Sacasfoot)
 **Placar Perfeito**
 - Posições específicas para os jogadores das Copas: 3.712 atletas agora têm posição detalhada (LD, ZAG, VOL, MEI, PD, CA...) vinda da Wikidata, pelos links dos artigos de elencos da Wikipédia. Só entram nas vagas dessas posições. Os demais, com posição genérica ou não encontrada, seguem pelo setor (GOL/DEF/MEI/ATA).
