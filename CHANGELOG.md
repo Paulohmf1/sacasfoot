@@ -1,3 +1,10 @@
+# 1.2.0 — Sacasfoot + CS (Claude, 25/12/2026)
+**Sacasfoot**
+- Fotos em todo o jogo (elenco, mercado, cenas, notícias): a ESPN não tem foto da maioria dos jogadores; agora o jogo usa fotos livres do Wikimedia Commons, conferidas por nome e clube, e só cai na ESPN quando não há outra. Base ampliada para 1.923 fotos (Série A 45%, Série B 56%, Série C 12%, ligas europeias 52–85%). O catálogo antigo verificado continua com prioridade.
+**CS Manager**
+- Leitura do round: ao fim de cada round, o log explica por que ele foi ganho ou perdido, com o que o motor fez de fato: quem abriu com o primeiro abate (ou se o time virou depois dele), trocas na hora, abates segurando cover, abates varando parede, clutch, compra mais fraca de um dos lados, rotação, armas guardadas, C4 explodida ou desarmada e o placar de abates.
+Testes: checkpoint-120/tests/cs120.cjs (24 rounds, 24 leituras), fbmx120; regressão 0.70 (save 0.69), cs100, csaudit100, lei110, 0.96, 0.97, 0.98 e auditoria do Sacasfoot (checkpoint-086) sem erros. Fotos conferidas carregando no navegador real (Commons); no sandbox não há rede.
+
 # 1.1.0 — Leilão refeito do zero (Claude, 25/12/2026)
 Mecânica da referência (100pracada), visual e código próprios; por liga, só elencos atuais (Brasileirão Série A, Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga Argentina).
 - Sala: campeonato, 5 ou 11 em campo, pontos corridos / mata-mata / os dois, pênaltis 3 ou 5, 1–15 bots, jogadores por técnico (5–14 no 5 em campo; 11–22 no 11), mercado sim/não, overall à mostra ou escondido, formação.
