@@ -1,7 +1,7 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "file": "game.html",
- "sha256": "eccf3fc19d813d44f3a1e1b4a58b2aeae14b49019f78bf6ec63768b91f2655ef",
- "size": 10289865,
- "notes": "1.5.0: posições reais, tática que pesa, uniformes e fotos revisados, estádio novo, aporte e finanças."
+ "sha256": "23bd697a3f880c2af0bbb8c0f3d1d5136ddf58758fdd1abc34902b0cc90cf8d2",
+ "size": 10560913,
+ "notes": "1.6.0: minigames — escudos de todos os clubes, pular tempo no Rastro contra o bot, fotos do Leilão pela regra, página inicial revisada."
 }
