@@ -168,7 +168,7 @@ Implementação e auditoria: [HANDOFF_CLAUDE_0.67.md](HANDOFF_CLAUDE_0.67.md). B
 # 0.66.0 experimental — checkpoints cumulativos 0.63–0.66
 Implementação e auditoria: [HANDOFF_CLAUDE_0.66.md](HANDOFF_CLAUDE_0.66.md). Testes executados na versão final; pendências explícitas. Claude mantém a liderança técnica. O histórico abaixo foi preservado como registro.
 
-## 1.5.0 — Sacasfoot (pronto, não publicado)
+## 1.5.0 — Sacasfoot (publicada em 25/12/2026)
 - **Aplicativos Windows (Sacasfoot e CS Manager)**: o Alt não abre mais nada. Era o menu padrão do Electron (Arquivo, Editar, Exibir, com ferramentas de desenvolvedor). F12, Ctrl+Shift+I/J/C, Ctrl+U, F5 e Ctrl+R também não fazem nada. F11 alterna a tela cheia. Exige instalador novo.
 - **Preparação da partida**: a janela cabe na tela de 900×600 a 1920×1080 e no celular. Título, "Fechar" e "Salvar nova" voltaram (uma regra antiga escondia todo cabeçalho durante a partida). Táticas salvas foram para a aba Tática.
 - **Posições reais**: 759 dos 1.037 atletas das Séries A e B e 3.764 de ligas do mundo têm posição de fonte, com secundárias. Antes, quem não era conhecido recebia posição sorteada.
