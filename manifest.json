@@ -1,7 +1,7 @@
 {
- "version": "1.7.0",
+ "version": "1.7.1",
  "file": "game.html",
- "sha256": "4f6d92a9d2b0a8dae6dd71e25b621b405666e2697bb2ae7298399abf8f5921dc",
- "size": 14014983,
- "notes": "1.7.0: fotos, escudos e camisas refeitos no Sacasfoot; correções de telas, moeda e notícias."
+ "sha256": "850f9bd81c1d2b558fbb84fc97ed4d25c05703de777b2d8ab3b0c080288b120c",
+ "size": 14016994,
+ "notes": "1.7.1: fotos, escudos e camisas refeitos no Sacasfoot; correções de telas, moeda e notícias."
 }
