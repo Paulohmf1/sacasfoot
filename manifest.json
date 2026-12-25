@@ -1,7 +1,7 @@
 {
- "version": "1.8.0",
+ "version": "1.9.0",
  "file": "game.html",
- "sha256": "e84e1d3c8f86321f2fb867e710d79c1f9664e2e740c49fe12ca8ea6eb9a00e12",
- "size": 14199716,
- "notes": "1.8.0: minigames — escudos no Placar Perfeito, fotos das ligas de fora no Leilão e Placar online (liga quando o servidor de salas for atualizado)."
+ "sha256": "34d52dbab8296658bb6a739fe203e331f6f3ea76dc93bedf90b2af5cb493c79b",
+ "size": 14260613,
+ "notes": "1.9.0: metas da diretoria, investidor que cobra resultado, olheiros, conversa com jogador e planos de evolução."
 }
