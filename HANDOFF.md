@@ -6,7 +6,7 @@ Pendências combinadas com o Paulo: revisão geral das telas; mapas do CS marcad
 
 # 1.8.0 — minigames (Claude, 25/12/2026)
 Build: `python3 development/checkpoint-160/build.py <pasta com a 1.7.1> <saída> 1.8.0 1.7.1` (4º argumento = versão da base). Agora troca os blocos home160 e pon170 se já existirem e injeta CRESTS_PP (checkpoint-090/modules/crests_pp.json) antes do placar090 e PHOTOTS160 (modules/phototsdb160.json, TheSportsDB por id ESPN) antes do leilao110. Leilão: foto = PHOTO170 → PHOTO150 → PACK170 (carrega o pacote da liga) → PHOTOTS160 → ESPN 2026 → silhueta.
-Placar online: pon170.js (página 'p170'), s89.online(cfg,seed,code) usa a semente como S.daily ('sala:CODE:seed') e S.on; finish() chama p170.result. Servidor: jogo 'placar' em hosting/salas/worker.js (sha f945e519…; **ainda não publicado na Cloudflare — a publicação do Worker foi barrada pelo modo automático e aguarda o Paulo**). Depois de publicar: atualizar hosting/salas/DEPLOYED_SHA256.
+Placar online: pon170.js (página 'p170'), s89.online(cfg,seed,code) usa a semente como S.daily ('sala:CODE:seed') e S.on; finish() chama p170.result. Servidor: jogo 'placar' em hosting/salas/worker.js (sha f945e519…; publicado na Cloudflare em 25/12 com aprovação do Paulo; teste real com duas pessoas no site 1.9.0: mesma semente, classificação fechou; Rastro e Leilão online seguem OK).
 Nome do Rastro: sugestões enviadas ao Paulo (Trajetória Oculta, Rota do Craque, Quem Passou Por Aqui, Carreira Secreta, Pegada); sem resposta, segue Rastro.
 
 # 1.7.0 — Sacasfoot e CS: base de imagens (Claude, 25/12/2026, publicado)
