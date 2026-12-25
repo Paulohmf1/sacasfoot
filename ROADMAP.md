@@ -1,3 +1,12 @@
+# Cadência combinada com Paulo (24/12/2026)
+Alternar: **Sacasfoot + CS juntos**, depois **um minigame**, e repetir. Um minigame por vez, até a forma final. Minigame atual: **Placar Perfeito** (0.89–0.95 no ar).
+
+## Próxima: 0.96 — Sacasfoot + CS Manager
+- Sacasfoot: IA de mercado entre clubes da IA; IA tática dos rivais (formação e estilo conforme adversário e placar); confirmar a economia em 5 temporadas.
+- CS Manager: tiers e circuito, times e logos próprios, mapa 2D. A direção visual depende da escolha do Paulo entre as três do artifact.
+## Depois: Placar Perfeito
+- Posições específicas (VOL, MC, MEI, MD, PD...) com fontes de escalação; simular os outros grupos para os melhores terceiros da Copa 2026; online e leilão mais tarde.
+
 # Planejamento revisado — 24/12/2026 21h (Claude, depois da revisão completa)
 No ar: Sacasfoot e site **0.88.0** (https://tadesacas.pages.dev/), CS Manager 0.71. Downloads diretos em /download/sacasfoot e /download/cs-manager. Detalhes de cada versão no CHANGELOG.
 
