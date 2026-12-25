@@ -1,7 +1,7 @@
 {
- "version": "0.91.0",
+ "version": "0.92.0",
  "file": "game.html",
- "sha256": "3299bfd17021e1e60808eb66cdd32d5b5520981d49573bd60e00c91fbc334b9c",
- "size": 9133275,
- "notes": "Artes próprias no Placar Perfeito e página inicial refeita."
+ "sha256": "de7b6a480fb273285cd988324139e64135028fb814a3a8b3ac83fde8975eafe8",
+ "size": 9140628,
+ "notes": "Navegação no topo, layout centralizado e ajustes de revisão."
 }
