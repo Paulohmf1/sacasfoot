@@ -1,7 +1,7 @@
 {
- "version": "0.99.1",
+ "version": "1.0.0",
  "file": "game.html",
- "sha256": "444d0ac679bf7cc2c78c5917408a6974768604955361063650f4b01ad5f6e060",
- "size": 9253622,
- "notes": "Leilão como minigame próprio por liga; arte do Placar Perfeito."
+ "sha256": "2fa9b0e843b1df4c4784ad88fda6aa1e415cbd4c58701e7d1512aadacd2d744b",
+ "size": 9243472,
+ "notes": "Versão 1.0: relatos de bugs, Leilão com lance digitado e fotos, ajustes gerais."
 }
