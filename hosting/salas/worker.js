@@ -55,7 +55,7 @@ export class Sala extends DurableObject{
    const humans=S.people.length;c.bots=Math.max(0,Math.min(MAXT-humans,Math.round(+n.bots||0)));if(humans+c.bots<MINT[c.format])c.bots=MINT[c.format]-humans;this.push();return}
   case 'nome':{const p=S.people.find(x=>x.pid===pid);if(p)p.nome=String(m.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||p.nome;this.push();return}
   case 'form':{if(S.phase==='lobby'){const p=S.people.find(x=>x.pid===pid);if(p&&typeof m.form==='string')p.form=m.form.slice(0,24);this.push();return}
-   if(P&&(S.phase==='lineup'||S.phase==='cup'||S.phase==='auction')&&S.forms[m.form]){P.form=m.form;this.refit(P);this.push()}return}
+   /* formação e variante só antes de começar */return}
   case 'start':if(!isHost||S.phase!=='lobby')return;return this.start(m);
   case 'bid':if(S.phase!=='auction'||!P)return;P.idle=0;P.auto=false;this.bidBy(si,Math.floor(+m.v));this.push();return;
   case 'pass':if(S.phase!=='auction'||!P||!S.lot||S.lot.sold)return;P.idle=0;P.auto=false;if(!S.lot.out.includes(si))S.lot.out.push(si);this.maybeFast();this.push();return;
@@ -75,7 +75,7 @@ export class Sala extends DurableObject{
  maxBid(pt){return Math.max(0,pt.budget-Math.max(0,this.left(pt)-1))}
  refit(pt){const sl=this.slots(pt),old=pt.xi.filter(Boolean).sort((a,b)=>b.r-a.r);pt.xi=Array(sl.length).fill(null);old.forEach(x=>{const k=sl.findIndex((s,i)=>!pt.xi[i]&&this.fits(s,x));if(k>=0)pt.xi[k]=x;else{const j=pt.xi.findIndex(v=>!v);if(j>=0)pt.xi[j]=x}})}
  start(m){const S=this.S,c=S.cfg;if(!m||!Array.isArray(m.lots)||!m.forms||!m.pos)throw new Error('dados do leilão incompletos');
-  const clean=p=>({n:String(p.n).slice(0,60),t:String(p.t||'').slice(0,40),g:'GDMF'.includes(p.g)?p.g:'M',r:Math.max(30,Math.min(99,p.r|0)),pos:p.pos?String(p.pos).slice(0,4):null,age:p.age|0||null,ph:typeof p.ph==='string'&&/^https:\/\//.test(p.ph)?p.ph.slice(0,300):null,fit:Array.isArray(p.fit)?p.fit.map(x=>String(x).slice(0,4)).slice(0,20):[]});
+  const clean=p=>({n:String(p.n).slice(0,60),t:String(p.t||'').slice(0,40),g:'GDMF'.includes(p.g)?p.g:'M',r:Math.max(30,Math.min(99,p.r|0)),pos:p.pos?String(p.pos).slice(0,4):null,age:p.age|0||null,ph:typeof p.ph==='string'&&/^https:\/\//.test(p.ph)?p.ph.slice(0,300):null,fit:Array.isArray(p.fit)?p.fit.map(x=>String(x).slice(0,4)).slice(0,20):[],nat:Array.isArray(p.nat)?p.nat.map(x=>String(x).slice(0,4)).slice(0,20):null});
   S.forms={};for(const [k,v] of Object.entries(m.forms).slice(0,40))if(Array.isArray(v)&&v.length===c.size)S.forms[String(k).slice(0,24)]=v.map(x=>String(x).slice(0,4));S.pos={};for(const [k,v] of Object.entries(m.pos).slice(0,40))S.pos[String(k).slice(0,4)]='GDMF'.includes(v)?v:'M';
   const fk=Object.keys(S.forms);if(!fk.length)throw new Error('formações inválidas');
   S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);
@@ -107,7 +107,7 @@ export class Sala extends DurableObject{
    if(now<b.next)continue;const gap=b.v-L.price,inc=L.price===0?Math.max(1,Math.round(b.v*rnd(.25,.45))):gap>8?Math.max(2,Math.round(gap*rnd(.25,.45))):gap>3?pick([1,2,2,3]):1;
    if(this.bidBy(i,Math.min(b.v,this.maxBid(pt),L.price+inc)))ch=true;else b.next=now+800}
   this.maybeFast();
-  if(now>=L.end){L.sold=true;if(L.leader==null)L.res='Ninguém deu lance';else{const pt=S.parts[L.leader],k=this.open(pt,L.p).sort((a,b)=>a-b)[0];pt.xi[k]={...L.p,paid:L.price};pt.budget-=L.price;L.res=pt.name+' leva por R$ '+L.price}
+  if(now>=L.end){L.sold=true;if(L.leader==null)L.res='Ninguém deu lance';else{const pt=S.parts[L.leader],nat=L.p.nat||[],sl=this.slots(pt),k=this.open(pt,L.p).sort((a,b)=>(nat.includes(sl[b])-nat.includes(sl[a]))||a-b)[0];pt.xi[k]={...L.p,paid:L.price};pt.budget-=L.price;L.res=pt.name+' leva por R$ '+L.price}
    ch=true;setTimeout(()=>{if(this.S?.phase==='auction')this.nextLot()},1500)}
   if(ch)this.push()}
  endAuction(){const S=this.S;clearInterval(this.timer);this.timer=null;S.lot=null;const key=p=>p.n+'|'+p.t,owned=new Set(S.parts.flatMap(pt=>pt.xi.filter(Boolean).map(key)));
@@ -131,7 +131,7 @@ export class Sala extends DurableObject{
  closeMarket(){const S=this.S;S.parts.forEach((pt,i)=>{if(!pt.bot)return;for(let g=0;g<3;g++){let bj=-1,bk=-1,bg=1;S.mkt.forEach((p,j)=>{if(this.price(p)>pt.budget)return;const k=this.worst(pt,p);if(k<0)return;const d=p.r-pt.xi[k].r;if(d>bg){bg=d;bj=j;bk=k}});if(bj<0)break;this.buy(i,bj,bk)}});
   S.offers=[];S.people.forEach(p=>p.ready=false);S.phase='lineup';this.push()}
  /* ---------- campeonato (rodadas a cada 7 s para todos) ---------- */
- str(pt){const S=this.S,sl=this.slots(pt),xs=sl.map((s,k)=>{const x=pt.xi[k];return {s,g:S.pos[s]||'M',r:x?(this.fits(s,x)?x.r:x.r-6):38}}),A=a=>a.length?avg(a.map(x=>x.r)):45;
+ str(pt){const S=this.S,sl=this.slots(pt),xs=sl.map((s,k)=>{const x=pt.xi[k];return {s,g:S.pos[s]||'M',r:x?(!this.fits(s,x)?x.r-12:Array.isArray(x.nat)&&!x.nat.includes(s)?x.r-6:x.r):38}}),A=a=>a.length?avg(a.map(x=>x.r)):45;
   let att,def;if(S.cfg.size===5){att=A(xs.slice(1).filter(x=>x.g!=='D'))*.75+A(xs.slice(1))*.25;def=xs[0].r*.4+A(xs.slice(1).filter(x=>x.g!=='F'))*.6}else{att=A(xs.filter(x=>'MF'.includes(x.g)));def=A(xs.filter(x=>'GD'.includes(x.g)))}
   const st=pt.style==='Ofensivo'?[2.5,-2.5]:pt.style==='Defensivo'?[-2.5,2.5]:[0,0];return {att:att+st[0],def:def+st[1],ovr:Math.round(A(xs))}}
  lam(a,b){const base=this.S.cfg.size===5?1.9:1.3;return Math.max(base*.18,Math.min(base*2.6,base*Math.exp((a.att-b.def)/16)))}

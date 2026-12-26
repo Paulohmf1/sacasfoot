@@ -1,3 +1,6 @@
+# 2.0.5 — Leilão (Claude, 26/12/2026)
+Posições: modules/pos160.json (chave "nome|clube" → posições naturais) embutido como window.POS160 antes do leilao110; gerado por checkpoint-160/research/build_pos.py a partir de wiki_posicoes*.json (infobox da Wikipédia lida pelo navegador do Paulo). natPos/pen/canSlot no leilao110. Tática: ATQ/MAR/MX, tq(), strT/lamT; bots botTac/botAdjust. Pênaltis: shoot(). hosting/salas/worker.js alterado (form só no lobby, posição natural, colocação natural primeiro; sha be793165…) **não publicado** — aguarda aprovação. Para o outro chat: a foto do Renan Lodi (ESPN 245858) na PHOTO170 é um recorte da camisa; o Leilão a ignora, o Sacasfoot ainda mostra.
+
 # 2.0.4 — fotos oficiais (Claude, 26/12/2026, publicado)
 - development/checkpoint-204: photos204.json (109, id ESPN → webp 112, juntadas ao PHOTO170), fontes.json (origem de cada uma), build.py, kitpack.py (texturas → branch fotos/kits.json) e research/ (harv.py lê páginas de elenco; bgfix.py padroniza o fundo escuro). Regra: conferir número da camisa contra homônimos.
 - TheSportsDB por nome (449 buscas): 51 candidatos, TODOS com camisa de clube anterior → descartados. Joaquin Freitas ainda é a foto no carro. Não repetir.

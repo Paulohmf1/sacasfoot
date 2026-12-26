@@ -1,3 +1,17 @@
+# 2.0.5 — Leilão: posições de verdade, formação fixa, tática no jogo, quadro e pênaltis ao vivo (Claude, 26/12/2026)
+- **Formação e variante só na sala:** escolhidas antes do leilão (variante defensiva, equilibrada ou ofensiva, com o desenho das vagas na tela) e fixas até o fim; bots sorteiam as deles. Sumiram os botões de formação do leilão, da escalação e do jogo.
+- **Mais de uma posição por jogador:** campo "posição" da Wikipédia (pt e en) para 2.681 jogadores das sete ligas, mais as trocas naturais de lado (ponta-esquerda joga de meia-esquerda, meia ofensivo de meia central etc.). Ex.: Bruno Henrique PE/PD/ME/MD. Quem não tem dado na Wikipédia segue com a posição do Sacasfoot ou o setor.
+- **Você escolhe a vaga** quando ganha um jogador que serve em mais de uma (ou só improvisado). Improvisado: mesmo setor −6, setor vizinho −12, longe não pode. Marcado no campo e no quadro; dá para mudar depois na escalação, que não deixa pôr ninguém onde ele não joga.
+- **Lotes por vaga:** se alguém joga com meia-direita/meia-esquerda, esses jogadores entram no leilão.
+- **Mercado por vaga:** escolha a vaga e veja quem joga nela (natural primeiro, improvisados marcados); além das sobras, entram 3 reservas dos clubes por posição, mais baratos.
+- **Tática de jogo (não mexe na formação):** como ataca (pelas laterais, toque pelo meio, bola longa, contra-ataque) e como marca (pressão alta, bloco médio, bloco baixo). Cada ataque depende dos jogadores das vagas certas e rende mais ou menos contra cada marcação; dá para mudar durante o jogo e no intervalo, e os bots respondem no intervalo. Teste de equilíbrio: a escolha muda o saldo de vitórias em até ~30 pontos percentuais entre times iguais, sem apagar a diferença de qualidade.
+- **Quadro do jogo:** placar, barra de tempo, táticas dos dois, escalações com quem fez gol, lances e intervalo.
+- **Pênaltis cobrança por cobrança** no seu jogo; só no mata-mata (pontos corridos não tem pênalti).
+- **Eliminado continua na sala:** assiste ao jogo que quiser até a final, pula para os resultados ou sai.
+- Foto do Renan Lodi (recorte só da camisa) fora do Leilão.
+- Online: formação e variante na sala também (o servidor ainda aceita mudança no meio; a versão nova do servidor, que bloqueia e usa as posições naturais, aguarda aprovação).
+Testes: checkpoint-160/tests/lei205.cjs (novo), lei110 (ajustado ao intervalo e à escolha de vaga), online130 (servidor real), pon170, skip160, rastro140, test090 e auditoria do Sacasfoot sem erros.
+
 # 2.0.4 — Sacasfoot: 109 fotos oficiais novas (Claude, 26/12/2026)
 - Fotos dos sites oficiais dos clubes, rosto e camisa atual: Corinthians completo; Vitória, Internacional, Bragantino, Novorizontino, Atlético-GO, Sport, Náutico, Fortaleza e outros. Série A 396/525, Série B 218/512.
 

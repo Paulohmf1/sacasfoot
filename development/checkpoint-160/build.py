@@ -24,6 +24,9 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   M=R/'checkpoint-140/modules'
   s=s[:a]+'<script>window.RASTRO_DB='+(M/'rastro140.json').read_text()+';</script><style>'+transform((M/'rastro140.css').read_text())+'</style><script>/* rastro140 */'+(M/'rastro140.js').read_text()+'</script>'+s[b:]
   s=s.replace("const MG=['home','s100','s89','r140']","const MG=['home','s100','s89','r140','p170']")
+  if '<script>window.POS160=' in s:
+    a0=s.index('<script>window.POS160=');b0=s.index('</script>',a0)+9;s=s[:a0]+s[b0:]
+  s=s.replace('<script>/* leilao110 */','<script>window.POS160='+(d/'modules/pos160.json').read_text()+';</script><script>/* leilao110 */',1)
   if '<script>window.PHOTOTS160=' not in s:s=s.replace('<script>/* leilao110 */','<script>window.PHOTOTS160='+(d/'modules/phototsdb160.json').read_text()+';</script><script>/* leilao110 */',1)
   # página inicial / minigames
   def block(mark,css,js):
