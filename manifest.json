@@ -1,7 +1,7 @@
 {
- "version": "2.0.0",
+ "version": "2.0.2",
  "file": "game.html",
- "sha256": "87d6dc0a32fa358d70f0fd2c876045d5d5cd3a10273f87e13e3d20c9eb153604",
- "size": 17999966,
- "notes": "2.0.0: semana em três passos, telas refeitas e Nuke em dois andares. Seus saves continuam."
+ "sha256": "98bf07adc78b77298933b9155082d29ffaba4d3d94b33f87a97d8baea012d288",
+ "size": 18000798,
+ "notes": "2.0.2: Nuke de dois andares com coberturas e ângulos marcados."
 }
