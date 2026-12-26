@@ -1,3 +1,7 @@
+# 2.0.6 — camisas (Claude, 26/12/2026, publicado)
+- development/checkpoint-206: kit206.js (reserva distinta por camisa; textura real tem prioridade; H = padrão tradicional da camisa 1), kits206.json (texturas embutidas), tests/dup.cjs (procura camisas iguais em todos os clubes) e kb.cjs (desenha sem internet).
+- Textura real que falta: camisa 3 de Mirassol, Grêmio, Botafogo, Inter, Remo e Chapecoense; toda a Série B. Wikimedia estava em 429 por mais de 30 min: tentar outro dia com research/kd2.py e kitpack.py (checkpoint-204). TheSportsDB não tem uniformes 2026 desses clubes. Sem camisa 3 na fonte: Vitória, Novorizontino, CRB, Cuiabá, Ceará, América-MG.
+
 # 2.0.5 — Leilão (Claude, 26/12/2026)
 Posições: modules/pos160.json (chave "nome|clube" → posições naturais) embutido como window.POS160 antes do leilao110; gerado por checkpoint-160/research/build_pos.py a partir de wiki_posicoes*.json (infobox da Wikipédia lida pelo navegador do Paulo). natPos/pen/canSlot no leilao110. Tática: ATQ/MAR/MX, tq(), strT/lamT; bots botTac/botAdjust. Pênaltis: shoot(). hosting/salas/worker.js alterado (form só no lobby, posição natural, colocação natural primeiro; sha be793165…) **não publicado** — aguarda aprovação. Para o outro chat: a foto do Renan Lodi (ESPN 245858) na PHOTO170 é um recorte da camisa; o Leilão a ignora, o Sacasfoot ainda mostra.
 

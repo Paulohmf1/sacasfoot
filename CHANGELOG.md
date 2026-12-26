@@ -1,3 +1,7 @@
+# 2.0.6 — Sacasfoot: camisas (Claude, 26/12/2026)
+- Nenhum clube fica com duas camisas iguais: 1.016 conferidos. Sem a textura real, a camisa 1 usa o padrão tradicional do clube (listras, faixa).
+- Texturas reais das camisas 1 e 2 dos 20 clubes da Série A dentro do jogo, sem depender de internet.
+
 # 2.0.5 — Leilão: posições de verdade, formação fixa, tática no jogo, quadro e pênaltis ao vivo (Claude, 26/12/2026)
 - **Formação e variante só na sala:** escolhidas antes do leilão (variante defensiva, equilibrada ou ofensiva, com o desenho das vagas na tela) e fixas até o fim; bots sorteiam as deles. Sumiram os botões de formação do leilão, da escalação e do jogo.
 - **Mais de uma posição por jogador:** campo "posição" da Wikipédia (pt e en) para 2.681 jogadores das sete ligas, mais as trocas naturais de lado (ponta-esquerda joga de meia-esquerda, meia ofensivo de meia central etc.). Ex.: Bruno Henrique PE/PD/ME/MD. Quem não tem dado na Wikipédia segue com a posição do Sacasfoot ou o setor.

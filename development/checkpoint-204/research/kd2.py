@@ -20,5 +20,5 @@ for f in Q:
       if e.code!=429:break
       time.sleep(int(e.headers.get('Retry-After') or 600)+10)
     except Exception as e:print(e,flush=True);time.sleep(60)
-  time.sleep(50)
+  time.sleep(62)
 print('fim',flush=True)
