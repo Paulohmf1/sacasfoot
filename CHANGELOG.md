@@ -1,3 +1,12 @@
+# 2.0.0 — CS Manager refeito, Nuke em dois andares e Editor de times na aba própria (Claude, 25/12/2026)
+- **Semana do CS** em três passos: decisões, plano e relatório. Uma decisão por vez, com o efeito de cada resposta. O plano tem três blocos de dias, planos prontos e a previsão de como o time termina. O relatório conta o que aconteceu.
+- Atividades novas: Treino individual e Dia em grupo. Treino repetido ou com time cansado rende menos; sem jogar junto, a sincronia cai. 11 decisões novas e acontecimentos durante a semana. "Deixar com a comissão" resolve as semanas até o torneio.
+- **Todas as telas da carreira do CS refeitas:** Início, Semana, Elenco (Jogadores, Papéis e química, Mapas), Calendário, Finanças e Organização; Mercado e Preparação no mesmo visual. Um botão amarelo mostra sempre o próximo passo. Linha da temporada com os sete torneios.
+- Time de elite não recebe mais meta de patrocinador sobre torneio de acesso que não disputa. Aviso explica o resultado da classificatória e do torneio.
+- Treino de mapa pago da Organização saiu: treinar mapa agora é só na Semana.
+- **Nuke:** andar de cima e de baixo lado a lado, ligados por rampa, Secret e duto (que só desce). Os jogadores se dividem entre os acessos.
+- **Sacasfoot:** Editor de times na aba Editor do Clube e num link discreto na escolha do clube.
+
 # 1.9.2 — CS: os sete mapas com as marcações do Paulo (Claude, 25/12/2026)
 - **Ancient e Anubis:** cobertura, vara, ponto cego (Ancient) e ângulos de CT e TR valendo na partida.
 - **Cache e Nuke:** cobertura marcada; vara e ponto cego na Cache. Ângulos ainda não marcados nesses dois mapas.

@@ -1,0 +1,9 @@
+/* Editor de times: só na aba Editor do Clube e num link discreto na escolha do clube */
+#view .clubnav066:not([data-tab066="Editor"]) .edcta27{display:none!important}
+#view .clubnav066[data-tab066="Editor"]>:not(header):not(.edcta27),#view:has(.clubnav066[data-tab066="Editor"])>:is(.payroll056,.panel:not(.fmhead)){display:none!important}
+#view .clubnav066[data-tab066="Editor"] .edcta27{display:flex!important;background:#17181b;border:1px solid #2a2b2f;padding:18px;flex-wrap:wrap}
+#view .edl200{background:none!important;border:0!important;color:#a9adb5!important;text-decoration:underline;font-weight:500!important}
+@media(max-width:760px){#view .clubnav066>header>div{grid-template-columns:repeat(4,minmax(0,1fr))!important}#view .clubnav066>header button{font-size:13px!important}}
+#view .setup059{background:#17181b!important;border-color:#2a2b2f!important}
+#view .acts34{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#view .acts34 button[onclick*="openEditor27"]{order:9;margin-left:auto;background:none!important;border:0!important;color:#a9adb5!important;text-decoration:underline;font-weight:500!important;padding:0 4px}

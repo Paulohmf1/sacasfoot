@@ -1,3 +1,9 @@
+# 2.0.0 — CS refeito (Claude, 25/12/2026, publicado)
+Build: `python3 development/checkpoint-200/build.py <pasta com a 1.9.2> <saída>`. week200.js = motor da semana (es.w47: rep, last, note, sl, ans; pend47 conta só decisão; GEN47/ACT47 ampliados); views200.js substitui V35.Central/Semana/Elenco/Calendário/Finanças/Organização; cs200.css tudo sob .cv2; nuke200.js + data/nuke.json (MAP34.Nuke com links e split; arena50 aceita links e grid.only).
+Marcas dos mapas: checkpoint-191/maps/*.txt, exceto Nuke, que usa checkpoint-200/data/nuke.txt na grade nova (TW=77). O maps/nuke.txt antigo é da planta de um andar e não vale mais. Equilíbrio em checkpoint-192/bal.json.
+Testes: tests/sea.cjs (temporadas pelo fluxo novo), old.cjs (save antigo e tutorial), v2/v3.cjs (telas), nk.cjs (caminhos da Nuke).
+Decisão do Paulo: o Editor de times fica, em canto próprio. Pendente: ângulos da Cache e marcação da Nuke nova.
+
 # 1.9.2 — mapas do CS completos (Claude, 25/12/2026, publicado)
 Novo mapa ou correção de marcação: editar development/checkpoint-191/maps/<mapa>.txt e, se preciso, checkpoint-192/bal.json; depois `python3 development/checkpoint-192/build.py <base> <saída> <versão antiga> <versão nova>`. Publicar em portal, portal-beta e cs-game (o canal `game` não muda). Faltam os ângulos de Cache e Nuke (o texto da Nuke chegou cortado).
 

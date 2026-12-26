@@ -1,0 +1,12 @@
+const {chromium}=require('/opt/npm-tools/node_modules/playwright'),fs=require('fs');
+(async()=>{const [,,f,W]=process.argv,out='/tmp/t/rev/v2';fs.mkdirSync(out,{recursive:true});const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']});const p=await b.newPage({viewport:{width:+W||1366,height:900}});const er=[];p.on('pageerror',e=>er.push(e.message));p.on('console',m=>/warn|error/.test(m.type())&&!/ERR_|Failed to load/.test(m.text())&&er.push(m.text().slice(0,200)));p.on('dialog',d=>{console.log('DLG',d.message().slice(0,120));d.accept()});await p.goto('file://'+f);await p.waitForTimeout(1200);
+await p.evaluate(()=>{page='es';new49(1);esChoose(4);es.tut57=null;es.tutDone57=true;document.querySelectorAll('[class*=scene52]').forEach(e=>e.remove());esTab='Central';esDraw()});
+const shot=async n=>{await p.evaluate(()=>{document.querySelectorAll('.tip57,.tov57,.tbb57').forEach(e=>e.remove());scrollTo(0,0)});await p.waitForTimeout(1500);await p.screenshot({path:out+'/'+(W||1366)+'_'+n+'.png',fullPage:true});console.log(n,await p.evaluate(()=>{const ov=document.documentElement.scrollWidth-innerWidth;const small=[...view.querySelectorAll('.cv2 *')].filter(e=>e.offsetHeight&&[...e.childNodes].some(c=>c.nodeType===3&&c.textContent.trim())&&parseFloat(getComputedStyle(e).fontSize)<13).length;const cut=[...view.querySelectorAll('.cv2 button,.cv2 b,.cv2 small')].filter(e=>e.scrollWidth>e.clientWidth+2&&e.clientWidth>0&&getComputedStyle(e).display!=='inline').map(e=>e.textContent.slice(0,24)).slice(0,5);return 'larg+'+ov+' alt '+document.documentElement.scrollHeight+' <13px '+small+' cortados '+JSON.stringify(cut)}))};
+const T=async t=>p.evaluate(t=>{esTab=t;esDraw()},t);
+await shot('1ini');await T('Semana');await shot('2dec');
+await p.evaluate(()=>{let g=0;while(pend47()&&g++<9){const m=w47().inbox.find(m=>!m.done&&m.opts.length);ans47(m.id,m.opts[0][1])}});await shot('3plan0');
+await p.evaluate(()=>{wk200.pre('rec')});await shot('3plan');
+await p.evaluate(()=>advance47());await shot('4rel');await p.evaluate(()=>wk200.close());await shot('5dep');
+for(const t of ['Elenco','Calendário','Finanças','Organização','Mercado']){await T(t);await shot('6'+t)}
+await p.evaluate(()=>{ui200.el='Papéis e química';esTab='Elenco';esDraw()});await shot('7pap');await p.evaluate(()=>{ui200.el='Mapas';esDraw()});await shot('7map');
+console.log('ERR',er);await b.close()})();
