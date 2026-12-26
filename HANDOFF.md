@@ -1,3 +1,6 @@
+# 2.0.3 — sete mapas marcados (Claude, 26/12/2026, publicado)
+Ângulos da Cache em checkpoint-191/maps/cache.txt. Nenhum mapa pendente.
+
 # 2.0.2 — Nuke marcada (Claude, 26/12/2026, publicado)
 Marcas em checkpoint-200/data/nuke.txt. checkpoint-192/build.py (só mapas) agora lê a Nuke desse arquivo. Pendente: ângulos da Cache.
 
