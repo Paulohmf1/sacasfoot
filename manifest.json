@@ -1,7 +1,7 @@
 {
- "version": "1.9.1",
+ "version": "2.0.0",
  "file": "game.html",
- "sha256": "6d342856dd94b1d1e17f1edbdc58a80de9ffda4192d8d869c84f8220c112532c",
- "size": 14276270,
- "notes": "1.9.1: revisão geral das telas; Estádio, Finanças e Funções de volta; Contratos arrumado no celular."
+ "sha256": "9cfd08bf3d925fca0c24ab96d5bfabde96c40120867784d21c131a6556a9e774",
+ "size": 14320421,
+ "notes": "2.0.0: Editor de times em aba própria dentro do Clube e tela de nova carreira arrumada."
 }
