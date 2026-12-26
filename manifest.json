@@ -1,7 +1,7 @@
 {
- "version": "2.0.0",
+ "version": "2.0.1",
  "file": "game.html",
- "sha256": "9cfd08bf3d925fca0c24ab96d5bfabde96c40120867784d21c131a6556a9e774",
- "size": 14320421,
- "notes": "2.0.0: Editor de times em aba própria dentro do Clube e tela de nova carreira arrumada."
+ "sha256": "85e6aac08d339e299e03f8a182d9a34e3768275977c1a73e530a2481cca2edf4",
+ "size": 14320650,
+ "notes": "2.0.1: Rastro — pular tempo conta o que está escrito no campo e fecha o escudo uma vez só."
 }
