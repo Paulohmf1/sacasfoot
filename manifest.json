@@ -1,7 +1,7 @@
 {
- "version": "2.0.5",
+ "version": "2.0.6",
  "file": "game.html",
- "sha256": "65abacc42eaf01c567dd6a927d78f14528ce58ef9f8b342004484d65818b0eed",
- "size": 14647373,
- "notes": "2.0.5: Leilão — posições reais e escolha de vaga, formação fixa, mercado por vaga, tática no jogo, quadro e pênaltis ao vivo."
+ "sha256": "c0eee36abe1f766b85d314312a7b3230bc7ae5abe18eac9f7ec9f37025f3b56d",
+ "size": 14752250,
+ "notes": "2.0.6: nenhum clube fica com duas camisas iguais e as camisas reais da Série A vêm dentro do jogo."
 }
