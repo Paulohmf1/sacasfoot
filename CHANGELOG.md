@@ -1,3 +1,6 @@
+# 2.0.4 — Sacasfoot: 109 fotos oficiais novas (Claude, 26/12/2026)
+- Fotos dos sites oficiais dos clubes, rosto e camisa atual: Corinthians completo; Vitória, Internacional, Bragantino, Novorizontino, Atlético-GO, Sport, Náutico, Fortaleza e outros. Série A 396/525, Série B 218/512.
+
 # 2.0.3 — CS: ângulos da Cache (Claude, 26/12/2026)
 - Cache com 31 ângulos marcados pelo Paulo (16 de CT, 15 de TR) e três coberturas a mais. Defesa em 50% na simulação. Os sete mapas estão completos. Sacasfoot sem mudanças.
 

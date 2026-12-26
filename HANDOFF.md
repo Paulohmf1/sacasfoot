@@ -1,3 +1,9 @@
+# 2.0.4 — fotos oficiais (Claude, 26/12/2026, publicado)
+- development/checkpoint-204: photos204.json (109, id ESPN → webp 112, juntadas ao PHOTO170), fontes.json (origem de cada uma), build.py, kitpack.py (texturas → branch fotos/kits.json) e research/ (harv.py lê páginas de elenco; bgfix.py padroniza o fundo escuro). Regra: conferir número da camisa contra homônimos.
+- TheSportsDB por nome (449 buscas): 51 candidatos, TODOS com camisa de clube anterior → descartados. Joaquin Freitas ainda é a foto no carro. Não repetir.
+- Sites que recusam acesso automático (não insistir): Athletico-PR, Botafogo, Vila Nova, Grêmio, CRB, Santos (414). Sem elenco com foto: América-MG (listas vazias), Chapecoense, São Bernardo, Londrina, Athletic. Ponte Preta: fotos de 2024.
+- Texturas: Wikimedia a 1 arquivo/50 s, respeitando Retry-After.
+
 # 2.0.3 — sete mapas marcados (Claude, 26/12/2026, publicado)
 Ângulos da Cache em checkpoint-191/maps/cache.txt. Nenhum mapa pendente.
 
