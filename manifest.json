@@ -1,7 +1,7 @@
 {
- "version": "1.9.2",
+ "version": "2.0.0",
  "file": "game.html",
- "sha256": "9137cb804635a24bd03b11657235113b3660b8884024ea6c77bf68880c9c03d2",
- "size": 17911216,
- "notes": "1.9.2: Ancient, Anubis, Cache e Nuke com as marcações na partida."
+ "sha256": "87d6dc0a32fa358d70f0fd2c876045d5d5cd3a10273f87e13e3d20c9eb153604",
+ "size": 17999966,
+ "notes": "2.0.0: semana em três passos, telas refeitas e Nuke em dois andares. Seus saves continuam."
 }
