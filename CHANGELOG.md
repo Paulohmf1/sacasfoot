@@ -1,3 +1,6 @@
+# 2.0.2 — CS: Nuke de dois andares com as marcações do Paulo (Claude, 26/12/2026)
+- Cobertura, vara, ponto cego e 28 ângulos (15 de CT, 13 de TR) nos dois andares, valendo na partida. Equilíbrio conferido em simulação (48% para a defesa). Sacasfoot sem mudanças.
+
 # 2.0.1 — Rastro: pular tempo conta o que está escrito (Claude, 26/12/2026)
 - **Correção (relato do Paulo):** no Rastro contra o bot, quem escrevia o nome e apertava "⏩ Pular tempo" sem clicar em "Chutar" perdia a resposta: o texto do campo era descartado. Agora o que estiver escrito conta como chute antes de pular.
 - **Correção junto:** com chute errado, pular tempo podia resolver o escudo duas vezes e saltar um escudo inteiro. Agora fecha uma vez só.

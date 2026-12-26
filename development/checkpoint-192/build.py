@@ -5,7 +5,7 @@ from pathlib import Path
 import sys,re,json
 d=Path(__file__).resolve().parent;base,out=Path(sys.argv[1]),Path(sys.argv[2]);old,V=sys.argv[3:5]
 s=(base/'app/index.html').read_text()
-maps=[p.read_text().strip() for p in sorted((d.parent/'checkpoint-191/maps').glob('*.txt'))]
+maps=[p.read_text().strip() for p in sorted((d.parent/'checkpoint-191/maps').glob('*.txt')) if p.stem!='nuke']+[(d.parent/'checkpoint-200/data/nuke.txt').read_text().strip()] # Nuke: grade de dois andares
 bal=json.loads((d/'bal.json').read_text())
 i=s.index('/* maps191 */');h,t=s[:i],s[i:]
 t,n=re.subn(r'const TXT=\[.*?\],A=\{\}',lambda m:'const TXT='+json.dumps(maps,ensure_ascii=False)+',A={}',t,count=1,flags=re.S);assert n==1

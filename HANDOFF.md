@@ -1,3 +1,6 @@
+# 2.0.2 — Nuke marcada (Claude, 26/12/2026, publicado)
+Marcas em checkpoint-200/data/nuke.txt. checkpoint-192/build.py (só mapas) agora lê a Nuke desse arquivo. Pendente: ângulos da Cache.
+
 # 2.0.1 — correção do Rastro (Claude, 26/12/2026)
 Pular tempo no Rastro contra o bot agora envia o texto do campo como chute e fecha o escudo uma vez só. build.py da checkpoint-160 lê a versão de cada arquivo base pela meta sacas-versao; uso: `python3 development/checkpoint-160/build.py <base> <saída> <versão nova>`.
 
