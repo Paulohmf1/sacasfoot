@@ -1,7 +1,7 @@
 {
- "version": "2.0.6",
+ "version": "2.0.7",
  "file": "game.html",
- "sha256": "c0eee36abe1f766b85d314312a7b3230bc7ae5abe18eac9f7ec9f37025f3b56d",
- "size": 14752250,
- "notes": "2.0.6: nenhum clube fica com duas camisas iguais e as camisas reais da Série A vêm dentro do jogo."
+ "sha256": "587bfe069826776a57a8aa3e8e12d467f4ac1e1ab030668ee70171afb195faae",
+ "size": 14756814,
+ "notes": "2.0.7: desenho certo das variantes (defensiva com dois volantes atrás); Leilão segue rodando ao ganhar jogador e você reposiciona tocando no campo."
 }
