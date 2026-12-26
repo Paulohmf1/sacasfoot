@@ -1,3 +1,7 @@
+# 2.0.8 — CS: fotos e escudos (Claude, 26/12/2026, publicado)
+- development/checkpoint-208: cs208.json (13 fotos + 2 escudos, juntados ao CSIMG170), build.py (gera app.html e cs.html), research/ (Liquipedia: API 1 pedido/32 s; imagens, 35–75 s entre cada).
+- Sem foto aprovada (14): PRIVATE inteira (1eeR, H4SAN4TOR, sowalio, sh1nejezzz, z1k4: fotos de outros times ou nenhuma), clax (2024), gtw (nenhuma), KOI alex/sausol/dav1g/Ag1l (só de roupa comum), Magisk (moletom), CacaNito (camisa não identificada), sk0R (pose ruim).
+
 # 2.0.6 — camisas (Claude, 26/12/2026, publicado)
 - development/checkpoint-206: kit206.js (reserva distinta por camisa; textura real tem prioridade; H = padrão tradicional da camisa 1), kits206.json (texturas embutidas), tests/dup.cjs (procura camisas iguais em todos os clubes) e kb.cjs (desenha sem internet).
 - Textura real que falta: camisa 3 de Mirassol, Grêmio, Botafogo, Inter, Remo e Chapecoense; toda a Série B. Wikimedia estava em 429 por mais de 30 min: tentar outro dia com research/kd2.py e kitpack.py (checkpoint-204). TheSportsDB não tem uniformes 2026 desses clubes. Sem camisa 3 na fonte: Vitória, Novorizontino, CRB, Cuiabá, Ceará, América-MG.

@@ -1,3 +1,7 @@
+# 2.0.8 — CS: fotos e escudos (Claude, 26/12/2026)
+- 13 fotos novas de jogadores com a camisa atual (Betclic, SAW, Chinggis Warriors, fnatic, K27): 336 de 350.
+- Escudos de PRIVATE e KOI: os 70 times têm escudo.
+
 # 2.0.7 — Leilão e Placar: desenho das variantes e reposicionar no campo (Claude, 26/12/2026)
 - **Desenho fixo por formação e variante** (Leilão e Placar Perfeito): cada uma das 8 formações tem o seu desenho na defensiva, equilibrada e ofensiva. Na defensiva os dois volantes jogam lado a lado atrás e o meia vai à frente (como Pirlo/Gattuso com Seedorf adiantado); na ofensiva os meias sobem. Saiu o empurra-empurra das linhas, que era só visual.
 - **A variante mexe no jogo** de verdade no Leilão: volante a mais soma na defesa, meia/ponta a mais soma no ataque, além de quem joga em cada vaga.
