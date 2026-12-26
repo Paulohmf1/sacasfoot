@@ -1,7 +1,7 @@
 {
- "version": "2.0.2",
+ "version": "2.0.3",
  "file": "game.html",
- "sha256": "98bf07adc78b77298933b9155082d29ffaba4d3d94b33f87a97d8baea012d288",
- "size": 18000798,
- "notes": "2.0.2: Nuke de dois andares com coberturas e ângulos marcados."
+ "sha256": "571a553952e464fc9ea38eb2d69f62b1478102d1c168ea0ff790c2c664e2d8f6",
+ "size": 18001389,
+ "notes": "2.0.3: ângulos da Cache. Os sete mapas estão completos."
 }
