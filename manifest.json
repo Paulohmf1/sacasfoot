@@ -1,7 +1,7 @@
 {
- "version": "1.9.1",
+ "version": "1.9.2",
  "file": "game.html",
- "sha256": "58bc65c6d3e4f31fd7a2f74af48e5a27cdcc954614e21d9a4232257af0e874b4",
- "size": 17908902,
- "notes": "1.9.1: Inferno, Mirage e Dust II com coberturas e ângulos marcados; telas revisadas."
+ "sha256": "9137cb804635a24bd03b11657235113b3660b8884024ea6c77bf68880c9c03d2",
+ "size": 17911216,
+ "notes": "1.9.2: Ancient, Anubis, Cache e Nuke com as marcações na partida."
 }
