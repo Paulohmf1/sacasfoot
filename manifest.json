@@ -1,7 +1,7 @@
 {
- "version": "2.0.4",
+ "version": "2.0.5",
  "file": "game.html",
- "sha256": "b4bd06ac33162f7fbf6a36154e3b093397a4b6347376250284e357b1d85801e2",
- "size": 14525664,
- "notes": "2.0.4: 109 fotos oficiais novas nas Séries A e B, com a camisa atual do clube."
+ "sha256": "65abacc42eaf01c567dd6a927d78f14528ce58ef9f8b342004484d65818b0eed",
+ "size": 14647373,
+ "notes": "2.0.5: Leilão — posições reais e escolha de vaga, formação fixa, mercado por vaga, tática no jogo, quadro e pênaltis ao vivo."
 }
