@@ -1,3 +1,8 @@
+# 1.9.2 — CS: os sete mapas com as marcações do Paulo (Claude, 25/12/2026)
+- **Ancient e Anubis:** cobertura, vara, ponto cego (Ancient) e ângulos de CT e TR valendo na partida.
+- **Cache e Nuke:** cobertura marcada; vara e ponto cego na Cache. Ângulos ainda não marcados nesses dois mapas.
+- Equilíbrio CT/TR conferido em simulação nos quatro mapas. Sacasfoot sem mudanças nesta versão.
+
 # 1.9.1 — revisão geral das telas e mapas do CS marcados pelo Paulo (Claude, 25/12/2026)
 - **Clube:** as abas Visão geral, Estádio e Finanças estavam escondidas; voltaram. Ingresso, carga do visitante, obras, patrocínio e balanço abrem de novo, com os valores no formato certo.
 - **Elenco › Funções** abria vazia; capitão e batedores aparecem. **Análise** sem avisos antigos de improviso.

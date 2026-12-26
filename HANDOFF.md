@@ -1,3 +1,6 @@
+# 1.9.2 — mapas do CS completos (Claude, 25/12/2026, publicado)
+Novo mapa ou correção de marcação: editar development/checkpoint-191/maps/<mapa>.txt e, se preciso, checkpoint-192/bal.json; depois `python3 development/checkpoint-192/build.py <base> <saída> <versão antiga> <versão nova>`. Publicar em portal, portal-beta e cs-game (o canal `game` não muda). Faltam os ângulos de Cache e Nuke (o texto da Nuke chegou cortado).
+
 # 1.9.1 — revisão geral e mapas marcados (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-191/build.py <pasta com a 1.9.0> <saída>` (gera também cs/game.html para `cs-game`). rev191.css/js = base visual única (#view:has(>.nav070)) e abas; maps191.js = marcações (ANG191). `<header>` dentro de #view é escondido por `body.match header`: rev191.css libera os quatro usados (clubnav066, leaders068, rivals069, letters072).
 Mapas: o Paulo marca na página privada "Marcação dos mapas do CS" e cola o texto "MAPA X | cover | vara | cego | angulo"; salvar em development/checkpoint-191/maps/<mapa>.txt e refazer o build. Equilíbrio: tests/maps191.cjs; correção por mapa em ANG191.bal (meta 45–55% de CT). Faltam Ancient, Anubis, Cache e Nuke.
