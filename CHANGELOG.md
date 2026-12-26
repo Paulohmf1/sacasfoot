@@ -1,3 +1,9 @@
+# 2.0.7 — Leilão e Placar: desenho das variantes e reposicionar no campo (Claude, 26/12/2026)
+- **Desenho fixo por formação e variante** (Leilão e Placar Perfeito): cada uma das 8 formações tem o seu desenho na defensiva, equilibrada e ofensiva. Na defensiva os dois volantes jogam lado a lado atrás e o meia vai à frente (como Pirlo/Gattuso com Seedorf adiantado); na ofensiva os meias sobem. Saiu o empurra-empurra das linhas, que era só visual.
+- **A variante mexe no jogo** de verdade no Leilão: volante a mais soma na defesa, meia/ponta a mais soma no ataque, além de quem joga em cada vaga.
+- **Leilão não para mais** quando você ganha um jogador: ele entra na vaga mais parecida e o próximo lote segue. Para mudar, toque nele no seu campo (agora maior) e depois na vaga: as vagas ficam verdes (posição dele), amarelas (parecida) ou vermelhas (fora). No campo, jogador em amarelo = posição parecida, em vermelho = fora da posição; sem números. Vale no leilão, no mercado (que agora mostra o seu campo) e na escalação. Fora da posição continua pesando no jogo (longe da posição pesa mais); só o gol é exclusivo do goleiro.
+Testes: lei205, lei110, online130 (servidor real), pon170, test090 e auditoria do Sacasfoot sem erros; desenho das 24 variantes conferido em imagem.
+
 # 2.0.6 — Sacasfoot: camisas (Claude, 26/12/2026)
 - Nenhum clube fica com duas camisas iguais: 1.016 conferidos. Sem a textura real, a camisa 1 usa o padrão tradicional do clube (listras, faixa).
 - Texturas reais das camisas 1 e 2 dos 20 clubes da Série A dentro do jogo, sem depender de internet.
