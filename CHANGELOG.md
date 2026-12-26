@@ -1,3 +1,8 @@
+# 2.0.1 — Rastro: pular tempo conta o que está escrito (Claude, 26/12/2026)
+- **Correção (relato do Paulo):** no Rastro contra o bot, quem escrevia o nome e apertava "⏩ Pular tempo" sem clicar em "Chutar" perdia a resposta: o texto do campo era descartado. Agora o que estiver escrito conta como chute antes de pular.
+- **Correção junto:** com chute errado, pular tempo podia resolver o escudo duas vezes e saltar um escudo inteiro. Agora fecha uma vez só.
+Testes: skip160.cjs ganhou os dois casos (falha na versão anterior, passa nesta); rastro140, rastro_online140 (servidor real), pon170, lei110 e auditoria do Sacasfoot sem erros.
+
 # 2.0.0 — CS Manager refeito, Nuke em dois andares e Editor de times na aba própria (Claude, 25/12/2026)
 - **Semana do CS** em três passos: decisões, plano e relatório. Uma decisão por vez, com o efeito de cada resposta. O plano tem três blocos de dias, planos prontos e a previsão de como o time termina. O relatório conta o que aconteceu.
 - Atividades novas: Treino individual e Dia em grupo. Treino repetido ou com time cansado rende menos; sem jogar junto, a sincronia cai. 11 decisões novas e acontecimentos durante a semana. "Deixar com a comissão" resolve as semanas até o torneio.

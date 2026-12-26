@@ -1,3 +1,6 @@
+# 2.0.1 — correção do Rastro (Claude, 26/12/2026)
+Pular tempo no Rastro contra o bot agora envia o texto do campo como chute e fecha o escudo uma vez só. build.py da checkpoint-160 lê a versão de cada arquivo base pela meta sacas-versao; uso: `python3 development/checkpoint-160/build.py <base> <saída> <versão nova>`.
+
 # 2.0.0 — CS refeito (Claude, 25/12/2026, publicado)
 Build: `python3 development/checkpoint-200/build.py <pasta com a 1.9.2> <saída>`. week200.js = motor da semana (es.w47: rep, last, note, sl, ans; pend47 conta só decisão; GEN47/ACT47 ampliados); views200.js substitui V35.Central/Semana/Elenco/Calendário/Finanças/Organização; cs200.css tudo sob .cv2; nuke200.js + data/nuke.json (MAP34.Nuke com links e split; arena50 aceita links e grid.only).
 Marcas dos mapas: checkpoint-191/maps/*.txt, exceto Nuke, que usa checkpoint-200/data/nuke.txt na grade nova (TW=77). O maps/nuke.txt antigo é da planta de um andar e não vale mais. Equilíbrio em checkpoint-192/bal.json.

@@ -27,7 +27,10 @@ function botPlan(){const S=V,c=S.cur,P=DB.players[c.pi],len=P[6].length,fame=Mat
  const p=Math.min(.92,(.08+.6*(c.step+1)/len+.28*fame)*skill),t=2500+Math.random()*14500,r=Math.random();
  c.bot={step:c.step,act:()=>{if(!V||V!==S||c.done||c.g.op||c.step!==c.bot.step)return;if(r<p)guess('op',P[0]);else if(r<p+.35)guess('op',NAMES[Math.floor(Math.random()*Math.min(400,NAMES.length))].n);else c.g.op={txt:'(não chutou)',ok:false,pass:1}}};
  TIMERS.push(setTimeout(()=>c.bot.act(),t))}
-function skip(){const c=V?.cur;if(!V||V.mode!=='bot'||!c||c.done)return;clearT();if(!c.g.op&&c.bot)c.bot.act();if(!c.done){draw();TIMERS.push(setTimeout(resolve,650))}}
+function skip(){const c=V?.cur;if(!V||V.mode!=='bot'||!c||c.done)return;
+ /* 1.9.1: o que estiver escrito no campo conta como chute antes de pular (antes o texto não enviado era descartado) */
+ const inp=document.getElementById('rg140'),t=inp&&inp.value.trim();if(t&&!c.g.me)guess('me',t);
+ clearT();if(!c.g.op&&c.bot)c.bot.act();clearT();if(!c.done){draw();TIMERS.push(setTimeout(resolve,650))}}
 function guess(who,txt){const c=V.cur;if(!c||c.done||c.g[who])return;txt=String(txt||'').trim().slice(0,60);if(!txt)return;c.g[who]={txt,ok:DB.players[c.pi][8].includes(nz(txt))};
  if(c.g.me&&c.g.op){clearT();TIMERS.push(setTimeout(resolve,700))}draw()}
 function resolve(){const S=V,c=S.cur;if(!c||c.done)return;const P=DB.players[c.pi],right=['me','op'].filter(k=>c.g[k]?.ok);c.prev=c.prev||[];c.prev.push({step:c.step,g:{...c.g}});

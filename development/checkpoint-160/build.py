@@ -9,7 +9,7 @@ from theme140 import transform
 base=Path(sys.argv[1]);out=Path(sys.argv[2]);ver=sys.argv[3];OLD=sys.argv[4] if len(sys.argv)>4 else '1.5.0'
 def rd(p):return (R/p).read_text()
 for rel in ['app/index.html','channel-preview/football/game.html']:
-  s=(base/rel).read_text();assert 'content="'+OLD+'"' in s
+  s=(base/rel).read_text();OLD=re.search(r'name="sacas-versao" content="([0-9.]+)"',s).group(1)
   # placar
   a=s.index('<script>/* placar090 */');nl=s.index('\n',a)+1;b=s.index('</script>',nl)
   s=s[:nl]+rd('checkpoint-090/modules/placar090.js')+s[b:]
