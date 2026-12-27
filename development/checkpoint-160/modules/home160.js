@@ -8,9 +8,9 @@ function fix(){try{
    if(b)b.textContent='Versão '+ver;
    if(sp)sp.textContent='Achou um erro ou tem uma ideia para algum dos jogos? Conte para a gente, com print se puder.'}}
  const nv=document.querySelector('.bar92 .nv92');
- if(nv&&MG[page]){[...nv.children].forEach((x,i)=>x.classList.toggle('on',i===0))}
+ if(nv&&MG[page]){const hasM=[...nv.children].some(x=>x.textContent.trim()==='Minigames');[...nv.children].forEach((x,i)=>x.classList.toggle('on',hasM?x.textContent.trim()==='Minigames':i===0))}
 }catch(e){}}
 const rd=render;render=function(){const r=rd.apply(this,arguments);fix();setTimeout(fix,0);return r};
 fix();
-try{const nv=document.querySelector('.bar92 .nv92');if(nv)new MutationObserver(()=>{if(typeof page!=='undefined'&&MG[page]){const c=[...nv.children];if(c.length&&(!c[0].classList.contains('on')||c.slice(1).some(x=>x.classList.contains('on'))))fix()}}).observe(nv,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}catch(e){}
+try{const nv=document.querySelector('.bar92 .nv92');if(nv)new MutationObserver(()=>{if(typeof page!=='undefined'&&MG[page]){const c=[...nv.children];const w=c.findIndex(x=>x.textContent.trim()==='Minigames'),k=w<0?0:w;if(c.length&&(!c[k].classList.contains('on')||c.some((x,i)=>i!==k&&x.classList.contains('on'))))fix()}}).observe(nv,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}catch(e){}
 })();

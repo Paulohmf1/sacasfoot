@@ -1,3 +1,12 @@
+# 2.0.14 — Revisão do site (Claude, 27/12/2026)
+
+- Menu do topo: Início · Managers · Minigames · Saves · Como jogar. Atualizações saiu do menu: tocar no número da versão (faixa da página inicial ou rodapé) abre a mesma janela.
+- Nova página Minigames, com os quatro cartões e como jogar com amigos; Managers mostra os dois jogos com os mesmos cartões da página inicial (sem os filtros Todos/Futebol/E-sports).
+- Como jogar: abas Começo e Minigames reescritas (saíram Seleção dos Sonhos, Trajetória, Intruso, Conexões e Mais ou Menos; entraram Placar Perfeito, Leilão, Rastro, Da Base ao Topo e salas online). Aviso do Windows com o mesmo texto no guia e na página inicial.
+- Saves: LoL e Valorant só aparecem para quem tem save deles (com o selo "Em reforma" sem cobrir o nome); "Resultados" vazio some; o recado sobre "armazenamento anterior" virou instrução de backup.
+- Managers, Saves e o guia com a fonte e o tema claro/escuro do site.
+- Página inicial: textos do destaque, do CS Manager, da faixa e dos quatro minigames com o que cada um faz; quadro do Windows em três linhas.
+
 # 2.0.13 — Sacasfoot: fotos oficiais em 37 ligas (Claude, 27/12/2026)
 - **9.798 jogadores de fora do Brasil com foto oficial atual**, com a camisa do clube (eram 4.753). Novas: segundas divisões de Inglaterra, Espanha, Itália, França, Holanda e Alemanha quase completas; Japão, Austrália, Suécia, Dinamarca, Arábia, África do Sul, Costa Rica, Índia, Venezuela, Bolívia, Rússia e segunda divisão dos EUA.
 - **Jogadores de mesmo nome** em clubes diferentes não trocam mais de foto; na dúvida aparece a silhueta.

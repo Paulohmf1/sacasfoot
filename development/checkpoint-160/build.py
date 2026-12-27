@@ -24,6 +24,7 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   M=R/'checkpoint-140/modules'
   s=s[:a]+'<script>window.RASTRO_DB='+(M/'rastro140.json').read_text()+';</script><style>'+transform((M/'rastro140.css').read_text())+'</style><script>/* rastro140 */'+(M/'rastro140.js').read_text()+'</script>'+s[b:]
   s=s.replace("const MG=['home','s100','s89','r140']","const MG=['home','s100','s89','r140','p170']")
+  s=s.replace("const MG=['home','s100','s89','r140','p170']","const MG=['home','s100','s89','r140','p170','managers','saves','help56','mg214']")
   if '<script>window.POS160=' in s:
     a0=s.index('<script>window.POS160=');b0=s.index('</script>',a0)+9;s=s[:a0]+s[b0:]
   s=s.replace('<script>/* leilao110 */','<script>window.POS160='+(d/'modules/pos160.json').read_text()+';</script><script>/* leilao110 */',1)
@@ -36,6 +37,8 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
     if k<0:s=s.replace('</body>',new+'</body>');return
     a0=s.rfind('<style>',0,k);b0=s.index('</script>',k)+9;s=s[:a0]+new+s[b0:]
   block('home160',(d/'modules/home160.css').read_text(),(d/'modules/home160.js').read_text())
+  S2=R/'checkpoint-214/modules'
+  block('site214',(S2/'site214.css').read_text(),(S2/'site214.js').read_text())
   block('pon170',transform((d/'modules/pon170.css').read_text()),(d/'modules/pon170.js').read_text())
   # versão (só nos lugares que mostram a versão do site)
   for x,y in [('content="'+OLD+'"','content="'+ver+'"'),('Tá de Sacas · '+OLD,'Tá de Sacas · '+ver),('"version":"'+OLD+'"','"version":"'+ver+'"'),('Versão '+OLD+' ·','Versão '+ver+' ·')]:

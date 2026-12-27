@@ -98,6 +98,6 @@ window.r140={open(){page='r140';V=V&&V.mode==='on'?V:null;scrollTo(0,0);draw()},
  _op(t){guess('op',t)},skip(){skip()},next(){if(V?.mode==='bot'&&V.cur?.done&&V.phase!=='over')next()},_res(){resolve()},leave(silent){clearT();if(V?.mode==='on'){V.left=true;try{V.ws.close()}catch(e){}try{history.replaceState(null,'',location.pathname)}catch(e){}}clearInterval(ON.hb);V=null;if(!silent)draw()},st(){return V},db:DB};
 /* cartão na página inicial */
 const rd=render;render=function(){const r=rd.apply(this,arguments);try{if(page==='home'){const mg=view.querySelector('.mg91');if(mg&&!mg.querySelector('.ras140')){
- mg.insertAdjacentHTML('beforeend','<button class="m91 ras140" onclick="r140.open()"><span class="mv91"><span class="rt140a">'+artHTML()+'</span></span><span class="mt91"><small>MINIGAME · 1x1</small><b>Rastro</b><span>Escudo por escudo, descubra o jogador pela carreira antes do rival. Primeiro a 5.</span></span></button>')}}}catch(e){}return r};
+ mg.insertAdjacentHTML('beforeend','<button class="m91 ras140" onclick="r140.open()"><span class="mv91"><span class="rt140a">'+artHTML()+'</span></span><span class="mt91"><small>MINIGAME · 1x1</small><b>Rastro</b><span>Escudo por escudo, descubra o jogador pela carreira antes do bot ou de um amigo. Primeiro a 5.</span></span></button>')}}}catch(e){}return r};
 try{if(typeof page!=='undefined'&&page==='home')render()}catch(e){}
 })();
