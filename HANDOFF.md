@@ -1,3 +1,6 @@
+# 2.0.23 — votos de posição (Claude, 27/12/2026)
+Servidor c150a5e3: GET /posicoes (aprovadas {nome normalizado: [vagas]}), GET /posicoes?k= (contagem), POST /posicoes {k,pos}. Objeto Sala 'votos:posicoes'; valida com hosting/salas/ppnomes.json (lido do ramo portal; gerar de novo com checkpoint-220/research/build_ppnomes.py quando mudarem os elencos do Placar). Cliente: aug()/loadPPV() no placar090.js; UI no fim de site214.js (fb223). Teste: checkpoint-223/tests/votos223.cjs (POST simulado).
+
 # 2.0.22 — fotos de CRB, América-MG, Vila Nova e Athletic-MG (Claude, 27/12/2026, publicado)
 - checkpoint-221 (build sobre a 2.0.21 do outro chat): photos221.json, fontes.json. CRB: crboficial.com.br/elenco. Vila Nova: esportegoiano.com.br (wp-json; o site do clube barra leitura). América e Athletic: admin.itatiaia.com.br/wp-json/wp/v2/media, busca por nome (ita.py), fonte boa para clubes mineiros; o site do Athletic dá erro 500.
 - Havia dois André Luís: 222200 saiu do Vila; o que chegou é o 205448, que estava no Mirassol do jogo.

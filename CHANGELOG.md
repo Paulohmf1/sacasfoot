@@ -1,3 +1,9 @@
+# 2.0.23 — Posições votadas pelos jogadores (Claude, 27/12/2026)
+
+- Placar: sai a palavra "genérico". Quando a fonte só informa o setor, o jogador mostra só o setor (Defesa, Meio-campo, Ataque).
+- Relatar › Posição de jogador: busca qualquer jogador do Placar (Copas e clubes), mostra as posições que o jogo usa e deixa votar nas que faltam (até 4 por jogador). O Placar tem um atalho "Faltou uma posição? Vote aqui".
+- Regra (servidor c150a5e3): um voto por conexão (IP, guardado só como código com sal; IPv6 pelo bloco /64) por jogador e posição; a posição entra no jogo quando 5 pessoas diferentes votaram nela e elas são pelo menos metade de quem votou no jogador. Goleiro só pode ser goleiro, jogador de linha nunca vira goleiro e só valem setores vizinhos (defesa↔meio↔ataque). Até 20 votos a cada 10 minutos por conexão. As posições aprovadas somam às da fonte e substituem o setor quando a fonte só tinha o setor.
+
 # 2.0.22 — Sacasfoot: fotos de CRB, América-MG, Vila Nova e Athletic-MG (Claude, 27/12/2026)
 - **50 fotos novas**, com a camisa do clube: 20 do CRB, 16 do América-MG, 8 do Vila Nova e 6 do Athletic-MG. Os quatro não tinham nenhuma.
 - **Elencos de dezembro (carreiras novas):** Vila Nova com André Luís (ex-Mirassol), César Martins, Eduardo Ribeiro, Lourenço e Kaká; América-MG com 11 reforços e 11 saídas; Zeca e Enzo no Náutico; Guilherme Parede na Chapecoense.

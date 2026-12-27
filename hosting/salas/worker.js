@@ -6,6 +6,12 @@ const ORIGINS=['https://tadesacas.pages.dev'],okOrigin=o=>!o||o==='null'||ORIGIN
 const cors=o=>({'Access-Control-Allow-Origin':okOrigin(o)?(o||'*'):'https://tadesacas.pages.dev','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'});
 const J=(x,s,o)=>new Response(JSON.stringify(x),{status:s||200,headers:{'Content-Type':'application/json',...cors(o)}});
 const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',mkCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>ABC[b%ABC.length]).join('');
+/* IP vira um código (hash com sal) e nunca é guardado; IPv6 conta pelo bloco /64 para a mesma pessoa não votar de vários endereços */
+async function ipHash(req){let ip=req.headers.get('CF-Connecting-IP')||'?';if(ip.includes(':'))ip=ip.split(':').slice(0,4).join(':');const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('tds-votos-2026|'+ip));return [...new Uint8Array(d)].slice(0,12).map(b=>b.toString(16).padStart(2,'0')).join('')}
+const SLOTS=['GOL','LD','ZAG','LE','VOL','MC','MEI','MD','ME','PD','CA','PE'],SECT={GOL:'G',LD:'D',ZAG:'D',LE:'D',VOL:'M',MC:'M',MEI:'M',MD:'M',ME:'M',PD:'F',CA:'F',PE:'F'},NEAR={G:'G',D:'DM',M:'DMF',F:'MF'};
+let PPN=null;async function ppNomes(){if(PPN)return PPN;for(const b of ['portal']){try{const r=await fetch('https://raw.githubusercontent.com/Paulohmf1/sacasfoot/'+b+'/hosting/salas/ppnomes.json',{cf:{cacheTtl:600}});if(r.ok){PPN=await r.json();return PPN}}catch(e){}}throw new Error('lista de jogadores indisponível')}
+/* regra: a posição entra quando 5 pessoas diferentes votaram nela e elas são pelo menos metade de quem votou naquele jogador */
+const VMIN=5,VFRAC=.5;function votoRegra(v){const n=Object.keys(v.ips).length,c={};Object.values(v.ips).forEach(L=>L.forEach(p=>c[p]=(c[p]||0)+1));return {n,c,ok:Object.entries(c).filter(([,x])=>x>=VMIN&&x>=n*VFRAC).map(([p])=>p)}}
 const HITS=new Map();function limited(ip){const now=Date.now(),a=(HITS.get(ip)||[]).filter(t=>now-t<600000);a.push(now);HITS.set(ip,a);return a.length>20}
 export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('Origin');
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers:cors(o)});
@@ -14,6 +20,10 @@ export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('
  if(u.pathname==='/salas'&&req.method==='POST'){if(limited(req.headers.get('CF-Connecting-IP')||'?'))return J({error:'muitas salas criadas; espere alguns minutos'},429,o);
   let b={};try{b=await req.json()}catch{}if(!GAMES[b.jogo])return J({error:'jogo desconhecido'},400,o);
   for(let i=0;i<5;i++){const code=mkCode(),st=env.SALAS.get(env.SALAS.idFromName(code));const r=await st.criar(b.jogo,code);if(r.ok)return J({code},200,o)}return J({error:'tente de novo'},503,o)}
+ /* 2.0.23 — votos de posição do Placar: um voto por IP por jogador e posição; a posição entra quando passa da regra em votoRegra() */
+ if(u.pathname==='/posicoes'){const st=env.SALAS.get(env.SALAS.idFromName('votos:posicoes'));
+  if(req.method==='GET'){const k=u.searchParams.get('k');return J(k?await st.votoVer(String(k).slice(0,80),await ipHash(req)):await st.votoAprovados(),200,o)}
+  if(req.method==='POST'){const ip=await ipHash(req);if(limited('v'+ip))return J({error:'muitos votos seguidos; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}return J(await st.votoPut(b,ip),200,o)}}
  /* 2.0.20 — ranking do desafio do dia do Placar Perfeito: um objeto por dia (rank:AAAA-MM-DD), apelido sem login */
  if(u.pathname==='/ranking'){const dia=(u.searchParams.get('dia')||'').slice(0,10),hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10),ontem=new Date(Date.now()-27*3600e3).toISOString().slice(0,10);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(dia))return J({error:'dia inválido'},400,o);const st=env.SALAS.get(env.SALAS.idFromName('rank:'+dia));
@@ -37,6 +47,18 @@ const MX={lat:{alta:1,media:1.04,baixa:1.18},meio:{alta:.82,media:1.12,baixa:.9}
 export class Sala extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.socks=new Map();this.S=null;this.timer=null;this.ready=ctx.blockConcurrencyWhile(async()=>{this.S=await ctx.storage.get('S')||null})}
  async criar(jogo,code){await this.ready;if(this.S)return {ok:false};this.S={jogo,code,created:Date.now(),phase:'lobby',host:null,people:[],cfg:jogo==='rastro'?{lvl:'facil'}:jogo==='placar'?{ck:'bra',mode:'classic',diff:'normal'}:{league:'bra',size:5,format:'ambos',bots:5,market:'sim',overall:'show'},parts:[],v:0};await this.save();await this.ctx.storage.setAlarm(Date.now()+6*3600e3);return {ok:true}}
+ async votoPut(b,ip){await this.ready;const N=await ppNomes(),k=String(b.k||'').slice(0,80),g=N[k];if(!g)return {error:'jogador não encontrado'};
+  const allow=new Set(SLOTS.filter(s=>g.includes('G')?(g==='G'?s==='GOL':true):s!=='GOL').filter(s=>[...g].some(x=>NEAR[x].includes(SECT[s]))));
+  const pos=[...new Set((Array.isArray(b.pos)?b.pos:[]).map(String))].filter(p=>SLOTS.includes(p));if(!pos.length)return {error:'escolha pelo menos uma posição'};
+  const bad=pos.filter(p=>!allow.has(p));if(bad.length)return {error:'posição impossível para esse jogador: '+bad.join(', ')};
+  const key='v:'+k,v=(await this.ctx.storage.get(key))||{ips:{}},mine=new Set(v.ips[ip]||[]);const novos=pos.filter(p=>!mine.has(p));
+  if(!novos.length)return {error:'você já votou nessas posições para esse jogador',...this.votoTally(k,v,ip)};
+  novos.forEach(p=>mine.add(p));if(mine.size>4)return {error:'no máximo 4 posições por jogador',...this.votoTally(k,v,ip)};
+  v.ips[ip]=[...mine];await this.ctx.storage.put(key,v);const t=this.votoTally(k,v,ip);
+  const ap=(await this.ctx.storage.get('ap'))||{};if(t.aprovadas.length)ap[k]=t.aprovadas;else delete ap[k];await this.ctx.storage.put('ap',ap);return {ok:true,...t}}
+ votoTally(k,v,ip){const r=votoRegra(v);return {k,votantes:r.n,votos:r.c,aprovadas:r.ok,meus:v.ips[ip]||[],regra:{minimo:VMIN,fracao:VFRAC}}}
+ async votoVer(k,ip){await this.ready;return this.votoTally(k,(await this.ctx.storage.get('v:'+k))||{ips:{}},ip)}
+ async votoAprovados(){await this.ready;return {ap:(await this.ctx.storage.get('ap'))||{}}}
  async rankPut(b){await this.ready;const R=(await this.ctx.storage.get('R'))||[];const pid=String(b.pid||'').slice(0,40);if(!/^[a-z0-9-]{8,40}$/i.test(pid))return {error:'pid inválido'};
   const n=x=>Math.max(0,Math.min(99,x|0)),nome=String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';
   if(R.some(x=>x.pid===pid))return {error:'você já mandou o resultado de hoje',...this.rankView(R,pid)};
