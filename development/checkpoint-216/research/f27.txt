@@ -1,0 +1,119 @@
+alias Novorizontino César Augusto = César 31 None 0
+alias Novorizontino Gabriel Bahia = Gabriel 26 None 1
+alias Novorizontino Luís Oyama = Luis 6 None 2
+alias Goiás Rodrigo Soares = Rodrigo 2 None 1
+alias Náutico Halanzinho = Halan 18 18 2
+alias Fortaleza Vinícius Silvestre = Vinicius 25 None 0
+alias Fortaleza Maurício Mucuri = Maurício Júnior 13 None 1
+alias Fortaleza Luan Freitas = Luan 4 None 1
+alias Fortaleza Lucca Prior = Lucca 38 None 2
+alias Criciúma César Martins = César 37 None 1
+alias Criciúma Rômulo Júnior = Rômulo 47 None 1
+alias Botafogo-SP Gustavo Barreto = Barreto None None 2
+alias Internacional Alerrandro = Alerrando 9 9 3
+* Palmeiras 27→26 [3, 10, 8, 5] força 79.1 79.1 
+    CHEGAM Arthur Gabriel, Luiz Benedetti, Larson 
+    SAEM Geovanne De Souza Soares, Fabiano, Erick Machado, Heittor 
+    MANTIDOS p/ completar Miguel Bilong
+* Cruzeiro 27→29 [4, 8, 9, 8] força 77.2 77 
+    CHEGAM Otávio Costa, Vitor Lamounier, Lucho Rodríguez, João Costa, Gabriel Pec, Wanderson 
+    SAEM Marcelo, Fagner, Nicolas Pontes, Bruno Rodrigues 
+    MANTIDOS p/ completar 
+* Bahia 24→28 [3, 8, 9, 8] força 74.9 74.9 
+    CHEGAM Zé Guilherme, David Martins, Ruan Pablo, Kauê Furquim 
+    SAEM  
+    MANTIDOS p/ completar 
+* Athletico-PR 26→27 [3, 10, 7, 7] força 71.2 71.2 
+    CHEGAM Gastón Benavídez, Juan Felipe Aguirre, Luan Cândido, Diogo Riquelme, João Cruz, Felipe Chiqueti, Renan Peixoto 
+    SAEM Gustavo Veiga, Alemão, Kauan Stabelini, Lucas Marezi, Leonardo Cerci, Lucas Amorim 
+    MANTIDOS p/ completar 
+* Vasco 26→30 [3, 10, 9, 8] força 74.1 74.1 
+    CHEGAM Cuiabano, Ramon Rique, Brenner, Adson 
+    SAEM  
+    MANTIDOS p/ completar 
+* Atlético Mineiro 27→29 [4, 9, 10, 6] força 75.4 75.4 
+    CHEGAM Pedro Cobra, Kauã Pascini, Vitão, Victor Hugo, Cauã Soares 
+    SAEM Luís Gustavo, Ronaldo Gabriel, Wallysson Da Silva 
+    MANTIDOS p/ completar 
+* São Paulo 24→30 [4, 10, 8, 8] força 75.6 75.6 
+    CHEGAM Young, Sabino, Pedro Ferreira, Djhordney Ferreira, Artur, Gustavo Santana 
+    SAEM  
+    MANTIDOS p/ completar 
+* Coritiba 27→31 [4, 9, 10, 8] força 69.1 68.9 
+    CHEGAM Benassi, Jacy Maranhão, Rodrigo Gelado, Lucas Taverna, Vini Paulista, Gustavo, Vitor Tissi, Breno Lopes, Rodrigo Rodrigues 
+    SAEM Maicon, Gabriel Ibson Evangelista Da Silva, Guilherme Aquino, Thiago Azaf, Khensane 
+    MANTIDOS p/ completar 
+* Mirassol 27→30 [4, 10, 9, 7] força 71.2 71.2 
+    CHEGAM Thomazella, Cauã Victor, Zé Roberto 
+    SAEM  
+    MANTIDOS p/ completar 
+* Grêmio 26→29 [4, 10, 9, 6] força 73.8 73.6 
+    CHEGAM Gabriel Menegon, Gustavo Martins, Wallace, Riquelme Freitas, Roger, José Enamorado 
+    SAEM Vitor Ramon, Jeferson Forneck, Cristian Pavón 
+    MANTIDOS p/ completar 
+* Internacional 27→26 [4, 8, 9, 5] força 74.6 74.6 
+    CHEGAM Matheus Cunha 
+    SAEM Alisson, Yago 
+    MANTIDOS p/ completar 
+  Remo 25→24 [3, 8, 8, 5] força 67.3 67.1 
+    CHEGAM  
+    SAEM Marlon Lopes 
+    MANTIDOS p/ completar 
+* Novorizontino 24→22 [3, 7, 7, 5] força 69.2 68.7 
+    CHEGAM Jordi, Miguel Contiero, Hélio Borges 
+    SAEM Lucas, Marlon, Jardiel, Carlão, Vinicius Paiva 
+    MANTIDOS p/ completar Carlinhos, Carlos Lora, Rômulo Simão, Christian Ortíz
+* Juventude 24→28 [4, 10, 6, 8] força 68.9 68.9 
+    CHEGAM Jandrei, Rodrigo Sam, Gabriel Pinheiro, Juan Christian, Lucas Alves 
+    SAEM Mateus Gabriel Schaffer 
+    MANTIDOS p/ completar Pedro
+  Vila Nova 26→25 [2, 8, 9, 6] força 68.4 68.4 
+    CHEGAM  
+    SAEM Igor Cariús 
+    MANTIDOS p/ completar 
+* Fortaleza 27→27 [3, 9, 8, 7] força 68.3 68.1 
+    CHEGAM Gabriel Fuentes, Kauã Rocha, Lucas Sasha, Luiz Fernando 
+    SAEM Bastos, Paulo Ricardo, Jailson, Rodriguinho 
+    MANTIDOS p/ completar Magrão
+* Criciúma 27→27 [3, 9, 8, 7] força 67.6 67.3 
+    CHEGAM Pedro, Octávio Henrique, Ruan, Thiaguinho, Diego Gonçalves 
+    SAEM Kauã Moroso, Willean Lepu, Léo Mana, Lucas Vinicius Bugs, Fabricio 
+    MANTIDOS p/ completar 
+* Goiás 27→23 [3, 8, 7, 5] força 66.9 66.9 
+    CHEGAM Murillo Victorio, Moraes Jr, Igor Cariús, Danilo Cunha, Jean Lucas Figueiredo, Guilherme Baldória, Kadu Sousa, Halerrandrio 
+    SAEM Tadeu, Ramon Menezes, Luis Fellipe, Silva, Marcos Vinicius, Hygor, Assis, Wellington Rato, Luquinhas, Anselmo Ramon, Cadu, Willie 
+    MANTIDOS p/ completar Thiago Rodrigues, Nicolas, Lucas Ribeiro, Luiz Felipe, Machado, Lucas Lima, Gegê, Felipe Clemente, Esli Garcia
+* Operário-PR 24→27 [4, 10, 7, 6] força 67.2 66.8 
+    CHEGAM Vagner da Silva, Renan, Joseph, Klaus, Índio, Pablo, Maxwell 
+    SAEM Juninho, Heitor Luis De Queiroz Alves, Germano, Leonardo Erig Daitx 
+    MANTIDOS p/ completar Caio Bruno De Vicq Chada Vilela
+* São Bernardo 25→27 [3, 9, 7, 8] força 66.9 65.8 
+    CHEGAM Arthur, W. Manzoli, Mário Sérgio, Romisson, Dudu Miraíma, Lucas Fernandes, Felipe Rodrigues, Pedro Vitor, Pedrinho, Daniel Amorim 
+    SAEM Leo Lang, Rodrigo Ferreira, Matheus Salustiano, Lucas Lima, Lino, Breno Ruan Melo Almeida, Rodrigo Andrade, Galdino 
+    MANTIDOS p/ completar 
+* Botafogo-SP 27→29 [3, 10, 9, 7] força 66.7 65.6 
+    CHEGAM Adriano, Badaró, Carlos Eduardo, Darlan, Ivan Alvariño, Heron, Reverson, Penha, Matheus Mineiro, Wesley Santos, Zé Hugo, Bruno José, Derek, Iago Morais 
+    SAEM Brenno Faro Klippel, Ericson, Patrick Brey, Carlão, Guilherme Mariano, Felipe Vieira, Leandro Maciel, Marco Antônio, Kelvin, Jefferson Nem, Guilherme Queiroz, Arthur Caike 
+    MANTIDOS p/ completar 
+  Athletic-MG 27→25 [2, 9, 9, 5] força 66 65.8 
+    CHEGAM  
+    SAEM Luan Polli, Carlinhos 
+    MANTIDOS p/ completar 
+* Cuiabá 24→21 [3, 6, 7, 5] força 65 64.2 
+    CHEGAM Pedro Felipetto, Nathan Cruz 
+    SAEM Marcos Júnior, Raul, Otávio, Jean Dias, Pedro 
+    MANTIDOS p/ completar João Carlos, Busatto, Marcelo Carné, Igor, Eric, Pepê, Railan
+* Náutico 27→23 [3, 8, 7, 5] força 66 65.4 
+    CHEGAM Luiz Paulo, Gledson, Samuel, Caio Dantas, Isaque Ferreira 
+    SAEM Mateus, Juan Rikelme, Wanderson Camelo Viana, Wendell Miranda Azevedo, Patricio Núnez, Luiz Felipe Oliveira De Paula, Vinícius, Paulo Sérgio, Victor Andrade 
+    MANTIDOS p/ completar Léo, Betão, Ryan, Felipe Redaelli, Auremir
+* Ceará 26→31 [4, 10, 9, 8] força 65.6 65.9 
+    CHEGAM Luan Polli, Igor Bohn, Gustavo Martins, Rodrigo Ferreira, Marlon Lopes, Kaique Rocha, Lucas Marques, João Gabriel, Carlinhos, Nicolas Careca, Hildeberto Pereira, Enzo Lodovico 
+    SAEM Matheus Nogueira, Caíque, Savio, Bryan, Kaiky Cabral Leão, Renzo López, Saulo 
+    MANTIDOS p/ completar 
+  Avaí 25→24 [3, 9, 6, 6] força 64 63.6 
+    CHEGAM  
+    SAEM Jean Lucas Figueiredo 
+    MANTIDOS p/ completar 
+51 [('Bahia', 'Kike Olivera'), ('Athletico-PR', 'Dudu Kogitzki'), ('Vasco', 'João Vitor'), ('Vasco', 'Walace Fernandes'), ('Atlético Mineiro', 'Tomás Perez'), ('Atlético Mineiro', 'Índio'), ('São Paulo', 'Nicolas'), ('Mirassol', 'Marcelinho'), ('Mirassol', 'Rodrigues'), ('Mirassol', 'Wallisson'), ('Mirassol', 'Gabriel Pires'), ('Mirassol', 'Tiquinho Soares'), ('Mirassol', 'Nathan Fogaça'), ('Mirassol', 'Galeano'), ('Mirassol', 'Galdino'), ('Mirassol', 'Carlos Eduardo'), ('Novorizontino', 'Hector'), ('Novorizontino', 'Reidiney', 'sem idade'), ('Novorizontino', 'Titi Ortiz'), ('Juventude', 'Luan Martins'), ('Juventude', 'Pablo Roberto'), ('Fortaleza', 'Cássio'), ('Fortaleza', 'Paulinho'), ('Criciúma', 'Willean Lepo'), ('Criciúma', 'Yuri Tanque'), ('Goiás', 'Fábio Alemão'), ('Goiás', 'Lucas Rodrigues'), ('Operário-PR', 'Charles'), ('Operário-PR', 'Miranda'), ('Operário-PR', 'Neto Paraíba'), ('Operário-PR', 'Pedro Vilhena'), ('Cuiabá', 'Luiz Sá'), ('Cuiabá', 'Luis Soares'), ('Cuiabá', 'Léo Ataíde'), ('Cuiabá', 'Eduardo'), ('Cuiabá', 'Gustavo', 'sem idade'), ('Náutico', 'Renan Bragança'), ('Náutico', 'Yan Souto'), ('Náutico', 'João Victor'), ('Náutico', 'Vini'), ('Náutico', 'Zeca'), ('Náutico', 'Hector Silva', 'sem idade'), ('Náutico', 'Matheus Uchoa', 'sem idade'), ('Náutico', 'André Lima'), ('Náutico', 'Caio Soares', 'sem idade'), ('Náutico', 'Jean Carlos'), ('Náutico', 'Tiago Massa'), ('Náutico', 'Ronald'), ('Náutico', 'Paulinho'), ('Náutico', 'Danielzinho'), ('Ceará', 'Miranda')]
+ids 1062 1062 []

@@ -1,3 +1,11 @@
+# 2.0.16 — elencos das Séries A e B conferidos nos sites oficiais (Claude, 27/12/2026, publicado)
+- checkpoint-216/elencos216.json substitui players/espnIds/ages/nums/skills30 das divisões 0 e 2 de CURRENT_FOOTBALL26. 23 clubes seguem a lista oficial do dia (f27.txt mostra quem entrou e saiu de cada um). Os outros 17 ficaram como estavam, só sem quem aparece na lista nova de outro clube.
+- Receita: rendb.cjs guarda as páginas → oficial.py extrai nome, número, posição e foto → casa27.py casa com o elenco 2026 da ESPN → casa27b.py/monta27.py (busca da ESPN e casos conferidos à mão) → final27.py monta (mínimo 3/8/7/5 por setor, completando com quem já estava; máximo 4/10/10/8) → fotos27.py + cg.py.
+- Força: quem já existia no jogo mantém a sua; quem é novo recebe estimativa (mediana do setor do clube menos 3, menos para muito jovem ou veterano). Ids 99000xx = jogadores do São Bernardo e do Botafogo-SP que a ESPN não tem.
+- Mantidos em final27 "semid": ~50 nomes listados pelos clubes que não entraram por falta de idade/registro (maioria Mirassol, Náutico, Cuiabá, Criciúma).
+- As divisões continuam as de 2026. Refazer a conferência no fim de janeiro de 2027, com as janelas fechadas, e aí tratar acesso e rebaixamento.
+- Testes: research/el27.cjs abre carreira com os 40 clubes (elenco, ids, 11 titulares, fotos).
+
 # 2.0.15 — fotos das Séries A e B (Claude, 27/12/2026, publicado)
 - 69 fotos oficiais novas (checkpoint-215/photos215.json, fontes.json): Série A 423/525, Série B 258/512. Conferir sempre nome + número da camisa: "Gilberto" (12) do Athletico quase entrou com a foto do Gilberto Junior (2).
 - Endereços que servem: saobernardofc.com/elenco.php, londrinasaf.com.br/futebol/principal/equipe, athletico.com.br/equipe/principal/, portal.gremio.net/equipe/masculino?tab=ELENCO, saopaulofc.net/esporte/futebol-masculino-profissional/, internacional.com.br/equipes/masculino.
