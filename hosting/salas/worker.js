@@ -201,6 +201,7 @@ export class Sala extends DurableObject{
   case 'nome':{const p=S.people.find(x=>x.pid===pid);if(p)p.nome=String(m.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||p.nome;this.push();return}
   case 'start':if(!isHost||(S.phase!=='lobby'&&S.phase!=='over'))return;if(S.people.length<2){this.tellPid(pid,'Espere o outro jogador entrar na sala.');return}this.rStart().catch(e=>this.tellPid(pid,'Não deu para começar: '+e.message));return;
   case 'guess':return this.rGuess(pid,m.txt);
+  case 'away':return this.rGuess(pid,'',true);
   case 'ping':return;}}
  tellPid(pid,msg){for(const [ws,p] of this.socks)if(p===pid)this.send(ws,{t:'msg',msg})}
  async rStart(){const S=this.S,DB=await this.rDB(),min={facil:90,medio:65,dificil:0}[S.cfg.lvl]??90;
@@ -208,8 +209,8 @@ export class Sala extends DurableObject{
   S.r={pts:Object.fromEntries(S.people.map(p=>[p.pid,0])),deck:idx,n:0,cur:null,winner:null};S.phase='play';this.rNext()}
  rNext(){const S=this.S,R=S.r;clearTimeout(this.rt);if(!R.deck.length)R.deck=RDB.players.map((_,i)=>i).sort(()=>Math.random()-.5);
   R.n++;R.cur={pi:R.deck.shift(),step:0,end:Date.now()+20000,g:{},hist:[],done:false};this.push();this.rt=setTimeout(()=>this.rResolve(),20000)}
- rGuess(pid,txt){const S=this.S,cur=S.r?.cur;if(S.phase!=='play'||!cur||cur.done||cur.g[pid]||!S.r.pts.hasOwnProperty(pid))return;const t=String(txt||'').slice(0,60).trim();if(!t)return;
-  const ok=RDB.players[cur.pi][8].includes(this.rNorm(t));cur.g[pid]={txt:t,ok};this.push();if(S.people.every(p=>cur.g[p.pid]||!p.on)){clearTimeout(this.rt);this.rt=setTimeout(()=>this.rResolve(),700)}}
+ rGuess(pid,txt,away){const S=this.S,cur=S.r?.cur;if(S.phase!=='play'||!cur||cur.done||cur.g[pid]||!S.r.pts.hasOwnProperty(pid))return;const t=away?'(saiu da tela)':String(txt||'').slice(0,60).trim();if(!t)return;
+  const ok=!away&&RDB.players[cur.pi][8].includes(this.rNorm(t));cur.g[pid]=away?{txt:t,ok:false,away:1}:{txt:t,ok};this.push();if(S.people.every(p=>cur.g[p.pid]||!p.on)){clearTimeout(this.rt);this.rt=setTimeout(()=>this.rResolve(),700)}}
  rResolve(){const S=this.S,R=S.r,cur=R?.cur;if(!cur||cur.done)return;const P=RDB.players[cur.pi],right=Object.entries(cur.g).filter(([,v])=>v.ok).map(([k])=>k);
   cur.stepDone=true;cur.hist.push({step:cur.step,g:{...cur.g}});const name=p=>S.people.find(x=>x.pid===p)?.nome||'?';
   if(right.length>=2){cur.res={kind:'anulado',txt:'Os dois acertaram no mesmo escudo: ponto anulado.'}}

@@ -31,3 +31,5 @@
 @media(max-width:860px){.rx140{grid-template-columns:1fr}.sd140{position:static}}
 .cb140 img~i{visibility:hidden}.cb140:has(img){background:#f4f4f5;border-color:#ffffff33}
 .bd140 .tr140{flex:1;justify-content:center}
+
+.ac140{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--act,#ffc400);background:var(--s2,#18181b);color:var(--mut,#a1a1aa);font-size:14px;border-radius:0 8px 8px 0}
