@@ -1,7 +1,7 @@
 {
- "version": "2.0.10",
+ "version": "2.0.11",
  "file": "game.html",
- "sha256": "c72b1607280f8c58997602f6a95a00edb244d9c8f62b47f6e55f3d87118913a8",
- "size": 14753768,
- "notes": "2.0.10: Leilão online ao vivo no ar, posições conferidas e quadro do jogo no celular."
+ "sha256": "f558c319fbbf99cc91c573b92d580ee1d35c86263ce3fa251088c19059a16e12",
+ "size": 14755373,
+ "notes": "2.0.11: leitura do rival antes do jogo no Leilão e reservas no mercado online."
 }
