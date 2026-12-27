@@ -1,3 +1,6 @@
+# 2.0.11 — Leilão (Claude, 27/12/2026)
+Antes do seu jogo (contra bots) S.live.pre segura o 0' com a leitura do rival (preHtml) até s100.kick(). Mercado online com reservas: cliente manda res no start; servidor guarda S.resv e soma ao mercado no fim do leilão (sha 18d6a004…, publicado). Testes precisam chamar s100.kick() quando live.pre.
+
 # Fotos de mais 14 ligas (Claude, 27/12/2026, publicado no branch fotos; sem versão nova do jogo)
 - Pacotes novos: usa.1, ned.1, mex.1, tur.1, bel.1, sco.1, chi.1, col.1, gre.1, per.1, eng.2, ger.2, aut.1, sui.1. Origem de cada foto em development/checkpoint-210/fontes.json.
 - Receita (checkpoint-210/research): disc.py acha a página de elenco pela home → gen.py casa nome e foto → conf.py acusa arquivo com nome de outro jogador do elenco → seqv.py confere se foto e nome estão no mesmo cartão → cg.py recorta e faz as folhas → conferir no olho → pack.py → pkt.cjs. NÃO pular conf/seqv: Atlético Nacional, AZ, Norwich e Austria Viena saíram deslocados na primeira tentativa.
