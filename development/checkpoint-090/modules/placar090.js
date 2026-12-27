@@ -111,17 +111,38 @@ function finish(){clearInterval(TIMER);const c=comp(S.ck);S.phase='done';S.shown
  let champ;if(c.fmt==='L')champ=S.table[0].me;else{const last=S.res[S.res.length-1];champ=last&&/^Final/.test(last.round)&&last.tieWin}
  const perfect=!!champ&&w===c.goal;S.out={w,d,l,champ:!!champ,perfect,pos:c.fmt==='L'?S.table.findIndex(t=>t.me)+1:null};
  const al=A.album[S.ck]??={};if(champ)al.champ=(al.champ||0)+1;if(perfect)al.perfect=(al.perfect||0)+1;al.best=Math.max(al.best||0,w);al.played=(al.played||0)+1;
+ try{stats91(w,d,l,!!champ,perfect)}catch(e){}
  if(S.daily&&!S.on)A.daily[S.daily]={w,l,champ:!!champ,perfect,ovr:box().ovr};save();draw();if(S.on)try{window.p170&&p170.result(S,{w,d,l,champ:!!champ,perfect,pos:S.out.pos,ovr:box().ovr,gf:S.res.reduce((a,m)=>a+m.gu,0),ga:S.res.reduce((a,m)=>a+m.gt,0)})}catch(e){}}
+/* 2.0.18 — artilharia, recordes e últimas campanhas (só neste aparelho; campos novos, saves antigos seguem valendo) */
+function stats91(w,d,l,champ,perfect){const gf=S.res.reduce((a,m)=>a+m.gu,0),ga=S.res.reduce((a,m)=>a+m.gt,0),ov=box().ovr,art=A.art??={};
+ S.res.forEach(m=>(m.goals||[]).forEach(g=>{if(!g.us)return;const p=S.xi.find(x=>x&&x.n===g.n);const k=g.n+'|'+(p?p.t+'|'+p.y:'');const a=art[k]??={n:g.n,t:p?p.t:'',y:p?p.y:'',f:p?p.f||'':'',g:0};a.g++}));
+ const ks=Object.keys(art);if(ks.length>200)ks.sort((a,b)=>art[b].g-art[a].g).slice(200).forEach(k=>delete art[k]);
+ const r=(A.rec??={})[S.ck]??={};if(gf>(r.gf||0)){r.gf=gf;r.gft=Date.now()}if(ov>(r.ovr||0))r.ovr=ov;
+ (A.hist??=[]).unshift({t:Date.now(),ck:S.ck,w,d,l,champ,perfect,gf,ga,ovr:ov,daily:S.daily||null,on:S.on?1:0});A.hist=A.hist.slice(0,40)}
+function albumBar91(){const L=COMPS.filter(c=>!c.alt),won=L.filter(c=>(A.album[c.k]||{}).champ),pf=L.filter(c=>(A.album[c.k]||{}).perfect).length;
+ return '<div class="alb091"><div><small>SEU ÁLBUM</small><b>'+won.length+' de '+L.length+' competições conquistadas</b><span>'+(pf?pf+' com campanha perfeita':'Nenhuma campanha perfeita ainda')+'</span></div><span class="alp091"><i style="width:'+(100*won.length/L.length).toFixed(1)+'%"></i></span></div>'}
+function dayStrip91(){const out=[],dt=new Date(today()+'T12:00:00');let streak=0,run=true;
+ for(let i=0;i<7;i++){const x=new Date(dt);x.setDate(dt.getDate()-i);const k=x.toISOString().slice(0,10),r=A.daily[k],ok=r&&r.w!=null;
+  if(i===0&&!ok){}else if(run&&ok)streak++;else if(i>0)run=false;
+  out.unshift('<span class="'+(r&&r.perfect?'pf':ok?'ok':'')+'" title="'+k.split('-').reverse().join('/')+'"><small>'+'DSTQQSS'[x.getDay()]+'</small><b>'+(r&&r.perfect?'✓':ok?r.w+'-'+r.l:'·')+'</b></span>')}
+ return '<div class="dw091">'+out.join('')+'<em>'+(streak?streak+' dia'+(streak>1?'s':'')+' seguido'+(streak>1?'s':''):'Jogue hoje para começar uma sequência')+'</em></div>'}
+function statsView91(){const H=A.hist||[];if(!H.length)return '';const art=Object.values(A.art||{}).sort((a,b)=>b.g-a.g).slice(0,10),cn=k=>(comp(k)||{n:k}).n,dt=t=>{const d=new Date(t);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')};
+ const tit=H.filter(h=>h.champ).length,pf=H.filter(h=>h.perfect).length,mg=H.slice().sort((a,b)=>b.gf-a.gf)[0],mo=H.slice().sort((a,b)=>b.ovr-a.ovr)[0];
+ const card=(k,v,d)=>'<div><small>'+k+'</small><b>'+v+'</b>'+(d?'<em>'+d+'</em>':'')+'</div>';
+ return '<h2 class="hc090">Artilharia e recordes</h2><p class="hs090">Das suas últimas '+H.length+' campanha'+(H.length>1?'s':'')+' neste aparelho.</p><div class="st091">'+
+  '<div class="sk091">'+card('Campanhas',H.length,tit+' título'+(tit===1?'':'s')+' · '+pf+' perfeita'+(pf===1?'':'s'))+card('Mais gols numa campanha',mg.gf,esc(cn(mg.ck))+' · '+dt(mg.t))+card('Melhor XI',mo.ovr+' de overall',esc(cn(mo.ck))+' · '+dt(mo.t))+'</div>'+
+  '<div class="sa091"><h3>Artilheiros</h3>'+(art.length?'<ol>'+art.map(a=>'<li><span>'+(typeof crPP==='function'&&a.t?crPP(a.t,a.f):'')+'<b>'+esc(a.n)+'</b><small>'+esc([a.t,a.y].filter(Boolean).join(' '))+'</small></span><strong>'+a.g+'</strong></li>').join('')+'</ol>':'<p class="hs090">Ainda sem gols.</p>')+'</div>'+
+  '<div class="sh091"><h3>Últimas campanhas</h3><ul>'+H.slice(0,6).map(h=>'<li class="'+(h.perfect?'pf':h.champ?'ch':'')+'"><span><b>'+esc(cn(h.ck))+'</b><small>'+dt(h.t)+(h.daily?' · desafio do dia':h.on?' · sala online':'')+'</small></span><em>'+(h.perfect?'Perfeita':h.champ?'Campeão':h.w+'V '+h.d+'E '+h.l+'D')+'</em></li>').join('')+'</ul></div></div>'}
 function toast(t){const n=document.createElement('div');n.className='t089';n.textContent=t;document.body.append(n);setTimeout(()=>n.remove(),2200)}
 async function share(){const o=S.out,c=comp(S.ck),txt='Placar Perfeito · '+c.n+' · '+(o.perfect?c.goal+'–0!':o.w+'-'+o.l+(o.pos?' ('+o.pos+'º)':''))+'\n'+S.xi.map(p=>p.n+' ('+p.t+' '+p.y+')').join(', ')+'\nhttps://tadesacas.pages.dev/';try{if(navigator.share)await navigator.share({text:txt});else{await navigator.clipboard.writeText(txt);toast('Resultado copiado.')}}catch(e){}}
 /* ---------- telas ---------- */
 let VIEW='lobby',SETUP=null;const hide=()=>S?.mode==='almanaque';
 function lobby(){const d=today(),dd=A.daily[d];
- return '<section class="pp90"><div class="pph90"><button class="bk089" onclick="s89.exit()">← Início</button><small class="ey091">MINIGAME</small><h1 class="lg090">Placar Perfeito</h1><p>Role o dado, monte o seu XI com craques de todas as épocas e vença <b>todos</b> os jogos.</p></div>'+
+ return '<section class="pp90"><div class="pph90"><button class="bk089" onclick="s89.exit()">← Início</button><small class="ey091">MINIGAME</small><h1 class="lg090">Placar Perfeito</h1><p>Craques de todas as épocas saem no sorteio. Monte o seu XI e vença <b>todos</b> os jogos.</p></div>'+
  (A.run&&A.run.phase!=='done'?'<button class="cont090" onclick="s89.resume()"><span>Continuar campanha</span><b>'+esc(comp(A.run.ck).n)+' · '+A.run.xi.filter(Boolean).length+'/11 escalados</b></button>':'')+
- '<div class="day090"><div><small>DESAFIO DO DIA · '+d.split('-').reverse().join('/')+'</small><h3>Copa do Mundo 2026 · mesmos sorteios para todos</h3><p>Modo Clássico, dificuldade Normal, uma tentativa por dia.</p></div>'+(dd?'<b class="dd090">'+(dd.perfect?'8–0 ✓':dd.w==null?(A.run&&A.run.daily===d&&A.run.phase!=='done'?'Em disputa':'Não concluído'):dd.w+'-'+dd.l)+'</b>':'<button onclick="s89.daily()">Jogar o desafio →</button>')+'</div>'+
+ '<div class="day090"><div><small>DESAFIO DO DIA · '+d.split('-').reverse().join('/')+'</small><h3>Copa do Mundo 2026 · mesmos sorteios para todos</h3><p>Modo Clássico, dificuldade Normal, uma tentativa por dia.</p>'+dayStrip91()+'</div>'+(dd?'<b class="dd090">'+(dd.perfect?'8–0 ✓':dd.w==null?(A.run&&A.run.daily===d&&A.run.phase!=='done'?'Em disputa':'Não concluído'):dd.w+'-'+dd.l)+'</b>':'<button onclick="s89.daily()">Jogar o desafio →</button>')+'</div>'+
  (window.p170&&p170.ok?'<div class="day090 on170"><div><small>ONLINE COM AMIGOS</small><h3>Mesmos sorteios para todo mundo da sala</h3><p>De 2 a 8 pessoas. Cada um monta o seu XI e quem fizer a melhor campanha vence.</p></div><button onclick="p170.open()">Criar ou entrar numa sala →</button></div>':'')+
- '<h2 class="hc090">Competições</h2><p class="hs090">Escolha onde buscar a campanha perfeita.</p><div class="fig090">'+COMPS.filter(c=>!c.alt).map(card91).join('')+'</div>'+
+ '<h2 class="hc090">Competições</h2><p class="hs090">Escolha onde buscar a campanha perfeita.</p>'+albumBar91()+'<div class="fig090">'+COMPS.filter(c=>!c.alt).map(card91).join('')+'</div>'+statsView91()+
  '<p class="src089">Elencos: Copas pela Wikipédia; clubes pela Wikidata (passagens por clube). Força calculada pelo jogo. Sem afiliação com FIFA, Conmebol, UEFA, ligas ou clubes.</p></section>'}
 const ICO91={copa:'<circle cx="12" cy="6.5" r="3.6"/><path d="M8.6 8.5c.6 3 1.8 4.6 2.2 6.5h2.4c.4-1.9 1.6-3.5 2.2-6.5M9.5 15h5l1 3.2h-7zM7.5 20.5h9"/><path d="M10.2 4.2c1 1.2 1 3.6 0 4.6M13.8 4.2c-1 1.2-1 3.6 0 4.6" stroke-width="1.2"/>',
  ucl:'<path d="M8.5 4h7v4.5a3.5 3.5 0 0 1-7 0z"/><path d="M8.5 5.2C3.5 4.5 3.2 11.5 9 11M15.5 5.2c5-.7 5.3 6.3-.5 5.8M12 12v4.5M9 20.5h6M10 16.5h4v4h-4z"/>',

@@ -1,3 +1,10 @@
+# 2.0.19 — Minigames: histórico, sem cola e álbum do Placar (Claude, 27/12/2026)
+
+- Placar Perfeito: barra do álbum (competições conquistadas e perfeitas), últimos 7 dias do desafio do dia com a sequência, e a seção "Artilharia e recordes" (artilheiros somados das campanhas, mais gols numa campanha, melhor XI, últimas campanhas). Campos novos no save (art, rec, hist); saves antigos seguem valendo.
+- Leilão: histórico das campanhas contra bots e online na tela inicial (campanhas, títulos, melhor elenco, maior pechincha, melhor campanha, títulos por liga e as últimas 8), chave nova sacas.leilao100.hist com as últimas 60.
+- Rastro: sem cola. Trocar de aba ou de janela, ou minimizar, durante um escudo conta como erro naquele escudo, contra o bot e online (servidor f894f6c6). Regra avisada antes da partida.
+- Guia "Como jogar" com as regras novas.
+
 # 2.0.18 — Sacasfoot: camisas nas cores certas (Claude, 27/12/2026)
 - **Séries B, C e D:** quando a textura do uniforme não carregava, a camisa saía com cor sorteada (Floresta e Itabaiana de roxo, ABC sem listras). Agora cada clube aparece nas próprias cores, também sem internet.
 - **Fim da terceira camisa cinza.** Entraram as terceiras lançadas por Santa Cruz (preta e dourada), CRB (listrada), Ceará, Cuiabá, Botafogo-SP, Criciúma, Fortaleza, Náutico e América-MG; quem não lançou terceira ganhou uma nas cores do clube.

@@ -1,0 +1,10 @@
+// Placar 2.0.18: álbum, sequência do desafio do dia, artilharia e recordes. Uso: node placar218.cjs <app/index.html>
+const {chromium}=require('playwright'),assert=require('node:assert/strict');(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+for(const [w,tag] of [[1366,'d'],[390,'m']]){const p=await b.newPage({viewport:{width:w,height:900}});const er=[];p.on('pageerror',e=>er.push(e.message));await p.goto('file://'+process.argv[2]);await p.waitForTimeout(2000);
+// joga duas campanhas rápidas (Copa) até o fim
+if(w===1366){await p.evaluate(()=>localStorage.removeItem('sacas.placar090'));for(const ck of ['copa','bra'])await p.evaluate(ck=>{s89.open();s89.setup(ck);s89.so('diff','facil');s89.start();let k=0;while(k++<60){if(document.querySelector('.go089')&&document.querySelectorAll('.sl089.on').length===11)break;if(document.querySelector('.roll089')){s89.roll();continue}const bt=[...document.querySelectorAll('.pl089:not(:disabled)')];if(!bt.length){s89.roll('team');continue}bt.sort((a,c)=>(+c.querySelector('strong').textContent)-(+a.querySelector('strong').textContent))[0].click();const can=document.querySelector('.sl089.can');if(can)can.click()}s89.speed('instant');s89.sim()},ck);await p.waitForTimeout(500)}
+await p.evaluate(()=>{page='home';s89.open()});await p.waitForTimeout(500);
+const v=await p.evaluate(()=>({alb:document.querySelector('.alb091')?.innerText,dw:document.querySelectorAll('.dw091 span').length,st:document.querySelector('.st091')?.innerText.slice(0,400),A:JSON.parse(localStorage.getItem('sacas.placar090')||'{}')}));
+console.log(tag,JSON.stringify({alb:v.alb,dw:v.dw,st:v.st,hist:(v.A.hist||[]).length,art:Object.keys(v.A.art||{}).length,er}));
+await p.screenshot({path:'/tmp/pp2_'+tag+'.png',fullPage:true});if(w===1366){assert.ok(v.A.hist&&v.A.hist.length===2,'2 campanhas');assert.ok(v.st)}assert.equal(v.dw,7);assert.deepEqual(er,[])}
+console.log('OK placar 2.0.18');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

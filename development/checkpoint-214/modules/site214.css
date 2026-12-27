@@ -25,3 +25,28 @@ html.pg214[data-tema=claro] #view :is(small,.eyebrow){color:#946800}
 html.pg214[data-tema=claro] #view button.primary{background:#ffc400!important;color:#111!important;border-color:#ffc400!important}
 html.pg214[data-tema=claro] #view input{background:#fff;color:#141416;border:1px solid #dbd8cf}
 html.pg214[data-tema=claro] #view :is(section>p,.svt49 p){color:#54545c}
+/* Placar Perfeito 2.0.18: álbum, sequência do desafio, artilharia e recordes */
+.alb091{display:flex;align-items:center;gap:18px;margin:10px 0 16px;padding:14px 18px;border:1px solid var(--line,#2a2a2f);border-radius:14px;background:var(--s1,#151517)}
+.alb091>div{display:flex;flex-direction:column;gap:2px;min-width:0}.alb091 small{color:var(--act,#ffc400);font-weight:800;letter-spacing:.08em;font-size:12px}.alb091 b{font-size:18px}.alb091 span{color:var(--mut,#a1a1aa);font-size:14px}
+.alp091{flex:1;height:10px;border-radius:99px;background:var(--s3,#26262b);overflow:hidden;min-width:120px}.alp091 i{display:block;height:100%;background:var(--act,#ffc400);border-radius:99px}
+.dw091{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.dw091 span{display:flex;flex-direction:column;align-items:center;min-width:44px;padding:4px 6px;border-radius:8px;background:var(--s3,#26262b);font-size:12px;line-height:1.2}
+.dw091 span small{color:var(--mut,#a1a1aa);font-size:10px}.dw091 span.ok{outline:1px solid var(--line,#3a3a40)}.dw091 span.pf{background:var(--act,#ffc400);color:#111}.dw091 span.pf small{color:#111}
+.dw091 em{font-style:normal;color:var(--mut,#a1a1aa);font-size:13px;margin-left:4px}
+.st091{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 24px}
+.sk091{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.sk091>div{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;background:var(--s1,#151517);border:1px solid var(--line,#2a2a2f)}
+.sk091 small{color:var(--mut,#a1a1aa);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.sk091 b{font-size:22px}.sk091 em{font-style:normal;color:var(--mut,#a1a1aa);font-size:13px}
+.sa091,.sh091{padding:14px 16px;border-radius:12px;background:var(--s1,#151517);border:1px solid var(--line,#2a2a2f);min-width:0}
+.sa091 h3,.sh091 h3{margin:0 0 8px;font-size:16px}
+.sa091 ol,.sh091 ul{list-style:none;margin:0;padding:0}
+.sa091 li,.sh091 li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line,#2a2a2f)}
+.sa091 li:last-child,.sh091 li:last-child{border-bottom:0}
+.sa091 li span,.sh091 li span{display:flex;align-items:center;gap:8px;min-width:0}
+.sa091 li span b,.sh091 li span b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sa091 li small,.sh091 li small{color:var(--mut,#a1a1aa);font-size:12px;white-space:nowrap}
+.sh091 li span{flex-direction:column;align-items:flex-start;gap:0}
+.sa091 li strong{font-size:18px;color:var(--act,#ffc400)}
+.sh091 li em{font-style:normal;font-weight:700;color:var(--mut,#a1a1aa);white-space:nowrap}.sh091 li.ch em{color:var(--tx,#f4f4f5)}.sh091 li.pf em{color:var(--act,#ffc400)}
+@media(max-width:700px){.st091{grid-template-columns:1fr}.alb091{flex-direction:column;align-items:stretch;gap:10px}}
+@media(max-width:700px){.alp091{flex:none;width:100%}.dw091 span{min-width:0;flex:1 1 0;padding:4px 2px}.dw091 em{flex-basis:100%;margin:2px 0 0}}

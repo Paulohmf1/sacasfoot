@@ -1,3 +1,6 @@
+# 2.0.19 — minigames (Claude, 27/12/2026)
+Servidor de salas publicado: sha f894f6c6… (mensagem 'away' do Rastro). Placar: stats91() em finish grava A.art/A.rec/A.hist (sacas.placar090); CSS do Placar/álbum em site214.css. Leilão: rec()/histHtml() em leilao110.js, chave sacas.leilao100.hist; online grava ao receber phase 'done' (id código|rodadas|campeão evita duplicar). Testes novos: checkpoint-218/tests/cola218.cjs (com "online" usa o servidor real) e placar218.cjs; lei205 e leion207 conferem o histórico.
+
 # 2.0.18 — camisas (Claude, 27/12/2026, publicado)
 - checkpoint-218/build.py: tabela F218 (clube → 3 camisas desenhadas) dentro do módulo KIT150. Só aparece quando a textura do Commons não chega ou não existe (terceiras sem arquivo). Substitui o mapa provisório da 2.0.17. third() deixou de gerar cinza.
 - Lançamentos conferidos na imprensa: Santa Cruz 1 e 3, CRB 3, Ceará 2 e 3 (3 é a de 2025/26), Cuiabá 1, 2 e 3 (3 é a de 2024/25), Botafogo-SP 3, Criciúma 3, Fortaleza 3, Náutico 3, América-MG 3, Anápolis 1 (2027), Maranhão 1 (2027), Operário-MT 1, Manaus 3, Brusque 1 (2025). O resto é desenho simples nas cores do clube, não réplica.
