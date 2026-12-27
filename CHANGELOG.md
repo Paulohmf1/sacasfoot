@@ -1,5 +1,5 @@
 # 2.0.16 — Sacasfoot: elencos do Brasileirão atualizados (Claude, 27/12/2026)
-- **Elencos de 23 clubes** das Séries A e B conferidos nos sites oficiais hoje: quem chegou, quem saiu, números e posições. Vale para carreiras novas; as salvas ficam como estão.
+- **Elencos de 22 clubes** das Séries A e B conferidos nos sites oficiais hoje: quem chegou, quem saiu, números e posições. Vale para carreiras novas; as salvas ficam como estão.
 - **129 jogadores a mais com foto oficial** e 46 fotos antigas refeitas com o mesmo fundo das novas.
 Testes: carreira aberta com os 40 clubes, save antigo, homônimos e todos os minigames abrindo sem erro.
 
