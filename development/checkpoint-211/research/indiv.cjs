@@ -1,0 +1,14 @@
+// indiv.cjs <jobs.json> <saida.jsonl>: página individual de cada jogador (link com o nome) → foto de destaque
+const {chromium}=require('/opt/npm-tools/node_modules/playwright'),fs=require('fs');const UA='Mozilla/5.0 (compatible; TaDeSacas/2.0; +https://github.com/Paulohmf1/sacasfoot)';
+const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ø/g,'o').replace(/ı/g,'i').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,' ').trim();
+(async()=>{const J=JSON.parse(fs.readFileSync(process.argv[2]));const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,proxy:{server:process.env.HTTPS_PROXY},args:['--no-sandbox','--disable-gpu']});
+const work=async()=>{let j;while(j=J.shift()){const p=await b.newPage({userAgent:UA,viewport:{width:1300,height:1600}});let n=0;try{const r=await p.goto(j.url,{waitUntil:'domcontentloaded',timeout:30000});await p.waitForTimeout(3500);await p.evaluate(async()=>{for(let i=0;i<10;i++){scrollBy(0,1500);await new Promise(r=>setTimeout(r,200))}}).catch(()=>{});
+ const L=await p.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>[a.href,a.textContent]));const T=[];
+ for(const [id,name] of j.players){const w=nz(name).split(' ');const h=L.filter(([u,t])=>{const q=' '+nz(decodeURIComponent(u.split('?')[0].split('/').filter(Boolean).pop()||''))+' ';return (q.includes(' '+w.at(-1)+' ')&&q.includes(' '+w[0]+' ')&&q.trim().split(' ').length<=w.length+2)&&!/news|nyhed|notic|interview|\d{4}\/\d\d/.test(u)});if(h.length)T.push([id,name,h[0][0]])}
+ console.log(j.lg,j.c,r&&r.status(),'links',T.length,'/',j.players.length,T[0]&&T[0][2]);let bad=0;
+ if(T.length>=8)for(const [id,name,u] of T){try{const r=await p.goto(u,{waitUntil:'domcontentloaded',timeout:25000});if(r.status()===403||r.status()===429){if(++bad>1)break;continue}await p.waitForTimeout(1600);const w=nz(name).split(' ').at(-1);
+  const o=await p.evaluate(()=>({og:document.querySelector('meta[property="og:image"]')?.content,h:document.querySelector('h1')?.innerText||document.title,im:[...document.images].map(i=>{const q=i.getBoundingClientRect();return [i.currentSrc||i.src,i.alt||'',q.width,q.height,q.top+scrollY,i.naturalWidth]}).filter(x=>x[2]>110&&x[3]>130&&x[4]<1100&&!x[0].startsWith('data:'))}));
+  o.im.sort((a,b)=>((nz(b[1]+' '+b[0].split('/').pop()).includes(w)?1e7:0)+b[2]*b[3])-((nz(a[1]+' '+a[0].split('/').pop()).includes(w)?1e7:0)+a[2]*a[3]));const s=o.im[0];
+  fs.appendFileSync(process.argv[3],JSON.stringify({lg:j.lg,c:j.c,id,name,u,og:o.og,img:s&&s[0],alt:s&&s[1],nomeNaImg:!!s&&nz(s[1]+' '+s[0]).includes(w)})+'\n');n++}catch(e){}await p.waitForTimeout(400)}
+ }catch(e){console.log(j.lg,j.c,'ERR',e.message.slice(0,60))}console.log('   ',j.c,n);await p.close()}};
+await Promise.all([1,2,3].map(work));await b.close()})();

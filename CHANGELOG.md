@@ -1,3 +1,9 @@
+# 2.0.13 — Sacasfoot: fotos oficiais em 37 ligas (Claude, 27/12/2026)
+- **9.798 jogadores de fora do Brasil com foto oficial atual**, com a camisa do clube (eram 4.753). Novas: segundas divisões de Inglaterra, Espanha, Itália, França, Holanda e Alemanha quase completas; Japão, Austrália, Suécia, Dinamarca, Arábia, África do Sul, Costa Rica, Índia, Venezuela, Bolívia, Rússia e segunda divisão dos EUA.
+- **Jogadores de mesmo nome** em clubes diferentes não trocam mais de foto; na dúvida aparece a silhueta.
+- Foto quebrada do Renan Lodi removida.
+Testes: homônimos, save antigo, carreira, liga do mundo e todos os minigames abrindo sem erro; varredura de rosto em 10.411 fotos.
+
 # 2.0.12 — Leilão online: leitura do rival antes do jogo (Claude, 27/12/2026)
 
 - Antes de cada jogo da sala, 10 s com a formação do rival e os ataques em que ele rende mais, para todos ajustarem a tática; contagem regressiva no pré-jogo e no intervalo.
