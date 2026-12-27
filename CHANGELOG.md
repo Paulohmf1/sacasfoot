@@ -1,3 +1,8 @@
+# 2.0.18 — Sacasfoot: camisas nas cores certas (Claude, 27/12/2026)
+- **Séries B, C e D:** quando a textura do uniforme não carregava, a camisa saía com cor sorteada (Floresta e Itabaiana de roxo, ABC sem listras). Agora cada clube aparece nas próprias cores, também sem internet.
+- **Fim da terceira camisa cinza.** Entraram as terceiras lançadas por Santa Cruz (preta e dourada), CRB (listrada), Ceará, Cuiabá, Botafogo-SP, Criciúma, Fortaleza, Náutico e América-MG; quem não lançou terceira ganhou uma nas cores do clube.
+Testes: 80 clubes brasileiros e 846 do mundo com três camisas, temporada inteira, save antigo e minigames abrindo sem erro.
+
 # 2.0.17 — Sacasfoot: divisões de 2027 (Claude, 27/12/2026)
 - **Acessos e rebaixamentos de 2026 aplicados** nas quatro divisões. Subiram para a A: Novorizontino, Juventude, Vila Nova e Fortaleza. Caíram para a B: Botafogo, Internacional, Remo e Chapecoense. Vale para carreiras novas; as salvas ficam como estão.
 - **Elencos reais de Maringá, Ferroviária, Santa Cruz e Inter de Limeira**, que subiram para a B; 22 jogadores da Ferroviária com foto oficial.

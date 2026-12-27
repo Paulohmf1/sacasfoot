@@ -1,3 +1,10 @@
+# 2.0.18 — camisas (Claude, 27/12/2026, publicado)
+- checkpoint-218/build.py: tabela F218 (clube → 3 camisas desenhadas) dentro do módulo KIT150. Só aparece quando a textura do Commons não chega ou não existe (terceiras sem arquivo). Substitui o mapa provisório da 2.0.17. third() deixou de gerar cinza.
+- Lançamentos conferidos na imprensa: Santa Cruz 1 e 3, CRB 3, Ceará 2 e 3 (3 é a de 2025/26), Cuiabá 1, 2 e 3 (3 é a de 2024/25), Botafogo-SP 3, Criciúma 3, Fortaleza 3, Náutico 3, América-MG 3, Anápolis 1 (2027), Maranhão 1 (2027), Operário-MT 1, Manaus 3, Brusque 1 (2025). O resto é desenho simples nas cores do clube, não réplica.
+- Texturas reais ainda fora do pacote: 131 arquivos (research/falta.py lista). O Commons responde 429 com espera de 600 s depois de 1 ou 2 arquivos; kd4.py respeita a espera. Com internet, o jogo de cada pessoa busca direto lá e mostra a textura real.
+- footballkitarchive.com responde 403 a robô: não insistir. mantosdofutebol.com.br descreve os lançamentos.
+- research/fbk.cjs desenha as camisas com o Commons bloqueado.
+
 # 2.0.17 — divisões brasileiras de 2027 (Claude, 27/12/2026, publicado)
 - checkpoint-217/build.py redistribui CURRENT_FOOTBALL26[0], [2] e o push das Séries C/D por nome. C = 4 rebaixados da B + 14 que ficaram + Uberlândia e ASA (finalistas da D); D = o resto + Confiança e Itabaiana. O motor supõe 20 clubes por divisão (FOOT16), por isso a C real de 24 não coube.
 - promovidos217.json: elencos dos 4 promovidos à B (research/elencos27.py; fontes: sites dos clubes, imprensa local, ESPN, Flashscore, até 27/12). Força estimada por mim. Ids 99001xx = sem cadastro ESPN confirmado. Santa Cruz ainda monta o time: Arilson, Pedro Favela, Willian Júnior, Silva, Andrey e Everaldo (2026) completam o elenco. Hélio Borges ficou no Novorizontino (negociação não oficializada).
