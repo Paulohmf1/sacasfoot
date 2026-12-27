@@ -40,6 +40,7 @@ for(let r=0;r<30&&D.S.phase==='cup';r++){D.round();clearInterval(D.timer);if(D.S
   if(R.live.games.some(g=>g.pk)&&!sawPK){await A.p.waitForTimeout(80);if(await A.p.evaluate(()=>!!document.querySelector('.pk110'))){sawPK=true;await A.p.screenshot({path:'/tmp/shot/leion_pk.png',fullPage:true})}}}
 }
 await A.p.waitForTimeout(500);await A.p.screenshot({path:'/tmp/shot/leion_end.png',fullPage:true});
+const awOn=await A.p.evaluate(()=>({a:document.querySelector('.aw2110')?.innerText||'',as:!!document.querySelector('.as110')}));if(D.S.phase==='done')assert.ok(/CRAQUE/.test(awOn.a),'prêmios online');
 const histOn=await A.p.evaluate(()=>{const H=JSON.parse(localStorage.getItem('sacas.leilao100.hist')||'[]');return H.filter(h=>h.on).length});
 const pk=D.S.rounds.some(r=>r.ko&&r.res&&r.res.some(x=>x[2]));
 console.log(JSON.stringify({histOn,sawPre,resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
