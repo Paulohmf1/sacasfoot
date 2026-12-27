@@ -1,10 +1,12 @@
 import json,re,unicodedata,sys
-d=json.load(open('/tmp/pos/wiki.json'))['backup']['data'];T,P=d['T'],d['P']
+import os
+H=os.path.dirname(os.path.abspath(__file__))
+d=json.load(open(H+'/wiki_posicoes.json'))['backup']['data'];T,P=d['T'],d['P']
 T2,P2={}, {}
 try:
-  e=json.load(open('/tmp/pos/wiki_en.json'));T2,P2=e['T'],e['P']
+  e=json.load(open(H+'/wiki_posicoes_en_brasil.json'));T2,P2=e['T'],e['P']
 except Exception:pass
-pool=json.load(open('/tmp/pos/pool.json'))
+pool=json.load(open(H+'/pool_leilao.json'))
 nz=lambda s:''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c)).lower()
 GRP={'GOL':'G','ZAG':'D','LD':'D','LE':'D','VOL':'M','MC':'M','MEI':'M','MD':'M','ME':'M','PD':'F','PE':'F','CA':'F'}
 RULES=[ # (regex, codes or generic marker)
@@ -58,6 +60,13 @@ for lg,v in pool.items():
       if t:codes+= [c for c in parse(PP.get(t[0]+':'+t[1],'')) if c not in codes]
     codes=[c for c in codes if c!='GOL']
     # prefer specific from any language; generic markers only if no specific in that group
+    # se a Wikipédia não tem nenhuma posição do setor do jogador (G/D/M/F do elenco), a página casada provavelmente é outra pessoa: descarta;
+    # e corta posições a dois setores de distância (zagueiro para quem é atacante e vice-versa)
+    O='DMF'
+    if x['g'] in O and codes:
+      gs=[(c[1] if c.startswith('*') else GRP.get(c)) for c in codes]
+      if x['g'] not in gs:codes=[]
+      else:codes=[c for c,g in zip(codes,gs) if g is None or abs(O.index(g)-O.index(x['g']))<2]
     r=resolve(codes,x.get('pos'),x['g'])
     if r:OUT[key]=r;stat['data']+=1
     else:stat['none']+=1

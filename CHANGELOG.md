@@ -1,3 +1,9 @@
+# 2.0.10 — Leilão: servidor ao vivo no ar, posições conferidas, quadro no celular (Claude, 27/12/2026)
+- Servidor de salas publicado com o campeonato do Leilão online ao vivo (quadro, tática, intervalo, pênaltis, espectador); a final do teste online130 no servidor real foi jogada ao vivo.
+- **Posições conferidas:** quando a página da Wikipédia casada não tem nenhuma posição do setor do jogador, ela é descartada (era outra pessoa), e posições a dois setores de distância são cortadas. Ex.: Pedro (Flamengo) aparecia como zagueiro e centroavante; agora só centroavante. 2.565 jogadores com posição de dado.
+- **Quadro no celular:** lances em cima e os dois times lado a lado; botão do 2º tempo acima da tática; táticas em duas colunas.
+Testes: lei205, leion207, lei110 e auditoria do Sacasfoot sem erros; telas do Leilão conferidas em 390 px.
+
 # 2.0.9 — Leilão online igual ao contra bots no campeonato (Claude, 27/12/2026)
 - **Rodada ao vivo para a sala toda:** o servidor joga minuto a minuto; cada um vê o quadro do próprio jogo (placar, tempo, táticas, escalações com gols, lances).
 - **Tática no online:** como ataca e como marca, na escalação e durante o jogo; intervalo de 12 s para todos ajustarem; bots respondem no intervalo. Mesma conta do jogo contra bots (posição natural, improviso, variante).
