@@ -4,7 +4,7 @@
 - Auditoria visual dos pacotes antigos: 23 fotos com camisa de outro clube removidas (9 em Portugal, 14 em Inglaterra/Itália/Alemanha). TheSportsDB fora dos grandes = camisa velha; preferir site do clube. Próximo: MLS (29 elencos em mlssoccer.com, dados via API).
 
 # 2.0.9 — Leilão online ao vivo (Claude, 27/12/2026)
-Cliente publicado (cupView usa ON.liveView() a partir de rounds[ri].live e das mensagens 'lv'; tática via {t:'tac'}; swap liberado no leilão). Servidor novo em hosting/salas/worker.js (sha ccd188ca…: rodada minuto a minuto a cada 350 ms, intervalo de 12 s, pênaltis cobrança a cobrança só no mata-mata, tática no cálculo, swap no leilão) **não publicado: o modo automático barrou; aguarda aprovação do Paulo**. Sem ele o site roda no modo antigo (rodada a cada 7 s). Testes: checkpoint-160/tests/leion207.cjs e hosting/salas/tests/sim.mjs.
+Cliente publicado (cupView usa ON.liveView() a partir de rounds[ri].live e das mensagens 'lv'; tática via {t:'tac'}; swap liberado no leilão). Servidor novo em hosting/salas/worker.js (sha ccd188ca…: rodada minuto a minuto a cada 350 ms, intervalo de 12 s, pênaltis cobrança a cobrança só no mata-mata, tática no cálculo, swap no leilão) publicado em 27/12 (Paulo: "Pode continuar trabalhando, sem depender agora do meu confirmar"); online130 no servidor real jogou a final ao vivo; Rastro e Placar online OK. Testes: checkpoint-160/tests/leion207.cjs e hosting/salas/tests/sim.mjs.
 
 # 2.0.8 — CS: fotos e escudos (Claude, 26/12/2026, publicado)
 - development/checkpoint-208: cs208.json (13 fotos + 2 escudos, juntados ao CSIMG170), build.py (gera app.html e cs.html), research/ (Liquipedia: API 1 pedido/32 s; imagens, 35–75 s entre cada).
