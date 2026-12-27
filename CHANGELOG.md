@@ -1,3 +1,13 @@
+# 2.0.17 — Sacasfoot: divisões de 2027 (Claude, 27/12/2026)
+- **Acessos e rebaixamentos de 2026 aplicados** nas quatro divisões. Subiram para a A: Novorizontino, Juventude, Vila Nova e Fortaleza. Caíram para a B: Botafogo, Internacional, Remo e Chapecoense. Vale para carreiras novas; as salvas ficam como estão.
+- **Elencos reais de Maringá, Ferroviária, Santa Cruz e Inter de Limeira**, que subiram para a B; 22 jogadores da Ferroviária com foto oficial.
+- **Libertadores e Sul-Americana da primeira temporada** com os classificados de verdade.
+- Técnicos novos: Paulo Pezzolano (Botafogo), Juan Pablo Vojvoda (Fortaleza), Fábio Matias (Sport) e Luizinho Lopes (CRB).
+- Na escolha do clube, a colocação mostra em qual série foi a campanha de 2026. Escudos de Ypiranga-RS e Nacional-AM entraram e o do Maringá deixou de sumir no fundo branco.
+- **Backup:** arquivos com carreira nas Séries C e D ou em ligas do mundo eram recusados ao importar. Corrigido.
+- A Série C real terá 24 clubes em 2027; no jogo continuam 20.
+Testes: carreira aberta com os 80 clubes, cinco temporadas inteiras com virada de ano, save antigo, homônimos, Leilão e todos os minigames abrindo sem erro.
+
 # 2.0.16 — Sacasfoot: elencos do Brasileirão atualizados (Claude, 27/12/2026)
 - **Elencos de 22 clubes** das Séries A e B conferidos nos sites oficiais hoje: quem chegou, quem saiu, números e posições. Vale para carreiras novas; as salvas ficam como estão.
 - **129 jogadores a mais com foto oficial** e 46 fotos antigas refeitas com o mesmo fundo das novas.

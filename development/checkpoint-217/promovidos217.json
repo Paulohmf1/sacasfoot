@@ -1,0 +1,919 @@
+{
+"Maringá": [
+{
+"id": "207008",
+"name": "Guilherme Neto",
+"r": 0,
+"num": 25,
+"age": 31,
+"sk": 66,
+"pos": "GOL"
+},
+{
+"id": "420048",
+"name": "Romário",
+"r": 0,
+"num": 12,
+"age": 26,
+"sk": 60,
+"pos": "GOL"
+},
+{
+"id": "420042",
+"name": "Mateus Henrique",
+"r": 0,
+"num": 1,
+"age": 21,
+"sk": 57,
+"pos": "GOL"
+},
+{
+"id": "307528",
+"name": "Ronald Carvalho",
+"r": 1,
+"num": 3,
+"age": 26,
+"sk": 66,
+"pos": "ZAG"
+},
+{
+"id": "314519",
+"name": "Thiago Rosa",
+"r": 1,
+"num": 6,
+"age": 24,
+"sk": 65,
+"pos": "LE"
+},
+{
+"id": "307669",
+"name": "Jhow Alexsander",
+"r": 1,
+"num": 18,
+"age": 23,
+"sk": 65,
+"pos": "LD"
+},
+{
+"id": "217152",
+"name": "Jesiel",
+"r": 1,
+"num": 44,
+"age": 32,
+"sk": 63,
+"pos": "ZAG"
+},
+{
+"id": "419996",
+"name": "Felipe Cardoso",
+"r": 1,
+"num": 14,
+"age": 22,
+"sk": 62,
+"pos": "ZAG"
+},
+{
+"id": "420031",
+"name": "Keven",
+"r": 1,
+"num": 13,
+"age": 24,
+"sk": 61,
+"pos": "LD"
+},
+{
+"id": "3096960",
+"name": "Gabriel Travassos",
+"r": 1,
+"num": 2,
+"age": 25,
+"sk": 60,
+"pos": "ZAG"
+},
+{
+"id": "340894",
+"name": "Paulinho",
+"r": 2,
+"num": 23,
+"age": 28,
+"sk": 66,
+"pos": "VOL"
+},
+{
+"id": "357959",
+"name": "Adeílson Maranhão",
+"r": 2,
+"num": 8,
+"age": 28,
+"sk": 66,
+"pos": "VOL"
+},
+{
+"id": "315764",
+"name": "Ronald Camarão",
+"r": 2,
+"num": 21,
+"age": 26,
+"sk": 65,
+"pos": "MEI"
+},
+{
+"id": "361920",
+"name": "Iago Santana",
+"r": 2,
+"num": 17,
+"age": 27,
+"sk": 64,
+"pos": "VOL"
+},
+{
+"id": "314605",
+"name": "Kelvi",
+"r": 2,
+"num": 5,
+"age": 24,
+"sk": 63,
+"pos": "VOL"
+},
+{
+"id": "380445",
+"name": "Bruno Cheron",
+"r": 2,
+"num": 20,
+"age": 22,
+"sk": 61,
+"pos": "MEI"
+},
+{
+"id": "384190",
+"name": "Raí Natalino",
+"r": 2,
+"num": 29,
+"age": 22,
+"sk": 60,
+"pos": "MEI"
+},
+{
+"id": "370684",
+"name": "Negueba",
+"r": 3,
+"num": 7,
+"age": 26,
+"sk": 68,
+"pos": "PON"
+},
+{
+"id": "285369",
+"name": "Giovane Gomez",
+"r": 3,
+"num": 9,
+"age": 31,
+"sk": 65,
+"pos": "CA"
+},
+{
+"id": "303068",
+"name": "Júlio Rodrigues",
+"r": 3,
+"num": 19,
+"age": 25,
+"sk": 65,
+"pos": "CA"
+},
+{
+"id": "315301",
+"name": "Guilherme Pira",
+"r": 3,
+"num": 10,
+"age": 26,
+"sk": 64,
+"pos": "PON"
+},
+{
+"id": "357173",
+"name": "Pedrinho",
+"r": 3,
+"num": 4,
+"age": 23,
+"sk": 60,
+"pos": "PON"
+},
+{
+"id": "383002",
+"name": "Rian Patric",
+"r": 3,
+"num": 37,
+"age": 20,
+"sk": 58,
+"pos": "PON"
+}
+],
+"Ferroviária": [
+{
+"id": "319683",
+"name": "Thiago Coelho",
+"r": 0,
+"num": 1,
+"age": 31,
+"sk": 66,
+"pos": "GOL"
+},
+{
+"id": "9900101",
+"name": "Dênis Júnior",
+"r": 0,
+"num": 31,
+"age": 28,
+"sk": 65,
+"pos": "GOL"
+},
+{
+"id": "385252",
+"name": "Gustavo Jundi",
+"r": 0,
+"num": 34,
+"age": 22,
+"sk": 58,
+"pos": "GOL"
+},
+{
+"id": "9900102",
+"name": "Felipe Rodrigues",
+"r": 1,
+"num": 22,
+"age": 31,
+"sk": 65,
+"pos": "LD"
+},
+{
+"id": "334384",
+"name": "Zé Vitor",
+"r": 1,
+"num": 40,
+"age": 24,
+"sk": 65,
+"pos": "ZAG"
+},
+{
+"id": "299966",
+"name": "Igor Morais",
+"r": 1,
+"num": 4,
+"age": 28,
+"sk": 65,
+"pos": "ZAG"
+},
+{
+"id": "9900103",
+"name": "Eduardo Oliveira",
+"r": 1,
+"num": 29,
+"age": 19,
+"sk": 63,
+"pos": "LE"
+},
+{
+"id": "9900104",
+"name": "Lucas Rodrigues",
+"r": 1,
+"num": 2,
+"age": 27,
+"sk": 63,
+"pos": "LD"
+},
+{
+"id": "9900105",
+"name": "Carlão",
+"r": 1,
+"num": 44,
+"age": 26,
+"sk": 62,
+"pos": "ZAG"
+},
+{
+"id": "9900106",
+"name": "Erik Nascimento",
+"r": 1,
+"num": 3,
+"age": 21,
+"sk": 61,
+"pos": "ZAG"
+},
+{
+"id": "9900107",
+"name": "Ticianelli",
+"r": 1,
+"num": 37,
+"age": 19,
+"sk": 58,
+"pos": "ZAG"
+},
+{
+"id": "9900109",
+"name": "Albano",
+"r": 2,
+"num": 10,
+"age": 29,
+"sk": 66,
+"pos": "MEI"
+},
+{
+"id": "9900108",
+"name": "Ricardinho",
+"r": 2,
+"num": 5,
+"age": 37,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "400926",
+"name": "Alencar",
+"r": 2,
+"num": 8,
+"age": 24,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "252833",
+"name": "Jaderson",
+"r": 2,
+"num": 6,
+"age": 26,
+"sk": 65,
+"pos": "MEI"
+},
+{
+"id": "319653",
+"name": "Bernardo",
+"r": 2,
+"num": 9,
+"age": 24,
+"sk": 64,
+"pos": "MEI"
+},
+{
+"id": "155478",
+"name": "Igor Henrique",
+"r": 2,
+"num": 27,
+"age": 35,
+"sk": 62,
+"pos": "VOL"
+},
+{
+"id": "359190",
+"name": "Alan Stence",
+"r": 2,
+"num": 21,
+"age": 24,
+"sk": 61,
+"pos": "MEI"
+},
+{
+"id": "407779",
+"name": "Raoni",
+"r": 2,
+"num": 30,
+"age": 21,
+"sk": 61,
+"pos": "VOL"
+},
+{
+"id": "410311",
+"name": "Jhonatan Garcia",
+"r": 2,
+"num": 14,
+"age": 22,
+"sk": 60,
+"pos": "MEI"
+},
+{
+"id": "9900110",
+"name": "Schilling",
+"r": 2,
+"num": 23,
+"age": 21,
+"sk": 60,
+"pos": "VOL"
+},
+{
+"id": "357963",
+"name": "Vitor Barreto",
+"r": 3,
+"num": 11,
+"age": 26,
+"sk": 67,
+"pos": "PON"
+},
+{
+"id": "9900008",
+"name": "Pedro Vitor",
+"r": 3,
+"num": 12,
+"age": 28,
+"sk": 65,
+"pos": "PON"
+},
+{
+"id": "9900111",
+"name": "Juninho",
+"r": 3,
+"num": 77,
+"age": 31,
+"sk": 64,
+"pos": "PON"
+},
+{
+"id": "9900112",
+"name": "Maranhão",
+"r": 3,
+"num": 99,
+"age": 30,
+"sk": 64,
+"pos": "CA"
+},
+{
+"id": "333866",
+"name": "Denilson Chaves",
+"r": 3,
+"num": 28,
+"age": 23,
+"sk": 63,
+"pos": "CA"
+},
+{
+"id": "368308",
+"name": "Fau",
+"r": 3,
+"num": 7,
+"age": 22,
+"sk": 63,
+"pos": "PON"
+},
+{
+"id": "9900113",
+"name": "Thiago",
+"r": 3,
+"num": 19,
+"age": 21,
+"sk": 61,
+"pos": "CA"
+},
+{
+"id": "379251",
+"name": "Pedro Estevam",
+"r": 3,
+"num": 33,
+"age": 21,
+"sk": 60,
+"pos": "CA"
+}
+],
+"Santa Cruz": [
+{
+"id": "9900114",
+"name": "Matheus Albino",
+"r": 0,
+"num": 1,
+"age": 31,
+"sk": 67,
+"pos": "GOL"
+},
+{
+"id": "9900115",
+"name": "Gabriel Mesquita",
+"r": 0,
+"num": 3,
+"age": 28,
+"sk": 66,
+"pos": "GOL"
+},
+{
+"id": "9900116",
+"name": "Gabriel Souza",
+"r": 0,
+"num": 25,
+"age": 22,
+"sk": 59,
+"pos": "GOL"
+},
+{
+"id": "9900117",
+"name": "Ricardo Graça",
+"r": 1,
+"num": 6,
+"age": 29,
+"sk": 68,
+"pos": "ZAG"
+},
+{
+"id": "9900118",
+"name": "Igor Inocêncio",
+"r": 1,
+"num": 7,
+"age": 28,
+"sk": 66,
+"pos": "LD"
+},
+{
+"id": "191148",
+"name": "Guilherme Sityá",
+"r": 1,
+"num": 9,
+"age": 36,
+"sk": 66,
+"pos": "LE"
+},
+{
+"id": "9900119",
+"name": "Sávio",
+"r": 1,
+"num": 10,
+"age": 31,
+"sk": 65,
+"pos": "LE"
+},
+{
+"id": "187381",
+"name": "Ricardo Silva",
+"r": 1,
+"num": 11,
+"age": 34,
+"sk": 65,
+"pos": "ZAG"
+},
+{
+"id": "186890",
+"name": "William Alves",
+"r": 1,
+"num": 4,
+"age": 39,
+"sk": 63,
+"pos": "ZAG"
+},
+{
+"id": "238846",
+"name": "Thiago Ennes",
+"r": 1,
+"num": 2,
+"age": 30,
+"sk": 63,
+"pos": "LD"
+},
+{
+"id": "379739",
+"name": "Kauan Lindes",
+"r": 2,
+"num": 12,
+"age": 23,
+"sk": 66,
+"pos": "MEI"
+},
+{
+"id": "9900120",
+"name": "Fernandinho",
+"r": 2,
+"num": 13,
+"age": 23,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "357912",
+"name": "Pedro Favela",
+"r": 2,
+"num": 5,
+"age": 27,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "314637",
+"name": "Willian Júnior",
+"r": 2,
+"num": 18,
+"age": 28,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "107237",
+"name": "Arilson",
+"r": 2,
+"num": 8,
+"age": 33,
+"sk": 64,
+"pos": "MEI"
+},
+{
+"id": "9900121",
+"name": "Silva",
+"r": 2,
+"num": 26,
+"age": 31,
+"sk": 63,
+"pos": "VOL"
+},
+{
+"id": "9900122",
+"name": "Andrey",
+"r": 2,
+"num": 15,
+"age": 28,
+"sk": 62,
+"pos": "VOL"
+},
+{
+"id": "131075",
+"name": "Anselmo Ramon",
+"r": 3,
+"num": 14,
+"age": 38,
+"sk": 67,
+"pos": "CA"
+},
+{
+"id": "230239",
+"name": "André Bava",
+"r": 3,
+"num": 16,
+"age": 29,
+"sk": 66,
+"pos": "PON"
+},
+{
+"id": "9900123",
+"name": "Renato",
+"r": 3,
+"num": 19,
+"age": 36,
+"sk": 64,
+"pos": "CA"
+},
+{
+"id": "9900124",
+"name": "Everaldo",
+"r": 3,
+"num": 37,
+"age": 32,
+"sk": 64,
+"pos": "PON"
+},
+{
+"id": "9900125",
+"name": "Vini Hora",
+"r": 3,
+"num": 33,
+"age": 21,
+"sk": 59,
+"pos": "PON"
+}
+],
+"Inter de Limeira": [
+{
+"id": "119069",
+"name": "João Carlos",
+"r": 0,
+"num": 1,
+"age": 38,
+"sk": 66,
+"pos": "GOL"
+},
+{
+"id": "240556",
+"name": "Alisson",
+"r": 0,
+"num": 3,
+"age": 31,
+"sk": 66,
+"pos": "GOL"
+},
+{
+"id": "9900126",
+"name": "Luiz Fabiano",
+"r": 0,
+"num": 5,
+"age": 21,
+"sk": 57,
+"pos": "GOL"
+},
+{
+"id": "333813",
+"name": "Wallison",
+"r": 1,
+"num": 6,
+"age": 25,
+"sk": 66,
+"pos": "LD"
+},
+{
+"id": "143962",
+"name": "Luciano Castan",
+"r": 1,
+"num": 7,
+"age": 37,
+"sk": 66,
+"pos": "ZAG"
+},
+{
+"id": "9900127",
+"name": "Lucas Santos",
+"r": 1,
+"num": 4,
+"age": 33,
+"sk": 65,
+"pos": "ZAG"
+},
+{
+"id": "251867",
+"name": "Yan Silva",
+"r": 1,
+"num": 2,
+"age": 30,
+"sk": 65,
+"pos": "LD"
+},
+{
+"id": "186950",
+"name": "Danilo Barcelos",
+"r": 1,
+"num": 8,
+"age": 35,
+"sk": 64,
+"pos": "LE"
+},
+{
+"id": "379406",
+"name": "Gui Mariano",
+"r": 1,
+"num": 10,
+"age": 27,
+"sk": 64,
+"pos": "ZAG"
+},
+{
+"id": "9900128",
+"name": "Robson",
+"r": 1,
+"num": 30,
+"age": 33,
+"sk": 62,
+"pos": "ZAG"
+},
+{
+"id": "9900129",
+"name": "Heitor Roca",
+"r": 1,
+"num": 29,
+"age": 28,
+"sk": 62,
+"pos": "LE"
+},
+{
+"id": "384006",
+"name": "Nassom",
+"r": 1,
+"num": 14,
+"age": 23,
+"sk": 60,
+"pos": "LE"
+},
+{
+"id": "379407",
+"name": "Lucas Buchecha",
+"r": 2,
+"num": 25,
+"age": 26,
+"sk": 65,
+"pos": "VOL"
+},
+{
+"id": "269877",
+"name": "Isaque",
+"r": 2,
+"num": 11,
+"age": 29,
+"sk": 65,
+"pos": "MEI"
+},
+{
+"id": "201106",
+"name": "Willian Farias",
+"r": 2,
+"num": 12,
+"age": 37,
+"sk": 64,
+"pos": "VOL"
+},
+{
+"id": "9900130",
+"name": "Marthã",
+"r": 2,
+"num": 13,
+"age": 29,
+"sk": 64,
+"pos": "VOL"
+},
+{
+"id": "9900131",
+"name": "Marco Antônio",
+"r": 2,
+"num": 26,
+"age": 29,
+"sk": 64,
+"pos": "MEI"
+},
+{
+"id": "295055",
+"name": "Kauã Jesus",
+"r": 2,
+"num": 15,
+"age": 23,
+"sk": 63,
+"pos": "MEI"
+},
+{
+"id": "206113",
+"name": "Gabriel Dias",
+"r": 2,
+"num": 21,
+"age": 32,
+"sk": 63,
+"pos": "MEI"
+},
+{
+"id": "9900132",
+"name": "Gregory",
+"r": 2,
+"num": 16,
+"age": 24,
+"sk": 60,
+"pos": "VOL"
+},
+{
+"id": "9900133",
+"name": "Getúlio",
+"r": 3,
+"num": 99,
+"age": 29,
+"sk": 66,
+"pos": "CA"
+},
+{
+"id": "304653",
+"name": "Vitor Leque",
+"r": 3,
+"num": 19,
+"age": 25,
+"sk": 65,
+"pos": "PON"
+},
+{
+"id": "198107",
+"name": "Miguel Bianconi",
+"r": 3,
+"num": 9,
+"age": 34,
+"sk": 64,
+"pos": "CA"
+},
+{
+"id": "312776",
+"name": "Gabriel Santiago",
+"r": 3,
+"num": 27,
+"age": 26,
+"sk": 63,
+"pos": "PON"
+},
+{
+"id": "9900134",
+"name": "Robinho",
+"r": 3,
+"num": 17,
+"age": 31,
+"sk": 62,
+"pos": "PON"
+},
+{
+"id": "421387",
+"name": "Enzo Munerato",
+"r": 3,
+"num": 18,
+"age": 21,
+"sk": 60,
+"pos": "CA"
+},
+{
+"id": "9900135",
+"name": "Thales",
+"r": 3,
+"num": 20,
+"age": 20,
+"sk": 58,
+"pos": "CA"
+}
+]
+}

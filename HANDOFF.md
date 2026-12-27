@@ -1,3 +1,14 @@
+# 2.0.17 — divisões brasileiras de 2027 (Claude, 27/12/2026, publicado)
+- checkpoint-217/build.py redistribui CURRENT_FOOTBALL26[0], [2] e o push das Séries C/D por nome. C = 4 rebaixados da B + 14 que ficaram + Uberlândia e ASA (finalistas da D); D = o resto + Confiança e Itabaiana. O motor supõe 20 clubes por divisão (FOOT16), por isso a C real de 24 não coube.
+- promovidos217.json: elencos dos 4 promovidos à B (research/elencos27.py; fontes: sites dos clubes, imprensa local, ESPN, Flashscore, até 27/12). Força estimada por mim. Ids 99001xx = sem cadastro ESPN confirmado. Santa Cruz ainda monta o time: Arilson, Pedro Favela, Willian Júnior, Silva, Andrey e Everaldo (2026) completam o elenco. Hélio Borges ficou no Novorizontino (negociação não oficializada).
+- Quem foi para um promovido saiu do clube antigo e perdeu a foto com a camisa velha (Alisson, Castan, João Carlos, Wallison, Danilo Barcelos, Pedro Vitor).
+- Séries C e D geradas ganharam skills30: antes a força seguia a ordem alfabética (Amazonas 70, acima de meia Série B). Agora C 64→60 pela campanha de 2026 e D 60→52. gerados34.json = forças antigas usadas na conta.
+- cont27(): na temporada 1 usa os 8 da Libertadores (inclui Athletico-PR e Santos, que na vida real jogam a fase preliminar) e os 6 da Sul-Americana.
+- validSaveValue7 (só na importação de backup): aceitava divisão 0–2 e caixa ≥ 0 dos clubes do computador; agora qualquer divisão e caixa negativo.
+- Para o outro chat: poolBra() do Leilão lê CURRENT_FOOTBALL26[0], então "Brasileirão Série A" lá também passou a ter os 20 clubes de 2027. lei205 passou.
+- Fotos oficiais da Ferroviária: ferroviariasaf.com/list/ferroviaria-pro/ (primeira imagem da página de cada jogador). Santa Cruz pede login de torcedor; Maringá e Inter sem página legível.
+- Testes: research/el217.cjs (80 clubes), research/temporada217.cjs (temporada inteira em A, B, B, C, D).
+
 # 2.0.16 — elencos das Séries A e B conferidos nos sites oficiais (Claude, 27/12/2026, publicado)
 - checkpoint-216/elencos216.json substitui players/espnIds/ages/nums/skills30 das divisões 0 e 2 de CURRENT_FOOTBALL26. 22 clubes seguem a lista oficial do dia (f27.txt mostra quem entrou e saiu de cada um). Os outros 18 ficaram como estavam, só sem quem aparece na lista nova de outro clube.
 - Receita: rendb.cjs guarda as páginas → oficial.py extrai nome, número, posição e foto → casa27.py casa com o elenco 2026 da ESPN → casa27b.py/monta27.py (busca da ESPN e casos conferidos à mão) → final27.py monta (mínimo 3/8/7/5 por setor, completando com quem já estava; máximo 4/10/10/8) → fotos27.py + cg.py.
