@@ -1,7 +1,7 @@
 {
- "version": "2.0.9",
+ "version": "2.0.10",
  "file": "game.html",
- "sha256": "6aae5a00d3ffc60f33e1003ec7bc8c32166b2f30194a71ee25b58991fe0c8519",
- "size": 14757930,
- "notes": "2.0.9: Leilão online com rodada ao vivo, tática, intervalo, pênaltis e espectador."
+ "sha256": "c72b1607280f8c58997602f6a95a00edb244d9c8f62b47f6e55f3d87118913a8",
+ "size": 14753768,
+ "notes": "2.0.10: Leilão online ao vivo no ar, posições conferidas e quadro do jogo no celular."
 }
