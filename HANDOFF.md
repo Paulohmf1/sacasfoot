@@ -1,3 +1,7 @@
+# 2.0.21 — Placar e Leilão (Claude, 27/12/2026)
+Dados do Placar: o build da checkpoint-160 agora substitui PP90.wc pelo modules/wc089.json (6º campo = posições; '~' no começo = genérico) e aplica checkpoint-220/modules/clpos220.json (pos e g, alinhados à lista de jogadores do app, nomes preservados) sobre PP90.cl. Pesquisa e scripts em checkpoint-220/research (build_pos_copas.py, build_clpos.py, posmap220.py). O CSS do Placar passa pelo transform do tema (marcador /*t220*/). Servidor f6b56d4d: GET/POST /ranking?dia= (objeto Sala 'rank:DIA', 4 dias, 1 resultado por pid). Leilão: pstats()/awards() em leilao110.js; resultados guardam [time,nome] dos gols no 4º campo.
+Para o outro chat: nada do Sacasfoot/CS mudou.
+
 # 2.0.20 — fotos de Santa Cruz, Ferroviária, Maringá e Inter de Limeira (Claude, 27/12/2026, publicado)
 - checkpoint-219 (build montado sobre a 2.0.19 do outro chat): photos219.json, fontes.json. Santa Cruz: capa das notícias em santacruzpe.com.br/noticias. Ferroviária: API do WordPress em ferroviariasaf.com. Maringá e Inter: maringapost.com.br, omaringa.com.br, futebolinterior.com.br e rapidonoar.com.br (wp-json, busca por nome; col.py e col2.py).
 - Descartadas: perfil, grito, mão no rosto, camisa do clube anterior, camisa de 2024 (Gui Mariano), rosto escuro (Jaderson). maringafc.com está com certificado vencido; sites da Inter não abrem.

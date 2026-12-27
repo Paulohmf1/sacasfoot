@@ -1,3 +1,12 @@
+# 2.0.21 — Placar com posições da época, tela da campanha e ranking; Leilão com artilharia e notas (Claude, 27/12/2026)
+
+- Placar Perfeito, posições: cada jogador mostra na lista todas as posições em que joga (LD, ZAG, LE, VOL, MC, MEI, MD, ME, PD, CA, PE). Nas Copas de 1970 a 2022 vale a posição em que ele atuou naquela Copa (Fjelstul World Cup Database, CC BY-SA 4.0), então o Messi de 2010 é meia/centroavante e o de 2022 centroavante/ponta direita. Sem dado da Copa, usa a posição da carreira na caixa de informações da Wikipédia (en) e, se faltar, a da Wikidata, só dentro do setor da Copa. Se nenhuma fonte detalha, o jogador aparece como "genérico" e pode jogar no setor inteiro. Clubes: posição da carreira (Wikipédia/Wikidata), sem fonte por temporada.
+- Placar, quadro: toque numa vaga vazia para filtrar a lista; vagas verdes para o jogador escolhido e laranjas quando quem está lá pode ir para outra vaga livre; toque num escalado e depois numa vaga amarela para mudar de posição; aviso quando a vaga não serve.
+- Placar, campanha: jogos em cartões com faixa colorida, painel ao lado com V-E-D, bolinhas dos jogos, velocidade e grupo. A velocidade agora muda de verdade (antes a tela era refeita a cada lance e o clique se perdia) e o ritmo ficou mais lento (Normal ≈ 5 s por jogo).
+- Placar, ranking do desafio do dia: o resultado entra num ranking de hoje no servidor, com apelido e sem login (servidor f6b56d4d).
+- Leilão: gols, assistências e notas de cada jogador; no fim, artilheiro, garçom, craque do campeonato, melhor goleiro e a tabela do seu time; artilharia ao lado da tabela durante o campeonato; online, todos veem os mesmos números.
+- Tema claro: painéis do Placar (desafio do dia, online, lista, quadro, campanha, tabelas) e campos de texto dos minigames legíveis.
+
 # 2.0.20 — Sacasfoot: fotos dos clubes que subiram para a B (Claude, 27/12/2026)
 - **22 fotos novas**, com a camisa do clube: 11 do Santa Cruz, 5 da Ferroviária, 3 do Maringá e 3 da Inter de Limeira.
 - **Dois reforços de dezembro:** Renan Henrique no Santa Cruz e Lucas Lovat, que trocou o CRB pela Ferroviária (carreiras novas).

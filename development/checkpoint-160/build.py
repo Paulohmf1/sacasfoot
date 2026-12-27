@@ -37,6 +37,25 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
     if k<0:s=s.replace('</body>',new+'</body>');return
     a0=s.rfind('<style>',0,k);b0=s.index('</script>',k)+9;s=s[:a0]+new+s[b0:]
   block('home160',(d/'modules/home160.css').read_text(),(d/'modules/home160.js').read_text())
+  # 2.0.20: dados do Placar (posições por Copa e dos clubes) entram no lugar dos que estão no app
+  import json as _j
+  _i=s.index('const PP90={wc:')+len('const PP90={wc:');_d=_j.JSONDecoder();_wc,_e=_d.raw_decode(s,_i)
+  s=s[:_i]+_j.dumps(_j.load(open(R/'checkpoint-090/modules/wc089.json')),ensure_ascii=False,separators=(',',':'))+s[_e:]
+  _i=s.index(',cl:',s.index('const PP90={wc:'))+4;_cl,_e=_d.raw_decode(s,_i)
+  _cp=R/'checkpoint-220/modules/clpos220.json'
+  if _cp.exists():
+    _P=_j.load(open(_cp));assert len(_P['pos'])==len(_cl['players'])
+    for _k,_x in enumerate(_P['pos']):
+      if _x:_cl['players'][_k][2]=_x
+    for _k,_x in enumerate(_P.get('g',[])):
+      if _x:_cl['players'][_k][1]=_x
+    _cl['src']=_cl['src'].split(' · posições')[0]+' · posições: '+_P['src']
+    s=s[:_i]+_j.dumps(_cl,ensure_ascii=False,separators=(',',':'))+s[_e:]
+  # 2.0.20: CSS do Placar com cores em variáveis (tema claro legível); só uma vez
+  _i=s.index('.g089{max-width:1280px');_k=s.index('</style>',_i);_c=s[_i:_k]
+  if not s[_i-9:_i]=='/*t220*/ ':
+    for _a,_b in [('#1a1a1d','#1a1a1c'),('#1c1c20','#1c1c1f'),('#222225','#222226'),('#3a3217','#3a3215')]:_c=_c.replace(_a,_b)
+    s=s[:_i]+'/*t220*/ '+transform(_c)+s[_k:]
   S2=R/'checkpoint-214/modules'
   block('site214',(S2/'site214.css').read_text(),(S2/'site214.js').read_text())
   block('pon170',transform((d/'modules/pon170.css').read_text()),(d/'modules/pon170.js').read_text())

@@ -14,6 +14,11 @@ export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('
  if(u.pathname==='/salas'&&req.method==='POST'){if(limited(req.headers.get('CF-Connecting-IP')||'?'))return J({error:'muitas salas criadas; espere alguns minutos'},429,o);
   let b={};try{b=await req.json()}catch{}if(!GAMES[b.jogo])return J({error:'jogo desconhecido'},400,o);
   for(let i=0;i<5;i++){const code=mkCode(),st=env.SALAS.get(env.SALAS.idFromName(code));const r=await st.criar(b.jogo,code);if(r.ok)return J({code},200,o)}return J({error:'tente de novo'},503,o)}
+ /* 2.0.20 — ranking do desafio do dia do Placar Perfeito: um objeto por dia (rank:AAAA-MM-DD), apelido sem login */
+ if(u.pathname==='/ranking'){const dia=(u.searchParams.get('dia')||'').slice(0,10),hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10),ontem=new Date(Date.now()-27*3600e3).toISOString().slice(0,10);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(dia))return J({error:'dia inválido'},400,o);const st=env.SALAS.get(env.SALAS.idFromName('rank:'+dia));
+  if(req.method==='GET')return J(await st.rankGet(u.searchParams.get('pid')||''),200,o);
+  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'o desafio desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}return J(await st.rankPut(b),200,o)}}
  const m=u.pathname.match(/^\/salas\/([A-Z0-9]{6})\/(ws|info)$/);if(m){const st=env.SALAS.get(env.SALAS.idFromName(m[1]));
   if(m[2]==='info')return J(await st.info(),200,o);
   if(req.headers.get('Upgrade')!=='websocket')return J({error:'precisa de websocket'},426,o);return st.fetch(req)}
@@ -32,6 +37,15 @@ const MX={lat:{alta:1,media:1.04,baixa:1.18},meio:{alta:.82,media:1.12,baixa:.9}
 export class Sala extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.socks=new Map();this.S=null;this.timer=null;this.ready=ctx.blockConcurrencyWhile(async()=>{this.S=await ctx.storage.get('S')||null})}
  async criar(jogo,code){await this.ready;if(this.S)return {ok:false};this.S={jogo,code,created:Date.now(),phase:'lobby',host:null,people:[],cfg:jogo==='rastro'?{lvl:'facil'}:jogo==='placar'?{ck:'bra',mode:'classic',diff:'normal'}:{league:'bra',size:5,format:'ambos',bots:5,market:'sim',overall:'show'},parts:[],v:0};await this.save();await this.ctx.storage.setAlarm(Date.now()+6*3600e3);return {ok:true}}
+ async rankPut(b){await this.ready;const R=(await this.ctx.storage.get('R'))||[];const pid=String(b.pid||'').slice(0,40);if(!/^[a-z0-9-]{8,40}$/i.test(pid))return {error:'pid inválido'};
+  const n=x=>Math.max(0,Math.min(99,x|0)),nome=String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';
+  if(R.some(x=>x.pid===pid))return {error:'você já mandou o resultado de hoje',...this.rankView(R,pid)};
+  const w=n(b.w),d=n(b.d),l=n(b.l);if(w+d+l>8||w+d+l<3)return {error:'resultado inválido'};
+  R.push({pid,nome,w,d,l,gf:Math.min(99,Math.max(0,b.gf|0)),ga:Math.min(99,Math.max(0,b.ga|0)),champ:!!b.champ&&w+d>=5,perfect:!!b.perfect&&w===8,ovr:n(b.ovr),t:Date.now()});
+  if(R.length>3000)R.length=3000;await this.ctx.storage.put('R',R);if(!(await this.ctx.storage.getAlarm()))await this.ctx.storage.setAlarm(Date.now()+4*86400e3);return {ok:true,...this.rankView(R,pid)}}
+ async rankGet(pid){await this.ready;return this.rankView((await this.ctx.storage.get('R'))||[],String(pid).slice(0,40))}
+ rankView(R,pid){const L=R.slice().sort((a,b)=>(b.perfect-a.perfect)||(b.champ-a.champ)||(b.w-a.w)||(a.l-b.l)||((b.gf-b.ga)-(a.gf-a.ga))||(b.gf-a.gf)||(a.t-b.t));const me=L.findIndex(x=>x.pid===pid);
+  const row=(x,i)=>({pos:i+1,nome:x.nome,w:x.w,d:x.d,l:x.l,gf:x.gf,ga:x.ga,champ:x.champ,perfect:x.perfect,me:x.pid===pid});return {total:L.length,top:L.slice(0,20).map(row),eu:me>=0?row(L[me],me):null}}
  async info(){await this.ready;const S=this.S;if(!S)return {exists:false};return {exists:true,jogo:S.jogo,phase:S.phase,people:S.people.length,cfg:S.cfg}}
  async alarm(){/* salas somem 6 h depois de criadas */for(const ws of this.socks.keys()){try{ws.close(1000,'sala encerrada')}catch{}}this.S=null;await this.ctx.storage.deleteAll()}
  async save(){if(this.S)await this.ctx.storage.put('S',this.S)}
