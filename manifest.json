@@ -1,7 +1,7 @@
 {
-  "version": "2.0.17",
+  "version": "2.0.18",
   "file": "game.html",
-  "sha256": "60940d68c3ca123e602b6967562842cf0bb2aaa61018f0a64cd12f56d06132ef",
-  "size": 15225544,
-  "notes": "Divisões de 2027 com quem subiu e quem caiu, e elencos reais dos clubes que subiram para a Série B."
+  "sha256": "03b97aa92e087236e211cfedb4af1861bdc2dd3bff87606dd4300e268ace60d4",
+  "size": 15232571,
+  "notes": "Camisas das Séries B, C e D nas cores certas e terceiras camisas para todos os clubes."
 }
