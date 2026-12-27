@@ -1,3 +1,9 @@
+# 2.0.15 — Sacasfoot: mais fotos no Brasileirão (Claude, 27/12/2026)
+- **69 fotos oficiais novas** nas Séries A e B, com a camisa atual: São Bernardo e Londrina (não tinham nenhuma), Athletico-PR, Grêmio, Ceará, Mirassol, Cruzeiro e outros.
+- Renan Lodi com a foto certa do Atlético Mineiro.
+- O goleiro Santos, do Athletico, aparecia com o escudo do Santos no lugar do rosto. Corrigido.
+Testes: homônimos, save antigo, carreira e todos os minigames abrindo sem erro.
+
 # 2.0.14 — Revisão do site (Claude, 27/12/2026)
 
 - Menu do topo: Início · Managers · Minigames · Saves · Como jogar. Atualizações saiu do menu: tocar no número da versão (faixa da página inicial ou rodapé) abre a mesma janela.

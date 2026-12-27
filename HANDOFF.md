@@ -1,3 +1,10 @@
+# 2.0.15 — fotos das Séries A e B (Claude, 27/12/2026, publicado)
+- 69 fotos oficiais novas (checkpoint-215/photos215.json, fontes.json): Série A 423/525, Série B 258/512. Conferir sempre nome + número da camisa: "Gilberto" (12) do Athletico quase entrou com a foto do Gilberto Junior (2).
+- Endereços que servem: saobernardofc.com/elenco.php, londrinasaf.com.br/futebol/principal/equipe, athletico.com.br/equipe/principal/, portal.gremio.net/equipe/masculino?tab=ELENCO, saopaulofc.net/esporte/futebol-masculino-profissional/, internacional.com.br/equipes/masculino.
+- Boa parte de quem falta já saiu do clube: o elenco do jogo é da temporada 2026 e os sites já mostram 2027 (Goiás, Náutico, Novorizontino, Ceará, Operário). Só atualizando os elencos dá para completar.
+- Bloqueiam ou não mostram elenco: Santos, Botafogo, Vila Nova, CRB, Fluminense (já completo), América-MG, Athletic-MG, Chapecoense (página vazia), Ponte Preta.
+- Troca de escudo em alta (HI21) olhava só o alt da imagem: o goleiro Santos virava o escudo do Santos. Agora ignora imagens de pessoa.
+
 # 2.0.14 — casca do site (Claude, 27/12/2026)
 Módulo development/checkpoint-214/modules/site214.{js,css}, incluído pelo build da checkpoint-160 (block 'site214', no fim do body). Sobrescreve HELP56.inicio/mini, renomeia o botão managers para "Managers", cria o botão Minigames (page 'mg214'), esconde Atualizações (abre por upd214() no número da versão). Managers e Minigames reaproveitam os cartões da página inicial (fromHome). LoL/Valorant em Saves só com save existente (sacas.05.es.lol/val). ui140 MG inclui managers/saves/help56/mg214 (tema claro com overrides em site214.css).
 Para o outro chat: a aba Sacasfoot do guia agora diz "Em Managers" e o botão "Abrir o Sacasfoot"; o conteúdo das abas CS e Sacasfoot não foi alterado.
