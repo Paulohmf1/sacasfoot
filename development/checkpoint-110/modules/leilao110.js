@@ -197,7 +197,7 @@ const ini=n=>String(n).split(/\s+/).filter(Boolean).slice(0,2).map(x=>x[0]).join
 let P150,U150,OK150,DR150;const p150=()=>{if(P150)return;P150=window.PHOTO150||{};U150=P150.url||{};OK150=new Set(String(P150.espn||'').split(','));DR150=new Set((P150.drop||[]).map(String))},espnId=u=>{const m=String(u||'').match(/\/full\/(\d+)\.png/);return m&&m[1]};
 const SIL='<svg class="sil110" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="25" r="12"/><path d="M8 64c0-14 10-22 24-22s24 8 24 22z"/></svg>';
 /* fotos com defeito vistas no Leilão (Renan Lodi: recorte só da camisa) */
-const DROPL=new Set(['245858']);
+const DROPL=new Set([]);
 const photoUrl=p=>{p150();const id=espnId(p.ph);if(!id||DR150.has(id)||DROPL.has(id))return '';const ph7=window.PHOTO170&&PHOTO170[id];if(ph7)return 'data:image/webp;base64,'+ph7;if(U150[id])return U150[id];
  const PK=window.PACK170;if(PK){if(PK.P[id])return 'data:image/webp;base64,'+PK.P[id];try{const lg=S&&S.cfg&&S.cfg.league;if(lg&&lg!=='bra')PK.load(lg)}catch(e){}}
  return (window.PHOTOTS160||{})[id]||(OK150.has(id)?p.ph:'')};
