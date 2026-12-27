@@ -1,7 +1,7 @@
 {
-  "version": "2.0.20",
+  "version": "2.0.21",
   "file": "game.html",
-  "sha256": "d892d9a4e9f3e705c3094460f1586a9916db714eb40ff19bfbd7d3a089c7614a",
-  "size": 15288122,
-  "notes": "22 fotos novas de Santa Cruz, Ferroviária, Maringá e Inter de Limeira."
+  "sha256": "b12d8a1a770b5ef5d791182f2ace489fff0851bb2cc7b8a1683995916beaec25",
+  "size": 15334988,
+  "notes": "Placar com posições da época, troca de vaga, tela da campanha e ranking do dia; Leilão com artilharia e notas."
 }
