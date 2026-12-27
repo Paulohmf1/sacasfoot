@@ -1,7 +1,9 @@
+# 2.0.12 — Leilão online: leitura do rival antes do jogo (Claude, 27/12/2026)
+
+- Antes de cada jogo da sala, 10 s com a formação do rival e os ataques em que ele rende mais, para todos ajustarem a tática; contagem regressiva no pré-jogo e no intervalo.
+
 # 2.0.11 — Leilão: leitura do rival antes do jogo e reservas no mercado online (Claude, 27/12/2026)
 
-## 2.0.12
-- Leilão online: antes de cada jogo, 10 s com a leitura do rival (formação e onde ele rende mais) para todos escolherem a tática; contagem regressiva no intervalo e no pré-jogo.
 - **Antes do seu jogo** (contra bots): o jogo para no 0', mostra a formação e a variante do rival e os dois ataques que o elenco dele faz melhor, para você escolher a tática; depois "Começar o jogo".
 - **Mercado online com reservas dos clubes:** 3 por vaga das formações da sala, com nota abaixo da média dos lotes (como no jogo contra bots).
 Testes: lei205, lei110, leion207 (agora confere as reservas no mercado online) e auditoria do Sacasfoot sem erros; tela conferida em 390 px.
