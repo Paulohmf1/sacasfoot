@@ -117,3 +117,13 @@
 .ht110{width:100%;border-collapse:collapse;font-size:14px}.ht110 th{text-align:left;color:var(--mut,#a1a1aa);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line,#2a2a2f)}
 .ht110 td{padding:7px 8px;border-bottom:1px solid var(--line,#2a2a2f)}.ht110 tr.ch td:nth-child(3){color:var(--act,#ffc400);font-weight:700}
 @media(max-width:600px){.ht110 th:nth-child(5),.ht110 td:nth-child(5),.ht110 th:nth-child(6),.ht110 td:nth-child(6){display:none}.hi110{padding:14px}}
+
+/* 2.0.19 — artilharia, prêmios e notas */
+.as110{margin-top:14px;display:flex;flex-direction:column;gap:4px}.as110>b{margin-bottom:4px}
+.as110 span{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;column-gap:8px;padding:5px 0;border-bottom:1px solid var(--line,#2a2a2f)}
+.as110 em{font-style:normal;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.as110 small{grid-row:2;color:var(--mut,#a1a1aa);font-size:12px}
+.as110 strong{grid-row:1/3;grid-column:2;align-self:center;font-size:18px;color:var(--act,#ffc400)}.as110 span.me em{color:var(--act,#ffc400)}
+.aw2110{margin-top:10px}.aw2110 b span{display:block;font-size:12px;font-weight:500;color:var(--mut,#a1a1aa)}
+.ms110{margin:16px 0;text-align:left}.ms110 table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+.ms110 th{text-align:left;color:var(--mut,#a1a1aa);font-weight:600;padding:5px 6px;border-bottom:1px solid var(--line,#2a2a2f)}.ms110 td{padding:6px;border-bottom:1px solid var(--line,#2a2a2f)}
+.ms110 th:not(:first-child),.ms110 td:not(:first-child){text-align:center;width:52px}.ms110 td.hi{color:var(--act,#ffc400);font-weight:800}.ms110 td.lo{color:#f87171}
