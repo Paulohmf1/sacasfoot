@@ -1,3 +1,9 @@
+# Fotos de mais 14 ligas (Claude, 27/12/2026, publicado no branch fotos; sem versão nova do jogo)
+- Pacotes novos: usa.1, ned.1, mex.1, tur.1, bel.1, sco.1, chi.1, col.1, gre.1, per.1, eng.2, ger.2, aut.1, sui.1. Origem de cada foto em development/checkpoint-210/fontes.json.
+- Receita (checkpoint-210/research): disc.py acha a página de elenco pela home → gen.py casa nome e foto → conf.py acusa arquivo com nome de outro jogador do elenco → seqv.py confere se foto e nome estão no mesmo cartão → cg.py recorta e faz as folhas → conferir no olho → pack.py → pkt.cjs. NÃO pular conf/seqv: Atlético Nacional, AZ, Norwich e Austria Viena saíram deslocados na primeira tentativa.
+- Sem fonte legível ainda: Minnesota, New England, Seattle, Kansas City, Montréal; Telstar, Cambuur, Willem II; América, Cruz Azul, Toluca, Pachuca, León, Santos, Atlas, Querétaro, Atlante, Juárez; grandes da Turquia (Galatasaray não lista, Fenerbahçe, Beşiktaş e Trabzonspor bloqueiam); Club Brugge, Anderlecht, Genk; Celtic, Hibernian, Aberdeen, Hearts. Karlsruher ficou de fora por ordem duvidosa.
+- Camisas (kits.json): Série A com as três reais em 18 de 20; faltam Vitória 3 (não existe na fonte) e Chapecoense 3 (uma manga). Série B inteira pendente: Wikimedia em 429.
+
 # Fotos de Portugal e Argentina (Claude, 27/12/2026, publicado no branch fotos; sem versão nova do jogo)
 - development/checkpoint-209: fontes.json (origem de cada foto) e research/ (m3/m4 casam nome→foto das páginas de elenco, c4/c5/f5 recortam e padronizam o fundo, boca.py, pk5 monta o pacote, pkt.cjs testa no jogo).
 - por.1: 280. Faltam Alverca, Académico de Viseu, Santa Clara, Estrela, Braga (sites sem elenco legível) e parte de Benfica, Porto e Sporting. arg.1: 266, de 10 clubes: Boca, River, Racing, Independiente, San Lorenzo, Banfield, Barracas, Platense, Newell's, Talleres. Sem fonte ainda: Vélez (página de 2025), Rosario Central (galeria sem nomes), Lanús, Huracán, Estudiantes, Unión etc.
