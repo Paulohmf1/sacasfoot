@@ -40,7 +40,8 @@ for(let r=0;r<30&&D.S.phase==='cup';r++){D.round();clearInterval(D.timer);if(D.S
   if(R.live.games.some(g=>g.pk)&&!sawPK){await A.p.waitForTimeout(80);if(await A.p.evaluate(()=>!!document.querySelector('.pk110'))){sawPK=true;await A.p.screenshot({path:'/tmp/shot/leion_pk.png',fullPage:true})}}}
 }
 await A.p.waitForTimeout(500);await A.p.screenshot({path:'/tmp/shot/leion_end.png',fullPage:true});
+const histOn=await A.p.evaluate(()=>{const H=JSON.parse(localStorage.getItem('sacas.leilao100.hist')||'[]');return H.filter(h=>h.on).length});
 const pk=D.S.rounds.some(r=>r.ko&&r.res&&r.res.some(x=>x[2]));
-console.log(JSON.stringify({sawPre,resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
-assert.ok(sawPre,"leitura do rival online");assert.ok(resOn>0,'reservas no mercado online');assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
+console.log(JSON.stringify({histOn,sawPre,resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
+assert.ok(sawPre,"leitura do rival online");if(D.S.phase==='done')assert.equal(histOn,1,"histórico online");assert.ok(resOn>0,'reservas no mercado online');assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
 console.log('OK leilão online ao vivo');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

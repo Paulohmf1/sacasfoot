@@ -24,6 +24,9 @@ for(let k=0;k<3000;k++){const r=await p.evaluate(()=>{const S=s100.st();if(S.pha
  if(r==='done')break;if(r==='ht')sawHT=true;if(r==='pk'){if(!sawPK)await shot('pk');sawPK=true;await p.evaluate(()=>{for(let i=0;i<8;i++)s100._lv()})}if(r==='spec'&&!spec){spec=true;await shot('spec')}await p.waitForTimeout(r==='w'?150:5)}
 const fin=await p.evaluate(()=>{const S=s100.st();return {phase:S.phase,rounds:S.rounds.map(r=>r.label+':'+r.res.map(x=>x&&x.join('/')).join(' ')),champ:S.champ}});
 await shot('done');
+const hist=await p.evaluate(()=>{const H=JSON.parse(localStorage.getItem('sacas.leilao100.hist')||'[]');return {n:H.length,h:H[0]}});assert.equal(hist.n,1,'histórico gravado');assert.ok(hist.h.res&&hist.h.ovr>0);
+await p.evaluate(()=>{localStorage.setItem('sacas.leilao100.hist',JSON.stringify([...JSON.parse(localStorage.getItem('sacas.leilao100.hist')),{d:Date.now()-864e5,on:1,lg:'bra',sz:5,n:4,champ:1,res:'Campeão',pos:1,ovr:81,spent:97,buy:{n:'Fulano',r:80,p:2},star:{n:'Fulano',r:80}}]));page='home';s100.open()});await p.waitForTimeout(300);
+const hv=await p.evaluate(()=>document.querySelector('.hi110')?.innerText||'');assert.ok(/Seu histórico/.test(hv)&&/Campeão/.test(hv)&&/Fulano/.test(hv),hv);await shot('hist');
 console.log(JSON.stringify({setup,au,asked,mk,filt,ln,sawHT,sawPK,spec,fin,er},null,0).slice(0,3000));
 assert.ok(setup.variante);assert.ok(setup.slots.includes('MD')&&setup.slots.includes('ME'));assert.equal(au.formRow,false);assert.equal(ln.formRow,false);assert.ok(ln.tac);
 assert.equal(mk.phase,'market');assert.ok(mk.res>0,'reservas no mercado');assert.ok(/Quem joga de/.test(filt.h||''));assert.ok(sawHT);assert.equal(fin.phase,'done');assert.deepEqual(er,[]);
