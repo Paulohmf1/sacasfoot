@@ -1,7 +1,7 @@
 {
- "version": "2.0.11",
- "file": "game.html",
- "sha256": "f558c319fbbf99cc91c573b92d580ee1d35c86263ce3fa251088c19059a16e12",
- "size": 14755373,
- "notes": "2.0.11: leitura do rival antes do jogo no Leilão e reservas no mercado online."
+  "version": "2.0.12",
+  "file": "game.html",
+  "sha256": "97a49697fe0b3067825b77c7ae86242e8922921ff4f68e20c193a38f24121b10",
+  "size": 14755688,
+  "notes": "Leilão online: leitura do rival antes de cada jogo."
 }
