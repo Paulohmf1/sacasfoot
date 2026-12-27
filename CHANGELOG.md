@@ -1,3 +1,8 @@
+# 2.0.20 — Sacasfoot: fotos dos clubes que subiram para a B (Claude, 27/12/2026)
+- **22 fotos novas**, com a camisa do clube: 11 do Santa Cruz, 5 da Ferroviária, 3 do Maringá e 3 da Inter de Limeira.
+- **Dois reforços de dezembro:** Renan Henrique no Santa Cruz e Lucas Lovat, que trocou o CRB pela Ferroviária (carreiras novas).
+Testes: 80 clubes, homônimos, save antigo e minigames abrindo sem erro.
+
 # 2.0.19 — Minigames: histórico, sem cola e álbum do Placar (Claude, 27/12/2026)
 
 - Placar Perfeito: barra do álbum (competições conquistadas e perfeitas), últimos 7 dias do desafio do dia com a sequência, e a seção "Artilharia e recordes" (artilheiros somados das campanhas, mais gols numa campanha, melhor XI, últimas campanhas). Campos novos no save (art, rec, hist); saves antigos seguem valendo.

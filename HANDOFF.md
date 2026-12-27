@@ -1,3 +1,9 @@
+# 2.0.20 — fotos de Santa Cruz, Ferroviária, Maringá e Inter de Limeira (Claude, 27/12/2026, publicado)
+- checkpoint-219 (build montado sobre a 2.0.19 do outro chat): photos219.json, fontes.json. Santa Cruz: capa das notícias em santacruzpe.com.br/noticias. Ferroviária: API do WordPress em ferroviariasaf.com. Maringá e Inter: maringapost.com.br, omaringa.com.br, futebolinterior.com.br e rapidonoar.com.br (wp-json, busca por nome; col.py e col2.py).
+- Descartadas: perfil, grito, mão no rosto, camisa do clube anterior, camisa de 2024 (Gui Mariano), rosto escuro (Jaderson). maringafc.com está com certificado vencido; sites da Inter não abrem.
+- Ainda sem foto: Maringá 20, Inter 24, Santa Cruz 12, Ferroviária 4.
+- Para o outro chat: lei205.cjs falhou 1 vez em 5 na minha versão com "histórico gravado: 0 !== 1" (o torneio terminou sem gravar sacas.leilao100.hist) e passou nas outras; na 2.0.19 passou em todas as que rodei. Não achei relação com as fotos; vale olhar.
+
 # 2.0.19 — minigames (Claude, 27/12/2026)
 Servidor de salas publicado: sha f894f6c6… (mensagem 'away' do Rastro). Placar: stats91() em finish grava A.art/A.rec/A.hist (sacas.placar090); CSS do Placar/álbum em site214.css. Leilão: rec()/histHtml() em leilao110.js, chave sacas.leilao100.hist; online grava ao receber phase 'done' (id código|rodadas|campeão evita duplicar). Testes novos: checkpoint-218/tests/cola218.cjs (com "online" usa o servidor real) e placar218.cjs; lei205 e leion207 conferem o histórico.
 
