@@ -1,3 +1,8 @@
+# Fotos de Portugal e Argentina (Claude, 27/12/2026, publicado no branch fotos; sem versão nova do jogo)
+- development/checkpoint-209: fontes.json (origem de cada foto) e research/ (m3/m4 casam nome→foto das páginas de elenco, c4/c5/f5 recortam e padronizam o fundo, boca.py, pk5 monta o pacote, pkt.cjs testa no jogo).
+- por.1: 280. Faltam Alverca, Académico de Viseu, Santa Clara, Estrela, Braga (sites sem elenco legível) e parte de Benfica, Porto e Sporting. arg.1: 266, de 10 clubes: Boca, River, Racing, Independiente, San Lorenzo, Banfield, Barracas, Platense, Newell's, Talleres. Sem fonte ainda: Vélez (página de 2025), Rosario Central (galeria sem nomes), Lanús, Huracán, Estudiantes, Unión etc.
+- Auditoria visual dos pacotes antigos: 23 fotos com camisa de outro clube removidas (9 em Portugal, 14 em Inglaterra/Itália/Alemanha). TheSportsDB fora dos grandes = camisa velha; preferir site do clube. Próximo: MLS (29 elencos em mlssoccer.com, dados via API).
+
 # 2.0.9 — Leilão online ao vivo (Claude, 27/12/2026)
 Cliente publicado (cupView usa ON.liveView() a partir de rounds[ri].live e das mensagens 'lv'; tática via {t:'tac'}; swap liberado no leilão). Servidor novo em hosting/salas/worker.js (sha ccd188ca…: rodada minuto a minuto a cada 350 ms, intervalo de 12 s, pênaltis cobrança a cobrança só no mata-mata, tática no cálculo, swap no leilão) **não publicado: o modo automático barrou; aguarda aprovação do Paulo**. Sem ele o site roda no modo antigo (rodada a cada 7 s). Testes: checkpoint-160/tests/leion207.cjs e hosting/salas/tests/sim.mjs.
 
