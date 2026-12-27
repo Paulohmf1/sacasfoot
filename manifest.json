@@ -1,7 +1,7 @@
 {
- "version": "2.0.7",
+ "version": "2.0.9",
  "file": "game.html",
- "sha256": "587bfe069826776a57a8aa3e8e12d467f4ac1e1ab030668ee70171afb195faae",
- "size": 14756814,
- "notes": "2.0.7: desenho certo das variantes (defensiva com dois volantes atrás); Leilão segue rodando ao ganhar jogador e você reposiciona tocando no campo."
+ "sha256": "6aae5a00d3ffc60f33e1003ec7bc8c32166b2f30194a71ee25b58991fe0c8519",
+ "size": 14757930,
+ "notes": "2.0.9: Leilão online com rodada ao vivo, tática, intervalo, pênaltis e espectador."
 }
