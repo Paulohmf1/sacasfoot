@@ -20,7 +20,7 @@ await p.evaluate(()=>s100.mdone());await p.waitForTimeout(200);
 const ln=await p.evaluate(()=>({formRow:!!document.querySelector('.ln110g .fm110'),tac:!!document.querySelector('.tq110')}));await shot('lineup');
 await p.evaluate(()=>{s100.ta('lat');s100.tm('alta');s100.spd(4);s100.cup()});
 let sawHT=false,sawPK=false,spec=false,leaguePk=false;
-for(let k=0;k<3000;k++){const r=await p.evaluate(()=>{const S=s100.st();if(S.phase==='done')return 'done';const L=S.live;if(!L)return 'w';if(L.ht){s100.go2();return 'ht'}if(L.pk)return 'pk';if(L.done){const sp=L.spec;s100.next();return sp?'specdone':'next'}for(let i=0;i<10;i++)s100._lv();return L.spec?'spec':'t'});
+for(let k=0;k<3000;k++){const r=await p.evaluate(()=>{const S=s100.st();if(S.phase==='done')return 'done';const L=S.live;if(!L)return 'w';if(L.pre){s100.kick();return 'k'}if(L.ht){s100.go2();return 'ht'}if(L.pk)return 'pk';if(L.done){const sp=L.spec;s100.next();return sp?'specdone':'next'}for(let i=0;i<10;i++)s100._lv();return L.spec?'spec':'t'});
  if(r==='done')break;if(r==='ht')sawHT=true;if(r==='pk'){if(!sawPK)await shot('pk');sawPK=true;await p.evaluate(()=>{for(let i=0;i<8;i++)s100._lv()})}if(r==='spec'&&!spec){spec=true;await shot('spec')}await p.waitForTimeout(r==='w'?150:5)}
 const fin=await p.evaluate(()=>{const S=s100.st();return {phase:S.phase,rounds:S.rounds.map(r=>r.label+':'+r.res.map(x=>x&&x.join('/')).join(' ')),champ:S.champ}});
 await shot('done');

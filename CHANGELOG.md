@@ -1,3 +1,8 @@
+# 2.0.11 — Leilão: leitura do rival antes do jogo e reservas no mercado online (Claude, 27/12/2026)
+- **Antes do seu jogo** (contra bots): o jogo para no 0', mostra a formação e a variante do rival e os dois ataques que o elenco dele faz melhor, para você escolher a tática; depois "Começar o jogo".
+- **Mercado online com reservas dos clubes:** 3 por vaga das formações da sala, com nota abaixo da média dos lotes (como no jogo contra bots).
+Testes: lei205, lei110, leion207 (agora confere as reservas no mercado online) e auditoria do Sacasfoot sem erros; tela conferida em 390 px.
+
 # 2.0.10 — Leilão: servidor ao vivo no ar, posições conferidas, quadro no celular (Claude, 27/12/2026)
 - Servidor de salas publicado com o campeonato do Leilão online ao vivo (quadro, tática, intervalo, pênaltis, espectador); a final do teste online130 no servidor real foi jogada ao vivo.
 - **Posições conferidas:** quando a página da Wikipédia casada não tem nenhuma posição do setor do jogador, ela é descartada (era outra pessoa), e posições a dois setores de distância são cortadas. Ex.: Pedro (Flamengo) aparecia como zagueiro e centroavante; agora só centroavante. 2.565 jogadores com posição de dado.

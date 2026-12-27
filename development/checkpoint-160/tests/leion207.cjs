@@ -27,7 +27,7 @@ const ks=me.xi.map((x,k)=>x?k:-1).filter(k=>k>=0);
 await A.p.click(`.lp110.mov .sl110[data-k="${ks[0]}"]`);await A.p.waitForTimeout(150);
 const emptyK=me.xi.findIndex((x,k)=>!x&&k>0);await A.p.click(`.lp110.mov .sl110[data-k="${emptyK}"]`);await A.p.waitForTimeout(400);
 const moved=!!me.xi[emptyK];
-D.endAuction();D.closeMarket&&D.S.phase==='market'&&D.closeMarket();await A.p.waitForTimeout(400);
+D.endAuction();const resOn=D.S.mkt.filter(x=>x.res).length;D.closeMarket&&D.S.phase==='market'&&D.closeMarket();await A.p.waitForTimeout(400);
 await A.p.evaluate(()=>{s100.ta('lat');s100.tm('alta')});await A.p.waitForTimeout(300);const tacOk=me.tac&&me.tac.a==='lat'&&me.tac.m==='alta';
 D.startCup();clearTimeout();await A.p.waitForTimeout(200);
 // joga as rodadas na mão, rápido
@@ -41,6 +41,6 @@ for(let r=0;r<30&&D.S.phase==='cup';r++){D.round();clearInterval(D.timer);if(D.S
 }
 await A.p.waitForTimeout(500);await A.p.screenshot({path:'/tmp/shot/leion_end.png',fullPage:true});
 const pk=D.S.rounds.some(r=>r.ko&&r.res&&r.res.some(x=>x[2]));
-console.log(JSON.stringify({moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
-assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
+console.log(JSON.stringify({resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
+assert.ok(resOn>0,'reservas no mercado online');assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
 console.log('OK leilão online ao vivo');await b.close()})().catch(e=>{console.error(e);process.exit(1)});

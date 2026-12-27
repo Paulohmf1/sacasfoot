@@ -104,3 +104,4 @@
 /* 2.0.10 — quadro no celular: lances em cima, os dois times lado a lado */
 @media(max-width:860px){.qb110{grid-template-columns:1fr 1fr;grid-template-areas:"ev ev" "a b";gap:8px}.qb110>.qs110:first-child{grid-area:a}.qb110>.lve110{grid-area:ev}.qb110>.qs110:last-child{grid-area:b}
  .qs110{font-size:11.5px}.qs110 span{padding:3px 4px;gap:4px}.qs110 span i{min-width:24px;font-size:10px}.tqa110,.tqm110{grid-template-columns:1fr 1fr}.tqa110 button small,.tqm110 button small{display:none}}
+.pv110{margin:6px 0 10px;padding:12px 14px;border-radius:12px;background:#151517;border:1px solid #ffc40066}.pv110 p{margin:4px 0 10px;color:#d4d4d8;font-size:13.5px}

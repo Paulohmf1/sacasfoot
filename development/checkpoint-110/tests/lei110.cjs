@@ -24,7 +24,7 @@ const m=await p.evaluate(()=>{const S=s100.st();if(S.phase!=='market')return {ph
 console.log(n,'mercado',JSON.stringify(m));
 await p.screenshot({path:'o/l110_ln_'+n+'.png',fullPage:true});
 await p.evaluate(()=>s100.cup());
-const c=await p.evaluate(async()=>{const S=s100.st();let g=0;while(S.phase==='cup'&&g++<20000){if(S.live&&S.live.ht){s100.go2()}else if(S.live&&!S.live.done){s100._lv()}else if(S.live&&S.live.done){s100.next()}else await new Promise(r=>setTimeout(r,800))}
+const c=await p.evaluate(async()=>{const S=s100.st();let g=0;while(S.phase==='cup'&&g++<20000){if(S.live&&S.live.pre){s100.kick()}else if(S.live&&S.live.ht){s100.go2()}else if(S.live&&!S.live.done){s100._lv()}else if(S.live&&S.live.done){s100.next()}else await new Promise(r=>setTimeout(r,800))}
  return {phase:S.phase,champ:S.parts[S.champ]?.name,rounds:S.rounds.length,table:document.querySelectorAll('.dn110 tr').length}});
 console.log(n,'campeonato',JSON.stringify(c),er);assert.equal(c.phase,'done');assert.ok(m.after.every(x=>x===cfgSize));assert.deepEqual(er,[]);
 await p.screenshot({path:'o/l110_end_'+n+'.png',fullPage:true});await p.close()}

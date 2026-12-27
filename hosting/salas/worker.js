@@ -82,7 +82,7 @@ export class Sala extends DurableObject{
   const clean=p=>({n:String(p.n).slice(0,60),t:String(p.t||'').slice(0,40),g:'GDMF'.includes(p.g)?p.g:'M',r:Math.max(30,Math.min(99,p.r|0)),pos:p.pos?String(p.pos).slice(0,4):null,age:p.age|0||null,ph:typeof p.ph==='string'&&/^https:\/\//.test(p.ph)?p.ph.slice(0,300):null,fit:Array.isArray(p.fit)?p.fit.map(x=>String(x).slice(0,4)).slice(0,20):[],nat:Array.isArray(p.nat)?p.nat.map(x=>String(x).slice(0,4)).slice(0,20):null});
   S.forms={};for(const [k,v] of Object.entries(m.forms).slice(0,40))if(Array.isArray(v)&&v.length===c.size)S.forms[String(k).slice(0,24)]=v.map(x=>String(x).slice(0,4));S.pos={};for(const [k,v] of Object.entries(m.pos).slice(0,40))S.pos[String(k).slice(0,4)]='GDMF'.includes(v)?v:'M';
   const fk=Object.keys(S.forms);if(!fk.length)throw new Error('formações inválidas');
-  S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);
+  S.lots=m.lots.slice(0,400).map(clean);S.filler=(m.filler||[]).slice(0,400).map(clean);S.resv=(Array.isArray(m.res)?m.res:[]).slice(0,200).map(clean);
   const names=BOTN.slice().sort(()=>Math.random()-.5);
   const pf=f=>S.forms[f]?f:S.forms[f+'|Equilibrado']?f+'|Equilibrado':fk[0],sty=f=>String(f).split('|')[1]||pick(['Defensivo','Equilibrado','Equilibrado','Ofensivo']);
   S.parts=[...S.people.map(p=>({pid:p.pid,name:p.nome,budget:100,form:pf(p.form),xi:[],style:'Equilibrado',taste:1,idle:0})),...Array.from({length:c.bots},(_,i)=>{const f=pick(fk);return {bot:1,name:names[i%names.length],budget:100,form:f,xi:[],taste:.85+Math.random()*.3,kind:pick(['craque','equilibrado','equilibrado','economico']),style:sty(f)}})];
@@ -117,7 +117,7 @@ export class Sala extends DurableObject{
  endAuction(){const S=this.S;clearInterval(this.timer);this.timer=null;S.lot=null;const key=p=>p.n+'|'+p.t,owned=new Set(S.parts.flatMap(pt=>pt.xi.filter(Boolean).map(key)));
   const rest=[...S.lots,...S.filler].filter(p=>!owned.has(key(p))).sort((a,b)=>a.r-b.r);const seen=new Set();
   S.parts.forEach(pt=>this.slots(pt).forEach((sl,k)=>{if(pt.xi[k])return;const j=rest.findIndex(p=>!seen.has(key(p))&&this.fits(sl,p));if(j>=0){seen.add(key(rest[j]));pt.xi[k]={...rest[j],paid:0,sobra:1}}}));
-  S.mkt=S.lots.filter(p=>!owned.has(key(p))&&!seen.has(key(p))).sort((a,b)=>b.r-a.r);S.deals=[];S.offers=[];S.people.forEach(p=>p.ready=false);
+  S.mkt=[...S.lots.filter(p=>!owned.has(key(p))&&!seen.has(key(p))),...(S.resv||[]).filter(p=>!owned.has(key(p))&&!seen.has(key(p))).map(p=>({...p,res:1}))].sort((a,b)=>b.r-a.r);S.deals=[];S.offers=[];S.people.forEach(p=>p.ready=false);
   S.phase=S.cfg.market==='sim'?'market':'lineup';this.push()}
  /* ---------- mercado ---------- */
  price(p){return Math.max(1,Math.round(Math.pow(1.16,p.r-72)*3))}

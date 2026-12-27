@@ -172,9 +172,9 @@ function playRound(){const R=S.rounds[S.ri];if(!R){if(S.koPending)return koRound
  /* sem jogo seu nesta rodada (eliminado, folga): você assiste ao jogo que quiser ou só vê os resultados */
  const gi=mine>=0?mine:(S.watch==='fast'?-1:(S.watchG!=null&&S.watchG<R.games.length?S.watchG:0));
  if(gi>=0){const [a,b]=R.games[gi];if(mine<0){R.res[gi]=null}const pa=S.parts[a],pb=S.parts[b];if(!pa.me)botTac(pa);if(!pb.me)botTac(pb);
-  S.live={ri:S.ri,gi,min:0,score:[0,0],ev:[],a,b,spec:mine<0};S.speed=S.speed||1;draw();clearInterval(MT);MT=setInterval(liveTick,Math.round(140/S.speed))}
+  S.live={ri:S.ri,gi,min:0,score:[0,0],ev:[],a,b,spec:mine<0,pre:mine>=0};S.speed=S.speed||1;draw();clearInterval(MT);if(mine<0)MT=setInterval(liveTick,Math.round(140/S.speed))}
  else{applyRound();S.ri++;draw();setTimeout(playRound,700)}}
-function liveTick(){const L=S.live;if(!L||L.ht)return;const k=S.cfg.size===5?40:90;
+function liveTick(){const L=S.live;if(!L||L.ht||L.pre)return;const k=S.cfg.size===5?40:90;
  if(L.pk){/* pênaltis ao vivo: uma cobrança a cada poucos passos */L.pkt=(L.pkt||0)+1;if(L.pkt%6)return;L.pki++;if(L.pki>=L.pk.K.length){clearInterval(MT);const R=S.rounds[L.ri];R.res[L.gi]=[L.score[0],L.score[1],L.pk.sc];L.done=true;applyRound();draw();return}paintLive();return}
  L.min+=1;const pa=S.parts[L.a],pb=S.parts[L.b],A=strT(pa,pb),B=strT(pb,pa);
  if(Math.random()<lamT(A,B)/k){L.score[0]++;L.ev.unshift([L.min,L.a,scorer(L.a)])}if(Math.random()<lamT(B,A)/k){L.score[1]++;L.ev.unshift([L.min,L.b,scorer(L.b)])}
@@ -250,15 +250,17 @@ function lineup(){const me=S.parts[0],o=teamStr(me);return '<section class="le11
 function tacHtml(pre){const t=tac(S.parts[0]),me=S.parts[0];return '<div class="tq110"><small>Como ataca</small><div class="tqa110">'+ATQ.map(([k,n,d])=>'<button class="'+(t.a===k?'on':'')+'" onclick="s100.ta(\''+k+'\')" title="'+esc(d)+'"><b>'+n+'</b><small>'+esc(d)+'</small>'+(hideR()?'':'<em>força '+Math.round(tq(me,k))+'</em>')+'</button>').join('')+'</div><small>Como marca</small><div class="tqm110">'+MAR.map(([k,n,d])=>'<button class="'+(t.m===k?'on':'')+'" onclick="s100.tm(\''+k+'\')" title="'+esc(d)+'"><b>'+n+'</b><small>'+esc(d)+'</small></button>').join('')+'</div></div>'}
 const nm=i=>S.parts[i].me?'Você':S.parts[i].name;
 function boardSide(i,goals){const pt=S.parts[i],sl=slotsOf(pt);return '<div class="qs110"><b>'+esc(nm(i))+'</b>'+sl.map((s,k)=>{const x=pt.xi[k];if(!x)return '<span class="vz"><i>'+s+'</i><em>vaga vazia</em></span>';const g=goals.filter(e=>e[1]===i&&e[2]===x.n).length;return '<span class="'+(pen(s,x)?(pen(s,x)<=6?'py':'pr'):'')+'"><i>'+s+'</i><em>'+esc(x.n)+'</em>'+(g?'<strong>'+'⚽'.repeat(Math.min(g,4))+'</strong>':'')+'</span>'}).join('')+'</div>'}
+/* antes do seu jogo: leitura do rival (formação, variante e os ataques que o time dele faz melhor) para você escolher a tática */
+function preHtml(L){const o=L.a===0?L.b:L.a,pt=S.parts[o],fk=fkey(pt),top=ATQ.map(x=>[x[1],tq(pt,x[0])]).sort((a,b)=>b[1]-a[1]).slice(0,2);return '<div class="pv110"><b>Antes do jogo</b><p>'+esc(nm(o))+' joga no '+esc(fk[0])+(S.cfg.size===11?' '+({Defensivo:'defensivo',Equilibrado:'equilibrado',Ofensivo:'ofensivo'})[pt.style||fk[1]||'Equilibrado']:'')+'. O elenco dele rende mais '+top.map(([n,v])=>esc(n.toLowerCase())+(hideR()?'':' ('+Math.round(v)+')')).join(' e ')+'. Escolha a sua tática e comece.</p><button class="go089" onclick="s100.kick()">Começar o jogo →</button></div>'}
 function cupView(){if(S.on)S.live=ON.liveView();const tab=table(),L=S.live,elim=S.alive&&!S.alive.includes(0)||(S.cfg.format==='liga'?false:false);
  let liveH='';if(L){const k=S.cfg.size===5?40:90,R=S.rounds[L.ri],ta=tac(S.parts[L.a]),tb=tac(S.parts[L.b]),showT=L.min>=10||L.spec||L.done;
   const pk=L.pk?'<div class="pk110"><b>Pênaltis</b><div>'+[0,1].map(sd=>'<p><span>'+esc(nm(sd?L.b:L.a))+'</span>'+L.pk.K.slice(0,L.pki+1).filter(x=>x[0]===sd).map(x=>'<i class="'+(x[2]?'ok':'no')+'" title="'+esc(x[1])+'">'+(x[2]?'●':'✕')+'</i>').join('')+'</p>').join('')+'</div>'+(L.pk.K[L.pki]?'<small>'+esc(L.pk.K[L.pki][1])+' '+(L.pk.K[L.pki][2]?'converte':'perde')+' ('+esc(nm(L.pk.K[L.pki][0]?L.b:L.a))+')</small>':'')+'</div>':'';
   const pks=L.pk?' <small>('+L.pk.K.slice(0,L.pki+1).filter(x=>x[0]===0&&x[2]).length+'–'+L.pk.K.slice(0,L.pki+1).filter(x=>x[0]===1&&x[2]).length+' pên.)</small>':'';
   liveH='<div class="lv110 qd110"><div class="lvh110"><span>'+esc(R.label)+(L.spec?' · você assiste':'')+'</span><b>'+esc(nm(L.a))+' <strong id="lvs110">'+L.score[0]+' – '+L.score[1]+'</strong>'+pks+' '+esc(nm(L.b))+'</b><em id="lvm110">'+(L.pk?'pênaltis':L.ht?'intervalo'+(L.on&&L.htEnd?' · volta em '+Math.max(0,Math.ceil((L.htEnd-(Date.now()+(S.on.off||0)))/1000))+' s':''):L.min+"'")+'</em></div>'+
-  '<div class="pr110"><i style="width:'+Math.min(100,L.min/k*100)+'%"></i></div>'+
+  (L.pre?preHtml(L):'')+'<div class="pr110"><i style="width:'+Math.min(100,L.min/k*100)+'%"></i></div>'+
   '<div class="tqv110"><span>'+esc(nm(L.a))+': '+(showT||S.parts[L.a].me?TN[ta.a]+' · '+TN[ta.m]:'lendo o jogo…')+'</span><span>'+esc(nm(L.b))+': '+(showT||S.parts[L.b].me?TN[tb.a]+' · '+TN[tb.m]:'lendo o jogo…')+'</span></div>'+pk+
   '<div class="qb110">'+boardSide(L.a,L.ev)+'<div class="lve110" id="lve110">'+evHtml(L)+'</div>'+boardSide(L.b,L.ev)+'</div>'+
-  (L.ht&&!L.on?'<div class="lvc110"><button class="go089" onclick="s100.go2()">Começar o 2º tempo →</button></div>':'')+((L.a===0||L.b===0)&&!L.done&&!L.pk?'<div class="tqw110"><b>'+(L.ht?'Intervalo: ajuste a tática':'Tática (vale na hora)')+'</b>'+tacHtml()+'</div>':'')+
+  (L.ht&&!L.on?'<div class="lvc110"><button class="go089" onclick="s100.go2()">Começar o 2º tempo →</button></div>':'')+((L.a===0||L.b===0)&&!L.done&&!L.pk?'<div class="tqw110"><b>'+(L.pre?'Sua tática para este jogo':L.ht?'Intervalo: ajuste a tática':'Tática (vale na hora)')+'</b>'+tacHtml()+'</div>':'')+
   '<div class="lvc110">'+(L.on?'':'<div class="spd110">'+[[1,'1×'],[2,'2×'],[4,'4×']].map(([v,n])=>'<button class="'+(S.speed===v?'on':'')+'" onclick="s100.spd('+v+')">'+n+'</button>').join('')+'</div>')+
   (L.on?'':(L.done?'<button class="go089" onclick="s100.next()">Continuar →</button>':L.spec?'<button class="ps110" onclick="s100.next()">Pular este jogo</button>':''))+'</div>'+
   (L.spec?'<div class="wt110"><small>Outros jogos da rodada</small>'+R.games.map(([a,b],gi)=>gi===L.gi?'':'<button onclick="s100.watch('+gi+')">'+esc(nm(a))+' x '+esc(nm(b))+'</button>').join('')+'<button onclick="s100.watch(-1)">Só resultados até o fim</button><button onclick="'+(S.on?'s100.leave()':'s100.open()')+'">Sair da sala</button></div>':'')+'</div>'}
@@ -347,6 +349,7 @@ window.s100={open(){clearInterval(TICK);clearInterval(MT);page='s100';S={phase:'
  place(k){const P=S.place;if(!P)return;const me=S.parts[0];if(!P.ks.includes(k))return;me.xi[k]=P.p;S.place=null;draw();setTimeout(()=>{if(S&&S.phase==='auction'&&!S.place)nextLot()},500)},
  ms(k){S.mslot=k>=0?k:null;S.buyP=null;draw()},
  ta(a){tac(S.parts[0]).a=a;if(S.on){S.on.tacLocal=Date.now();ON.send({t:'tac',a})}draw()},tm(m){tac(S.parts[0]).m=m;if(S.on){S.on.tacLocal=Date.now();ON.send({t:'tac',m})}draw()},
+ kick(){const L=S.live;if(!L||!L.pre)return;L.pre=false;draw();clearInterval(MT);MT=setInterval(liveTick,Math.round(140/(S.speed||1)))},
  go2(){const L=S.live;if(!L||!L.ht)return;L.ht=false;draw();clearInterval(MT);MT=setInterval(liveTick,Math.round(140/(S.speed||1)))},
  watch(g){if(S.on){if(g<0)S.watch='fast';else{S.watch=null;S.watchG=g}draw();return}const L=S.live;if(g<0){S.watch='fast'}else S.watchG=g;if(L&&L.spec&&!L.done){clearInterval(MT);const R=S.rounds[L.ri];const [x,y]=quick(L.a,L.b);R.res[L.gi]=[x,y,R.ko&&x===y?shoot(L.a,L.b).sc:null];
    if(g>=0&&g!==L.gi){R.res[g]=null;const [a,b]=R.games[g];S.live={ri:L.ri,gi:g,min:0,score:[0,0],ev:[],a,b,spec:true};draw();MT=setInterval(liveTick,Math.round(140/(S.speed||1)));return}
@@ -364,7 +367,9 @@ window.s100={open(){clearInterval(TICK);clearInterval(MT);page='s100';S={phase:'
   const lots=buildLots(),labels=[...new Set(Object.values(forms).flat())],fitOf=p=>labels.filter(l=>canSlot(l,p)),natOf=p=>labels.filter(l=>fitsSlot(l,p)),inL=new Set(lots.map(p=>p.n+'|'+p.t));
   const P=c.size===5?SEC:Object.fromEntries(labels.map(l=>[l,K().POS[l]==='G'?'G':'GD'.includes(K().POS[l])?'D':K().POS[l]==='M'?'M':'F']));
   const filler=['G','D','M','F'].flatMap(g=>POOL[c.league].filter(p=>p.g===g&&!inL.has(p.n+'|'+p.t)).sort((a,b)=>a.r-b.r).slice(0,(st.people.length+c.bots)*(g==='G'?1:3)));
-  const pack=p=>({n:p.n,t:p.t,g:p.g,r:p.r,pos:p.pos,age:p.age,ph:p.ph,fit:fitOf(p),nat:natOf(p)});ON.send({t:'start',lots:lots.map(pack),filler:filler.map(pack),forms,pos:P})};
+  const pack=p=>({n:p.n,t:p.t,g:p.g,r:p.r,pos:p.pos,age:p.age,ph:p.ph,fit:fitOf(p),nat:natOf(p)});/* 2.0.11: reservas dos clubes para o mercado online (3 por vaga, nota abaixo da média dos lotes) */
+  const inF=new Set([...inL,...filler.map(p=>p.n+'|'+p.t)]),avgL=lots.reduce((t,x)=>t+x.r,0)/Math.max(1,lots.length),resv=[];labels.forEach(sl=>{let n=0;for(const p of POOL[c.league].filter(q=>q.r<avgL).sort((a,b)=>b.r-a.r)){if(n>=3)break;const k=p.n+'|'+p.t;if(!inF.has(k)&&fitsSlot(sl,p)&&(sl==='GOL'||!p._gen)){inF.add(k);resv.push(p);n++}}});
+  ON.send({t:'start',lots:lots.map(pack),filler:filler.map(pack),res:resv.map(pack),forms,pos:P})};
  s.oready=(v,force)=>ON.send({t:'ready',v:!!v,force:!!force});s.oans=(id,ok)=>ON.send({t:'answer',id,ok});
  s.leave=()=>{if(S?.on){S.on.left=true;try{S.on.ws.close()}catch(e){}}clearInterval(ON.hb);try{history.replaceState(null,'',location.pathname)}catch(e){}S.on=null;ON.tab='online';B.open()};
  const wrap=(k,f)=>{s[k]=function(){if(S?.on)return f.apply(this,arguments);return B[k].apply(this,arguments)}};
