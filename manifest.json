@@ -1,7 +1,7 @@
 {
-  "version": "2.0.16",
+  "version": "2.0.17",
   "file": "game.html",
-  "sha256": "3170be87ec8d72583b80ea29367e76629bcac5e731c0108facf4486723bebb7f",
-  "size": 15179183,
-  "notes": "Elencos das Séries A e B atualizados pelos sites oficiais, com 129 fotos novas."
+  "sha256": "60940d68c3ca123e602b6967562842cf0bb2aaa61018f0a64cd12f56d06132ef",
+  "size": 15225544,
+  "notes": "Divisões de 2027 com quem subiu e quem caiu, e elencos reais dos clubes que subiram para a Série B."
 }
