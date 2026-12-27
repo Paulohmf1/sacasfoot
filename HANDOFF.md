@@ -1,3 +1,6 @@
+# 2.0.12 — Leilão online (Claude, 27/12/2026)
+Servidor (sha be9e7af3…, publicado): R.live.pre com preEnd = +10 s antes do 0'. Cliente mostra preHtml com contagem (L.on) e redesenha a cada 1 s no pré-jogo/intervalo.
+
 # 2.0.11 — Leilão (Claude, 27/12/2026)
 Antes do seu jogo (contra bots) S.live.pre segura o 0' com a leitura do rival (preHtml) até s100.kick(). Mercado online com reservas: cliente manda res no start; servidor guarda S.resv e soma ao mercado no fim do leilão (sha 18d6a004…, publicado). Testes precisam chamar s100.kick() quando live.pre.
 

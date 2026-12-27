@@ -168,10 +168,10 @@ export class Sala extends DurableObject{
     if(S.alive.length>1){const s2=S.alive.slice(),g=[];while(s2.length>1)g.push([s2.shift(),s2.pop()]);S.rounds.push({label:S.alive.length===2?'Final':S.alive.length===4?'Semifinal':S.alive.length===8?'Quartas':'Mata-mata',games:g,ko:true});R=S.rounds[S.ri]}
     else{S.champ=S.alive[0];return this.finish()}}else{S.champ=this.table()[0].i;return this.finish()}}
   R.games.forEach(([a,b])=>[a,b].forEach(i=>{const pt=S.parts[i];if(pt.bot||(pt.auto&&!S.people.find(p=>p.pid===pt.pid)?.on))this.botTac(pt)}));
-  R.live={min:0,ht:false,htEnd:0,games:R.games.map(()=>({sc:[0,0],ev:[],pk:null,pki:0,done:false}))};this.push();clearInterval(this.timer);this.timer=setInterval(()=>this.liveTick(),350)}
+  R.live={min:0,pre:true,preEnd:Date.now()+10000,ht:false,htEnd:0,games:R.games.map(()=>({sc:[0,0],ev:[],pk:null,pki:0,done:false}))};this.push();clearInterval(this.timer);this.timer=setInterval(()=>this.liveTick(),350)}
  lv(){const S=this.S,R=S.rounds[S.ri];if(!R||!R.live)return;const msg={t:'lv',ri:S.ri,live:R.live,tacs:S.parts.map(pt=>pt.tac||null)};for(const [ws] of this.socks)this.send(ws,msg)}
  liveTick(){const S=this.S;if(!S||S.phase!=='cup')return clearInterval(this.timer);const R=S.rounds[S.ri],L=R&&R.live;if(!L)return;const k=S.cfg.size===5?40:90,now=Date.now();
-  if(L.ht){if(now<L.htEnd)return;L.ht=false;this.lv();return}
+  if(L.pre){if(now<L.preEnd)return;L.pre=false;this.lv();return}if(L.ht){if(now<L.htEnd)return;L.ht=false;this.lv();return}
   if(L.min<k){L.min++;R.games.forEach(([a,b],gi)=>{const g=L.games[gi],pa=S.parts[a],pb=S.parts[b],A=this.strT(pa,pb),B=this.strT(pb,pa);
     if(Math.random()<this.lamT(A,B)/k){g.sc[0]++;g.ev.unshift([L.min,a,this.scorer(a)])}if(Math.random()<this.lamT(B,A)/k){g.sc[1]++;g.ev.unshift([L.min,b,this.scorer(b)])}g.ev=g.ev.slice(0,14)});
    if(L.min===Math.floor(k/2)){L.ht=true;L.htEnd=now+12000;R.games.forEach(([a,b],gi)=>{const g=L.games[gi];[[a,b,g.sc[0]<g.sc[1]],[b,a,g.sc[1]<g.sc[0]]].forEach(([x,y,los])=>{const pt=S.parts[x];if((pt.bot||pt.auto)&&this.botAdjust(pt,S.parts[y],los))g.ev.unshift([L.min,-1,pt.name+' muda: '+TN[pt.tac.a]+' · '+TN[pt.tac.m]])})})}

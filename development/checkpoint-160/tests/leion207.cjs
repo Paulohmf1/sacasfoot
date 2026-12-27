@@ -31,9 +31,9 @@ D.endAuction();const resOn=D.S.mkt.filter(x=>x.res).length;D.closeMarket&&D.S.ph
 await A.p.evaluate(()=>{s100.ta('lat');s100.tm('alta')});await A.p.waitForTimeout(300);const tacOk=me.tac&&me.tac.a==='lat'&&me.tac.m==='alta';
 D.startCup();clearTimeout();await A.p.waitForTimeout(200);
 // joga as rodadas na mão, rápido
-let sawBoard=false,sawHT=false,sawPK=false,sawSpec=false;
+let sawPre=false,sawBoard=false,sawHT=false,sawPK=false,sawSpec=false;
 for(let r=0;r<30&&D.S.phase==='cup';r++){D.round();clearInterval(D.timer);if(D.S.phase!=='cup')break;
- for(let t=0;t<400;t++){const R=D.S.rounds[D.S.ri];if(!R||!R.live||R.done)break;if(R.live.ht){R.live.htEnd=0}D.liveTick();
+ for(let t=0;t<400;t++){const R=D.S.rounds[D.S.ri];if(!R||!R.live||R.done)break;if(R.live.pre){if(!sawPre&&R.games.some(g=>g.includes(pi))){await A.p.waitForTimeout(120);sawPre=await A.p.evaluate(()=>/a bola rola em/.test(document.querySelector('.pv110')?.textContent||''))}R.live.preEnd=0}if(R.live.ht){R.live.htEnd=0}D.liveTick();
   if(t%15===0){await A.p.waitForTimeout(30);const v=await A.p.evaluate(()=>({b:!!document.querySelector('.qd110 .qb110'),ht:/intervalo/.test(document.getElementById('lvm110')?.textContent||''),pk:!!document.querySelector('.pk110'),spec:!!document.querySelector('.wt110')}));
    if(v.b)sawBoard=true;if(v.pk)sawPK=true;if(v.spec)sawSpec=true}
   if(R.live.ht&&!sawHT){await A.p.waitForTimeout(60);sawHT=await A.p.evaluate(()=>/intervalo/.test(document.getElementById('lvm110')?.textContent||''));if(sawHT)await A.p.screenshot({path:'/tmp/shot/leion_ht.png',fullPage:true})}
@@ -41,6 +41,6 @@ for(let r=0;r<30&&D.S.phase==='cup';r++){D.round();clearInterval(D.timer);if(D.S
 }
 await A.p.waitForTimeout(500);await A.p.screenshot({path:'/tmp/shot/leion_end.png',fullPage:true});
 const pk=D.S.rounds.some(r=>r.ko&&r.res&&r.res.some(x=>x[2]));
-console.log(JSON.stringify({resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
-assert.ok(resOn>0,'reservas no mercado online');assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
+console.log(JSON.stringify({sawPre,resOn,moved,tacOk,sawBoard,sawHT,sawPK,pkHappened:pk,sawSpec,phase:D.S.phase,er:[...A.er,...B.er]}));
+assert.ok(sawPre,"leitura do rival online");assert.ok(resOn>0,'reservas no mercado online');assert.ok(moved,'reposicionou no leilão');assert.ok(tacOk,'tática chegou ao servidor');assert.ok(sawBoard,'quadro ao vivo');assert.ok(sawHT,'intervalo');if(pk)assert.ok(sawPK,'pênaltis na tela');assert.equal(D.S.phase,'done');assert.deepEqual([...A.er,...B.er],[]);
 console.log('OK leilão online ao vivo');await b.close()})().catch(e=>{console.error(e);process.exit(1)});
