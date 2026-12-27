@@ -1,7 +1,7 @@
 {
-  "version": "2.0.13",
+  "version": "2.0.14",
   "file": "game.html",
-  "sha256": "6fe67a188d5692d96567759d07ab7b5c09f04230766fe0592ee45e764944f756",
-  "size": 14755775,
-  "notes": "Fotos oficiais de quase 10 mil jogadores em 37 ligas; jogadores de mesmo nome com a foto certa."
+  "sha256": "28b3a1581ce479333aa0dccd95a718725c03201b5838acd615343b336228ffa3",
+  "size": 14769655,
+  "notes": "Revisão do site: menu com Managers e Minigames, guia atualizado, Saves e textos."
 }
