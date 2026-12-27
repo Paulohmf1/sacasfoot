@@ -1,3 +1,10 @@
+# 2.0.22 — fotos de CRB, América-MG, Vila Nova e Athletic-MG (Claude, 27/12/2026, publicado)
+- checkpoint-221 (build sobre a 2.0.21 do outro chat): photos221.json, fontes.json. CRB: crboficial.com.br/elenco. Vila Nova: esportegoiano.com.br (wp-json; o site do clube barra leitura). América e Athletic: admin.itatiaia.com.br/wp-json/wp/v2/media, busca por nome (ita.py), fonte boa para clubes mineiros; o site do Athletic dá erro 500.
+- Havia dois André Luís: 222200 saiu do Vila; o que chegou é o 205448, que estava no Mirassol do jogo.
+- Pedro Favela estava no Santa Cruz (2.0.17) mas já tinha ido para o América em 02/12: corrigido. Ids novos usados: 9900151 a 9900160.
+- Não incluídos por falta de confirmação ou idade: Lucas Rodrigues, Fabinho e Renan Peixoto (Vila); demais reforços do Náutico; Cássio (interesse do Operário-PR). O América passou a usar Athleta em 18/12: camisas do jogo ainda são as anteriores.
+- Ainda sem foto: Vila 18, Athletic 18, América 10, CRB 5.
+
 # 2.0.21 — Placar e Leilão (Claude, 27/12/2026)
 Dados do Placar: o build da checkpoint-160 agora substitui PP90.wc pelo modules/wc089.json (6º campo = posições; '~' no começo = genérico) e aplica checkpoint-220/modules/clpos220.json (pos e g, alinhados à lista de jogadores do app, nomes preservados) sobre PP90.cl. Pesquisa e scripts em checkpoint-220/research (build_pos_copas.py, build_clpos.py, posmap220.py). O CSS do Placar passa pelo transform do tema (marcador /*t220*/). Servidor f6b56d4d: GET/POST /ranking?dia= (objeto Sala 'rank:DIA', 4 dias, 1 resultado por pid). Leilão: pstats()/awards() em leilao110.js; resultados guardam [time,nome] dos gols no 4º campo.
 Para o outro chat: nada do Sacasfoot/CS mudou.

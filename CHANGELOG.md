@@ -1,3 +1,8 @@
+# 2.0.22 — Sacasfoot: fotos de CRB, América-MG, Vila Nova e Athletic-MG (Claude, 27/12/2026)
+- **50 fotos novas**, com a camisa do clube: 20 do CRB, 16 do América-MG, 8 do Vila Nova e 6 do Athletic-MG. Os quatro não tinham nenhuma.
+- **Elencos de dezembro (carreiras novas):** Vila Nova com André Luís (ex-Mirassol), César Martins, Eduardo Ribeiro, Lourenço e Kaká; América-MG com 11 reforços e 11 saídas; Zeca e Enzo no Náutico; Guilherme Parede na Chapecoense.
+Testes: 80 clubes, homônimos, save antigo, 5 temporadas simuladas e minigames abrindo sem erro.
+
 # 2.0.21 — Placar com posições da época, tela da campanha e ranking; Leilão com artilharia e notas (Claude, 27/12/2026)
 
 - Placar Perfeito, posições: cada jogador mostra na lista todas as posições em que joga (LD, ZAG, LE, VOL, MC, MEI, MD, ME, PD, CA, PE). Nas Copas de 1970 a 2022 vale a posição em que ele atuou naquela Copa (Fjelstul World Cup Database, CC BY-SA 4.0), então o Messi de 2010 é meia/centroavante e o de 2022 centroavante/ponta direita. Sem dado da Copa, usa a posição da carreira na caixa de informações da Wikipédia (en) e, se faltar, a da Wikidata, só dentro do setor da Copa. Se nenhuma fonte detalha, o jogador aparece como "genérico" e pode jogar no setor inteiro. Clubes: posição da carreira (Wikipédia/Wikidata), sem fonte por temporada.
