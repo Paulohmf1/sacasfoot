@@ -1,3 +1,12 @@
+# 2.0.9 — Leilão online igual ao contra bots no campeonato (Claude, 27/12/2026)
+- **Rodada ao vivo para a sala toda:** o servidor joga minuto a minuto; cada um vê o quadro do próprio jogo (placar, tempo, táticas, escalações com gols, lances).
+- **Tática no online:** como ataca e como marca, na escalação e durante o jogo; intervalo de 12 s para todos ajustarem; bots respondem no intervalo. Mesma conta do jogo contra bots (posição natural, improviso, variante).
+- **Pênaltis cobrança por cobrança** no mata-mata; pontos corridos sem pênalti.
+- **Eliminado/folga:** assiste ao jogo que quiser da rodada, só resultados ou sai da sala.
+- **Reposicionar durante o leilão** também no online.
+- Sem a versão nova do servidor, o site continua funcionando no modo antigo (rodadas a cada 7 s).
+Testes: checkpoint-160/tests/leion207.cjs (duas pessoas com o servidor rodando localmente: reposiciona no leilão, tática chega ao servidor, quadro e intervalo ao vivo, espectador, campeonato até o fim), hosting/salas/tests/sim.mjs (campeonato ao vivo com intervalo e pênaltis só no mata-mata), lei205, lei110, online130 (servidor real), pon170 e auditoria do Sacasfoot sem erros.
+
 # 2.0.8 — CS: fotos e escudos (Claude, 26/12/2026)
 - 13 fotos novas de jogadores com a camisa atual (Betclic, SAW, Chinggis Warriors, fnatic, K27): 336 de 350.
 - Escudos de PRIVATE e KOI: os 70 times têm escudo.
