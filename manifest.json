@@ -1,7 +1,7 @@
 {
-  "version": "2.0.24",
+  "version": "2.0.25",
   "file": "game.html",
-  "sha256": "c67ef9beb0a3c1472d852432099c0eba60ad4bae2c8e5a80f44f6de7754fce7d",
-  "size": 15451119,
-  "notes": "Salvar escalação funciona no aplicativo; topo mais compacto."
+  "sha256": "7384e8a794e8b0c29a314add99e2bcfb4b9380396919bb835bb54055ee22b277",
+  "size": 15460985,
+  "notes": "Contas e níveis; posições do Placar sem setor solto; privacidade e termos."
 }
