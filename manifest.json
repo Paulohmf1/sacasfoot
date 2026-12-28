@@ -1,7 +1,7 @@
 {
-  "version": "2.0.39",
+  "version": "2.0.40",
   "file": "game.html",
-  "sha256": "3f5c2042395d2562075cb8e587fc85202f7e42505b2bf5421d88f27f4f0874ee",
-  "size": 12944558,
+  "sha256": "f6ef9df0986a746ba0cf56def77b1f7983dd2d3829b3d4eaf55a1698fd73a75c",
+  "size": 13590867,
   "notes": "Sem mudança no jogo; versão alinhada com o CS Manager."
 }
