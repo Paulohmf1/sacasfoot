@@ -1,3 +1,9 @@
+# 2.0.34 — Escalação Misteriosa: escolha das competições, com finais recentes (Claude, 28/12/2026)
+- **Você escolhe que jogos entram:** Copa do Mundo por época (2002 para cá, 1982–1998, 1970–1978), **finais da Libertadores** (1999–2025), **finais da Copa do Brasil** (2015–2025), **finais da Champions** (1993–2025) e **finais da Copa América**. Padrão: Copas de 2002 para cá + Libertadores + Copa do Brasil + Champions. Online, vale a escolha de quem cria a sala.
+- 154 escalações novas, titulares das súmulas da Wikipédia (en). Finais em dois jogos usam o jogo de volta. Vale também o nome completo do jogador (ex.: "Bruno Henrique Pinto").
+- Times brasileiros e o Brasil aparecem com mais frequência.
+- Ficou de fora: Brasileirão (pontos corridos, sem jogo decisivo com escalação registrada); algumas finais antigas da Libertadores (antes de 1999), da Copa do Brasil (antes de 2015, além de 2016 e 2021) e da Copa América cujas súmulas não estão num formato que dê para ler com segurança.
+
 # 2.0.33 — Pênaltis: goleiro pode trocar o pulo, barra ainda mais difícil e tela sem pulos (Claude, 28/12/2026)
 - **Goleiro troca o pulo** quantas vezes quiser até o batedor chutar. **Batedor não troca:** o canto fica travado no primeiro toque.
 - **Barra mais difícil:** o verde muda de lugar a cada cobrança, ficou um pouco menor, a barra ficou mais rápida e a marca corre mais no meio (onde costuma estar o verde) e desacelera nas pontas.

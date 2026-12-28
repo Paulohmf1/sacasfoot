@@ -113,11 +113,16 @@ function PkEngine(players,seed,lvl){const r=mul(hash('pk'+seed+Date.now()));cons
 
 /* escalação misteriosa */
 const ESC=()=>(window.ESC228||{m:[]}).m;
-function ePick(r,n){const M=ESC(),w=m=>(m.st==='Final'?4:m.st==='Semifinal'?2.5:1.3)*(m.t==='Brasil'?2.2:['Argentina','Alemanha','Itália','França','Holanda','Inglaterra','Espanha','Alemanha Ocidental','Uruguai'].includes(m.t)?1.4:1)*(m.y>=1990?1.3:1);
+/* 2.0.34: competições escolhidas pela pessoa (Copas por época, finais de Champions, Libertadores, Copa do Brasil e Copa América) */
+const ECOMP=[['wc2','Copa do Mundo 2002 para cá'],['wc1','Copa do Mundo 1982–1998'],['wc0','Copa do Mundo 1970–1978'],['lib','Finais da Libertadores'],['cdb','Finais da Copa do Brasil'],['ucl','Finais da Champions'],['ca','Finais da Copa América']];
+const EDEF=['wc2','lib','cdb','ucl'];
+const ckey=m=>(m.c||'wc')==='wc'?(m.y>=2002?'wc2':m.y>=1982?'wc1':'wc0'):m.c;
+const BRC=new Set(['Flamengo','Palmeiras','Corinthians','São Paulo','Santos','Grêmio','Internacional','Cruzeiro','Atlético Mineiro','Fluminense','Botafogo','Vasco','Athletico Paranaense','São Caetano']);
+function ePick(r,n,comps){comps=comps&&comps.length?comps:EDEF;const M=ESC().filter(m=>comps.includes(ckey(m))),w=m=>(m.st==='Final'?4:m.st==='Semifinal'?2.5:1.3)*(m.t==='Brasil'||BRC.has(m.t)?2.2:['Argentina','Alemanha','Itália','França','Holanda','Inglaterra','Espanha','Alemanha Ocidental','Uruguai'].includes(m.t)?1.4:1)*(m.y>=1990?1.3:1);
  const out=[];const used=new Set();for(let k=0;k<n*30&&out.length<n;k++){const tot=M.reduce((a,m)=>a+(used.has(m.k+m.t)?0:w(m)),0);let x=r()*tot;for(const m of M){if(used.has(m.k+m.t))continue;x-=w(m);if(x<=0){used.add(m.k+m.t);out.push(m);break}}}return out}
-function eTok(n){return nz(n).split(' ').filter(w=>w.length>=3&&!['dos','das','del','van','von','der','los','las','de'].includes(w))}
+function eTok(n,alt){return nz(n+(alt?' '+alt:'')).split(' ').filter(w=>w.length>=3&&!['dos','das','del','van','von','der','los','las','de'].includes(w))}
 function mask(n,st){const w=String(n).split(' ');if(st<2)return '';if(st===2)return w.map(x=>x[0]+' '+'_ '.repeat(Math.max(0,x.length-1)).trim()).join('   ');return w.map(x=>[...x].map((c,i)=>i%2===0?c:'_').join(' ')).join('   ')}
-function EscEngine(players,seed,rounds,lvl){const r=mul(hash('esc'+seed+Date.now()));const P=ePick(r,rounds||5);const E={jogo:'escalacao',players,R:P,ri:0,st:0,t0:Date.now(),found:{},pts:Object.fromEntries(players.map(p=>[p.id,0])),log:[],ph:'play',fim:false,nextAt:0};
+function EscEngine(players,seed,rounds,lvl,comps){const r=mul(hash('esc'+seed+Date.now()));const P=ePick(r,rounds||5,comps);const E={jogo:'escalacao',players,R:P,ri:0,st:0,t0:Date.now(),found:{},pts:Object.fromEntries(players.map(p=>[p.id,0])),log:[],ph:'play',fim:false,nextAt:0};
  const STEP=15000;
  function cur(){return E.R[E.ri]}
  function startRound(){E.st=0;E.t0=Date.now();E.found={};E.ph='play';botPlan()}
@@ -125,13 +130,13 @@ function EscEngine(players,seed,rounds,lvl){const r=mul(hash('esc'+seed+Date.now
  function hit(i,id){const m=cur();if(E.found[i])return;E.found[i]=id;E.ver=(E.ver||0)+1;const pts=[100,75,50,25][E.st]||25;E.pts[id]=(E.pts[id]||0)+pts;const p=players.find(x=>x.id===id);E.log.unshift((p?p.nome:'?')+' achou '+m.x[i][2]+' (+'+pts+')');E.log=E.log.slice(0,10);if(Object.keys(E.found).length===11)endRound()}
  let bts=[];function botPlan(){bts.forEach(clearTimeout);bts=[];players.forEach(p=>{if(!p.bot)return;const n=({facil:[1,2],medio:[2,4],dificil:[4,6]}[lvl]||[2,4]),nn=n[0]+Math.floor(Math.random()*(n[1]-n[0]+1));for(let j=0;j<nn;j++)bts.push(setTimeout(()=>{if(E.ph!=='play')return;const free=cur().x.map((x,i)=>E.found[i]?-1:i).filter(i=>i>=0);if(free.length)hit(free[Math.floor(Math.random()*free.length)],p.id)},6000+Math.random()*50000))})}
  E.act=(id,a)=>{if(E.ph!=='play'||!a||a.t!=='guess')return;const q=nz(a.txt);if(q.length<3)return;const m=cur();let ok=false;
-  m.x.forEach((x,i)=>{if(ok||E.found[i])return;const full=nz(x[2]),T=eTok(x[2]);const uniq=w=>m.x.filter(y=>eTok(y[2]).includes(w)).length===1;
-   if(q===full||(T.includes(q)&&uniq(q))||(T.length&&q===T[T.length-1]))ok=true,hit(i,id)});
+  m.x.forEach((x,i)=>{if(ok||E.found[i])return;const full=nz(x[2]),T=eTok(x[2],x[4]);const uniq=w=>m.x.filter(y=>eTok(y[2],y[4]).includes(w)).length===1;
+   if(q===full||q===nz(x[4]||'')||(T.includes(q)&&uniq(q))||(T.length&&q===T[T.length-1]))ok=true,hit(i,id)});
   if(!ok){const p=players.find(x=>x.id===id);if(p&&!p.bot){E.miss=E.miss||{};E.miss[id]=(E.miss[id]||0)+1}}};
  E.tick=()=>{const now=Date.now();if(E.ph==='play'){const st=Math.min(3,Math.floor((now-E.t0)/STEP));if(st!==E.st){E.st=st;return true}if(now-E.t0>STEP*4+5000){endRound();return true}}
   if(E.ph==='rev'&&now>E.nextAt){if(E.ri+1>=E.R.length){E.ph='fim';E.fim=true}else{E.ri++;startRound()}return true}return false};
  E.view=()=>{const m=cur(),st=E.ph==='play'?E.st:4;return {jogo:'escalacao',players:players.map(p=>({id:p.id,nome:p.nome,bot:!!p.bot,sel:p.sel||null})),ri:E.ri,nr:E.R.length,ph:E.ph,st:E.st,t0:E.t0,step:STEP,pts:E.pts,log:E.log,fim:E.fim,
-  m:{y:m.y,st:m.st,t:m.t,f:m.f,vs:m.vs,vf:m.vf},x:m.x.map((x,i)=>({no:st>=1?x[0]:null,g:x[1],sd:x[3],n:E.found[i]||st===4?x[2]:mask(x[2],st),ok:!!E.found[i],by:E.found[i]?((players.find(p=>p.id===E.found[i])||{}).nome||''):''})),hn:Date.now()}};
+  m:{y:m.y,st:m.st,t:m.t,f:m.f,vs:m.vs,vf:m.vf,c:m.c||'wc',sc:m.sc||''},x:m.x.map((x,i)=>({no:st>=1?x[0]:null,g:x[1],sd:x[3],n:E.found[i]||st===4?x[2]:mask(x[2],st),ok:!!E.found[i],by:E.found[i]?((players.find(p=>p.id===E.found[i])||{}).nome||''):''})),hn:Date.now()}};
  botPlan();return E}
 
 /* ================= estado da tela ================= */
@@ -160,7 +165,7 @@ function connect(jogo,code,t=0){const old=ON&&ON.ws;if(old){old.onclose=null;try
  clearInterval(ON.hb);ON.hb=setInterval(()=>sendOn({t:'ping'}),25000)}
 function onSt(st){ON.st=st;const me=st.me,host=st.host===me;
  if(st.phase==='play'){
-  if(host){if(!G||G.mode!=='on'||!G.E){const pl=st.people.filter(p=>p.on).map(p=>({id:p.pid,nome:p.nome,sel:p.sel||null}));const seed=st.code+Date.now();G={jogo:st.jogo,mode:'on',me,E:wrapE(st.jogo==='velha'?VelhaEngine(pl,seed):st.jogo==='penaltis'?PkEngine(pl,seed):EscEngine(pl,seed,5))};UI={};pub();loop()}}
+  if(host){if(!G||G.mode!=='on'||!G.E){const pl=st.people.filter(p=>p.on).map(p=>({id:p.pid,nome:p.nome,sel:p.sel||null}));const seed=st.code+Date.now();G={jogo:st.jogo,mode:'on',me,E:wrapE(st.jogo==='velha'?VelhaEngine(pl,seed):st.jogo==='penaltis'?PkEngine(pl,seed):EscEngine(pl,seed,5,'medio',ld().escC||EDEF))};UI={};pub();loop()}}
   else if(st.gs){if(!G||G.mode!=='on')UI={};G={jogo:st.jogo,mode:'on',me,E:null,vw:st.gs,off:(st.gs.hn||Date.now())-Date.now()};loop()}
  }else if(G&&G.mode==='on'&&st.phase==='lobby'){G=null}
  if(typeof page!=='undefined'&&page===PAGES[st.jogo])draw()}
@@ -182,7 +187,7 @@ function draw(){if(typeof page==='undefined'||!Object.values(PAGES).includes(pag
 function head(j,lead){return '<button class="bk" onclick="mg228.back()">← Minigames</button><h1>'+{velha:'Jogo da <em>Velha</em> do Futebol',penaltis:'<em>Pênaltis</em> 1x1',escalacao:'Escalação <em>Misteriosa</em>'}[j]+'</h1><p class="lead">'+lead+'</p>'}
 const LEAD={velha:'Cada casa cruza dois critérios (clube, seleção, Copa ou posição). Diga um jogador que cumpra os dois e marque a casa. Três em linha vence.',
  penaltis:'Cinco cobranças para cada lado. Quem bate escolhe o canto e a força; quem defende escolhe para onde pular. Os dois escolhem ao mesmo tempo.',
- escalacao:'Um time titular de um jogo de Copa aparece escondido. As pistas saem aos poucos: números, iniciais e letras. Quem acerta primeiro leva mais pontos.'};
+ escalacao:'Um time titular de um jogo decisivo aparece escondido: Copa do Mundo ou finais de Libertadores, Copa do Brasil, Champions e Copa América (você escolhe abaixo). As pistas saem aos poucos: números, iniciais e letras. Quem acerta primeiro leva mais pontos.'};
 function menu(j){const D=ld(),d=today(),day=j==='velha'?(D.vd&&D.vd.d===d?D.vd:null):null;
  let h=head(j,LEAD[j])+'<div class="md228">';
  if(j==='velha')h+='<button onclick="mg228.dia()"><span class="tg">Grade do dia</span><b>Desafio de hoje</b><small>'+(day&&day.fim?'Você fez '+day.n+' de 9. Veja o ranking do dia.':'A mesma grade para todo mundo, 9 tentativas, ranking do dia. Uma por dia.')+'</small></button>';
@@ -192,7 +197,8 @@ function menu(j){const D=ld(),d=today(),day=j==='velha'?(D.vd&&D.vd.d===d?D.vd:n
  if(j!=='penaltis')h+='<div class="pn228"><h2>Nível do bot</h2><div class="seg228">'+['facil','medio','dificil'].map(x=>'<button class="'+((D.lvl||'medio')===x?'on':'')+'" onclick="mg228.lvl(\''+x+'\')">'+{facil:'Fácil',medio:'Médio',dificil:'Difícil'}[x]+'</button>').join('')+'</div></div>';
  if(VIEW==='on')h+=onPanel(j);
  if(j==='velha'&&day&&day.fim)h+='<div class="pn228"><h2>Ranking de hoje</h2><div id="vr228" class="rk228 mu228">Carregando…</div></div>';
- if(j==='escalacao')h+='<p class="mu228">Titulares: Fjelstul World Cup Database (CC BY-SA 4.0), mata-mata das Copas de 1970 a 2022.</p>';
+ if(j==='escalacao'){const C=D.escC||EDEF;h+='<div class="pn228"><h2>Que jogos entram</h2><p class="mu228" style="margin:0 0 10px">Escolha uma ou mais. Online, vale a escolha de quem cria a sala.</p><div class="row228">'+ECOMP.map(([k,n])=>'<button class="b228'+(C.includes(k)?' p':'')+'" onclick="mg228.ec(\''+k+'\')">'+(C.includes(k)?'✓ ':'')+n+' <small style="opacity:.7">('+ESC().filter(m=>ckey(m)===k).length+')</small></button>').join('')+'</div></div>';
+  h+='<p class="mu228">Copas: Fjelstul World Cup Database (CC BY-SA 4.0). Finais: súmulas da Wikipédia (CC BY-SA 4.0).</p>'}
  return h}
 function onPanel(j){return '<div class="pn228"><h2>Online com amigos</h2><div class="row228"><input id="nm228" maxlength="18" placeholder="Seu nome" value="'+esc(nome())+'"><button class="b228 p" onclick="mg228.create()">Criar sala</button></div>'+
  '<div class="row228" style="margin-top:10px"><input id="cd228" maxlength="6" placeholder="Código da sala" style="text-transform:uppercase;width:170px"><button class="b228" onclick="mg228.join(document.getElementById(\'cd228\').value)">Entrar</button></div>'+(E0.err?'<p class="er228">'+esc(E0.err)+'</p>':'')+'</div>'}
@@ -270,7 +276,7 @@ function kDraw(){const v=vw();if(!v)return '';const meI=v.players.findIndex(p=>p
 const PY={G:90,D:72,M:47,F:20};
 function eDraw(){const v=vw();if(!v)return '';const m=v.m;
  let h='<button class="bk" onclick="mg228.back()">← Sair</button><h1>Escalação <em>Misteriosa</em></h1>';
- h+='<div class="top228"><span><b>'+esc(m.f+' '+m.t)+'</b> · Copa '+m.y+' · '+esc(m.st)+' contra '+esc(m.vf+' '+m.vs)+'</span><span class="clk228">Rodada '+(v.ri+1)+' de '+v.nr+(v.ph==='play'?' · <span data-clk="'+(v.t0+v.step*(v.st+1))+'"></span> p/ próxima pista':'')+'</span></div>';
+ h+='<div class="top228"><span><b>'+esc((m.f?m.f+' ':'')+m.t)+'</b> · '+(m.c==='wc'?'Copa '+m.y+' · '+esc(m.st):esc(m.st)+' '+m.y)+' contra '+esc((m.vf?m.vf+' ':'')+m.vs)+(m.sc?' ('+esc(m.sc)+')':'')+'</span><span class="clk228">Rodada '+(v.ri+1)+' de '+v.nr+(v.ph==='play'?' · <span data-clk="'+(v.t0+v.step*(v.st+1))+'"></span> p/ próxima pista':'')+'</span></div>';
  // posições no campo: por setor, da direita para a esquerda (lado 0 = direita)
  const by={G:[],D:[],M:[],F:[]};v.x.forEach((x,i)=>by[x.g].push([x,i]));
  let pts='';for(const g of 'GDMF'){const L=by[g].sort((a,b)=>b[0].sd-a[0].sd);L.forEach(([x,i],k)=>{const left=L.length===1?50:12+76*k/(L.length-1),top=PY[g]+(L.length>4&&k%2?6:0);
@@ -300,8 +306,9 @@ window.mg228={open,
  bot(){leave();const me={id:'me',nome:nome()||'Você'},lvl=ld().lvl||'medio',seed=String(Date.now());UI={};
   if(CUR==='velha')G={jogo:'velha',mode:'bot',me:'me',E:wrapE(VelhaEngine(Math.random()<.5?[me,{id:'bot',nome:'Bot Catimba',bot:1}]:[{id:'bot',nome:'Bot Catimba',bot:1},me],seed,lvl))};
   else if(CUR==='penaltis')G={jogo:'penaltis',mode:'bot',me:'me',E:wrapE(PkEngine([me,{id:'bot',nome:'Bot Paradinha · nível '+(ld().pkL||1),bot:1}],seed,ld().pkL||1))};
-  else{const E=EscEngine([me,{id:'b1',nome:'Bot Chapéu',bot:1},{id:'b2',nome:'Bot Trivela',bot:1}],seed,5,lvl);G={jogo:'escalacao',mode:'bot',me:'me',E:wrapE(E)}}
+  else{const E=EscEngine([me,{id:'b1',nome:'Bot Chapéu',bot:1},{id:'b2',nome:'Bot Trivela',bot:1}],seed,5,lvl,ld().escC||EDEF);G={jogo:'escalacao',mode:'bot',me:'me',E:wrapE(E)}}
   loop();draw()},
+ ec(k){const D=ld(),C=new Set(D.escC||EDEF);C.has(k)?C.delete(k):C.add(k);if(!C.size)return;D.escC=[...C];sv(D);draw()},
  pkReset(){const D=ld();D.pkL=1;sv(D);draw()},
  dia(){leave();UI={};G={jogo:'velha',mode:'dia',me:'me',E:wrapE(DayEngine())};loop();draw()},
  cell(k){UI.cell=k;UI.txt='';draw()},
@@ -323,7 +330,7 @@ const ART={velha:'<span class="av228 vg">'+['X','','O','','X','','O','','X'].map
  escalacao:'<span class="av228 eg">'+[[50,82],[20,62],[40,62],[60,62],[80,62],[30,40],[50,40],[70,40],[25,18],[50,14],[75,18]].map(([x,y],i)=>'<i style="left:'+x+'%;top:'+y+'%" class="'+(i===9||i===6?'ok':'')+'">'+(i===9||i===6?'':'?')+'</i>').join('')+'</span>'};
 const CARDS=[['velha','#','MINIGAME · DIÁRIO E 1x1','Jogo da Velha do Futebol','Cada casa cruza clube, seleção, Copa ou posição. Grade do dia para todos e duelo online.'],
  ['penaltis','⚽','MINIGAME · 1x1','Pênaltis 1x1','Você escolhe o canto e a força; o amigo escolhe o pulo. Cinco cobranças e morte súbita.'],
- ['escalacao','?','MINIGAME · ATÉ 8','Escalação Misteriosa','Descubra o time titular de um jogo de Copa antes dos outros, pista por pista.']];
+ ['escalacao','?','MINIGAME · ATÉ 8','Escalação Misteriosa','Descubra o time titular de uma final ou jogo de Copa antes dos outros, pista por pista.']];
 function cards(){const mg=view.querySelector('.mg91');if(mg&&!mg.querySelector('.c228'))mg.insertAdjacentHTML('beforeend',CARDS.map(([k,ic,tg,n,d])=>'<button class="m91 c228" onclick="mg228.open(\''+k+'\')"><span class="mv91">'+ART[k]+'</span><span class="mt91"><small>'+tg+'</small><b>'+n+'</b><span>'+d+'</span></span></button>').join(''))}
 const rd=render;render=function(){const r=rd.apply(this,arguments);try{if(page==='home'||page==='mg214')cards();else if(Object.values(PAGES).includes(page))draw()}catch(e){}return r};
 if(typeof window.mg214==='function'){const m0=window.mg214;window.mg214=function(){const r=m0.apply(this,arguments);try{cards()}catch(e){}return r}}
