@@ -1,3 +1,8 @@
+# 2.0.26 — Aplicativos do Windows só com os managers (Claude, 27/12/2026)
+- **Sacasfoot.exe e CS Manager.exe sem minigames, contas e salas online:** saíram do arquivo, do menu e do guia. Eles seguem no site. O Sacasfoot ficou 18% menor.
+- Guia "Como jogar" próprio de cada aplicativo e textos que falam em "computador", não em "navegador".
+Testes: Electron (menus, salvar escalação, 26 telas do Sacasfoot e 9 do CS), 80 clubes, homônimos, save antigo e temporadas dos dois jogos.
+
 # 2.0.25 — Contas, posições sem "Ataque" solto, privacidade e termos (Claude, 27/12/2026)
 
 - **Contas:** botão Entrar no topo. Conta por e-mail e senha (com código de recuperação, já que o site ainda não manda e-mails) ou pelo Google (o botão do Google só aparece depois que a regra de segurança do portal for atualizada). Minha conta mostra o nível e o que falta para o próximo; dá para trocar o apelido, gerar novo código, sair e apagar a conta.

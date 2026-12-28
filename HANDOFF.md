@@ -1,3 +1,8 @@
+# 2.0.26 — os .exe só têm managers (decisão do Paulo, 27/12/2026)
+- **Regra:** nada de minigames, contas ou salas online nos .exe. Isso fica só no site.
+- **Para o outro chat:** mude apenas app/index.html. Depois rode `python3 development/exe.py app/index.html <Sacasfoot> <CS Manager>`: ele gera os dois aplicativos já sem os minigames. O resultado vai para channel-preview/football/game.html e para os branches game e cs-game. Não aplique mais patch direto em game.html. Se criar um bloco novo de minigame, acrescente o começo dele em MINI, no exe.py.
+- **Ideia para o futuro (não começar sem o Paulo pedir):** Sacasfoot online. Uma campanha entre amigos, cada um monta o seu elenco, com dia fixo de jogos (ex.: toda quarta) e janela de transferências periódica (ex.: uma por semana). As regras ainda serão definidas com ele.
+
 # 2.0.25 — contas (Claude, 27/12/2026)
 Servidor 2ec86908 (base c150a5e3; também aceita as origens app://sacasfoot e app://csmanager dos .exe, pedido do outro chat): rotas /conta/* (registrar, entrar, recuperar, google, eu, sair, apelido, novo-codigo, apagar) e /adm/* (sugestoes, posicao, contas, conta), objeto 'contas:global'. Senha PBKDF2 100k com sal; sessão 90 dias (token guardado só como hash). Google: verifica o ID token (JWKS, aud = cliente 760824975479-…). Admin = e-mail em ADMIN_EMAILS. Votos /posicoes exigem conta: Ouro/Platina/Fundador em v.c, demais em v.s (sugestões). Salas recebem &t=token e contam partidas com pelo menos 2 IPs. Teste: hosting/salas/tests/contas.mjs.
 Cliente: CT224 em site214.js (sacas.conta = {token, conta}); ?privacidade e ?termos abrem as páginas. Placar: ala() soma PD a quem tem MD e PE a quem tem ME; genéricos mostram todas as vagas do setor (.pq224).
