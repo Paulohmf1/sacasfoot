@@ -1,7 +1,7 @@
 {
-  "version": "2.0.37",
+  "version": "2.0.38",
   "file": "game.html",
-  "sha256": "6d72023f33a9a22aabd60bfe20af205f7e47d88d9af6fd0e5d1c6445ee02c9b1",
-  "size": 13091737,
-  "notes": "Revisão geral: ranking justo, renovação com preço certo, salários com teto, jogador decide a transferência, página de notícias do circuito e partida sem sobreposição."
+  "sha256": "fe9d73b7be0b6fc15e592ac1f520b5aad2a20f873f4607316df28b6961a2beb1",
+  "size": 13108185,
+  "notes": "Escolha o torneio de cada janela, tier S com vaga garantida, circuito de acesso para as menores e semana com plano pronto."
 }
