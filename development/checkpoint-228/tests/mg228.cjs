@@ -37,6 +37,11 @@ const nm=await p.evaluate(()=>{const E=mg228._g().E;return E.R[0].x.slice(0,3).m
 for(const n of nm){await p.fill('#es228',n.split(' ').slice(-1)[0]);await p.press('#es228','Enter');await p.waitForTimeout(150)}
 await p.waitForTimeout(300);console.log('escalação',nm,'achados',await p.$$eval('.pt228 .p.ok',x=>x.length),'pontos',await p.evaluate(()=>mg228._g().E.view().pts.me));
 await p.screenshot({path:'/tmp/shot/e228.png'});
+// 2.0.36: só Brasileirão (campeões, marcantes, vices) — todas as rodadas vêm do chip e o placar mostra time-base quando não há súmula
+const bra=await p.evaluate(()=>{const D=JSON.parse(localStorage.getItem('sacas.mg228')||'{}');D.escC=['bra'];localStorage.setItem('sacas.mg228',JSON.stringify(D));mg228.open('escalacao');const btn=[...document.querySelectorAll('.b228')].find(b=>/Brasileirão/.test(b.textContent));mg228.bot();const E=mg228._g().E;return {chip:btn&&btn.textContent,r:E.R.map(m=>m.t+' '+m.y+' '+m.c+(m.tb?' tb':'')),ok:E.R.every(m=>m.b)}});
+console.log('brasileirão',JSON.stringify(bra));if(!bra.ok)throw new Error('rodada fora do chip bra');
+for(let k=0;k<12;k++){const t=await p.evaluate(()=>{mg228.open('escalacao');mg228.bot();return !!mg228._g().E.R[0].tb});if(t)break}await p.waitForTimeout(300);
+console.log('topo',await p.textContent('.top228 span'));await p.screenshot({path:'/tmp/shot/e228_bra.png'});
 // tema claro
 await p.evaluate(()=>{document.documentElement.dataset.tema='claro'});await p.screenshot({path:'/tmp/shot/e228_claro.png'});
 await p.evaluate(()=>{page='home';render()});await p.waitForTimeout(300);await p.screenshot({path:'/tmp/shot/home228.png',fullPage:false});

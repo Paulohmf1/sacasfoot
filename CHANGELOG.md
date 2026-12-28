@@ -1,3 +1,24 @@
+## 2.0.36 — Escalação Misteriosa: Brasileirão
+
+- Novo grupo **"Brasileirão: campeões e elencos marcantes"** (35 jogos), agora entre os escolhidos por padrão.
+- Regra "os dois":
+  - **jogo real** sempre que existe súmula com escalação;
+  - **time-base** (os 11 que mais jogaram na temporada) só para quem não tem jogo marcante no banco.
+- Jogos reais novos:
+  - finais do Mundial de Clubes: São Paulo 2005, Inter 2006, Corinthians 2012, Flamengo 2019, Palmeiras 2021 e Fluminense 2023;
+  - Intercontinental 2025 do Flamengo;
+  - final da Libertadores 2026 do Palmeiras (1–0 no Estudiantes).
+- Finais de Libertadores e Copa do Brasil que já estavam no banco agora também entram nesse grupo quando o time e o ano são da lista de elencos (campo `b`).
+- Times-base: Santos 2004 e 2010, Cruzeiro 2014, Corinthians 2015 e 2017, Palmeiras 2016 e 2022, Flamengo 2020 e 2026.
+  - Origem: tabelas de jogos ou minutos da Wikipédia em inglês e português.
+  - Times-base não têm número fixo de camisa. Por isso as pistas são posições, iniciais, metade das letras e reta final.
+- Fica de fora, por falta de dados de escalação confiáveis na fonte: São Paulo 2006–08, Flamengo 2009, Fluminense 2010/2012, Corinthians 2011, Cruzeiro 2013, Palmeiras 2018/2023, Atlético 2021 e Botafogo 2024 (o Botafogo já aparece na final da Libertadores 2024).
+- Scripts: `development/checkpoint-228/research/build_bra.py`, com `bra_raw.json`.
+- Testes:
+  - mg228.cjs: rodadas só do grupo Brasileirão e o placar do time-base;
+  - on228 local;
+  - audit.
+
 # 2.0.35 — Mercado dos rivais com regra e revisão geral (Claude, 28/12/2026)
 - **Mercado:** clube rival só contrata se tiver caixa, se aguentar o salário e se o jogador quiser ir. Time pequeno pode levar craque, desde que passe nas três. Recusas e motivos viram notícia.
 - **Caixa dos clubes:** cada um tem dinheiro do seu tamanho. Antes, todo clube das outras divisões começava com cerca de R$ 50 milhões e ganhava R$ 7,5 milhões por rodada, até na Série D.
