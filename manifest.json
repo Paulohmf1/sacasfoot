@@ -1,7 +1,7 @@
 {
-  "version": "2.0.28",
+  "version": "2.0.31",
   "file": "game.html",
-  "sha256": "26058f82ac1032ba2377a0a06d2aeec10ca86c518c7a2b535a539842e2f991e6",
-  "size": 12806558,
-  "notes": "Série C com elencos reais (375 jogadores) e 65 fotos oficiais novas"
+  "sha256": "4022b66fe77c573e1101b560f4a7c0ec01a70e4712b5d958076b6e5f1bba5e4f",
+  "size": 12860221,
+  "notes": "Salvar escalação por cima da que já existe; notícias de outros jogos, copas e ligas; imagens das notícias refeitas"
 }
