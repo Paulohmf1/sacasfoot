@@ -1,7 +1,7 @@
 {
-  "version": "2.0.38",
+  "version": "2.0.39",
   "file": "game.html",
-  "sha256": "fe9d73b7be0b6fc15e592ac1f520b5aad2a20f873f4607316df28b6961a2beb1",
-  "size": 13108185,
-  "notes": "Escolha o torneio de cada janela, tier S com vaga garantida, circuito de acesso para as menores e semana com plano pronto."
+  "sha256": "99e4ad9b506187a0de8beeaa90e60ccdeb503d49228193f1c7a668b8652dc198",
+  "size": 13134831,
+  "notes": "Funde sua equipe em 25 países, comece nos torneios locais e suba até o tier S. Agora dá para mudar a base para a Europa."
 }
