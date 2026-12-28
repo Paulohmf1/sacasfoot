@@ -1,3 +1,11 @@
+# 2.0.29 — Três minigames novos: Jogo da Velha do Futebol, Pênaltis 1x1 e Escalação Misteriosa (Claude, 27/12/2026)
+- **Jogo da Velha do Futebol:** cada casa cruza dois critérios (clube, seleção, Copa ou posição) e vale um jogador que cumpra os dois. **Grade do dia** igual para todo mundo, com 9 tentativas e ranking do dia; e **1x1** online ou contra o bot, com 30 s por jogada e três em linha para vencer. A busca sugere nomes enquanto você digita.
+- **Pênaltis 1x1:** cada lado recebe uma seleção sorteada das Copas, com 5 batedores e goleiro. Quem bate escolhe o canto e para a barra de força; quem defende escolhe o pulo, ao mesmo tempo. Cinco cobranças e morte súbita. Online ou contra o bot.
+- **Escalação Misteriosa:** o time titular de um jogo de mata-mata de Copa (1970–2022) aparece escondido; a cada 15 s sai uma pista (número, iniciais, metade das letras). Vale nome, sobrenome ou apelido; quem acerta antes leva mais pontos. 5 rodadas, online até 8 pessoas ou contra 2 bots.
+- Os três ficam no site (Início e Minigames). Os aplicativos do Windows continuam sem minigames.
+Fontes: jogadores do Placar Perfeito; titulares pela Fjelstul World Cup Database (CC BY-SA 4.0).
+Testes: os três contra o bot, grade do dia, os três online com duas pessoas no servidor real, celular, tema claro, Placar, Leilão (normal e online), Rastro, votos e auditoria do Sacasfoot.
+
 # 2.0.28 — Série C com elencos reais (Claude, 27/12/2026)
 - **16 clubes da Série C deixam de ter jogadores inventados:** 375 jogadores reais, com posição, idade e reforços anunciados até dezembro. Vale para carreiras novas; as já salvas ficam como estão.
 - **65 fotos oficiais novas:** Caxias 22, Botafogo-PB 20 e Ypiranga-RS 23. Quem não tem foto aprovada aparece com a silhueta.

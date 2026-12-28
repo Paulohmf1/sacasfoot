@@ -6,7 +6,7 @@ d=Path(__file__).resolve().parent/'exe';src,foot,cs=sys.argv[1:4];s=Path(src).re
 def tira(s,ini,troca=''):
   p=[m for m in re.finditer(r'<(script|style)\b[^>]*>(?=\s*'+re.escape(ini)+')',s)];assert len(p)==1,(ini,len(p))
   t=p[0].group(1);e=s.index('</'+t+'>',p[0].end())+len(t)+3;return s[:p[0].start()]+(troca and '<script>'+troca+'</script>')+s[e:]
-MINI=['/* placar090 */','window.PHOTOTS160=','window.POS160=','/* leilao110 */','window.RASTRO_DB=','/* rastro140 */','/* pon170 */','.r140{','/* 1.7 — Placar online */']
+MINI=['/* placar090 */','window.PHOTOTS160=','window.POS160=','/* leilao110 */','window.RASTRO_DB=','/* rastro140 */','/* pon170 */','.r140{','/* 1.7 — Placar online */','window.ESC228=','/* 2.0.28 — Jogo da Velha','/* mg228 */']
 assert s.count('"target":"portal"')==1
 for alvo,titulo,fora,out in[('fm','Sacasfoot',('window.CSIMG170=','window.CSIMG170={p:{},t:{}};'),foot),('cs','CS Manager',('window.PHOTO170=','window.PHOTO170={};'),cs)]:
   c=s

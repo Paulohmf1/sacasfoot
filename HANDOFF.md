@@ -1,3 +1,10 @@
+# 2.0.29 — Velha, Pênaltis e Escalação (Claude, 27/12/2026)
+- checkpoint-228: modules/mg228.js/.css (motores VelhaEngine, PkEngine, EscEngine, DayEngine; telas; páginas v228/k228/e228), esc228.json (gerado por research/build_esc.py), tests/mg228.cjs (bot + grade do dia; bloqueia o POST do ranking) e tests/on228.cjs (online com duas pessoas, servidor real).
+- Online desses três: o navegador de quem cria a sala roda o motor e manda o estado público ('state'); o servidor (83a696f8) guarda e repassa as jogadas dos outros ('act') para o anfitrião. Se o anfitrião sair, o jogo para até ele voltar. Rota nova /velha?dia= (ranking da grade do dia; conta "dia" para o nível da conta).
+- checkpoint-160/build.py agora gera só app/index.html; os .exe saem dele por development/exe.py (MINI ganhou ESC228 e mg228).
+- Grade do dia: makeGrid(data BRT, mínimo 4 respostas por casa), critérios com peso (clubes grandes, seleções campeãs, Copas desde 1982). Mudar a ordem dos dados do Placar muda as grades.
+- Observação: um teste antigo mandou um resultado "Técnico 1 de 9" para o ranking da grade de 27/12; ele some sozinho (o dia fechou).
+
 # 2.0.28 — elencos reais da Série C
 - Dados em development/checkpoint-225 (elencos225.json, photos225.json, fontes.json; build.py aplica no app; research/monta.py tem as decisões de homônimos). Ids inventados usados até 9900282; o próximo é 9900283.
 - **Limites:** 65 idades são estimadas (24 anos; goleiros, 21). No Guarani, Gustavo Fagundes, João Galdino e Alysson Silva estavam acertados, mas sem anúncio oficial. O Figueirense usa a lista de 2026: a maioria dos contratos acabou e o time só se reapresenta em 2027. Onde faltou gente, entrou jogador de 2026 sem saída noticiada.

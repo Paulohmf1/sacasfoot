@@ -75,7 +75,7 @@ function verHook(){try{const h=view.querySelector('.h91');if(!h||!upd)return;
 
 }catch(e){}}
 function syncNav(){try{const nv=document.querySelector('.bar92 .nv92');if(!nv)return;const pg=typeof page==='string'?page:'';
- const want=pg==='home'?'Início':pg==='saves'?'Saves':pg==='help56'?'Como jogar':/^(s89|s100|r140|p170|mg214)$/.test(pg)?'Minigames':pg?'Managers':'Início';
+ const want=pg==='home'?'Início':pg==='saves'?'Saves':pg==='help56'?'Como jogar':/^(s89|s100|r140|p170|mg214|v228|k228|e228)$/.test(pg)?'Minigames':pg?'Managers':'Início';
  [...nv.children].forEach(x=>{const on=x.textContent.trim()===want;if(x.classList.contains('on')!==on)x.classList.toggle('on',on)})}catch(e){}}
 window.sync214=syncNav;
 
@@ -86,7 +86,7 @@ render=function(){const r=RD.apply(this,arguments);try{navFix();
 navFix();mark();try{render()}catch(e){}
 let lastP='',lastN=0;setInterval(()=>{try{const n=aside?aside.querySelectorAll('button').length:0;if(n!==lastN){lastN=n;const had=!!upd;navFix();if(!had&&upd&&page==='home'){render()}}
  const pg=typeof page==='string'?page:'';if(pg!==lastP){lastP=pg;mark()}syncNav();if(pg==='home')verHook()}catch(e){}},400);
-try{const nv=document.querySelector('.bar92 .nv92');if(nv)new MutationObserver(()=>{if(typeof page==='string'&&(page==='mg214'||page==='managers'||page==='help56'||/^(s89|s100|r140|p170)$/.test(page))){const want=page==='managers'?'Managers':page==='help56'?'Como jogar':'Minigames';const on=[...nv.children].filter(x=>x.classList.contains('on')).map(x=>x.textContent.trim());if(on.length!==1||on[0]!==want)syncNav()}}).observe(nv,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}catch(e){}
+try{const nv=document.querySelector('.bar92 .nv92');if(nv)new MutationObserver(()=>{if(typeof page==='string'&&(page==='mg214'||page==='managers'||page==='help56'||/^(s89|s100|r140|p170|v228|k228|e228)$/.test(page))){const want=page==='managers'?'Managers':page==='help56'?'Como jogar':'Minigames';const on=[...nv.children].filter(x=>x.classList.contains('on')).map(x=>x.textContent.trim());if(on.length!==1||on[0]!==want)syncNav()}}).observe(nv,{subtree:true,childList:true,attributes:true,attributeFilter:['class']})}catch(e){}
 })();
 /* 2.0.23 — Relatar › Posição de jogador: busca o jogador do Placar, mostra as posições que o jogo usa e deixa votar nas que faltam.
    Regra no servidor: um voto por IP por jogador e posição; a posição entra com 5 pessoas diferentes e pelo menos metade de quem votou no jogador.

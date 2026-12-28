@@ -8,7 +8,8 @@ sys.path.insert(0,str(R/'checkpoint-140'))
 from theme140 import transform
 base=Path(sys.argv[1]);out=Path(sys.argv[2]);ver=sys.argv[3];OLD=sys.argv[4] if len(sys.argv)>4 else '1.5.0'
 def rd(p):return (R/p).read_text()
-for rel in ['app/index.html','channel-preview/football/game.html']:
+# 2.0.28: só o site; os aplicativos saem do site pelo development/exe.py
+for rel in ['app/index.html']:
   s=(base/rel).read_text();OLD=re.search(r'name="sacas-versao" content="([0-9.]+)"',s).group(1)
   # placar
   a=s.index('<script>/* placar090 */');nl=s.index('\n',a)+1;b=s.index('</script>',nl)
@@ -24,7 +25,8 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   M=R/'checkpoint-140/modules'
   s=s[:a]+'<script>window.RASTRO_DB='+(M/'rastro140.json').read_text()+';</script><style>'+transform((M/'rastro140.css').read_text())+'</style><script>/* rastro140 */'+(M/'rastro140.js').read_text()+'</script>'+s[b:]
   s=s.replace("const MG=['home','s100','s89','r140']","const MG=['home','s100','s89','r140','p170']")
-  s=s.replace("const MG=['home','s100','s89','r140','p170']","const MG=['home','s100','s89','r140','p170','managers','saves','help56','mg214']")
+  s=s.replace("const MG=['home','s100','s89','r140','p170']","const MG=['home','s100','s89','r140','p170','managers','saves','help56','mg214','v228','k228','e228']")
+  if "'v228'" not in s:s=s.replace("'help56','mg214']","'help56','mg214','v228','k228','e228']")
   if '<script>window.POS160=' in s:
     a0=s.index('<script>window.POS160=');b0=s.index('</script>',a0)+9;s=s[:a0]+s[b0:]
   s=s.replace('<script>/* leilao110 */','<script>window.POS160='+(d/'modules/pos160.json').read_text()+';</script><script>/* leilao110 */',1)
@@ -59,6 +61,12 @@ for rel in ['app/index.html','channel-preview/football/game.html']:
   S2=R/'checkpoint-214/modules'
   block('site214',(S2/'site214.css').read_text(),(S2/'site214.js').read_text())
   block('pon170',transform((d/'modules/pon170.css').read_text()),(d/'modules/pon170.js').read_text())
+  # 2.0.28: Jogo da Velha, Pênaltis e Escalação Misteriosa (dados da Escalação num bloco próprio)
+  M228=R/'checkpoint-228/modules'
+  if '<script>window.ESC228=' in s:
+    a0=s.index('<script>window.ESC228=');b0=s.index('</script>',a0)+9;s=s[:a0]+s[b0:]
+  block('mg228',(M228/'mg228.css').read_text(),(M228/'mg228.js').read_text())
+  s=s.replace('<style>'+(M228/'mg228.css').read_text()+'</style><script>/* mg228 */','<script>window.ESC228='+(M228/'esc228.json').read_text()+';</script><style>'+(M228/'mg228.css').read_text()+'</style><script>/* mg228 */',1)
   # versão (só nos lugares que mostram a versão do site)
   for x,y in [('content="'+OLD+'"','content="'+ver+'"'),('Tá de Sacas · '+OLD,'Tá de Sacas · '+ver),('"version":"'+OLD+'"','"version":"'+ver+'"'),('Versão '+OLD+' ·','Versão '+ver+' ·')]:
     assert x in s,(rel,x);s=s.replace(x,y)
