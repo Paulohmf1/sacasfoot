@@ -11,11 +11,11 @@ const SEC = {
   'referrer-policy': 'strict-origin-when-cross-origin',
   'permissions-policy': 'camera=(), microphone=(), geolocation=(), payment=()',
   'strict-transport-security': 'max-age=31536000; includeSubDomains',
-  'cross-origin-opener-policy': 'same-origin'
+  'cross-origin-opener-policy': 'same-origin-allow-popups'
 };
 // O jogo usa handlers inline e new Function: script-src precisa de 'unsafe-inline' e 'unsafe-eval'.
 // O ganho aqui é bloquear plugins, <base> injetado, envio de formulários para fora e o site dentro de iframe de terceiros.
-const CSP = "default-src 'self' https: data: blob:; connect-src 'self' https: data: blob: wss://tadesacas-salas.nossavi.workers.dev; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https:; img-src * data: blob:; media-src * data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://claude.ai https://*.claude.ai";
+const CSP = "default-src 'self' https: data: blob:; connect-src 'self' https: data: blob: wss://tadesacas-salas.nossavi.workers.dev; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https:; img-src * data: blob:; media-src * data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self' https://claude.ai https://*.claude.ai";
 const withSec = (h = {}) => ({ ...SEC, ...h });
 const json = (v, s = 200) => new Response(JSON.stringify(v), { status: s, headers: withSec({ 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }) });
 const fail = (m, s = 400) => json({ error: m }, s);

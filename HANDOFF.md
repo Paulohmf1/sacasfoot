@@ -1,3 +1,8 @@
+# 2.0.27 — login Google (Claude, 27/12/2026)
+- Pages: hosting/cloudflare/_worker.js implantado (deployment 106d2d98, aprovado pelo Paulo): CSP script-src + https://accounts.google.com/gsi/client; COOP same-origin-allow-popups. Conferido: /, /beta e /api respondendo.
+- site214.js: a função local google() (HTML do botão) escondia window.google; agora usa window.google.
+- Só app/index.html mudou (portal e portal-beta). Não mexi em game/cs-game: os .exe não têm contas. Atenção: checkpoint-160/build.py falha no passo do game.html desde a 2.0.26 (não há mais placar090 nele); use só o app/index.html gerado e depois development/exe.py.
+
 # 2.0.26 — os .exe só têm managers (decisão do Paulo, 27/12/2026)
 - **Regra:** nada de minigames, contas ou salas online nos .exe. Isso fica só no site.
 - **Para o outro chat:** mude apenas app/index.html. Depois rode `python3 development/exe.py app/index.html <Sacasfoot> <CS Manager>`: ele gera os dois aplicativos já sem os minigames. O resultado vai para channel-preview/football/game.html e para os branches game e cs-game. Não aplique mais patch direto em game.html. Se criar um bloco novo de minigame, acrescente o começo dele em MINI, no exe.py.

@@ -1,3 +1,7 @@
+# 2.0.27 — Login com o Google no site (Claude, 27/12/2026)
+- **Botão "Continuar com o Google"** funcionando no Entrar: a regra de segurança do portal passou a aceitar o script de login do Google (e só ele) e a janela de login do Google. Correção de um erro que escondia o botão.
+- Só o site muda; os aplicativos seguem na 2.0.26.
+
 # 2.0.26 — Aplicativos do Windows só com os managers (Claude, 27/12/2026)
 - **Sacasfoot.exe e CS Manager.exe sem minigames, contas e salas online:** saíram do arquivo, do menu e do guia. Eles seguem no site. O Sacasfoot ficou 18% menor.
 - Guia "Como jogar" próprio de cada aplicativo e textos que falam em "computador", não em "navegador".
