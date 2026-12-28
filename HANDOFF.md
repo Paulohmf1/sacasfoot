@@ -1,3 +1,10 @@
+# 2.0.37 — revisão do CS Manager (checkpoint-236)
+- modules/cs236.js: ranking em es.vr236 (total28 foi trocado; total28 antigo só semeia saves velhos), renovação ren236/renCost, vontade ok236 (rivais) e intr46, notícias em es.nw236 (máx. 48).
+- Ranking: soma quase zero por torneio, K=140 vezes o peso de CIRC28. Não volte a somar rank28().pts.
+- Teto de salário: teto236 (1,5× mercado). fixW ajusta uma vez os saves antigos.
+- body.mt236 = partida em andamento; body.pt236 = aba Partida (inclui o veto).
+- photo085 e events083 são internos de closure: mude por build.py, não por reatribuição.
+- Testes: tests/cs236.cjs <CS novo> [CS antigo].
 ## 2.0.36 — Escalação Misteriosa: Brasileirão
 
 - Novo grupo **"Brasileirão: campeões e elencos marcantes"** (35 jogos), agora entre os escolhidos por padrão.

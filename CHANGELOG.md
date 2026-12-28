@@ -1,3 +1,12 @@
+# 2.0.37 — Revisão geral do CS Manager (Claude, 28/12/2026)
+- **Ranking:** os pontos não se acumulam mais. Cada torneio compara a colocação com a esperada: quem surpreende sobe, quem decepciona desce. Antes um torneio pequeno valia 15 posições.
+- **Renovação:** o botão mostra o preço cobrado de verdade (antes mostrava US$ 8 mil e cobrava cerca de quatro salários). O pedido depende da vontade do jogador, com o motivo na tela.
+- **Salários:** aumento e assédio têm teto. Antes um jogador chegava a US$ 123 mil por semana e quebrava a organização.
+- **Mercado:** o jogador decide se quer ir, inclusive nas propostas pelos seus. Os rivais não trocam mais o mesmo jogador toda hora.
+- **Notícias:** página própria com circuito, mercado, zebras, campeões e ranking, com filtros; o diário de treinos ficou separado.
+- **Partida:** nada mais fica sobreposto no computador, mapa maior em tela grande, placar arrumado no celular, mapas escolhidos em cor no veto e round final certo (mostrava 171 no lugar de 17).
+- Textos de bastidor e avisos de "simulado" saíram.
+Testes: duas temporadas seguidas, três tamanhos de equipe, save antigo, série completa, computador e celular, Sacasfoot e Electron.
 ## 2.0.36 — Escalação Misteriosa: Brasileirão
 
 - Novo grupo **"Brasileirão: campeões e elencos marcantes"** (35 jogos), agora entre os escolhidos por padrão.

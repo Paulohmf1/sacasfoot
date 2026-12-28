@@ -1,0 +1,15 @@
+// uso: node cs236.cjs <CS novo.html> [CS antigo.html]
+const {chromium}=require(process.env.PW||'/opt/npm-tools/node_modules/playwright');
+const joga=async(p,N)=>p.evaluate(N=>{let g=0;while(circ28().history.length<N&&g++<500){esPlayers().forEach((q,i)=>{if(q.contract<3)renew35(i,12)});esTab='Semana';esDraw();if(es.c54pend){es.c54pend=false;continue}const o=view.querySelector('.op2 button');if(o){o.click();continue}if(view.querySelector('.ac47')&&!w47().plan.length){view.querySelector('.pr2 button')?.click();continue}const x=[...view.querySelectorAll('.cv2 button.primary')].find(b=>!b.disabled);if(!x)break;if(x.textContent==='Jogar a série')sim28();else x.click()}return circ28().history.length},N);
+(async()=>{const [,,novo,velho]=process.argv,b=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox']}),E=[];let ruim=0;
+const ok=(n,v,x='')=>{if(!v)ruim++;console.log(v?'ok  ':'ERRO',n,x)};
+const abre=async f=>{const p=await b.newPage({viewport:{width:1366,height:768}});p.on('pageerror',e=>E.push(e.message));p.on('dialog',x=>x.accept());await p.goto('file://'+require('path').resolve(f));await p.waitForTimeout(1200);return p};
+const comeca=p=>p.evaluate(()=>{page='es';new49(1);esChoose(4);es.tut57=null;es.tutDone57=true;es.sponsor=1});
+const ver=async(p,n)=>{const r=await p.evaluate(()=>{const t=table28().map(x=>({pts:Array.isArray(x)?x[1]:x.pts})),nw=es.nw236||[];const txt=[];for(const x of ['Central','Notícias','Elenco','Mercado','Finanças','Ranking']){esTab=x;esDraw();txt.push(view.innerText)}const nomes=es.rosters.flatMap(r=>r.players.map(q=>q.name));return {mx:Math.max(...t.map(x=>x.pts)),mn:Math.min(...t.map(x=>x.pts)),nw:nw.length,k:[...new Set(nw.map(x=>x.k))].sort().join(),bad:/undefined|NaN|\[object/.test(txt.join(' ')+JSON.stringify(nw)),cinco:es.rosters.every(r=>r.players.length===5),dup:nomes.length-new Set(nomes).size}});
+ok(n+': ranking não infla',r.mx<2300&&r.mn>500,r.mn+'–'+r.mx);ok(n+': notícias de circuito, mercado e equipe',r.nw>3&&r.nw<=48&&/circuito/.test(r.k)&&/equipe/.test(r.k),r.nw+' '+r.k);ok(n+': sem undefined/NaN',!r.bad);ok(n+': equipes com 5',r.cinco)};
+let p=await abre(novo);await comeca(p);
+const ren=await p.evaluate(()=>{const q=esPlayers()[4],c=es.cash,custo=cs236.ren(q,8).fee;esTab='Elenco';esDraw();const bt=[...view.querySelectorAll('.rn2')][4].querySelector('button').innerText;const a=JSON.stringify(q.wage);renew35(4,8);return {custo,pago:c-es.cash,bt}});
+ok('renovação cobra o que o botão mostra',Math.abs(ren.custo-ren.pago)<.6,JSON.stringify(ren));
+await joga(p,4);await ver(p,'carreira nova');
+if(velho){const v=await abre(velho);await comeca(v);await joga(v,3);const s=await v.evaluate(()=>JSON.stringify(es));const q=await abre(novo);await q.evaluate(s=>{page='es';es=JSON.parse(s);esTab='Central';esDraw()},s);ok('save antigo abre',await q.evaluate(()=>view.innerText.length>400));await joga(q,5);await ver(q,'save antigo')}
+ok('sem erros de script',!E.length,JSON.stringify(E.slice(0,4)));await b.close();process.exit(ruim?1:0)})()
