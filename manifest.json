@@ -1,7 +1,7 @@
 {
-  "version": "2.0.31",
+  "version": "2.0.35",
   "file": "game.html",
-  "sha256": "d2329a9cce21f9bc0ba9754bdd11cf235f1a6c72d09544a3fba5a4ee9fe096ba",
-  "size": 13050494,
-  "notes": "Versão alinhada com o site; sem mudanças no CS Manager"
+  "sha256": "0c7b7b549c9fe6d95e187e5ca534e02bb31712cac66053f28f5dbfc8ee481721",
+  "size": 13073998,
+  "notes": "Correção de botões que ficavam escondidos em cabeçalhos"
 }
