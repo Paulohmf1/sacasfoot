@@ -144,7 +144,7 @@ const RK={U:'https://tadesacas-salas.nossavi.workers.dev/ranking',c:{},pid(){let
  paint(d){const el=document.getElementById('rk220');if(el)el.outerHTML=rankHtml(d)}};
 function rankHtml(d){const R=RK.c[d],dd=A.daily[d];if(!R){setTimeout(()=>RK.load(d),0);return '<div class="rk220" id="rk220"><small>RANKING DE HOJE</small><p class="hs090">Carregando…</p></div>'}
  if(R.err)return '<div class="rk220" id="rk220"><small>RANKING DE HOJE</small><p class="hs090">Sem conexão com o ranking agora.</p></div>';
- const row=x=>'<li class="'+(x.me?'me':'')+'"><span>'+x.pos+'º</span><b>'+esc(x.nome)+'</b><em>'+(x.perfect?'8–0 ✓':x.w+'V '+x.d+'E '+x.l+'D')+'</em></li>';
+ const row=x=>'<li class="'+(x.me?'me':'')+'"><span>'+x.pos+'º</span><b>'+esc(x.nome)+(window.SEL228?SEL228(x.sel):'')+'</b><em>'+(x.perfect?'8–0 ✓':x.w+'V '+x.d+'E '+x.l+'D')+'</em></li>';
  const needName=dd&&dd.w!=null&&!dd.sent;
  return '<div class="rk220" id="rk220"><small>RANKING DE HOJE · '+(R.total||0)+' técnico'+((R.total||0)===1?'':'s')+'</small>'+(R.top&&R.top.length?'<ol>'+R.top.slice(0,10).map(row).join('')+(R.eu&&R.eu.pos>10?'<li class="gap">…</li>'+row(R.eu):'')+'</ol>':'<p class="hs090">Ninguém fechou o desafio de hoje ainda.</p>')+
   (needName?'<div class="rkf220"><input id="rkn220" maxlength="18" placeholder="Seu apelido no ranking" value="'+esc(RK.nome())+'"><button onclick="s89.rk()">Entrar no ranking</button></div>':'')+(R.error&&!R.eu?'<p class="hs090">'+esc(R.error)+'</p>':'')+'</div>'}

@@ -54,12 +54,12 @@ export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('
  if(u.pathname==='/ranking'){const dia=(u.searchParams.get('dia')||'').slice(0,10),hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10),ontem=new Date(Date.now()-27*3600e3).toISOString().slice(0,10);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(dia))return J({error:'dia inválido'},400,o);const st=env.SALAS.get(env.SALAS.idFromName('rank:'+dia));
   if(req.method==='GET')return J(await st.rankGet(u.searchParams.get('pid')||''),200,o);
-  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'o desafio desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}const rr=await st.rankPut(b);if(rr.ok&&tok){try{const ct=await CT.sessao(tok);if(ct)await CT.contaDesafio(ct.id,dia)}catch(e){}}return J(rr,200,o)}}
+  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'o desafio desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}delete b.sel;if(tok){try{const c0=await CT.sessao(tok);if(c0&&c0.fund)b.sel='Diretoria'}catch(e){}}const rr=await st.rankPut(b);if(rr.ok&&tok){try{const ct=await CT.sessao(tok);if(ct)await CT.contaDesafio(ct.id,dia)}catch(e){}}return J(rr,200,o)}}
  /* 2.0.28 — ranking da grade do dia do Jogo da Velha (objeto velha:AAAA-MM-DD) */
  if(u.pathname==='/velha'){const dia=(u.searchParams.get('dia')||'').slice(0,10),hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10),ontem=new Date(Date.now()-27*3600e3).toISOString().slice(0,10);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(dia))return J({error:'dia inválido'},400,o);const st=env.SALAS.get(env.SALAS.idFromName('velha:'+dia));
   if(req.method==='GET')return J(await st.velGet(u.searchParams.get('pid')||''),200,o);
-  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'a grade desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}const rr=await st.velPut(b);if(rr.ok&&tok){try{const ct=await CT.sessao(tok);if(ct)await CT.contaDia(ct.id,dia)}catch(e){}}return J(rr,200,o)}}
+  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'a grade desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}delete b.sel;if(tok){try{const c0=await CT.sessao(tok);if(c0&&c0.fund)b.sel='Diretoria'}catch(e){}}const rr=await st.velPut(b);if(rr.ok&&tok){try{const ct=await CT.sessao(tok);if(ct)await CT.contaDia(ct.id,dia)}catch(e){}}return J(rr,200,o)}}
  const m=u.pathname.match(/^\/salas\/([A-Z0-9]{6})\/(ws|info)$/);if(m){const st=env.SALAS.get(env.SALAS.idFromName(m[1]));
   if(m[2]==='info')return J(await st.info(),200,o);
   if(req.headers.get('Upgrade')!=='websocket')return J({error:'precisa de websocket'},426,o);return st.fetch(req)}
@@ -85,7 +85,7 @@ export class Sala extends DurableObject{
  async cput(a){await this.ctx.storage.put('a:'+a.id,a)}
  async novaSessao(a){const t=rnd16(32);await this.ctx.storage.put('s:'+await sha(t),{id:a.id,exp:Date.now()+90*86400e3});return t}
  async sessao(t){await this.ready;if(!t||t.length<20)return null;const s=await this.ctx.storage.get('s:'+await sha(t));if(!s||s.exp<Date.now())return null;const a=await this.cget(s.id);if(!a)return null;
-  const n=a.bloqueado?'Bloqueado':a.fundador&&!VOTA(a.nivel||'')?'Fundador':a.nivel||'Bronze';return {id:a.id,apelido:a.apelido,nivel:n,vota:!a.bloqueado&&(a.fundador||VOTA(a.nivel||'')),bloqueado:!!a.bloqueado,admin:!!a.admin}}
+  const n=a.bloqueado?'Bloqueado':a.fundador&&!VOTA(a.nivel||'')?'Diretoria':a.nivel||'Bronze';return {id:a.id,apelido:a.apelido,nivel:n,fund:!!a.fundador&&!a.bloqueado,vota:!a.bloqueado&&(a.fundador||VOTA(a.nivel||'')),bloqueado:!!a.bloqueado,admin:!!a.admin}}
  apelidoOk(x){x=String(x||'').replace(/[<>]/g,'').trim().slice(0,18);if(x.length<2)throw new Error('o apelido precisa de pelo menos 2 letras');return x}
  senhaOk(x){x=String(x||'');if(x.length<8)throw new Error('a senha precisa de pelo menos 8 caracteres');if(x.length>200)throw new Error('senha longa demais');return x}
  async atualizarNivel(a){let ac=null;try{if(VOTA(a.nivel)||nivelDe(medir(a,null))==='Ouro'){ac=await this.env.SALAS.get(this.env.SALAS.idFromName('votos:posicoes')).votoAcerto(a.id)}}catch(e){}
@@ -156,16 +156,16 @@ export class Sala extends DurableObject{
   const n=x=>Math.max(0,Math.min(99,x|0)),nome=String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';
   if(R.some(x=>x.pid===pid))return {error:'você já mandou o resultado de hoje',...this.rankView(R,pid)};
   const w=n(b.w),d=n(b.d),l=n(b.l);if(w+d+l>8||w+d+l<3)return {error:'resultado inválido'};
-  R.push({pid,nome,w,d,l,gf:Math.min(99,Math.max(0,b.gf|0)),ga:Math.min(99,Math.max(0,b.ga|0)),champ:!!b.champ&&w+d>=5,perfect:!!b.perfect&&w===8,ovr:n(b.ovr),t:Date.now()});
+  R.push({pid,nome,w,d,l,gf:Math.min(99,Math.max(0,b.gf|0)),ga:Math.min(99,Math.max(0,b.ga|0)),champ:!!b.champ&&w+d>=5,perfect:!!b.perfect&&w===8,ovr:n(b.ovr),t:Date.now(),sel:b.sel==='Diretoria'?'Diretoria':null});
   if(R.length>3000)R.length=3000;await this.ctx.storage.put('R',R);if(!(await this.ctx.storage.getAlarm()))await this.ctx.storage.setAlarm(Date.now()+4*86400e3);return {ok:true,...this.rankView(R,pid)}}
  async velPut(b){await this.ready;const R=(await this.ctx.storage.get('V'))||[];const pid=String(b.pid||'').slice(0,40);if(!/^[a-z0-9-]{8,40}$/i.test(pid))return {error:'pid inválido'};
   if(R.some(x=>x.pid===pid))return {error:'você já mandou a grade de hoje',...this.velView(R,pid)};const n=Math.max(0,Math.min(9,b.n|0)),g=Math.max(n,Math.min(9,b.g|0)),sec=Math.max(0,Math.min(36000,b.sec|0));
-  R.push({pid,nome:String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico',n,g,sec,t:Date.now()});if(R.length>5000)R.length=5000;await this.ctx.storage.put('V',R);if(!(await this.ctx.storage.getAlarm()))await this.ctx.storage.setAlarm(Date.now()+4*86400e3);return {ok:true,...this.velView(R,pid)}}
+  R.push({pid,nome:String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico',n,g,sec,t:Date.now(),sel:b.sel==='Diretoria'?'Diretoria':null});if(R.length>5000)R.length=5000;await this.ctx.storage.put('V',R);if(!(await this.ctx.storage.getAlarm()))await this.ctx.storage.setAlarm(Date.now()+4*86400e3);return {ok:true,...this.velView(R,pid)}}
  async velGet(pid){await this.ready;return this.velView((await this.ctx.storage.get('V'))||[],String(pid).slice(0,40))}
- velView(R,pid){const L=R.slice().sort((a,b)=>(b.n-a.n)||(a.g-b.g)||(a.sec-b.sec)||(a.t-b.t)),me=L.findIndex(x=>x.pid===pid),row=(x,i)=>({pos:i+1,nome:x.nome,n:x.n,g:x.g,sec:x.sec,me:x.pid===pid});return {total:L.length,top:L.slice(0,20).map(row),eu:me>=0?row(L[me],me):null}}
+ velView(R,pid){const L=R.slice().sort((a,b)=>(b.n-a.n)||(a.g-b.g)||(a.sec-b.sec)||(a.t-b.t)),me=L.findIndex(x=>x.pid===pid),row=(x,i)=>({pos:i+1,nome:x.nome,n:x.n,g:x.g,sec:x.sec,me:x.pid===pid,sel:x.sel||null});return {total:L.length,top:L.slice(0,20).map(row),eu:me>=0?row(L[me],me):null}}
  async rankGet(pid){await this.ready;return this.rankView((await this.ctx.storage.get('R'))||[],String(pid).slice(0,40))}
  rankView(R,pid){const L=R.slice().sort((a,b)=>(b.perfect-a.perfect)||(b.champ-a.champ)||(b.w-a.w)||(a.l-b.l)||((b.gf-b.ga)-(a.gf-a.ga))||(b.gf-a.gf)||(a.t-b.t));const me=L.findIndex(x=>x.pid===pid);
-  const row=(x,i)=>({pos:i+1,nome:x.nome,w:x.w,d:x.d,l:x.l,gf:x.gf,ga:x.ga,champ:x.champ,perfect:x.perfect,me:x.pid===pid});return {total:L.length,top:L.slice(0,20).map(row),eu:me>=0?row(L[me],me):null}}
+  const row=(x,i)=>({pos:i+1,sel:x.sel||null,nome:x.nome,w:x.w,d:x.d,l:x.l,gf:x.gf,ga:x.ga,champ:x.champ,perfect:x.perfect,me:x.pid===pid});return {total:L.length,top:L.slice(0,20).map(row),eu:me>=0?row(L[me],me):null}}
  async info(){await this.ready;const S=this.S;if(!S)return {exists:false};return {exists:true,jogo:S.jogo,phase:S.phase,people:S.people.length,cfg:S.cfg}}
  async alarm(){/* salas somem 6 h depois de criadas */for(const ws of this.socks.keys()){try{ws.close(1000,'sala encerrada')}catch{}}this.S=null;await this.ctx.storage.deleteAll()}
  async save(){if(this.S)await this.ctx.storage.put('S',this.S)}
@@ -174,7 +174,7 @@ export class Sala extends DurableObject{
   let me=S.people.find(p=>p.pid===pid);
   if(!me){if(S.phase!=='lobby')return new Response('a sala já começou',{status:409});if(S.people.length>=(RELAY[S.jogo]||(S.jogo==='rastro'?2:S.jogo==='placar'?PMAX:MAXT)))return new Response('sala cheia',{status:409});me={pid,nome,seat:null};S.people.push(me);if(!S.host)S.host=pid}
   else me.nome=nome;
-  try{me.ip=await ipHash(req);const tk=(u.searchParams.get('t')||'').slice(0,80);if(tk){const ss=await this.env.SALAS.get(this.env.SALAS.idFromName('contas:global')).sessao(tk);if(ss&&!ss.bloqueado)me.acc=ss.id}}catch(e){}
+  try{me.ip=await ipHash(req);const tk=(u.searchParams.get('t')||'').slice(0,80);if(tk){const ss=await this.env.SALAS.get(this.env.SALAS.idFromName('contas:global')).sessao(tk);if(ss&&!ss.bloqueado){me.acc=ss.id;me.sel=ss.fund?'Diretoria':null}}}catch(e){}
   const [c,s]=Object.values(new WebSocketPair());s.accept();this.socks.set(s,pid);me.on=true;me.away=false;
   s.addEventListener('message',e=>{try{if(typeof e.data!=='string'||e.data.length>300000)return;this.onMsg(pid,JSON.parse(e.data))}catch(err){this.send(s,{t:'erro',msg:String(err.message||err).slice(0,200)})}});
   const bye=()=>{this.socks.delete(s);if(![...this.socks.values()].includes(pid)){const p=S.people.find(x=>x.pid===pid);if(p)p.on=false;if(S.phase==='lobby'&&p){S.people=S.people.filter(x=>x!==p);if(S.host===pid)S.host=S.people[0]?.pid||null}this.push()}};
@@ -182,7 +182,7 @@ export class Sala extends DurableObject{
   this.push();return new Response(null,{status:101,webSocket:c})}
  send(ws,o){try{ws.send(JSON.stringify(o))}catch{}}
  /* estado para cada um: o lote vem com relógio do servidor */
- view(pid){const S=this.S;if(RELAY[S.jogo])return {t:'st',jogo:S.jogo,now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on})),gs:S.gs||null,v:++S.v};if(S.jogo==='rastro')return this.rView(pid);if(S.jogo==='placar')return this.pView(pid);return {t:'st',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,seat:p.seat,ready:!!p.ready})),
+ view(pid){const S=this.S;if(RELAY[S.jogo])return {t:'st',jogo:S.jogo,now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,sel:p.sel||null})),gs:S.gs||null,v:++S.v};if(S.jogo==='rastro')return this.rView(pid);if(S.jogo==='placar')return this.pView(pid);return {t:'st',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,seat:p.seat,ready:!!p.ready,sel:p.sel||null})),
   parts:S.parts,lot:S.lot?{...S.lot,out:[...(S.lot.out||[])],vals:undefined,bp:undefined}:null,li:S.li||0,mkt:S.mkt||[],deals:(S.deals||[]).slice(0,12),offers:(S.offers||[]).filter(o=>o.to===pid||o.from===pid),
   rounds:S.rounds||[],ri:S.ri||0,alive:S.alive||null,champ:S.champ??null,best:S.best??null,steal:S.steal||null,v:++S.v}}
  push(){const S=this.S;if(!S)return;for(const [ws,pid] of this.socks)this.send(ws,this.view(pid));this.dirty=true;if(!this.saving){this.saving=setTimeout(()=>{this.saving=null;this.save()},1500)}}
@@ -334,7 +334,7 @@ export class Sala extends DurableObject{
  rView(pid){const S=this.S,R=S.r,cur=R?.cur,DB=RDB,step=cur?cur.step:-1;
   const clubs=cur&&DB?DB.players[cur.pi][6].slice(0,cur.done?99:step+1).map((c,k)=>[...DB.clubs[c],DB.players[cur.pi][7][k]]):[];
   const ans=cur&&cur.done&&DB?{n:DB.players[cur.pi][0],img:DB.players[cur.pi][5],pos:DB.players[cur.pi][3],c:DB.players[cur.pi][4]}:null;
-  return {t:'st',jogo:'rastro',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,ready:!!p.ready})),
+  return {t:'st',jogo:'rastro',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,ready:!!p.ready,sel:p.sel||null})),
    pts:R?R.pts:{},goal:5,round:R?R.n:0,cur:cur?{step,end:cur.end,done:!!cur.done,clubs,more:!cur.done&&step+1<DB.players[cur.pi][6].length,ans,res:cur.res||null,
     g:Object.fromEntries(Object.entries(cur.g).map(([k,v])=>[k,cur.stepDone?v:k===pid?{txt:v.txt}:{hid:1}])),hist:cur.hist}:null,winner:R?.winner||null,v:++S.v}}
  rNorm(s){return String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/-/g,' ').replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim()}
@@ -363,7 +363,7 @@ export class Sala extends DurableObject{
   cur.done=true;const win=Object.entries(R.pts).find(([,v])=>v>=5);if(win){R.winner=win[0];S.phase='over';this.fimPartida()}this.push();if(!win)this.rt=setTimeout(()=>this.rNext(),6500)}
  /* ---------- Placar Perfeito online: mesma semente para todos; cada um monta o XI no navegador e manda o resultado ---------- */
  pView(pid){const S=this.S;return {t:'st',jogo:'placar',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,seed:S.phase==='lobby'?null:S.seed,round:S.pn||0,
-  people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,res:p.res||null})),v:++S.v}}
+  people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,res:p.res||null,sel:p.sel||null})),v:++S.v}}
  pMsg(pid,m){const S=this.S,isHost=S.host===pid,me=S.people.find(x=>x.pid===pid);
   switch(m.t){
   case 'cfg':if(!isHost||S.phase==='play')return;{const n=m.cfg||{},c=S.cfg;if(PCK.includes(n.ck))c.ck=n.ck;if(['classic','almanaque'].includes(n.mode))c.mode=n.mode;if(['facil','normal','dificil'].includes(n.diff))c.diff=n.diff;if(S.phase==='done')S.phase='lobby';this.push();return}

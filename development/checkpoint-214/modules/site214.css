@@ -162,3 +162,4 @@ html[data-tema=claro] :is(.pr224 summary,.cc224 b){color:#141416}
 html[data-tema=claro] .dc224 p{color:#3f3f46}
 html[data-tema=claro] :is(.rq224 i,.as224 span){background:#ebe8df}
 @media(max-width:560px){.ct224{max-width:120px;padding:0 8px;font-size:13px}}
+.sl230{margin-left:4px;font-size:10px}

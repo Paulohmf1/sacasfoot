@@ -21,6 +21,10 @@ for(let k=0;k<60;k++){const st=await p.evaluate(()=>{const v=mg228._g().E.view()
  if(st.turn===st.me){await p.evaluate(()=>{const G=mg228._g(),v=G.E.view(),I=mg228._ix();const k=v.b.findIndex(x=>!x);const e=I.L.find(e=>I.has(e,v.rows[Math.floor(k/3)])&&I.has(e,v.cols[k%3])&&!v.b.some(b=>b&&b.n===e.n));mg228.cell(k);document.getElementById('an228').value=e?e.n:'x';mg228.send()})}
  await p.waitForTimeout(600)}
 const vv=await p.evaluate(()=>{const v=mg228._g().E.view();return {fim:v.fim,win:v.win,log:v.log.slice(0,3)}});console.log('velha bot',JSON.stringify(vv));await p.screenshot({path:'/tmp/shot/v228_bot.png'});
+// pênaltis: regras sem sorteio
+const reg=await p.evaluate(()=>{const out=[];const cases=[[0,'mid',0,'d'],[0,'mid',2,'g'],[0,'mid',3,'g'],[0,.99,0,'f'],[3,.05,0,'d'],[3,.05,5,'g'],[1,'mid',4,'d'],[4,'mid',4,'d'],[5,'mid',5,'d'],[5,'mid',2,'g']];
+ for(const [z,pp,dz,exp] of cases){const E=mg228._pk([{id:'a',nome:'A'},{id:'b',nome:'B'}],'t');const sh=E.teams[0].sh[0],B=mg228._band(sh.r,z);const pw=pp==='mid'?(B.g0+B.g1)/2:pp;E.act('a',{t:'shot',z,p:pw});E.act('b',{t:'dive',z:dz});out.push(E.last.res===exp?'ok':'FALHOU '+[z,pp,dz,exp,E.last.res].join(' '))}return out});
+console.log('regras pênaltis',reg.join(','));
 // pênaltis contra o bot
 await p.evaluate(()=>{mg228.open('penaltis');mg228.bot()});await p.waitForTimeout(400);await p.screenshot({path:'/tmp/shot/k228_0.png'});
 for(let k=0;k<200;k++){const st=await p.evaluate(()=>{const v=mg228._g().E.view();return {fim:v.fim,ph:v.ph,n:v.n}});if(st.fim)break;

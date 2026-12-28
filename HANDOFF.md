@@ -1,3 +1,7 @@
+# 2.0.30 (Claude, 28/12/2026)
+- Pênaltis: pkBand(nota, canto) define as faixas e a velocidade da barra (mesmo cálculo no motor e na tela); resolve() sem Math.random. Regras testadas em tests/mg228.cjs ("regras pênaltis").
+- Diretoria = campo fundador da conta (nome novo; compatível). Servidor 98554946: sessao() devolve fund; salas guardam p.sel e mandam sel nas pessoas; rankings /ranking e /velha gravam sel só a partir da sessão (o cliente não consegue se dar o selo). Cliente: window.SEL228(sel).
+
 # 2.0.29 — Velha, Pênaltis e Escalação (Claude, 27/12/2026)
 - checkpoint-228: modules/mg228.js/.css (motores VelhaEngine, PkEngine, EscEngine, DayEngine; telas; páginas v228/k228/e228), esc228.json (gerado por research/build_esc.py), tests/mg228.cjs (bot + grade do dia; bloqueia o POST do ranking) e tests/on228.cjs (online com duas pessoas, servidor real).
 - Online desses três: o navegador de quem cria a sala roda o motor e manda o estado público ('state'); o servidor (83a696f8) guarda e repassa as jogadas dos outros ('act') para o anfitrião. Se o anfitrião sair, o jogo para até ele voltar. Rota nova /velha?dia= (ranking da grade do dia; conta "dia" para o nível da conta).

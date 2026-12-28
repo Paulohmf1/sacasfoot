@@ -19,7 +19,7 @@ const sg=await VO.votoPut({k:'ruud gullit',pos:['MEI']},'ip1',s);assert.ok(sg.ok
 // admin: dá Fundador a 6 contas
 const adm=CT._store.get('a:'+s.id);adm.admin=true;CT._store.set('a:'+s.id,adm);
 const toks=[];for(let i=0;i<6;i++){const r=await api('conta/registrar',{email:'f'+i+'@t.com',senha:'segredo123',apelido:'F'+i},'', 'ipx'+i);toks.push(r);await api('adm/conta',{id:r.conta.id,fundador:true},r3.token)}
-const ss=await Promise.all(toks.map(r=>CT.sessao(r.token)));assert.ok(ss.every(x=>x.vota&&x.nivel==='Fundador'));
+const ss=await Promise.all(toks.map(r=>CT.sessao(r.token)));assert.ok(ss.every(x=>x.vota&&x.nivel==='Diretoria'&&x.fund));
 for(let i=0;i<4;i++){const v=await VO.votoPut({k:'ruud gullit',pos:['MEI']},'ipx'+i,ss[i]);assert.ok(v.ok&&!v.sugestao);assert.deepEqual(v.aprovadas,[])}
 const dupIp=await VO.votoPut({k:'ruud gullit',pos:['MEI']},'ipx0',ss[5]);assert.match(dupIp.error,/outra conta/);
 const v5=await VO.votoPut({k:'ruud gullit',pos:['MEI','CA']},'ipx4',ss[4]);assert.deepEqual(v5.aprovadas,['MEI']);
@@ -31,7 +31,7 @@ const L=await api('adm/sugestoes',{},r3.token);assert.equal(L.lista[0].k,'ruud g
 const m=await api('adm/posicao',{k:'ruud gullit',pos:'VOL',acao:'add'},r3.token);assert.deepEqual(m.aprovadas.sort(),['MEI','VOL']);
 await assert.rejects(api('adm/sugestoes',{},toks[0].token),/administração/);
 // níveis: partidas online, desafio e tempo
-await CT.contaPartida([{acc:toks[0].conta.id,ip:'a'},{acc:toks[1].conta.id,ip:'b'}]);await CT.contaDesafio(toks[0].conta.id,'2026-12-27');
+await CT.contaPartida([{acc:toks[0].conta.id,ip:'a'},{acc:toks[1].conta.id,ip:'b'}]);await CT.contaDesafio(toks[0].conta.id,new Date(Date.now()-3*3600e3).toISOString().slice(0,10));
 const e0=await api('conta/eu',{},toks[0].token);assert.equal(e0.medidas.partidas,1);assert.equal(e0.medidas.rivais,1);assert.equal(e0.medidas.desafios,1);assert.equal(e0.medidas.dias,1);
 const a0=CT._store.get('a:'+toks[0].conta.id);a0.criado=Date.now()-20*86400e3;a0.dias=[...Array(8)].map((_,i)=>'2026-12-0'+(i+1));a0.desafios=a0.dias.slice(0,5);a0.partidas=3;CT._store.set('a:'+a0.id,a0);
 assert.equal((await api('conta/eu',{},toks[0].token)).nivel,'Prata');
