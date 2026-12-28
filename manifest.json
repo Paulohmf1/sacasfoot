@@ -1,7 +1,7 @@
 {
-  "version": "2.0.35",
+  "version": "2.0.37",
   "file": "game.html",
-  "sha256": "775a92717e87acdcb87b0c134859a0f0477b7aaa398b05ac7a25a9292bb924e6",
-  "size": 12883725,
-  "notes": "Mercado dos rivais com orçamento e vontade do jogador; abas Estádio e Finanças de volta; uniformes sem confusão; partida ao vivo refeita"
+  "sha256": "add6dd0a9f002bc907ea761054eed6df7299eb9af9446f58220f169134d34c0c",
+  "size": 12901464,
+  "notes": "Sem mudança no jogo; versão alinhada com o CS Manager."
 }
