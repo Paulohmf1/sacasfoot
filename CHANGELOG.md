@@ -1,3 +1,12 @@
+# 2.0.39 — CS Manager: equipe nova desde o fundo e base na Europa (Claude, 28/12/2026)
+- **Fundar organização:** a equipe entra como mais uma no mundo, em último no ranking, sem tirar ninguém. São 25 países de origem.
+- **Torneios do país:** no Brasil, Gamers Club Liga Série A, Odyssey Cup, Aorus League, Circuit X e Gamers Club Masters. Há circuitos próprios para América do Norte, Portugal e Espanha, nórdicos, Polônia, leste europeu, Alemanha, Reino Unido, Ásia e Oceania.
+- **121 equipes reais de nível baixo** nas cenas, com elencos do ranking da Valve de 07/12/2026. Entram só as da cena escolhida.
+- **Subida:** nacional, circuito de acesso (até o 85º ou sendo finalista de um nacional), classificatórias dos grandes (até o 56º), vaga direta (24º) e tier S (16º).
+- **Base na Europa:** a partir do 45º lugar, equipe de fora da Europa pode se mudar. Custa US$ 120 mil e US$ 6 mil por semana; treina melhor e atrai mais jogadores, mas deixa os torneios do país.
+- **Viagens:** torneio presencial custa dinheiro e energia conforme a distância da base.
+- Jogador muito acima do nível da equipe recusa projeto pequeno; o mercado mostra primeiro quem cabe no caixa; bônus da diretoria do tamanho da equipe; equipe sem logo ganha escudo, sem iniciais.
+Testes: 25 países, quatro temporadas em três origens, mudança de base, salvar e reabrir, carreiras normais e save da 0.68.
 # 2.0.38 — CS Manager: escolha de torneio, tier S e semana mais simples (Claude, 28/12/2026)
 - **Escolha de torneio:** cada janela do calendário tem até dois torneios grandes e um circuito de acesso. Vocês escolhem qual jogar e podem trocar até ele começar. Novos: IEM Kraków, PGL Cluj-Napoca, IEM USA, PGL Ulan Bator, BLAST Open Ulan Bator, PGL de Setembro, PGL Singapura e as etapas da CCT.
 - **Tier S:** as 16 melhores do início da temporada têm vaga garantida nos grandes até o fim dela. A FURIA não fica mais de fora em fevereiro e abril.

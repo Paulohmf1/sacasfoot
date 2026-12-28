@@ -1,3 +1,9 @@
+# 2.0.39 — equipe fundada, torneios nacionais e base (checkpoint-239)
+- modules/cs238.js desta pasta substitui o da 238 (build troca o bloco inteiro). O(k) = torneios da janela, com o nacional por último quando es.home239 existe.
+- modules/cs239.js: países (PAIS), torneios (NAC/PROPRIO), foundEs8 e esDraftView8 do CS, viagens (LOC/DIST), base (es.base239), crescimento dos fundados.
+- research/cenas.py gera cenas239.json do ranking da Valve (repositório público counter-strike_regional_standings). A cena de cada equipe foi marcada à mão; em dúvida, ficou de fora. Equipe com jogador que já existe no jogo também fica de fora.
+- Nome de torneio não pode repetir entre janelas.
+- Testes: tests/cs239.cjs <CS> [pasta de fotos].
 # 2.0.38 — escolha de torneio no CS Manager (checkpoint-238)
 - modules/cs238.js: OPT[k] lista os torneios da janela k (o último é sempre o circuito de acesso). S055[k] passa a ser o escolhido, por syncCircuit055. Escolha em es.esc238['temporada:k'].
 - fields(k) sorteia as classificatórias de todos os torneios da janela de uma vez (es.fd238), para nenhuma equipe jogar dois. others(k) simula os que o jogador não joga, antes do finish28.
