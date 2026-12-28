@@ -1,7 +1,7 @@
 {
-  "version": "2.0.28",
+  "version": "2.0.31",
   "file": "game.html",
-  "sha256": "0498b01699fa94401c776cf3860ab833f74994119e531fd364958954dc0a4cd3",
-  "size": 12996831,
+  "sha256": "d2329a9cce21f9bc0ba9754bdd11cf235f1a6c72d09544a3fba5a4ee9fe096ba",
+  "size": 13050494,
   "notes": "Versão alinhada com o site; sem mudanças no CS Manager"
 }
