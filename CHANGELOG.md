@@ -1,3 +1,10 @@
+# 2.0.31 — Salvar escalação por cima e notícias do mundo todo (Claude, 28/12/2026)
+- **Escalações:** mudou algo na escalação em uso, aparece "Salvar alterações em …", na Escalação e na preparação da partida. "Salvar como nova" também deixa escolher uma existente para gravar por cima.
+- **Notícias:** jogos dos outros clubes, liderança, artilharia, sequências, as quatro divisões, copas, zebras, ligas de fora, próximo adversário e trocas de técnico. Tudo sai do que aconteceu na sua carreira. Das suas entrevistas, "Todas" mostra só a mais recente; o resto fica na aba própria.
+- **Imagens das notícias refeitas:** placar com quem marcou, foto do destaque, tabela com escudos, últimos resultados, transferência entre os dois clubes, taça e sala de coletiva.
+- Cada notícia abre a matéria inteira, com gols, placares da rodada e atalho para a tabela.
+Testes: 15 passos de escalação, temporadas nas quatro divisões, save antigo, 80 clubes, celular e Electron.
+
 # 2.0.30 — Pênaltis sem sorteio e selo da Diretoria (Claude, 28/12/2026)
 - **Pênaltis 1x1 sem sorteio:** o resultado sai só das escolhas. Goleiro no canto exato defende sempre; parado no meio, pega o meio alto e o meio baixo; chute fraco (barra no cinza) ele alcança também do mesmo lado, alto ou baixo. Barra no vermelho vai para fora. Cada cobrança mostra o motivo do resultado.
 - **Barra de força nova:** desenhada a cada quadro da tela (60 por segundo), sem borrão; a força vale o ponto exato em que você parou. Faixas: cinza (fraco), verde (no ponto) e vermelho (fora), com o vermelho bem maior. O verde é mais largo para batedor melhor e mais estreito no alto; batedor melhor também tem a barra mais lenta. A tecla Espaço também chuta. O bot usa a mesma barra e erra conforme o nível.

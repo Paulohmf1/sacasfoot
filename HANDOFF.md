@@ -1,3 +1,10 @@
+# 2.0.31 — redação e escalações (checkpoint-226)
+- modules/app226.js: escalações por cima (replace sem confirm), redação e artes. As notícias novas ficam em fm.wn226 (até 64, cerca de 55 KB por save); world13.news segue com 40 no máximo porque o validador de saves exige isso. conv() traduz os textos antigos de worldNews13 para o formato novo, então quem criar worldNews13 com frase nova deve conferir o conv().
+- Fontes: fm.lastRound17 (gols), fm.results14 (sequências), ledgerStats068 (artilharia), pyramid16.tiers[].last, play17 + C18 (copas), world059 (o placar é recalculado com a mesma semente de advanceBackground059).
+- Arte: .a226 é o container (cqw) e .ai226 é a grade interna. Não pôr grid nem padding em cqw no .a226.
+- Atenção: a regra global img[referrerpolicy]+span vira "bolinha" em qualquer nome ao lado de escudo; está anulada dentro das notícias.
+- Testes: tests/salvar226.cjs e tests/noticias226.cjs <game> <rodada> <largura> <clube> <divisão> <rótulo>.
+
 # 2.0.30 (Claude, 28/12/2026)
 - Pênaltis: pkBand(nota, canto) define as faixas e a velocidade da barra (mesmo cálculo no motor e na tela); resolve() sem Math.random. Regras testadas em tests/mg228.cjs ("regras pênaltis").
 - Diretoria = campo fundador da conta (nome novo; compatível). Servidor 98554946: sessao() devolve fund; salas guardam p.sel e mandam sel nas pessoas; rankings /ranking e /velha gravam sel só a partir da sessão (o cliente não consegue se dar o selo). Cliente: window.SEL228(sel).
