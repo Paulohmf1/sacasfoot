@@ -1,7 +1,7 @@
 {
-  "version": "2.0.23",
+  "version": "2.0.24",
   "file": "game.html",
-  "sha256": "1dd514d98f80580cb90b53ccd63fc9acd500e7c600f45e826c3a6da6a0e647e2",
-  "size": 15441985,
-  "notes": "Votos de posição no Relatar; Placar sem genérico."
+  "sha256": "c67ef9beb0a3c1472d852432099c0eba60ad4bae2c8e5a80f44f6de7754fce7d",
+  "size": 15451119,
+  "notes": "Salvar escalação funciona no aplicativo; topo mais compacto."
 }
