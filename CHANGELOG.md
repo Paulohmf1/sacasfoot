@@ -1,3 +1,8 @@
+# 2.0.32 — Pênaltis: barra mais difícil, canto na hora e bot com 10 níveis (Claude, 28/12/2026)
+- **Barra mais difícil:** o verde ficou com cerca de metade do tamanho (8% da barra para um batedor 70, 15% para um 90; menor ainda no alto) e a barra ficou mais rápida.
+- **Canto na hora:** o canto agora responde no toque (antes, um redesenho da tela no meio do clique podia engolir o toque e obrigar a tocar de novo). A barra aparece no mesmo instante.
+- **Bot com 10 níveis:** ganhou, sobe de nível. A cada nível o bot erra menos a barra, recebe um time mais forte e passa a usar o seu histórico (os cantos em que você mais chuta e para onde você mais pula, guardados só no seu aparelho). Dá para voltar ao nível 1.
+
 # 2.0.31 — Salvar escalação por cima e notícias do mundo todo (Claude, 28/12/2026)
 - **Escalações:** mudou algo na escalação em uso, aparece "Salvar alterações em …", na Escalação e na preparação da partida. "Salvar como nova" também deixa escolher uma existente para gravar por cima.
 - **Notícias:** jogos dos outros clubes, liderança, artilharia, sequências, as quatro divisões, copas, zebras, ligas de fora, próximo adversário e trocas de técnico. Tudo sai do que aconteceu na sua carreira. Das suas entrevistas, "Todas" mostra só a mais recente; o resto fica na aba própria.

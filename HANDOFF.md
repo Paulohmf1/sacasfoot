@@ -1,3 +1,6 @@
+# 2.0.32 (Claude, 28/12/2026)
+- Pênaltis: pkBand mais estreito/rápido; bot por nível (E.blvl 1–10, sacas.mg228.pkL; histórico pkSh/pkDv no localStorage); zonas e Chutar em pointerdown.
+
 # 2.0.31 — redação e escalações (checkpoint-226)
 - modules/app226.js: escalações por cima (replace sem confirm), redação e artes. As notícias novas ficam em fm.wn226 (até 64, cerca de 55 KB por save); world13.news segue com 40 no máximo porque o validador de saves exige isso. conv() traduz os textos antigos de worldNews13 para o formato novo, então quem criar worldNews13 com frase nova deve conferir o conv().
 - Fontes: fm.lastRound17 (gols), fm.results14 (sequências), ledgerStats068 (artilharia), pyramid16.tiers[].last, play17 + C18 (copas), world059 (o placar é recalculado com a mesma semente de advanceBackground059).
