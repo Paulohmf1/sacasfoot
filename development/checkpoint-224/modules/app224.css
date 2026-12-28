@@ -1,0 +1,36 @@
+.nm224{width:min(420px,calc(100vw - 32px));padding:20px;border:1px solid #3a3a3c;border-radius:14px;background:#19191b;color:#f4f4f5}
+.nm224::backdrop{background:#000a}.nm224 form{display:grid;gap:12px;margin:0}.nm224 label{font-size:18px;font-weight:700;display:grid;gap:10px}
+.nm224 input{font:inherit;font-size:16px;font-weight:400;width:100%;box-sizing:border-box;padding:11px 12px;border-radius:9px;border:1px solid #4a4a4f;background:#0f0f11;color:#fff}.nm224 input:focus-visible{outline:2px solid #ffc400}
+.nm224 p{margin:0;color:#b4b4bb;font-size:14px;line-height:1.4}.nm224 div{display:flex;justify-content:flex-end;gap:8px}
+.strip082>span{text-transform:none!important;letter-spacing:0!important;font-size:15px!important}
+#view .strip082{order:-1;margin:0}#view .strip082 .add082{background:#ffc400;border:1px solid #ffc400;color:#111;border-radius:9px}
+.sv224{display:flex;gap:8px;align-items:center}.sv224 select{width:132px;padding:7px 8px;font-size:13px}.sv224 button{font-size:13px;padding:7px 12px;min-height:34px}
+.nx224{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:0 36px;padding:0;margin:8px 0 0;list-style:none}
+.nx224 li{display:grid;grid-template-columns:1fr 26px auto 26px 1fr;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #2a2a2d}.nx224 li>span{font-size:15px!important;font-weight:400;letter-spacing:0!important;min-width:0;overflow-wrap:anywhere}.nx224 li>span:first-child{text-align:right}.nx224 img,.nx224 svg{width:26px;height:26px;object-fit:contain}.nx224 .me224{color:#ffc400;font-weight:700}
+.hd224{display:contents}
+/* aplicativo: sem o que só serve ao site */
+.standalone12 .sh92,.standalone12 .svt49 button[onclick*="managers"]{display:none!important}
+@media(max-width:480px){.nx224{grid-template-columns:1fr}.nm224 div button{flex:1}}
+@media(min-width:861px){
+ .hd224~.board .fchip30{display:none}
+ .standalone12 .in92{height:46px}.standalone12 .bar92 button{padding-top:5px;padding-bottom:5px}
+ body.top92.match main:has(.hd224){padding-top:12px!important}
+ .hd224{display:flex;align-items:center;gap:12px 24px;margin:0 0 10px}
+ .hd224 .team-id{flex:1;gap:12px;margin:0}.hd224 .team-id>div{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.hd224 .team-id h1{font-size:27px!important;line-height:1.1;margin:0}
+ .hd224 .team-id>img,.hd224 .team-id>svg,.hd224 .team-id>.realcrest{width:42px!important;height:42px!important}
+ .hd224 .coach-inline8 img,.hd224 .coach059initial{width:24px;height:24px}
+ .hd224>small{order:2;margin:0}.hd224>p{order:3;margin:0!important;font-size:14px}
+ #view:has(>.hd224)>.nav070{margin:0 0 10px;padding:4px}.hd224~.nav070 .prim070 button{min-height:36px;padding:7px 13px}.hd224~.nav070 .sec070{margin-top:4px;padding-top:5px;padding-bottom:3px}.hd224~.nav070 .sec070 button{min-height:28px;padding:4px 13px}
+ .hd224~.fmhead.cup19{padding:8px 14px;margin:0 0 10px}.hd224~.fmhead.cup19>div:first-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px}.hd224~.fmhead.cup19 h2{margin:0;font-size:18px;order:-1}.hd224~.fmhead.cup19 button{padding:8px 14px;min-height:36px}
+ .hd224~.sub27{margin:0 0 10px;padding:3px}.hd224~.sub27 button{padding:7px 13px;font-size:15px}
+ .hd224~.board .formcontrols063{margin:0;gap:8px 16px;align-items:center}.hd224~.board .formcontrols063>label{display:flex;align-items:center;gap:8px}.hd224~.board .formcontrols063 .chips072{margin:0}.hd224~.board .formcontrols063 .chips072 button{min-height:28px;padding:4px 10px}
+ .hd224~.board .formcontrols063 button{font-size:13px;padding:6px 11px;min-height:28px}
+ .hd224~.board .pbt30 button,.hd224~.board .fchip30{padding:7px 13px;font-size:14px;min-height:34px}
+ /* CS: a dica vira uma faixa abaixo do menu e não cobre mais os jogadores */
+ #view .tip57.in224{position:static!important;width:auto;display:flex;align-items:center;gap:14px;margin:0 0 12px;padding:10px 14px;box-shadow:none}#view .tip57.in224 p{flex:1;margin:0}#view .tip57.in224 small{flex:none}#view .tip57.in224 div{flex:none;margin:0}
+}
+@media(min-width:861px) and (max-width:1100px){.hd224~.nav070 .act070 button span{display:none!important}.hd224~.fmhead.cup19 small:last-child{display:none}}
+/* CS Manager.exe: minigames de futebol ficam no Sacasfoot */
+.cs224 .nv92 button:nth-child(2){display:none}
+/* capa do Da Base ao Topo sem a foto (o Sacasfoot.exe não leva a imagem) */
+.mv91:empty{display:grid;place-items:center;background:radial-gradient(circle at 50% 60%,#2b2410,#101012 70%)}.mv91:empty::before{content:"17 anos";font:800 34px "Barlow Condensed",sans-serif;color:#ffc400;border:2px solid #8a6d10;border-radius:10px;padding:6px 16px;background:#0b0b0c}

@@ -1,3 +1,10 @@
+# 2.0.24 — revisão dos aplicativos (Claude, 27/12/2026, publicado)
+- checkpoint-224: modules/app224.js/.css (último módulo da página), build.py (gera portal, Sacasfoot.exe e CS Manager.exe). NÃO usar prompt() em nada: no Electron ele lança "prompt() is not supported". confirm() e alert() funcionam.
+- Testar no aplicativo de verdade: `npm i electron` em /tmp/t/el, main.js + preload.js e `el.sh <html> <roteiro.js> [sacasfoot|csmanager]` (tests/). OUT, W e HH mudam pasta e janela.
+- **Para o outro chat, salas online nos aplicativos:** o servidor responde 403 para a origem dos .exe, então Leilão, Rastro e Placar online não abrem neles. Em hosting/salas/worker.js, okOrigin precisa aceitar também `/^app:\/\/(sacasfoot|csmanager)$/`. Não mexi no servidor.
+- O CS Manager.exe saiu da 2.0.8 para esta; elencos e fotos do CS são os mesmos.
+- Em andamento: elencos reais dos 16 clubes da Série C com jogadores gerados. ESPN não tem elenco completo; Wikipédia só de Figueirense, Paysandu, Caxias e Ituano (predefinições); sites legíveis: sercaxias.com.br/futebol/elenco, figueirense.com.br, botafogopb.com.br/nosso-elenco.
+
 # 2.0.23 — votos de posição (Claude, 27/12/2026)
 Servidor c150a5e3: GET /posicoes (aprovadas {nome normalizado: [vagas]}), GET /posicoes?k= (contagem), POST /posicoes {k,pos}. Objeto Sala 'votos:posicoes'; valida com hosting/salas/ppnomes.json (lido do ramo portal; gerar de novo com checkpoint-220/research/build_ppnomes.py quando mudarem os elencos do Placar). Cliente: aug()/loadPPV() no placar090.js; UI no fim de site214.js (fb223). Teste: checkpoint-223/tests/votos223.cjs (POST simulado).
 

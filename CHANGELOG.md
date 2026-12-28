@@ -1,3 +1,10 @@
+# 2.0.24 — Aplicativos do Windows: salvar escalação e telas mais limpas (Claude, 27/12/2026)
+- **Correção:** salvar ou renomear uma escalação não funcionava no Sacasfoot.exe. O botão usava uma janela do navegador que não existe no aplicativo. Agora há uma janela própria para o nome.
+- **Escalações salvas:** a aba "Táticas" mudou de nome, o botão "Salvar esta escalação" fica no alto do campo e dá para salvar ou aplicar também na preparação da partida.
+- **Sacasfoot no computador:** topo do clube, menu e aviso de jogo mais baixos; o conteúdo começa 220 px acima (539 → 319) e o campo aparece sem rolar. A aba Rodada mostra os jogos da rodada.
+- **CS Manager:** as dicas viraram uma faixa abaixo do menu e não cobrem mais jogadores; saíram do aplicativo os minigames de futebol, "Compartilhar" e um "Voltar" sem destino.
+Testes: Electron (salvar, renomear, cancelar, aplicar, preparação), 26 telas do Sacasfoot e 9 do CS em 1400×900, Sacasfoot também em 900×600, celular, 80 clubes, save antigo, temporadas dos dois jogos e minigames.
+
 # 2.0.23 — Posições votadas pelos jogadores (Claude, 27/12/2026)
 
 - Placar: sai a palavra "genérico". Quando a fonte só informa o setor, o jogador mostra só o setor (Defesa, Meio-campo, Ataque).
