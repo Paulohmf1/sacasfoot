@@ -1,7 +1,7 @@
 {
-  "version": "2.0.25",
+  "version": "2.0.26",
   "file": "game.html",
-  "sha256": "7384e8a794e8b0c29a314add99e2bcfb4b9380396919bb835bb54055ee22b277",
-  "size": 15460985,
-  "notes": "Contas e níveis; posições do Placar sem setor solto; privacidade e termos."
+  "sha256": "f29b3d80f123dfd1c882014db5ea8d0c0a0dda851b574461a9990eebe635c395",
+  "size": 12653981,
+  "notes": "Aplicativo só com o Sacasfoot: sem minigames e mais leve."
 }
