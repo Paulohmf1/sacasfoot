@@ -1,3 +1,11 @@
+# 2.0.38 — CS Manager: escolha de torneio, tier S e semana mais simples (Claude, 28/12/2026)
+- **Escolha de torneio:** cada janela do calendário tem até dois torneios grandes e um circuito de acesso. Vocês escolhem qual jogar e podem trocar até ele começar. Novos: IEM Kraków, PGL Cluj-Napoca, IEM USA, PGL Ulan Bator, BLAST Open Ulan Bator, PGL de Setembro, PGL Singapura e as etapas da CCT.
+- **Tier S:** as 16 melhores do início da temporada têm vaga garantida nos grandes até o fim dela. A FURIA não fica mais de fora em fevereiro e abril.
+- **Tiers menores:** as 24 melhores entram direto; as outras tentam a classificatória. Quem perde ainda joga o circuito de acesso na mesma janela.
+- Os torneios que vocês não jogam acontecem de verdade: contam no ranking, no caixa dos rivais e nas notícias.
+- **Semana:** a comissão já deixa um plano montado, com a previsão e o botão de jogar logo embaixo. O título diz quanto falta para o torneio.
+- **Aplicativo:** o canal Testes estava parado na 0.68.0; agora recebe toda versão junto com o Estável.
+Testes: equipes de tier S, A e B por uma temporada, save da 0.68 no início e no meio do ano, tutorial, celular e computador.
 # 2.0.37 — Revisão geral do CS Manager (Claude, 28/12/2026)
 - **Ranking:** os pontos não se acumulam mais. Cada torneio compara a colocação com a esperada: quem surpreende sobe, quem decepciona desce. Antes um torneio pequeno valia 15 posições.
 - **Renovação:** o botão mostra o preço cobrado de verdade (antes mostrava US$ 8 mil e cobrava cerca de quatro salários). O pedido depende da vontade do jogador, com o motivo na tela.

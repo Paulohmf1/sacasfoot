@@ -1,3 +1,10 @@
+# 2.0.38 — escolha de torneio no CS Manager (checkpoint-238)
+- modules/cs238.js: OPT[k] lista os torneios da janela k (o último é sempre o circuito de acesso). S055[k] passa a ser o escolhido, por syncCircuit055. Escolha em es.esc238['temporada:k'].
+- fields(k) sorteia as classificatórias de todos os torneios da janela de uma vez (es.fd238), para nenhuma equipe jogar dois. others(k) simula os que o jogador não joga, antes do finish28.
+- Nomes em OPT não podem repetir: ranking e histórico usam temporada + nome do torneio.
+- Tier S do ano em es.tr238.
+- **Canais dos aplicativos:** publique sempre em game e game-beta, cs-game e cs-game-beta. O aplicativo do Paulo usa cs-game-beta.
+- Testes: tests/cs238.cjs <CS novo> [CS antigo].
 # 2.0.37 — revisão do CS Manager (checkpoint-236)
 - modules/cs236.js: ranking em es.vr236 (total28 foi trocado; total28 antigo só semeia saves velhos), renovação ren236/renCost, vontade ok236 (rivais) e intr46, notícias em es.nw236 (máx. 48).
 - Ranking: soma quase zero por torneio, K=140 vezes o peso de CIRC28. Não volte a somar rank28().pts.

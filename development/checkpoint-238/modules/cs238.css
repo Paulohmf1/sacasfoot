@@ -1,0 +1,20 @@
+/* escolha de torneio e semana mais clara */
+.cv2 .lead238{color:#b9bcc4;margin:-4px 0 16px;max-width:76ch;line-height:1.5}
+.ps238g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;align-items:stretch}
+.tp238{display:flex;flex-direction:column;gap:8px;padding:18px;border:1px solid #2a2b2f;border-radius:14px;background:#17181b;min-width:0}
+.tp238.on{border-color:#ffc400}.tp238.off{opacity:.62}
+.tp238 header{display:flex!important;align-items:center;justify-content:space-between;gap:8px;padding:0;margin:0;background:none;border:0;position:static}
+.tp238 header small{color:#b9bcc4}.tp238 h2{margin:4px 0 0;font-size:25px;line-height:1.1}
+.tp238>strong{font-size:18px;color:#fff}.tp238>strong small{font-weight:400;color:#b9bcc4;font-size:13px}
+.tp238 p{margin:0;color:#b9bcc4;line-height:1.45;font-size:14px}.tp238 .ps238{font-weight:700}
+.ps238.ok{color:#5fd38a}.ps238.mid{color:#ffc400}.ps238.no{color:#ff8b7f}
+.rv238{margin-top:auto;padding-top:8px;min-height:52px}.rv238 small{display:block;color:#9ea2ab;margin-bottom:6px}.rv238 span{display:flex;gap:8px;flex-wrap:wrap}.rv238 span>*{width:26px;height:26px;object-fit:contain}
+.tp238 button{width:100%;min-height:44px}
+.tr238{display:inline-block;padding:2px 9px;border-radius:7px;font-size:12px;font-weight:800;background:#2b2d33;color:#e6e7ea;white-space:nowrap}
+.tr238.tS{background:#ffc400;color:#141414}.tr238.tA{background:#3a4660;color:#dfe8ff}
+.op238{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:4px;color:#9ea2ab;font-size:13px}.op238 b{color:#fff;font-weight:700}
+.hint238{margin:0 0 12px;color:#b9bcc4}
+@media(max-width:700px){.ps238g{grid-template-columns:1fr}.rv238:empty{display:none}}
+body .cv2.wk2.pk238{display:block}
+.pv238{margin-top:16px;padding-top:14px;border-top:1px solid #2a2b2f}.pv238>small{display:block;margin-bottom:10px;color:#b9bcc4}
+body.cs35b .cs35:has(.cv2,.ls35,.p48) .t35id{max-width:none}body.cs35b .cs35:has(.cv2,.ls35,.p48) .t35id small{max-width:none!important;overflow:visible;text-overflow:clip;white-space:nowrap}
