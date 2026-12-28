@@ -1,3 +1,11 @@
+# 2.0.35 — mercado dos rivais e revisão geral (checkpoint-233)
+- modules/app233.js: único motor de transferências da IA (market233, chamado no settle no lugar do mkt de 0.96). rivalMarket13, backgroundTransfers069 e rivalFree057 viraram no-op. Regras: price (preço), can (caixa e folha), will (vontade). Estado em fm.mk233 (vendas e compras por janela, técnicos livres em .co). Os caixas antigos das outras divisões são normalizados uma vez por save.
+- aiRound14 foi embrulhado: a renda por rodada agora vem de eco(t, divisão). eco32 usa a divisão do usuário; para outros clubes use mercado233.eco.
+- modules/rev233.js + cores233.json: cor média de cada camisa medida no desenho (80 clubes × 3). Ao trocar uma camisa de textura, meça de novo; kitGap233 usa essa tabela.
+- **Armadilha dos .exe:** `.standalone12 header button{display:none}` escondia botões dentro de qualquer <header> do jogo. Agora vale só para main>header. Teste as telas no Sacasfoot gerado, não só no site.
+- Testes: tests/mercado233.cjs <game> <divisão> <clube> <anos> e tests/uniformes233.cjs <game>.
+- Conhecido: Paysandu 1 × Londrina 2 é o único par ainda parecido.
+
 # 2.0.32 (Claude, 28/12/2026)
 - Pênaltis: pkBand mais estreito/rápido; bot por nível (E.blvl 1–10, sacas.mg228.pkL; histórico pkSh/pkDv no localStorage); zonas e Chutar em pointerdown.
 

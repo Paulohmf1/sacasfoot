@@ -1,0 +1,20 @@
+.will233{margin:0;font-size:13px;line-height:1.45;color:#c9ccd3}
+/* partida ao vivo */
+section.live:has(.board3){display:grid;gap:12px;max-width:none}section.live>small{color:#a9abb1;font-size:13px}
+section.live .board3{margin:0;padding:16px 18px;display:grid;gap:12px}section.live .board3>strong{font-size:14px;letter-spacing:0;color:#ffc400}
+section.live .score{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:22px;margin:0}section.live .score>span{display:flex;align-items:center;gap:14px;font-size:22px;font-weight:800;min-width:0}section.live .score>span:first-child{flex-direction:row-reverse}section.live .score>span:last-child{text-align:left}section.live .score>span:first-child{text-align:right}
+section.live .score>strong{font-size:46px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}section.live .score img{width:56px;height:56px;object-fit:contain;flex:none}
+section.live .matchstats060{margin:0;background:none;border:0;border-top:1px solid #2c2e33;border-radius:0;padding:10px 0 0}
+section.live .controls{margin:0;gap:12px}section.live .two37{margin:0;gap:12px;align-items:start}section.live>details{margin:0}
+@media(min-width:861px){section.live .broadcast060{align-items:stretch;gap:12px}section.live .livefeed060{display:flex;flex-direction:column}section.live .liveevents060{max-height:none;flex:1 1 0;min-height:120px;overflow:auto}section.live .pitch060{margin:0}section.live .pitch060>*{margin-top:0}}
+section.live .livefeed060,section.live .liveaction060{background:#17181b;border-color:#2c2e33}section.live .liveaction060{background:#1f2125}
+#view section.live .rt19,#view section.live .ratings19{background:#17181b;border-color:#2c2e33}
+@media(max-width:600px){section.live .score{gap:10px}section.live .score>span,section.live .score>span:first-child{flex-direction:column;text-align:center;font-size:14px;gap:6px}section.live .score>strong{font-size:36px}section.live .score img{width:42px;height:42px}}
+/* Rivais */
+.rv233{display:grid;gap:14px}.hd233{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}.hd233 h2{margin:0}.rv233 ul{list-style:none;margin:0;padding:0}.rv233 .realcrest{width:24px;height:24px;object-fit:contain;flex:none}
+.tr233 li{display:grid;grid-template-columns:minmax(0,1.3fr) 110px minmax(0,1.1fr) 18px minmax(0,1.1fr) 96px 62px;gap:12px;align-items:center;padding:9px 0;border-top:1px solid #26282c;font-size:14px}.tr233 span{display:flex!important;align-items:center;gap:8px;min-width:0}.tr233 i{font-style:normal;color:#a9abb1}.tr233 em{font-style:normal;font-weight:700;color:#ffc400;text-align:right;white-space:nowrap}.tr233 small{color:#a9abb1}.tr233 small:last-child{text-align:right}
+.cx233{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:0 24px}.cx233 li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid #26282c;font-size:14px}
+@media(max-width:760px){.tr233 li{grid-template-columns:minmax(0,1fr) 18px minmax(0,1fr);gap:4px 8px}.tr233 li>b{grid-column:1/3}.tr233 li>em{grid-column:3;grid-row:1}.tr233 li>small{display:none}}
+/* público dos últimos jogos só faz sentido com alguns jogos */
+.hh150:not(:has(i:nth-child(5))){display:none!important}
+@media(max-width:600px){#view .tc073,#view .tc073>*{grid-template-columns:minmax(0,1fr);min-width:0}#view .top073{grid-template-columns:repeat(2,minmax(0,1fr))!important}#view .top073>div{min-width:0}}

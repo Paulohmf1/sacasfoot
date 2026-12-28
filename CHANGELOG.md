@@ -1,3 +1,13 @@
+# 2.0.35 — Mercado dos rivais com regra e revisão geral (Claude, 28/12/2026)
+- **Mercado:** clube rival só contrata se tiver caixa, se aguentar o salário e se o jogador quiser ir. Time pequeno pode levar craque, desde que passe nas três. Recusas e motivos viram notícia.
+- **Caixa dos clubes:** cada um tem dinheiro do seu tamanho. Antes, todo clube das outras divisões começava com cerca de R$ 50 milhões e ganhava R$ 7,5 milhões por rodada, até na Série D.
+- **Propostas pelos seus jogadores:** podem vir de qualquer divisão, só de quem pode pagar, e mostram se o jogador quer sair.
+- **Aplicativos:** voltaram as abas Estádio, Finanças e Editor em Clube, que estavam escondidas.
+- **Uniformes:** a escolha usa a cor que aparece em campo; Vasco × Fluminense não joga mais com os dois de branco.
+- **Partida ao vivo:** placar maior, lances com mais espaço e blocos alinhados.
+- Rivais mostra as transferências e o caixa de cada clube; Copas lista a próxima fase com data; prêmios mundiais não vão mais para jogador da Série D; técnico demitido assume outro clube; textos de bastidor saíram; Treino cabe no celular.
+Testes: quatro divisões, três temporadas seguidas, 6.320 confrontos de uniforme, save antigo, 80 clubes, celular, CS e Electron.
+
 # 2.0.34 — Escalação Misteriosa: escolha das competições, com finais recentes (Claude, 28/12/2026)
 - **Você escolhe que jogos entram:** Copa do Mundo por época (2002 para cá, 1982–1998, 1970–1978), **finais da Libertadores** (1999–2025), **finais da Copa do Brasil** (2015–2025), **finais da Champions** (1993–2025) e **finais da Copa América**. Padrão: Copas de 2002 para cá + Libertadores + Copa do Brasil + Champions. Online, vale a escolha de quem cria a sala.
 - 154 escalações novas, titulares das súmulas da Wikipédia (en). Finais em dois jogos usam o jogo de volta. Vale também o nome completo do jogador (ex.: "Bruno Henrique Pinto").
