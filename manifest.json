@@ -1,7 +1,7 @@
 {
- "version": "2.0.8",
- "file": "game.html",
- "sha256": "755bf84fb750ed64d6a3dc7ffbda3b0cb7613dbc204c9ac36ca8c4e0b9065eda",
- "size": 18318795,
- "notes": "2.0.8: 13 fotos novas de jogadores e escudos de PRIVATE e KOI."
+  "version": "2.0.24",
+  "file": "game.html",
+  "sha256": "ca841d99adce47ae3209e6436ffe57adb4b1838a4536e11de45721e553a34bc2",
+  "size": 18439263,
+  "notes": "Dicas não cobrem mais os jogadores; aplicativo mais limpo."
 }
