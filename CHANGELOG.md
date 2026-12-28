@@ -1,3 +1,8 @@
+# 2.0.33 — Pênaltis: goleiro pode trocar o pulo, barra ainda mais difícil e tela sem pulos (Claude, 28/12/2026)
+- **Goleiro troca o pulo** quantas vezes quiser até o batedor chutar. **Batedor não troca:** o canto fica travado no primeiro toque.
+- **Barra mais difícil:** o verde muda de lugar a cada cobrança, ficou um pouco menor, a barra ficou mais rápida e a marca corre mais no meio (onde costuma estar o verde) e desacelera nas pontas.
+- **Tela estável:** o gol não muda mais de altura entre a escolha e o resultado (antes ele descia uns 10 pixels, e um toque podia cair no canto errado).
+
 # 2.0.32 — Pênaltis: barra mais difícil, canto na hora e bot com 10 níveis (Claude, 28/12/2026)
 - **Barra mais difícil:** o verde ficou com cerca de metade do tamanho (8% da barra para um batedor 70, 15% para um 90; menor ainda no alto) e a barra ficou mais rápida.
 - **Canto na hora:** o canto agora responde no toque (antes, um redesenho da tela no meio do clique podia engolir o toque e obrigar a tocar de novo). A barra aparece no mesmo instante.

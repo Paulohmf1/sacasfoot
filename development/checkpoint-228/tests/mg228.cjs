@@ -23,7 +23,7 @@ for(let k=0;k<60;k++){const st=await p.evaluate(()=>{const v=mg228._g().E.view()
 const vv=await p.evaluate(()=>{const v=mg228._g().E.view();return {fim:v.fim,win:v.win,log:v.log.slice(0,3)}});console.log('velha bot',JSON.stringify(vv));await p.screenshot({path:'/tmp/shot/v228_bot.png'});
 // pênaltis: regras sem sorteio
 const reg=await p.evaluate(()=>{const out=[];const cases=[[0,'mid',0,'d'],[0,'mid',2,'g'],[0,'mid',3,'g'],[0,.99,0,'f'],[3,.05,0,'d'],[3,.05,5,'g'],[1,'mid',4,'d'],[4,'mid',4,'d'],[5,'mid',5,'d'],[5,'mid',2,'g']];
- for(const [z,pp,dz,exp] of cases){const E=mg228._pk([{id:'a',nome:'A'},{id:'b',nome:'B'}],'t');const sh=E.teams[0].sh[0],B=mg228._band(sh.r,z);const pw=pp==='mid'?(B.g0+B.g1)/2:pp;E.act('a',{t:'shot',z,p:pw});E.act('b',{t:'dive',z:dz});out.push(E.last.res===exp?'ok':'FALHOU '+[z,pp,dz,exp,E.last.res].join(' '))}return out});
+ for(const [z,pp,dz,exp] of cases){const E=mg228._pk([{id:'a',nome:'A'},{id:'b',nome:'B'}],'t');const sh=E.teams[0].sh[0],B=mg228._band(sh.r,z,E.bg0);const pw=pp==='mid'?(B.g0+B.g1)/2:pp;E.act('b',{t:'dive',z:(dz+1)%6});E.act('b',{t:'dive',z:dz});E.act('a',{t:'shot',z,p:pw});E.act('a',{t:'shot',z:(z+1)%6,p:pw});out.push(E.last.res===exp?'ok':'FALHOU '+[z,pp,dz,exp,E.last.res].join(' '))}const E2=mg228._pk([{id:'a',nome:'A'},{id:'b',nome:'B'}],'t');E2.act('a',{t:'shot',z:0,p:.5});out.push(E2.ch[0]&&!E2.last?'ok':'FALHOU chute antes do goleiro');return out});
 console.log('regras pênaltis',reg.join(','));
 // pênaltis contra o bot
 await p.evaluate(()=>{mg228.open('penaltis');mg228.bot()});await p.waitForTimeout(400);await p.screenshot({path:'/tmp/shot/k228_0.png'});

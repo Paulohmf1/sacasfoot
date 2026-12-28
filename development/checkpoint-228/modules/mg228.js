@@ -78,9 +78,10 @@ function pkTeam(r){const ys=Object.keys(WC);for(;;){const y=ys[Math.floor(r()*ys
  if(gk&&out.length===5){const o=out.sort((a,b)=>b[3]-a[3]);return {n:t[0],f:t[1],y:+y,gk:{n:gk[2],r:gk[3]},sh:[o[1],o[2],o[3],o[4],o[0]].map(p=>({n:p[2],r:p[3]}))}}}}
 const ZN=['alto esquerdo','alto meio','alto direito','baixo esquerdo','baixo meio','baixo direito'];
 /* faixas da barra para um batedor e um canto (o mesmo cálculo no motor e na tela) */
-function pkBand(r,z){const w=Math.max(.06,Math.min(.15,.08+(r-70)*.004))*(z<3?.75:1),g0=.34;return {g0,g1:g0+w,per:Math.round(Math.max(750,Math.min(1250,800+(r-60)*15)))}}
+/* 2.0.33: o verde muda de lugar a cada cobrança (g0 sorteado pelo motor no começo da cobrança e mostrado a todos) e a marca corre mais rápido no meio da barra */
+function pkBand(r,z,g0){const w=Math.max(.06,Math.min(.14,.075+(r-70)*.0035))*(z<3?.75:1);g0=g0==null?.34:g0;return {g0,g1:g0+w,per:Math.round(Math.max(650,Math.min(1100,650+(r-60)*12)))}}
 function PkEngine(players,seed,lvl){const r=mul(hash('pk'+seed+Date.now()));const bl=typeof lvl==='number'?lvl:0,strong=()=>{let best=null;for(let k=0;k<1+Math.floor(bl/2);k++){const t=pkTeam(r),m=t.sh.reduce((a,b)=>a+b.r,0)+t.gk.r;if(!best||m>best.m)best={t,m}}return best.t};
- const E={jogo:'penaltis',blvl:bl,players,teams:[players[0].bot&&bl?strong():pkTeam(r),players[1].bot&&bl?strong():pkTeam(r)],k:[],n:0,ph:'pick',ch:[null,null],end:Date.now()+12000,last:null,fim:false,win:null};
+ const E={jogo:'penaltis',blvl:bl,bg0:.3+r()*.3,players,teams:[players[0].bot&&bl?strong():pkTeam(r),players[1].bot&&bl?strong():pkTeam(r)],k:[],n:0,ph:'pick',ch:[null,null],end:Date.now()+12000,last:null,fim:false,win:null};
  const side=()=>E.n%2,keeper=()=>1-side();
  function over(){const a=E.k.filter(x=>x.s===0),b=E.k.filter(x=>x.s===1),ga=a.filter(x=>x.g).length,gb=b.filter(x=>x.g).length;
   if(E.n<10){const ra=5-a.length,rb=5-b.length;if(ga>gb+rb||gb>ga+ra)return ga>gb?0:1;return null}if(E.n%2===0&&ga!==gb)return ga>gb?0:1;return null}
@@ -88,7 +89,7 @@ function PkEngine(players,seed,lvl){const r=mul(hash('pk'+seed+Date.now()));cons
     Barra de força: cinza = fraco, verde = no ponto, vermelho = para fora. O verde é mais largo para batedor melhor e mais estreito no alto.
     Goleiro: no canto exato, defende sempre. Parado no meio, cobre o meio alto e o meio baixo. Chute fraco: alcança também no mesmo lado, alto ou baixo. */
  function resolve(){const s=side(),kp=keeper(),T=E.teams[s],sh=T.sh[Math.floor(E.n/2)%5],gk=E.teams[kp].gk,c=E.ch[s]||{z:4,p:.1,auto:1},d=E.ch[kp]||{z:4,auto:1};
-  const pw=Math.max(0,Math.min(1,+c.p||0)),z=c.z|0,dz=d.z|0,B=pkBand(sh.r,z),f=pw<B.g0?'fraco':pw<B.g1?'ponto':'fora';let res,why;
+  const pw=Math.max(0,Math.min(1,+c.p||0)),z=c.z|0,dz=d.z|0,B=pkBand(sh.r,z,E.bg0),f=pw<B.g0?'fraco':pw<B.g1?'ponto':'fora';let res,why;
   if(f==='fora'){res='f';why='Força no vermelho: '+(z<3?'por cima do travessão':'para fora')+'.'}
   else if(dz===z){res='d';why=gk.n+' pulou no canto certo.'}
   else if(z%3===1&&dz%3===1){res='d';why=gk.n+' ficou no meio e pegou.'}
@@ -97,17 +98,17 @@ function PkEngine(players,seed,lvl){const r=mul(hash('pk'+seed+Date.now()));cons
   if(c.auto)why='Tempo esgotado: chute fraco no meio. '+why;
   if(E.blvl){try{const D=ld(),hu=players.findIndex(x=>!x.bot);if(hu===s&&!c.auto)D.pkSh=[...(D.pkSh||[]),z].slice(-30);if(hu===kp&&!d.auto)D.pkDv=[...(D.pkDv||[]),dz].slice(-30);sv(D)}catch(e){}}
   E.k.push({s,n:sh.n,g:res==='g'});E.last={s,z,dz,p:pw,f,res,why,n:sh.n,gk:gk.n,t:Date.now()};E.n++;E.ch=[null,null];
-  const w=over();if(w!=null){E.fim=true;E.win=w;E.ph='fim'}else{E.ph='show';E.end=Date.now()+3800}}
+  E.bg0=.3+r()*.3;const w=over();if(w!=null){E.fim=true;E.win=w;E.ph='fim'}else{E.ph='show';E.end=Date.now()+3800}}
  /* bot: quanto maior o nível, mais ele usa o histórico da pessoa (cantos em que ela mais chuta e para onde mais pula) e mais preciso é na barra */
  const HZ=()=>{const D=ld();return {sh:D.pkSh||[],dv:D.pkDv||[]}};
  function fav(L){if(!L.length)return -1;const c=[0,0,0,0,0,0];L.slice(-20).forEach((z,k,a)=>c[z]+=1+k/a.length);return c.indexOf(Math.max(...c))}
  function botPick(){players.forEach((p,i)=>{if(p.bot&&!E.ch[i]){setTimeout(()=>{if(E.ph!=='pick'||E.ch[i])return;const L=E.blvl||1,q=Math.min(.85,.1+.075*L),H=HZ();
   if(i===side()){const W=[3,1,3,4,1.5,4];const avoid=fav(H.dv);if(avoid>=0&&Math.random()<q){W[avoid]=0;if(avoid%3===1){W[1]=0;W[4]=0}}const t=W.reduce((a,b)=>a+b,0);let x=Math.random()*t,z=0;for(;z<5;z++){x-=W[z];if(x<=0)break}
-   const sh=E.teams[side()].sh[Math.floor(E.n/2)%5],B=pkBand(sh.r,z),err=Math.max(.012,.075-.0065*L);E.act(p.id,{t:'shot',z,p:Math.max(0,Math.min(1,(B.g0+B.g1)/2+(Math.random()*2-1)*err))})}
+   const sh=E.teams[side()].sh[Math.floor(E.n/2)%5],B=pkBand(sh.r,z,E.bg0),err=Math.max(.012,.075-.0065*L);E.act(p.id,{t:'shot',z,p:Math.max(0,Math.min(1,(B.g0+B.g1)/2+(Math.random()*2-1)*err))})}
   else{const f=fav(H.sh);E.act(p.id,{t:'dive',z:f>=0&&Math.random()<q?f:Math.floor(Math.random()*6)})}},700+Math.random()*1800)}})}
- E.act=(id,a)=>{const i=players.findIndex(p=>p.id===id);if(i<0||E.ph!=='pick'||!a||E.ch[i])return;if(i===side()&&a.t==='shot')E.ch[i]={z:Math.max(0,Math.min(5,a.z|0)),p:+a.p||.5};else if(i===keeper()&&a.t==='dive')E.ch[i]={z:Math.max(0,Math.min(5,a.z|0))};else return;if(E.ch[0]&&E.ch[1])resolve()};
+ E.act=(id,a)=>{const i=players.findIndex(p=>p.id===id);if(i<0||E.ph!=='pick'||!a)return;if(E.ch[i]&&!(i===keeper()&&a.t==='dive'))return;if(i===side()&&a.t==='shot')E.ch[i]={z:Math.max(0,Math.min(5,a.z|0)),p:+a.p||.5};else if(i===keeper()&&a.t==='dive')E.ch[i]={z:Math.max(0,Math.min(5,a.z|0))};else return;if(E.ch[0]&&E.ch[1])resolve()};
  E.tick=()=>{const now=Date.now();if(E.ph==='pick'&&now>E.end){resolve();return true}if(E.ph==='show'&&now>E.end){E.ph='pick';E.end=now+12000;botPick();return true}return false};
- E.view=()=>({jogo:'penaltis',players:players.map(p=>({id:p.id,nome:p.nome,bot:!!p.bot,sel:p.sel||null})),teams:E.teams,k:E.k,n:E.n,ph:E.ph,ready:E.ch.map(Boolean),end:E.end,last:E.last,fim:E.fim,win:E.win,hn:Date.now()});
+ E.view=()=>({jogo:'penaltis',players:players.map(p=>({id:p.id,nome:p.nome,bot:!!p.bot,sel:p.sel||null})),teams:E.teams,k:E.k,n:E.n,ph:E.ph,ready:E.ch.map(Boolean),bg0:E.bg0,end:E.end,last:E.last,fim:E.fim,win:E.win,hn:Date.now()});
  botPick();return E}
 
 /* escalação misteriosa */
@@ -247,18 +248,19 @@ function kDraw(){const v=vw();if(!v)return '';const meI=v.players.findIndex(p=>p
  let h='<button class="bk" onclick="mg228.back()">← Sair</button><h1><em>Pênaltis</em> 1x1</h1><div class="pk228">';
  h+='<div class="tm228"><div><b style="color:var(--act,#ffc400)">'+esc(v.players[0].nome)+(window.SEL228?SEL228(v.players[0].sel):'')+'</b> · '+esc(v.teams[0].f+' '+v.teams[0].n+' '+v.teams[0].y)+dots(0)+'</div><div class="big">'+gl(0)+' × '+gl(1)+'</div><div class="r"><b style="color:#60a5fa">'+esc(v.players[1].nome)+(window.SEL228?SEL228(v.players[1].sel):'')+'</b> · '+esc(v.teams[1].f+' '+v.teams[1].n+' '+v.teams[1].y)+dots(1)+'</div></div>';
  const sh=v.teams[s].sh[Math.floor(v.n/2)%5],gk=v.teams[kp].gk,iShoot=meI===s,iKeep=meI===kp;
+ if(!v.fim&&v.ph!=='pick')h+='<div class="top228"><span>&nbsp;</span></div>';
  if(!v.fim&&v.ph==='pick')h+='<div class="top228"><span>'+(v.n<10?(Math.floor(v.n/2)+1)+'ª cobrança':'Morte súbita')+' · bate <b>'+esc(sh.n)+'</b> ('+sh.r+') · defende <b>'+esc(gk.n)+'</b> ('+gk.r+')</span>'+(v.ph==='pick'?'<span class="clk228" data-clk="'+v.end+'"></span>':'')+'</div>';
  const showing=v.ph!=='pick'&&last,mine=UI.n===v.n?UI:null;
  let msg='';if(showing)msg='<div class="res '+last.res+'">'+(last.res==='g'?'GOL de '+esc(last.n)+'!':last.res==='d'?esc(last.gk)+' DEFENDEU!':'PARA FORA!')+'</div><p class="mu228" style="text-align:center;margin:-4px 0 8px">'+esc(last.why||'')+'</p>';
- else if(iShoot)msg='<div class="res" style="font-size:22px">'+(mine&&mine.sent?'Chute escolhido. Esperando o goleiro…':mine&&mine.pz!=null?'Agora toque em <b>Chutar</b> para parar a força':'Você bate: escolha o canto')+'</div>';
- else if(iKeep)msg='<div class="res" style="font-size:22px">'+(mine&&mine.sent?'Pulo escolhido. Esperando o batedor…':'Você defende: escolha para onde pular')+'</div>';
- else msg='<div class="res" style="font-size:22px">Esperando…</div>';
+ else if(iShoot)msg='<div class="res" style="font-size:22px">'+(mine&&mine.sent?'Chute escolhido. Esperando o goleiro…':mine&&mine.pz!=null?'Agora toque em <b>Chutar</b> para parar a força':'Você bate: escolha o canto')+'</div><p class="mu228" style="text-align:center;margin:-4px 0 8px">'+(mine&&mine.pz!=null?'Canto escolhido: '+ZN[mine.pz]+' (não dá para trocar)':'&nbsp;')+'</p>';
+ else if(iKeep)msg='<div class="res" style="font-size:22px">'+(mine&&mine.pz!=null?'Pulo: '+ZN[mine.pz]+'. Pode trocar até o batedor chutar.':'Você defende: escolha para onde pular')+'</div><p class="mu228" style="text-align:center;margin:-4px 0 8px">&nbsp;</p>';
+ else msg='<div class="res" style="font-size:22px">Esperando…</div><p class="mu228" style="text-align:center;margin:-4px 0 8px">&nbsp;</p>';
  h+=msg+'<div class="goal">';
- ZN.forEach((z,i)=>{const on=showing?(last.z===i?' on':last.dz===i?' kp':''):mine&&mine.pz===i?(iShoot?' on':' kp'):'';h+='<button class="z'+on+'" style="left:'+(i%3*33.333)+'%;top:'+(i<3?0:50)+'%" '+(!showing&&!v.fim&&v.ph==='pick'&&(iShoot||iKeep)&&!(mine&&mine.sent)?'':'disabled')+' onpointerdown="mg228.zone('+i+');event.preventDefault()" onclick="mg228.zone('+i+')">'+z+'</button>'});
+ ZN.forEach((z,i)=>{const on=showing?(last.z===i?' on':last.dz===i?' kp':''):mine&&mine.pz===i?(iShoot?' on':' kp'):'';h+='<button class="z'+on+'" style="left:'+(i%3*33.333)+'%;top:'+(i<3?0:50)+'%" '+(!showing&&!v.fim&&v.ph==='pick'&&(iKeep||(iShoot&&!(mine&&mine.pz!=null)))?'':'disabled')+' onpointerdown="mg228.zone('+i+');event.preventDefault()" onclick="mg228.zone('+i+')">'+z+'</button>'});
  const zx=i=>(i%3)*33.333+16.6,zy=i=>i<3?25:72;
  let gs='',bs='';if(showing){gs='left:'+(zx(last.dz)-5)+'%;bottom:'+(last.dz<3?'40%':'0')+';';bs=last.res==='f'?'left:'+(zx(last.z)+(last.z%3===2?14:last.z%3===0?-18:0))+'%;top:'+(last.z<3?-18:-14)+'%;':'left:'+(zx(last.z)-3)+'%;top:'+(zy(last.z)-6)+'%;'}
  const anim=showing&&UI.anim!==last.t;h+='<div class="gk" id="gk228" data-to="'+gs+'" style="'+(anim?'':gs)+'"></div><div class="ball" id="bl228" data-to="'+bs+'" style="'+(anim?'':bs)+'"></div></div><div class="grass"></div>';if(anim)UI.anim=last.t,UI.doAnim=1;
- if(!showing&&!v.fim&&iShoot&&mine&&mine.pz!=null&&!mine.sent){const B=pkBand(sh.r,mine.pz);UI.band=B;h+='<div class="pw228"><span>Força</span><div class="bar" id="pb228"><span class="fz" style="width:'+(B.g0*100)+'%"></span><span class="ok" style="left:'+(B.g0*100)+'%;width:'+((B.g1-B.g0)*100)+'%"></span><span class="out" style="left:'+(B.g1*100)+'%"></span><i id="pm228"></i></div><button class="b228 p" onpointerdown="mg228.kick();event.preventDefault()" onclick="mg228.kick()">Chutar</button></div><p class="mu228" style="text-align:center">Pare no <b style="color:#4ade80">verde</b>. Cinza é chute fraco (o goleiro alcança do mesmo lado); <b style="color:#f87171">vermelho vai para fora</b>. O verde é maior para batedor melhor e menor no alto. Espaço também chuta.</p>'}
+ if(!showing&&!v.fim&&iShoot&&mine&&mine.pz!=null&&!mine.sent){const B=pkBand(sh.r,mine.pz,v.bg0);UI.band=B;h+='<div class="pw228"><span>Força</span><div class="bar" id="pb228"><span class="fz" style="width:'+(B.g0*100)+'%"></span><span class="ok" style="left:'+(B.g0*100)+'%;width:'+((B.g1-B.g0)*100)+'%"></span><span class="out" style="left:'+(B.g1*100)+'%"></span><i id="pm228"></i></div><button class="b228 p" onpointerdown="mg228.kick();event.preventDefault()" onclick="mg228.kick()">Chutar</button></div><p class="mu228" style="text-align:center">Pare no <b style="color:#4ade80">verde</b>: ele muda de lugar a cada cobrança e a marca corre mais no meio. Cinza é chute fraco (o goleiro alcança do mesmo lado); <b style="color:#f87171">vermelho vai para fora</b>. O verde é maior para batedor melhor e menor no alto. Espaço também chuta.</p>'}
  h+='<div class="ord228">'+v.teams[meI<0?0:meI].sh.map((p,i)=>{const L=v.k.filter(x=>x.s===(meI<0?0:meI)),k=L[i];return '<div class="'+(!v.fim&&s===meI&&Math.floor(v.n/2)%5===i&&v.n<10?'now':'')+'">'+(i+1)+'º<b>'+esc(p.n)+(k?k.g?' ✓':' ✗':'')+'</b>'+p.r+'</div>'}).join('')+'</div>';
  let up='';if(v.fim&&G.mode==='bot'&&G.E&&G.E.blvl&&!G.E.cnt){G.E.cnt=1;const D=ld(),L=D.pkL||1;if(v.win===meI&&L<10){D.pkL=L+1;sv(D);G.E.up='Subiu para o nível '+(L+1)+'!'}else if(v.win===meI)G.E.up='Nível 10 vencido. Você é o rei das cobranças!';else G.E.up='Continua no nível '+L+'.'}if(v.fim&&G.E&&G.E.up)up='<p class="mu228" style="font-size:16px"><b>'+esc(G.E.up)+'</b></p>';
  if(v.fim)h+='<div class="pn228" style="margin-top:14px"><h2>'+(v.win===meI?'Você venceu nos pênaltis!':esc(v.players[v.win].nome)+' venceu')+' ('+gl(0)+' × '+gl(1)+')</h2>'+up+'</div>'+endBar(v);
@@ -286,7 +288,7 @@ function afterDraw(){upClock();if(document.getElementById('pm228'))barRun();if(U
  const a=document.getElementById('an228');if(a&&UI.cell!=null){a.value=UI.txt||'';a.focus({preventScroll:true});SG=[];SGI=-1}const e=document.getElementById('es228');if(e&&!UI.nf){e.value=UI.etxt||'';e.focus({preventScroll:true})}}
 
 /* barra de força: posição calculada pelo relógio (não pelo último quadro desenhado), desenhada a cada quadro da tela */
-function barPos(t){const per=(UI.band&&UI.band.per)||1200,x=((t-UI.t0)%(per*2))/per;return x<1?x:2-x}
+function barPos(t){const per=(UI.band&&UI.band.per)||1000,x=((t-UI.t0)%(per*2))/per,l=x<1?x:2-x;return (1-Math.cos(Math.PI*l))/2}
 function barRun(){cancelAnimationFrame(UI.raf);const f=t=>{const m=document.getElementById('pm228');if(!m||UI.sent){return}m.style.transform='translateX('+(barPos(t)*m.parentNode.clientWidth)+'px)';UI.raf=requestAnimationFrame(f)};UI.raf=requestAnimationFrame(f)}
 document.addEventListener('keydown',e=>{if(e.code==='Space'&&page==='k228'&&UI.pz!=null&&!UI.sent&&document.getElementById('pm228')){e.preventDefault();mg228.kick()}});
 /* ================= API ================= */
@@ -308,8 +310,8 @@ window.mg228={open,
  key(ev){if(ev.key==='ArrowDown'){SGI=Math.min(SG.length-1,SGI+1);sugPaint();ev.preventDefault()}else if(ev.key==='ArrowUp'){SGI=Math.max(-1,SGI-1);sugPaint();ev.preventDefault()}else if(ev.key==='Enter'){ev.preventDefault();if(SGI>=0)mg228.pick(SGI);else mg228.send()}else if(ev.key==='Escape'){SG=[];sugPaint()}},
  send(){const a=document.getElementById('an228'),t=(a?a.value:UI.txt||'').trim();if(UI.cell==null||!t)return;const c=UI.cell;UI.cell=null;UI.txt='';act({t:'mark',c,n:t})},
  pass(){UI.cell=null;act({t:'pass'})},
- zone(i){const v=vw();if(!v)return;const meI=v.players.findIndex(p=>p.id===G.me),s=v.n%2;if(UI.n!==v.n)UI={n:v.n};if(UI.sent||(UI.pz===i&&meI===s))return;UI.pz=i;
-  if(meI===s){UI.t0=performance.now();draw();barRun()}else{UI.sent=true;act({t:'dive',z:i})}},
+ zone(i){const v=vw();if(!v||v.ph!=='pick')return;const meI=v.players.findIndex(p=>p.id===G.me),s=v.n%2;if(UI.n!==v.n)UI={n:v.n};
+  if(meI===s){if(UI.pz!=null)return;UI.pz=i;UI.t0=performance.now();draw();barRun()}else if(meI===1-s){if(UI.pz===i)return;UI.pz=i;act({t:'dive',z:i});draw()}},
  kick(){const v=vw();if(!v||UI.n!==v.n||UI.pz==null||UI.sent)return;const p=barPos(performance.now());UI.sent=true;act({t:'shot',z:UI.pz,p})},
  et(t){UI.etxt=t},
  guess(){const e=document.getElementById('es228');if(!e)return;const t=e.value.trim();e.value='';UI.etxt='';if(t)act({t:'guess',txt:t})},
