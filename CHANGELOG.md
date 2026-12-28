@@ -1,3 +1,9 @@
+# 2.0.28 — Série C com elencos reais (Claude, 27/12/2026)
+- **16 clubes da Série C deixam de ter jogadores inventados:** 375 jogadores reais, com posição, idade e reforços anunciados até dezembro. Vale para carreiras novas; as já salvas ficam como estão.
+- **65 fotos oficiais novas:** Caxias 22, Botafogo-PB 20 e Ypiranga-RS 23. Quem não tem foto aprovada aparece com a silhueta.
+- Georgemy, Rafael Santos, Felipe Garcia e Mateus Quaresma foram para os clubes atuais.
+Testes: 80 clubes, homônimos, save antigo, 5 temporadas do Sacasfoot, 3 do CS, minigames e salvar escalação no Electron.
+
 # 2.0.27 — Login com o Google no site (Claude, 27/12/2026)
 - **Botão "Continuar com o Google"** funcionando no Entrar: a regra de segurança do portal passou a aceitar o script de login do Google (e só ele) e a janela de login do Google. Correção de um erro que escondia o botão.
 - Só o site muda; os aplicativos seguem na 2.0.26.

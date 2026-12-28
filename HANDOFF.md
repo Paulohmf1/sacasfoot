@@ -1,3 +1,10 @@
+# 2.0.28 — elencos reais da Série C
+- Dados em development/checkpoint-225 (elencos225.json, photos225.json, fontes.json; build.py aplica no app; research/monta.py tem as decisões de homônimos). Ids inventados usados até 9900282; o próximo é 9900283.
+- **Limites:** 65 idades são estimadas (24 anos; goleiros, 21). No Guarani, Gustavo Fagundes, João Galdino e Alysson Silva estavam acertados, mas sem anúncio oficial. O Figueirense usa a lista de 2026: a maioria dos contratos acabou e o time só se reapresenta em 2027. Onde faltou gente, entrou jogador de 2026 sem saída noticiada.
+- Nenê (Botafogo-PB) ficou sem foto: o arquivo do site não tem nome.
+- A Série C real tem 24 clubes; o jogo segue com 20. A Série D ainda tem 20 elencos inventados.
+- Correção sobre a 2.0.26: o código das contas ainda existe dentro dos .exe, só que oculto (exe.css). Os minigames, esses sim, saíram do arquivo.
+
 # 2.0.27 — login Google (Claude, 27/12/2026)
 - Pages: hosting/cloudflare/_worker.js implantado (deployment 106d2d98, aprovado pelo Paulo): CSP script-src + https://accounts.google.com/gsi/client; COOP same-origin-allow-popups. Conferido: /, /beta e /api respondendo.
 - site214.js: a função local google() (HTML do botão) escondia window.google; agora usa window.google.
