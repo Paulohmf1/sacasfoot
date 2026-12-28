@@ -1,7 +1,7 @@
 {
-  "version": "2.0.26",
+  "version": "2.0.28",
   "file": "game.html",
-  "sha256": "2a94e15a3fff28f608aa2543be9f89a1c6761e7659f23fffc0ec3edb4d928ac1",
-  "size": 12983852,
-  "notes": "Aplicativo só com o CS Manager."
+  "sha256": "0498b01699fa94401c776cf3860ab833f74994119e531fd364958954dc0a4cd3",
+  "size": 12996831,
+  "notes": "Versão alinhada com o site; sem mudanças no CS Manager"
 }
