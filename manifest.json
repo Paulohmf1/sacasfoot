@@ -1,7 +1,7 @@
 {
-  "version": "2.0.24",
+  "version": "2.0.26",
   "file": "game.html",
-  "sha256": "ca841d99adce47ae3209e6436ffe57adb4b1838a4536e11de45721e553a34bc2",
-  "size": 18439263,
-  "notes": "Dicas não cobrem mais os jogadores; aplicativo mais limpo."
+  "sha256": "2a94e15a3fff28f608aa2543be9f89a1c6761e7659f23fffc0ec3edb4d928ac1",
+  "size": 12983852,
+  "notes": "Aplicativo só com o CS Manager."
 }
