@@ -1,7 +1,7 @@
 {
-  "version": "2.0.31",
+  "version": "2.0.35",
   "file": "game.html",
-  "sha256": "4022b66fe77c573e1101b560f4a7c0ec01a70e4712b5d958076b6e5f1bba5e4f",
-  "size": 12860221,
-  "notes": "Salvar escalação por cima da que já existe; notícias de outros jogos, copas e ligas; imagens das notícias refeitas"
+  "sha256": "775a92717e87acdcb87b0c134859a0f0477b7aaa398b05ac7a25a9292bb924e6",
+  "size": 12883725,
+  "notes": "Mercado dos rivais com orçamento e vontade do jogador; abas Estádio e Finanças de volta; uniformes sem confusão; partida ao vivo refeita"
 }
