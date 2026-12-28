@@ -1,3 +1,6 @@
+# 2.0.40 — logos das cenas (checkpoint-240)
+- modules/logos240.json entra em CSIMG170.t logo depois do pacote do 1.7 (chave = nome da equipe).
+- Fonte: API da Liquipedia (research/a.py a d.py, com pausa entre consultas). Só entrou logo de página com 2 ou mais jogadores do elenco, ou de modelo de equipe com nome sem ambiguidade. Fora por dúvida: Villainous, Fortress, Glitch, Next Up, Beyond Limits, Nas, XDM. INFINITE faltou (limite do site).
 # 2.0.39 — equipe fundada, torneios nacionais e base (checkpoint-239)
 - modules/cs238.js desta pasta substitui o da 238 (build troca o bloco inteiro). O(k) = torneios da janela, com o nacional por último quando es.home239 existe.
 - modules/cs239.js: países (PAIS), torneios (NAC/PROPRIO), foundEs8 e esDraftView8 do CS, viagens (LOC/DIST), base (es.base239), crescimento dos fundados.

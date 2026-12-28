@@ -1,3 +1,6 @@
+# 2.0.40 — CS Manager: logos das equipes dos circuitos nacionais (Claude, 28/12/2026)
+- 78 das 121 equipes acrescentadas agora têm o logo verdadeiro. No Brasil: Bounty Hunters, Turma do Pagode, Procyon, AXORFY, Isurus, RUSH, ALKA, Grêmio, BESTIA Academy, Martians e ShindeN.
+- As outras seguem com escudo colorido: ou não têm logo próprio, ou o nome é igual ao de outra organização e não deu para confirmar.
 # 2.0.39 — CS Manager: equipe nova desde o fundo e base na Europa (Claude, 28/12/2026)
 - **Fundar organização:** a equipe entra como mais uma no mundo, em último no ranking, sem tirar ninguém. São 25 países de origem.
 - **Torneios do país:** no Brasil, Gamers Club Liga Série A, Odyssey Cup, Aorus League, Circuit X e Gamers Club Masters. Há circuitos próprios para América do Norte, Portugal e Espanha, nórdicos, Polônia, leste europeu, Alemanha, Reino Unido, Ásia e Oceania.
