@@ -15,7 +15,7 @@ const key=st=>'sala:'+st.code+':'+st.seed;
 const cmp=(x,y)=>(y.perfect-x.perfect)||(y.champ-x.champ)||(y.w-x.w)||(x.l-y.l)||((y.gf-y.ga)-(x.gf-x.ga))||(y.ovr-x.ovr);
 function rank(people){return people.filter(p=>p.res).slice().sort((a,b)=>cmp(a.res,b.res))}
 function connect(code,t=0){const old=V?.ws;if(old){old.onclose=null;try{old.close()}catch(e){}}
- const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid()+'&nome='+encodeURIComponent(nome()||'Técnico'));
+ const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid()+'&nome='+encodeURIComponent(nome()||'Técnico')+(window.CT224&&CT224.tok()?'&t='+encodeURIComponent(CT224.tok()):''));
  V={ws,code,st:V&&V.code===code?V.st:null,tries:t};draw();
  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.t==='msg'){typeof toast==='function'?toast(m.msg):alert(m.msg);return}if(m.t==='st')apply(m)};
  ws.onopen=()=>{V.tries=0;try{history.replaceState(null,'',location.pathname+'?sala='+code)}catch(e){}};

@@ -46,18 +46,21 @@ function units(ck){if(UNITS[ck])return UNITS[ck];const c=comp(ck),out=[];
  if(c.f==='cup'){for(const y of Object.keys(WC))WC[y].forEach((t,i)=>out.push({src:'wc',y:+y,i,name:t[0],flag:t[1]}))}
  else for(const p of c.pool){const C=CL.comps[p];if(!C)continue;C.clubs.forEach((cl,ci)=>{for(const y of Object.keys(cl.s))out.push({src:p,y:+y,i:ci,name:cl.n,flag:cl.a})})}
  return UNITS[ck]=out}
-function team(u){if(u.src==='wc'){const t=WC[u.y][u.i];return {...u,players:t[3].map(p=>aug({no:p[0],g:p[1],n:p[2],r:p[3],s:p[4],ok:p[5]||null}))}}
- const cl=CL.comps[u.src].clubs[u.i],row=cl.s[u.y];return {...u,players:row.map(([pi,r])=>{const P=CL.players[pi];return aug({no:null,g:P[1],n:P[0],r,s:r>=90?1:0,ok:P[2]})}).sort((a,b)=>'GDMF'.indexOf(a.g)-'GDMF'.indexOf(b.g)||b.r-a.r)}}
+function team(u){if(u.src==='wc'){const t=WC[u.y][u.i];return {...u,players:t[3].map(p=>ala({no:p[0],g:p[1],n:p[2],r:p[3],s:p[4],ok:p[5]||null}))}}
+ const cl=CL.comps[u.src].clubs[u.i],row=cl.s[u.y];return {...u,players:row.map(([pi,r])=>{const P=CL.players[pi];return ala({no:null,g:P[1],n:P[0],r,s:r>=90?1:0,ok:P[2]})}).sort((a,b)=>'GDMF'.indexOf(a.g)-'GDMF'.indexOf(b.g)||b.r-a.r)}}
 /* 2.0.23 — posições aprovadas pelos votos dos jogadores (servidor das salas); somam às da fonte e substituem o setor quando a fonte só tinha o setor */
 const nzk=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 function aug(p){const a=(window.PPV||{})[nzk(p.n)];if(!a||!a.length)return p;const base=p.ok&&p.ok[0]!=='~'?p.ok.split(','):[];const L=[...new Set([...base,...a])].filter(x=>p.g==='G'?x==='GOL':x!=='GOL');return L.length?{...p,ok:L.join(',')}:p}
+/* 2.0.24 — pedido do Paulo: meia direita também joga de ponta direita, meia esquerda de ponta esquerda */
+function ala(p){p=aug(p);if(!p.ok||p.ok==='*'||p.ok[0]==='~')return p;const L=p.ok.split(',');if(L.includes('MD')&&!L.includes('PD'))L.push('PD');if(L.includes('ME')&&!L.includes('PE'))L.push('PE');return {...p,ok:L.join(',')}}
 function loadPPV(){if(window.PPV||loadPPV.t)return;loadPPV.t=1;fetch('https://tadesacas-salas.nossavi.workers.dev/posicoes').then(r=>r.json()).then(j=>{window.PPV=j.ap||{};if(typeof page!=='undefined'&&page==='s89')draw()}).catch(()=>{})}
 function fits(slot,p){return p.ok?p.ok.split(',').includes(slot)||(p.ok==='*'):ACC_G[slot].includes(p.g)}
 /* 2.0.20 — posições na lista e troca de vaga: '~' marca posição genérica na fonte (só o setor) */
 const SECN={G:'Goleiro',D:'Defesa',M:'Meio-campo',F:'Ataque'},PORD=['GOL','LD','ZAG','LE','VOL','MC','MEI','MD','ME','PD','CA','PE'];
 function posList(p){if(!p.ok||p.ok==='*')return null;return p.ok.split(',').filter(x=>x&&x!=='~').sort((a,b)=>PORD.indexOf(a)-PORD.indexOf(b))}
 const isGen=p=>!p.ok||p.ok[0]==='~';
-function posTags(p){const L=posList(p);if(isGen(p))return '<span class="pg220">'+SECN[p.g]+'</span>';return L.map(x=>'<i class="pt220">'+x+'</i>').join('')}
+/* 2.0.24 — sem a posição exata na fonte, mostra todas as vagas do setor (em tom mais claro), nunca só "Ataque" */
+function posTags(p){const L=posList(p);if(!L)return '';return L.map(x=>'<i class="pt220'+(isGen(p)?' pq224':'')+'" title="'+(isGen(p)?'posição exata ainda não confirmada':'')+'">'+x+'</i>').join('')}
 function reloc(k){const F=slots(),q=S.xi[k];if(!q)return -1;return F.findIndex((s,j)=>j!==k&&!S.xi[j]&&fits(s,q))}
 function canTake(p,k){const F=slots();return fits(F[k],p)&&(!S.xi[k]||reloc(k)>=0)}
 function takeFor(p){return slots().map((s,k)=>canTake(p,k)?k:-1).filter(k=>k>=0)}
@@ -136,7 +139,7 @@ function stats91(w,d,l,champ,perfect){const gf=S.res.reduce((a,m)=>a+m.gu,0),ga=
 const RK={U:'https://tadesacas-salas.nossavi.workers.dev/ranking',c:{},pid(){let p='';try{p=localStorage.getItem('sacas.pid')||''}catch(e){}if(!/^[a-f0-9]{16}$/.test(p)){p=[...crypto.getRandomValues(new Uint8Array(8))].map(b=>b.toString(16).padStart(2,'0')).join('');try{localStorage.setItem('sacas.pid',p)}catch(e){}}return p},
  nome(){try{return localStorage.getItem('sacas.nome')||''}catch(e){return ''}},
  async load(d){try{const r=await fetch(RK.U+'?dia='+d+'&pid='+RK.pid());RK.c[d]=await r.json()}catch(e){RK.c[d]={err:1}}RK.paint(d)},
- async send(d,res){const body={...res,pid:RK.pid(),nome:RK.nome()||'Técnico'};A.daily[d].sent=0;try{const r=await fetch(RK.U+'?dia='+d,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json();RK.c[d]=j;if(j.ok||j.eu){A.daily[d].sent=1;save()}}catch(e){}RK.paint(d)},
+ async send(d,res){const body={...res,pid:RK.pid(),nome:RK.nome()||'Técnico'};A.daily[d].sent=0;try{const r=await fetch(RK.U+'?dia='+d,{method:'POST',headers:{'Content-Type':'application/json',...(window.CT224&&CT224.tok()?{Authorization:'Bearer '+CT224.tok()}:{})},body:JSON.stringify(body)});const j=await r.json();RK.c[d]=j;if(j.ok||j.eu){A.daily[d].sent=1;save()}}catch(e){}RK.paint(d)},
  resend(){const d=today(),dd=A.daily[d];const i=document.getElementById('rkn220');if(i&&i.value.trim())try{localStorage.setItem('sacas.nome',i.value.trim().slice(0,18))}catch(e){}if(dd&&dd.w!=null&&!dd.sent)RK.send(d,{w:dd.w,d:dd.d??0,l:dd.l,champ:dd.champ,perfect:dd.perfect,ovr:dd.ovr,gf:dd.gf||0,ga:dd.ga||0});else RK.load(d)},
  paint(d){const el=document.getElementById('rk220');if(el)el.outerHTML=rankHtml(d)}};
 function rankHtml(d){const R=RK.c[d],dd=A.daily[d];if(!R){setTimeout(()=>RK.load(d),0);return '<div class="rk220" id="rk220"><small>RANKING DE HOJE</small><p class="hs090">Carregando…</p></div>'}
@@ -200,14 +203,14 @@ const MARK='<svg class="mk091" viewBox="0 0 68 90" preserveAspectRatio="none" ar
 function board91(form,style){const F=FS(form,style),pos=posOf(F,style),tag=style==='Ofensivo'?'Meias no lugar de volante':style==='Defensivo'?'Dois volantes atrás, meia à frente':'Formação clássica';
  return '<div class="bd091"><div class="bdh091"><b>'+form+'</b><span>'+style+'</span></div><div class="pt089 pv091">'+MARK+F.map((s,k)=>'<span class="dt091" style="left:'+pos[k][0]+'%;top:'+pos[k][1]+'%">'+s+'</span>').join('')+'</div><p class="bdf091">'+tag+' · o campo do rascunho segue esta formação</p></div>'}
 function gnote(){if(S.ck!=='copa48')return '<p class="gn091">Os 2 primeiros avançam às oitavas.</p>';return '<p class="gn091">Os 2 primeiros e os 8 melhores terceiros (de 12 grupos) avançam aos 16 avos.'+(S.third===true?' <b>Você passou entre os melhores terceiros.</b>':S.third===false?' <b>Seu 3º lugar não bastou.</b>':'')+'</p>'+(S.thirds?'<div class="th097"><small>RANKING DOS TERCEIROS · 8 AVANÇAM</small>'+tableHtml(S.thirds.map(t=>({...t,name:(t.q?'✓ ':'✗ ')+t.name})),[['P','p'],['SG','sg']])+'</div>':'')}
-function hint220(){const F=slots();let t;if(S.mv!=null&&S.xi[S.mv]){const p=S.xi[S.mv];t='<b>'+esc(p.n)+'</b> joga de '+esc((isGen(p)?[SECN[p.g]]:posList(p)).join(', '))+'. Toque numa vaga amarela para mudar; toque nele de novo para cancelar.'}
+function hint220(){const F=slots();let t;if(S.mv!=null&&S.xi[S.mv]){const p=S.xi[S.mv];t='<b>'+esc(p.n)+'</b> joga de '+esc((posList(p)||[SECN[p.g]]).join(', '))+'. Toque numa vaga amarela para mudar; toque nele de novo para cancelar.'}
  else if(S.sel!=null&&S.roll){const p=cur().players[S.sel];t='<b>'+esc(p.n)+'</b>: toque numa vaga verde'+(slots().some((s,k)=>S.xi[k]&&canTake(p,k))?' (ou laranja: quem está lá muda para outra vaga livre)':'')+'.'}
  else if(S.want!=null)t='Vaga '+F[S.want]+' escolhida: os jogadores que servem para ela estão marcados na lista.';
  else t='Toque num jogador da lista e depois na vaga. Para mudar alguém de posição, toque nele e depois em outra vaga em que ele joga.';
  return '<p class="hn089 hn220">'+t+(window.fb100?' <button class="lk214" onclick="fb100.open(\'posicao\')">Faltou uma posição? Vote aqui</button>':'')+'</p>'}
 function pitch(){const F=slots(),pos=posOf(F,S.style);
  const sel=S.sel!=null&&S.roll?cur().players[S.sel]:null,mvp=S.mv!=null?S.xi[S.mv]:null;
- return '<div class="pt089">'+MARK+F.map((s,k)=>{const p=S.xi[k],can=sel&&canTake(sel,k),tg=mvp&&k!==S.mv&&fits(s,mvp)&&(!p||fits(F[S.mv],p));return '<button class="sl089'+(p?' on':'')+(can?(p?' cx':' can'):'')+(tg?' tg220':'')+(S.want===k?' want':'')+(p?.s?' st':'')+(S.mv===k?' mv':'')+'" title="'+(p?esc(p.n)+' · '+esc((isGen(p)?[SECN[p.g]]:posList(p)).join(', ')):s)+'" style="left:'+pos[k][0]+'%;top:'+pos[k][1]+'%" onclick="'+(can?'s89.place('+k+')':'s89.move('+k+')')+'"><i>'+(p?(p.no||p.n[0]):s)+'</i>'+(p?'<b>'+esc(p.n.split(' ').slice(-1)[0])+'</b>':'')+'</button>'}).join('')+'</div>'}
+ return '<div class="pt089">'+MARK+F.map((s,k)=>{const p=S.xi[k],can=sel&&canTake(sel,k),tg=mvp&&k!==S.mv&&fits(s,mvp)&&(!p||fits(F[S.mv],p));return '<button class="sl089'+(p?' on':'')+(can?(p?' cx':' can'):'')+(tg?' tg220':'')+(S.want===k?' want':'')+(p?.s?' st':'')+(S.mv===k?' mv':'')+'" title="'+(p?esc(p.n)+' · '+esc((posList(p)||[SECN[p.g]]).join(', ')):s)+'" style="left:'+pos[k][0]+'%;top:'+pos[k][1]+'%" onclick="'+(can?'s89.place('+k+')':'s89.move('+k+')')+'"><i>'+(p?(p.no||p.n[0]):s)+'</i>'+(p?'<b>'+esc(p.n.split(' ').slice(-1)[0])+'</b>':'')+'</button>'}).join('')+'</div>'}
 function boxHtml(){const b=box();return '<div class="bx089"><div class="bxh089"><small>BOX SCORE · '+b.n+'/11</small><b>'+(b.n?(hide()?'?':b.ovr):'—')+'</b></div><div class="bxa089"><span><i class="a"></i>ATAQUE <b>'+(b.n&&!hide()?b.att||'—':'—')+'</b></span><span><i class="d"></i>DEFESA <b>'+(b.n&&!hide()?b.def||'—':'—')+'</b></span></div>'+
  slots().map((s,k)=>{const p=S.xi[k];return '<div class="bxr089'+(p?.s?' st':'')+'"><small>'+s+'</small><span>'+(p?esc(p.n)+' <em>'+crPP(p.t,p.f)+' '+p.y+'</em>':'—')+'</span><b>'+(p&&!hide()?p.r:'')+'</b></div>'}).join('')+'</div>'}
 function leftHtml(){const c=comp(S.ck);if(S.xi.every(Boolean))return '<div class="rc089 ok"><small>ESCALAÇÃO COMPLETA</small><h3>11/11</h3><button class="go089" onclick="s89.sim()">'+(c.fmt==='L'?'Simular a temporada →':'Simular a competição →')+'</button><p>Toque num jogador e depois noutra vaga para trocar de posição.</p></div>';

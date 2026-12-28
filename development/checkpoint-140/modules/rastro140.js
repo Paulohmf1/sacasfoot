@@ -55,7 +55,7 @@ const ON={pid(){let p='';try{p=localStorage.getItem('sacas.pid')||''}catch(e){}i
  nome(){try{return localStorage.getItem('sacas.nome')||''}catch(e){return ''}},
  send(o){const w=V?.ws;if(w&&w.readyState===1)w.send(JSON.stringify(o))},
  async create(){const n=ON.nome();if(!n){V0.err='Escreva seu nome primeiro.';draw();return}try{const r=await fetch(SRV+'/salas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jogo:'rastro'})});const j=await r.json();if(!j.code)throw new Error(j.error||'erro');ON.connect(j.code)}catch(e){V0.err='Não deu para criar a sala ('+e.message+').';draw()}},
- connect(code,t=0){clearT();const old=V?.ws;if(old){old.onclose=null;try{old.close()}catch(e){}}const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+ON.pid()+'&nome='+encodeURIComponent(ON.nome()||'Jogador'));
+ connect(code,t=0){clearT();const old=V?.ws;if(old){old.onclose=null;try{old.close()}catch(e){}}const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+ON.pid()+'&nome='+encodeURIComponent(ON.nome()||'Jogador')+(window.CT224&&CT224.tok()?'&t='+encodeURIComponent(CT224.tok()):''));
   V={mode:'on',ws,code,phase:'lobby',view:null,st:null};draw();
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.t==='msg'){typeof toast==='function'&&toast(m.msg);return}if(m.t==='st')ON.apply(m)};
   ws.onopen=()=>{V.tries=0;try{history.replaceState(null,'',location.pathname+'?sala='+code)}catch(e){}};

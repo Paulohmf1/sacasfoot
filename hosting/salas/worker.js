@@ -2,8 +2,8 @@
    Um único servidor atende todos os minigames online: cada sala sabe qual jogo roda (GAMES[jogo]).
    Rotas: POST /salas {jogo} → {code}; GET /salas/CODE/ws?pid=&nome= (WebSocket). */
 import { DurableObject } from "cloudflare:workers";
-const ORIGINS=['https://tadesacas.pages.dev'],okOrigin=o=>!o||o==='null'||ORIGINS.includes(o)||/^https:\/\/[a-z0-9-]+\.tadesacas\.pages\.dev$/.test(o)||/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);
-const cors=o=>({'Access-Control-Allow-Origin':okOrigin(o)?(o||'*'):'https://tadesacas.pages.dev','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Access-Control-Allow-Headers':'Content-Type','Vary':'Origin'});
+const ORIGINS=['https://tadesacas.pages.dev'],okOrigin=o=>!o||o==='null'||ORIGINS.includes(o)||/^https:\/\/[a-z0-9-]+\.tadesacas\.pages\.dev$/.test(o)||/^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o)||/^app:\/\/(sacasfoot|csmanager)$/.test(o);
+const cors=o=>({'Access-Control-Allow-Origin':okOrigin(o)?(o||'*'):'https://tadesacas.pages.dev','Access-Control-Allow-Methods':'GET,POST,OPTIONS','Access-Control-Allow-Headers':'Content-Type,Authorization','Vary':'Origin'});
 const J=(x,s,o)=>new Response(JSON.stringify(x),{status:s||200,headers:{'Content-Type':'application/json',...cors(o)}});
 const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',mkCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>ABC[b%ABC.length]).join('');
 /* IP vira um código (hash com sal) e nunca é guardado; IPv6 conta pelo bloco /64 para a mesma pessoa não votar de vários endereços */
@@ -11,7 +11,28 @@ async function ipHash(req){let ip=req.headers.get('CF-Connecting-IP')||'?';if(ip
 const SLOTS=['GOL','LD','ZAG','LE','VOL','MC','MEI','MD','ME','PD','CA','PE'],SECT={GOL:'G',LD:'D',ZAG:'D',LE:'D',VOL:'M',MC:'M',MEI:'M',MD:'M',ME:'M',PD:'F',CA:'F',PE:'F'},NEAR={G:'G',D:'DM',M:'DMF',F:'MF'};
 let PPN=null;async function ppNomes(){if(PPN)return PPN;for(const b of ['portal']){try{const r=await fetch('https://raw.githubusercontent.com/Paulohmf1/sacasfoot/'+b+'/hosting/salas/ppnomes.json',{cf:{cacheTtl:600}});if(r.ok){PPN=await r.json();return PPN}}catch(e){}}throw new Error('lista de jogadores indisponível')}
 /* regra: a posição entra quando 5 pessoas diferentes votaram nela e elas são pelo menos metade de quem votou naquele jogador */
-const VMIN=5,VFRAC=.5;function votoRegra(v){const n=Object.keys(v.ips).length,c={};Object.values(v.ips).forEach(L=>L.forEach(p=>c[p]=(c[p]||0)+1));return {n,c,ok:Object.entries(c).filter(([,x])=>x>=VMIN&&x>=n*VFRAC).map(([p])=>p)}}
+const VMIN=5,VFRAC=.5;function votoRegra(v){const C=v.c||v.ips||{},n=Object.keys(C).length,c={};Object.values(C).forEach(L=>L.forEach(p=>c[p]=(c[p]||0)+1));return {n,c,ok:Object.entries(c).filter(([,x])=>x>=VMIN&&x>=n*VFRAC).map(([p])=>p)}}
+/* ---------- 2.0.24 — contas (e-mail/senha ou Google) e níveis ---------- */
+const GOOGLE_CLIENT_ID='760824975479-1sfp4shiin4nodjqtneqj05e7pmio8en.apps.googleusercontent.com',ADMIN_EMAILS=['phmf.itupeva@gmail.com'];
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''),unhex=h=>new Uint8Array(h.match(/../g).map(x=>parseInt(x,16)));
+const rnd16=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
+async function sha(t){return hex(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))}
+async function pbk(senha,salt){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(senha),'PBKDF2',false,['deriveBits']);return hex(await crypto.subtle.deriveBits({name:'PBKDF2',salt:unhex(salt),iterations:100000,hash:'SHA-256'},k,256))}
+function same(a,b){if(typeof a!=='string'||typeof b!=='string'||a.length!==b.length)return false;let d=0;for(let i=0;i<a.length;i++)d|=a.charCodeAt(i)^b.charCodeAt(i);return d===0}
+let GK=null,GKT=0;async function googleUser(cred){if(!GOOGLE_CLIENT_ID)throw new Error('login com Google ainda não foi ligado');const [h,p,sg]=String(cred||'').split('.');if(!sg)throw new Error('credencial inválida');
+ const dec=x=>JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((x.length+3)%4)),c=>c.charCodeAt(0))));const H=dec(h),P=dec(p);
+ if(!GK||Date.now()-GKT>3600e3){GK=(await (await fetch('https://www.googleapis.com/oauth2/v3/certs')).json()).keys;GKT=Date.now()}
+ const jwk=GK.find(k=>k.kid===H.kid);if(!jwk||H.alg!=='RS256')throw new Error('credencial inválida');const key=await crypto.subtle.importKey('jwk',jwk,{name:'RSASSA-PKCS1-v1_5',hash:'SHA-256'},false,['verify']);
+ const sig=Uint8Array.from(atob(sg.replace(/-/g,'+').replace(/_/g,'/')+'==='.slice((sg.length+3)%4)),c=>c.charCodeAt(0));
+ if(!await crypto.subtle.verify('RSASSA-PKCS1-v1_5',key,sig,new TextEncoder().encode(h+'.'+p)))throw new Error('credencial inválida');
+ if(P.aud!==GOOGLE_CLIENT_ID||!['accounts.google.com','https://accounts.google.com'].includes(P.iss)||P.exp*1000<Date.now())throw new Error('credencial vencida ou de outro site');
+ return {sub:String(P.sub),email:String(P.email||'').toLowerCase(),ok:!!P.email_verified,nome:String(P.given_name||P.name||'').slice(0,18)}}
+/* níveis: só o que o servidor confere (idade da conta, dias com partida real, desafios do dia, partidas online até o fim contra pessoas diferentes, acerto nos votos) */
+const NIVEIS=[['Platina',{idade:180,dias:80,desafios:50,partidas:50,rivais:15,verificado:1,votos:20,acerto:.75}],['Ouro',{idade:60,dias:25,desafios:15,partidas:15,rivais:5,verificado:1}],['Prata',{idade:14,dias:7,desafios:5,partidas:3}],['Bronze',{}]];
+function medir(a,ac){return {idade:Math.floor((Date.now()-a.criado)/86400e3),dias:(a.dias||[]).length,desafios:(a.desafios||[]).length,partidas:a.partidas||0,rivais:(a.opp||[]).length,verificado:a.google||a.emailOk?1:0,votos:ac?ac.decididos:0,acerto:ac?ac.taxa:0}}
+function nivelDe(m){for(const [n,r] of NIVEIS)if(Object.entries(r).every(([k,v])=>m[k]>=v))return n;return 'Bronze'}
+const VOTA=n=>n==='Ouro'||n==='Platina';
+const hojeBR=()=>new Date(Date.now()-3*3600e3).toISOString().slice(0,10);
 const HITS=new Map();function limited(ip){const now=Date.now(),a=(HITS.get(ip)||[]).filter(t=>now-t<600000);a.push(now);HITS.set(ip,a);return a.length>20}
 export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('Origin');
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers:cors(o)});
@@ -20,15 +41,20 @@ export default{async fetch(req,env){const u=new URL(req.url),o=req.headers.get('
  if(u.pathname==='/salas'&&req.method==='POST'){if(limited(req.headers.get('CF-Connecting-IP')||'?'))return J({error:'muitas salas criadas; espere alguns minutos'},429,o);
   let b={};try{b=await req.json()}catch{}if(!GAMES[b.jogo])return J({error:'jogo desconhecido'},400,o);
   for(let i=0;i<5;i++){const code=mkCode(),st=env.SALAS.get(env.SALAS.idFromName(code));const r=await st.criar(b.jogo,code);if(r.ok)return J({code},200,o)}return J({error:'tente de novo'},503,o)}
+ /* 2.0.24 — contas */
+ const tok=(req.headers.get('Authorization')||'').replace(/^Bearer\s+/i,'').slice(0,80),CT=env.SALAS.get(env.SALAS.idFromName('contas:global'));
+ if(u.pathname.startsWith('/conta/')||u.pathname.startsWith('/adm/')){const ip=await ipHash(req),act=u.pathname.slice(1);let b={};if(req.method==='POST'){try{b=await req.json()}catch{}}
+  if(req.method==='POST'&&/^conta\/(registrar|entrar|recuperar|google)$/.test(act)&&limited('c'+ip))return J({error:'muitas tentativas; espere alguns minutos'},429,o);
+  try{return J(await CT.contaApi(act,req.method,b,tok,ip,Object.fromEntries(u.searchParams)),200,o)}catch(e){return J({error:String(e.message||e).slice(0,200)},400,o)}}
  /* 2.0.23 — votos de posição do Placar: um voto por IP por jogador e posição; a posição entra quando passa da regra em votoRegra() */
  if(u.pathname==='/posicoes'){const st=env.SALAS.get(env.SALAS.idFromName('votos:posicoes'));
-  if(req.method==='GET'){const k=u.searchParams.get('k');return J(k?await st.votoVer(String(k).slice(0,80),await ipHash(req)):await st.votoAprovados(),200,o)}
-  if(req.method==='POST'){const ip=await ipHash(req);if(limited('v'+ip))return J({error:'muitos votos seguidos; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}return J(await st.votoPut(b,ip),200,o)}}
+  if(req.method==='GET'){const k=u.searchParams.get('k');const ct=k&&tok?await CT.sessao(tok):null;return J(k?await st.votoVer(String(k).slice(0,80),ct?ct.id:''):await st.votoAprovados(),200,o)}
+  if(req.method==='POST'){const ip=await ipHash(req);if(limited('v'+ip))return J({error:'muitos votos seguidos; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}const ct=tok?await CT.sessao(tok):null;return J(await st.votoPut(b,ip,ct),200,o)}}
  /* 2.0.20 — ranking do desafio do dia do Placar Perfeito: um objeto por dia (rank:AAAA-MM-DD), apelido sem login */
  if(u.pathname==='/ranking'){const dia=(u.searchParams.get('dia')||'').slice(0,10),hoje=new Date(Date.now()-3*3600e3).toISOString().slice(0,10),ontem=new Date(Date.now()-27*3600e3).toISOString().slice(0,10);
   if(!/^\d{4}-\d{2}-\d{2}$/.test(dia))return J({error:'dia inválido'},400,o);const st=env.SALAS.get(env.SALAS.idFromName('rank:'+dia));
   if(req.method==='GET')return J(await st.rankGet(u.searchParams.get('pid')||''),200,o);
-  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'o desafio desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}return J(await st.rankPut(b),200,o)}}
+  if(req.method==='POST'){if(dia!==hoje&&dia!==ontem)return J({error:'o desafio desse dia já fechou'},400,o);if(limited('r'+(req.headers.get('CF-Connecting-IP')||'?')))return J({error:'muitas tentativas; espere alguns minutos'},429,o);let b={};try{b=await req.json()}catch{}const rr=await st.rankPut(b);if(rr.ok&&tok){try{const ct=await CT.sessao(tok);if(ct)await CT.contaDesafio(ct.id,dia)}catch(e){}}return J(rr,200,o)}}
  const m=u.pathname.match(/^\/salas\/([A-Z0-9]{6})\/(ws|info)$/);if(m){const st=env.SALAS.get(env.SALAS.idFromName(m[1]));
   if(m[2]==='info')return J(await st.info(),200,o);
   if(req.headers.get('Upgrade')!=='websocket')return J({error:'precisa de websocket'},426,o);return st.fetch(req)}
@@ -47,18 +73,77 @@ const MX={lat:{alta:1,media:1.04,baixa:1.18},meio:{alta:.82,media:1.12,baixa:.9}
 export class Sala extends DurableObject{
  constructor(ctx,env){super(ctx,env);this.socks=new Map();this.S=null;this.timer=null;this.ready=ctx.blockConcurrencyWhile(async()=>{this.S=await ctx.storage.get('S')||null})}
  async criar(jogo,code){await this.ready;if(this.S)return {ok:false};this.S={jogo,code,created:Date.now(),phase:'lobby',host:null,people:[],cfg:jogo==='rastro'?{lvl:'facil'}:jogo==='placar'?{ck:'bra',mode:'classic',diff:'normal'}:{league:'bra',size:5,format:'ambos',bots:5,market:'sim',overall:'show'},parts:[],v:0};await this.save();await this.ctx.storage.setAlarm(Date.now()+6*3600e3);return {ok:true}}
- async votoPut(b,ip){await this.ready;const N=await ppNomes(),k=String(b.k||'').slice(0,80),g=N[k];if(!g)return {error:'jogador não encontrado'};
+ /* ---------- contas (objeto 'contas:global') ---------- */
+ async cget(id){return id?await this.ctx.storage.get('a:'+id):null}
+ async cput(a){await this.ctx.storage.put('a:'+a.id,a)}
+ async novaSessao(a){const t=rnd16(32);await this.ctx.storage.put('s:'+await sha(t),{id:a.id,exp:Date.now()+90*86400e3});return t}
+ async sessao(t){await this.ready;if(!t||t.length<20)return null;const s=await this.ctx.storage.get('s:'+await sha(t));if(!s||s.exp<Date.now())return null;const a=await this.cget(s.id);if(!a)return null;
+  const n=a.bloqueado?'Bloqueado':a.fundador&&!VOTA(a.nivel||'')?'Fundador':a.nivel||'Bronze';return {id:a.id,apelido:a.apelido,nivel:n,vota:!a.bloqueado&&(a.fundador||VOTA(a.nivel||'')),bloqueado:!!a.bloqueado,admin:!!a.admin}}
+ apelidoOk(x){x=String(x||'').replace(/[<>]/g,'').trim().slice(0,18);if(x.length<2)throw new Error('o apelido precisa de pelo menos 2 letras');return x}
+ senhaOk(x){x=String(x||'');if(x.length<8)throw new Error('a senha precisa de pelo menos 8 caracteres');if(x.length>200)throw new Error('senha longa demais');return x}
+ async atualizarNivel(a){let ac=null;try{if(VOTA(a.nivel)||nivelDe(medir(a,null))==='Ouro'){ac=await this.env.SALAS.get(this.env.SALAS.idFromName('votos:posicoes')).votoAcerto(a.id)}}catch(e){}
+  const m=medir(a,ac),n=nivelDe(m);if(a.nivel!==n){a.nivel=n;await this.cput(a)}return m}
+ async eu(a){const m=await this.atualizarNivel(a),nx=NIVEIS.slice().reverse().find(([n])=>NIVEIS.findIndex(x=>x[0]===n)<NIVEIS.findIndex(x=>x[0]===a.nivel));
+  return {id:a.id,apelido:a.apelido,email:a.email||null,google:!!a.google,verificado:!!(a.google||a.emailOk),nivel:a.bloqueado?'Bloqueado':a.nivel,fundador:!!a.fundador,admin:!!a.admin,vota:!a.bloqueado&&(a.fundador||VOTA(a.nivel)),criado:a.criado,medidas:m,proximo:nx?{nome:nx[0],req:nx[1]}:null,niveis:NIVEIS.map(([n,r])=>({nome:n,req:r}))}}
+ async contaApi(act,method,b,tok,ip,q){await this.ready;
+  if(act==='conta/registrar'){const email=String(b.email||'').trim().toLowerCase();if(!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/.test(email))throw new Error('e-mail inválido');
+   if(await this.ctx.storage.get('e:'+email))throw new Error('já existe uma conta com esse e-mail');const senha=this.senhaOk(b.senha),apelido=this.apelidoOk(b.apelido),salt=rnd16(16),rc=rnd16(8).toUpperCase();
+   const a={id:rnd16(8),email,apelido,salt,ph:await pbk(senha,salt),rc:await sha(rc),criado:Date.now(),nivel:'Bronze',dias:[],desafios:[],partidas:0,opp:[],admin:false};
+   await this.cput(a);await this.ctx.storage.put('e:'+email,a.id);return {ok:true,token:await this.novaSessao(a),recuperacao:rc,conta:await this.eu(a)}}
+  if(act==='conta/entrar'){const email=String(b.email||'').trim().toLowerCase(),fk='f:'+email,f=(await this.ctx.storage.get(fk))||{n:0,t:0};if(f.n>=5&&Date.now()-f.t<15*60e3)throw new Error('muitas tentativas erradas; espere 15 minutos');
+   const id=await this.ctx.storage.get('e:'+email),a=await this.cget(id);if(!a||!a.ph||!same(await pbk(String(b.senha||''),a.salt),a.ph)){await this.ctx.storage.put(fk,{n:(Date.now()-f.t<15*60e3?f.n:0)+1,t:Date.now()});throw new Error('e-mail ou senha errados')}
+   await this.ctx.storage.delete(fk);return {ok:true,token:await this.novaSessao(a),conta:await this.eu(a)}}
+  if(act==='conta/recuperar'){const email=String(b.email||'').trim().toLowerCase(),fk='f:'+email,f=(await this.ctx.storage.get(fk))||{n:0,t:0};if(f.n>=5&&Date.now()-f.t<15*60e3)throw new Error('muitas tentativas erradas; espere 15 minutos');
+   const a=await this.cget(await this.ctx.storage.get('e:'+email));if(!a||!a.rc||!same(await sha(String(b.codigo||'').trim().toUpperCase()),a.rc)){await this.ctx.storage.put(fk,{n:f.n+1,t:Date.now()});throw new Error('e-mail ou código de recuperação errados')}
+   a.salt=rnd16(16);a.ph=await pbk(this.senhaOk(b.senha),a.salt);const rc=rnd16(8).toUpperCase();a.rc=await sha(rc);await this.cput(a);await this.ctx.storage.delete(fk);return {ok:true,token:await this.novaSessao(a),recuperacao:rc,conta:await this.eu(a)}}
+  if(act==='conta/google'){const gu=await googleUser(b.credential);if(!gu.ok)throw new Error('o e-mail dessa conta Google não está confirmado');let id=await this.ctx.storage.get('g:'+gu.sub),a=await this.cget(id);
+   if(!a&&tok){const ss=await this.sessao(tok);if(ss){a=await this.cget(ss.id)}}
+   if(!a&&gu.email){const eid=await this.ctx.storage.get('e:'+gu.email);const ea=await this.cget(eid);if(ea){a=ea}}
+   if(!a){a={id:rnd16(8),apelido:this.apelidoOk(gu.nome||'Técnico'),criado:Date.now(),nivel:'Bronze',dias:[],desafios:[],partidas:0,opp:[]}}
+   if(a.email&&a.email===gu.email)a.emailOk=true;if(!a.email&&gu.email){a.email=gu.email;a.emailOk=true;if(!(await this.ctx.storage.get('e:'+gu.email)))await this.ctx.storage.put('e:'+gu.email,a.id)}
+   a.google=gu.sub;if(ADMIN_EMAILS.includes(gu.email))a.admin=true;await this.cput(a);await this.ctx.storage.put('g:'+gu.sub,a.id);return {ok:true,token:await this.novaSessao(a),conta:await this.eu(a)}}
+  const ss=await this.sessao(tok);if(!ss)throw new Error('entre na sua conta');const a=await this.cget(ss.id);
+  if(act==='conta/eu')return await this.eu(a);
+  if(act==='conta/sair'){await this.ctx.storage.delete('s:'+await sha(tok));return {ok:true}}
+  if(act==='conta/apelido'){a.apelido=this.apelidoOk(b.apelido);await this.cput(a);return await this.eu(a)}
+  if(act==='conta/novo-codigo'){if(!a.ph)throw new Error('conta só com Google não usa código de recuperação');const rc=rnd16(8).toUpperCase();a.rc=await sha(rc);await this.cput(a);return {ok:true,recuperacao:rc}}
+  if(act==='conta/apagar'){if(b.confirmar!=='APAGAR')throw new Error('escreva APAGAR para confirmar');await this.ctx.storage.delete('a:'+a.id);if(a.email)await this.ctx.storage.delete('e:'+a.email);if(a.google)await this.ctx.storage.delete('g:'+a.google);await this.ctx.storage.delete('s:'+await sha(tok));return {ok:true}}
+  if(act.startsWith('adm/')){if(!a.admin)throw new Error('só a administração');const V=this.env.SALAS.get(this.env.SALAS.idFromName('votos:posicoes'));
+   if(act==='adm/sugestoes')return {lista:await V.votoAdmLista()};
+   if(act==='adm/posicao')return await V.votoAdmPos(String(b.k||'').slice(0,80),String(b.pos||''),['add','del','limpar'].includes(b.acao)?b.acao:'add');
+   if(act==='adm/contas'){const qq=String(q.q||'').toLowerCase(),L=await this.ctx.storage.list({prefix:'a:',limit:2000}),out=[];for(const x of L.values()){if(qq&&!((x.apelido||'').toLowerCase().includes(qq)||(x.email||'').includes(qq)))continue;out.push({id:x.id,apelido:x.apelido,email:x.email||'',nivel:x.nivel,fundador:!!x.fundador,bloqueado:!!x.bloqueado,admin:!!x.admin,google:!!x.google,criado:x.criado,partidas:x.partidas||0,dias:(x.dias||[]).length});if(out.length>=100)break}return {lista:out}}
+   if(act==='adm/conta'){const t=await this.cget(String(b.id||''));if(!t)throw new Error('conta não encontrada');if('fundador' in b)t.fundador=!!b.fundador;if('bloqueado' in b)t.bloqueado=!!b.bloqueado;await this.cput(t);return {ok:true}}}
+  throw new Error('ação desconhecida')}
+ async contaDesafio(id,dia){await this.ready;const a=await this.cget(id);if(!a)return;a.desafios=[...new Set([...(a.desafios||[]),dia])].slice(-400);a.dias=[...new Set([...(a.dias||[]),dia])].slice(-400);await this.cput(a)}
+ async contaPartida(L){await this.ready;const d=hojeBR();for(const x of L){const a=await this.cget(x.acc);if(!a)continue;const riv=L.filter(y=>y.ip!==x.ip).map(y=>y.ip);if(!riv.length)continue;
+  a.partidas=(a.partidas||0)+1;a.opp=[...new Set([...(a.opp||[]),...riv])].slice(-300);a.dias=[...new Set([...(a.dias||[]),d])].slice(-400);await this.cput(a)}}
+ async votoPut(b,ip,ct){await this.ready;if(!ct)return {error:'entre na sua conta para votar'};if(ct.bloqueado)return {error:'conta bloqueada'};
+  const N=await ppNomes(),k=String(b.k||'').slice(0,80),g=N[k];if(!g)return {error:'jogador não encontrado'};
   const allow=new Set(SLOTS.filter(s=>g.includes('G')?(g==='G'?s==='GOL':true):s!=='GOL').filter(s=>[...g].some(x=>NEAR[x].includes(SECT[s]))));
   const pos=[...new Set((Array.isArray(b.pos)?b.pos:[]).map(String))].filter(p=>SLOTS.includes(p));if(!pos.length)return {error:'escolha pelo menos uma posição'};
   const bad=pos.filter(p=>!allow.has(p));if(bad.length)return {error:'posição impossível para esse jogador: '+bad.join(', ')};
-  const key='v:'+k,v=(await this.ctx.storage.get(key))||{ips:{}},mine=new Set(v.ips[ip]||[]);const novos=pos.filter(p=>!mine.has(p));
-  if(!novos.length)return {error:'você já votou nessas posições para esse jogador',...this.votoTally(k,v,ip)};
-  novos.forEach(p=>mine.add(p));if(mine.size>4)return {error:'no máximo 4 posições por jogador',...this.votoTally(k,v,ip)};
-  v.ips[ip]=[...mine];await this.ctx.storage.put(key,v);const t=this.votoTally(k,v,ip);
-  const ap=(await this.ctx.storage.get('ap'))||{};if(t.aprovadas.length)ap[k]=t.aprovadas;else delete ap[k];await this.ctx.storage.put('ap',ap);return {ok:true,...t}}
- votoTally(k,v,ip){const r=votoRegra(v);return {k,votantes:r.n,votos:r.c,aprovadas:r.ok,meus:v.ips[ip]||[],regra:{minimo:VMIN,fracao:VFRAC}}}
- async votoVer(k,ip){await this.ready;return this.votoTally(k,(await this.ctx.storage.get('v:'+k))||{ips:{}},ip)}
+  const key='v:'+k,v=(await this.ctx.storage.get(key))||{c:{},s:{},ipc:{}};v.c??={};v.s??={};v.ipc??={};const vota=ct.vota,box=vota?v.c:v.s;
+  if(vota&&v.ipc[ip]&&v.ipc[ip]!==ct.id)return {error:'outra conta nesta conexão já votou neste jogador',...this.votoTally(k,v,ct.id)};
+  const mine=new Set(box[ct.id]||[]),novos=pos.filter(p=>!mine.has(p));if(!novos.length)return {error:'você já marcou essas posições para esse jogador',...this.votoTally(k,v,ct.id)};
+  novos.forEach(p=>mine.add(p));if(mine.size>4)return {error:'no máximo 4 posições por jogador',...this.votoTally(k,v,ct.id)};
+  box[ct.id]=[...mine];if(vota)v.ipc[ip]=ct.id;await this.ctx.storage.put(key,v);const idx=new Set((await this.ctx.storage.get('idx'))||[]);if(!idx.has(k)){idx.add(k);await this.ctx.storage.put('idx',[...idx])}
+  await this.votoRecalc(k,v);return {ok:true,sugestao:!vota,...this.votoTally(k,v,ct.id)}}
+ async votoRecalc(k,v){v=v||(await this.ctx.storage.get('v:'+k))||{c:{}};const r=votoRegra(v),m=((await this.ctx.storage.get('apm'))||{})[k]||{add:[],del:[]};const ok=[...new Set([...r.ok,...m.add])].filter(p=>!m.del.includes(p));
+  const ap=(await this.ctx.storage.get('ap'))||{};if(ok.length)ap[k]=ok;else delete ap[k];await this.ctx.storage.put('ap',ap);return ok}
+ votoTally(k,v,id){const r=votoRegra(v),sc={};Object.values(v.s||{}).forEach(L=>L.forEach(p=>sc[p]=(sc[p]||0)+1));return {k,votantes:r.n,votos:r.c,aprovadas:r.ok,sugestoes:sc,meus:(v.c||{})[id]||(v.s||{})[id]||[],regra:{minimo:VMIN,fracao:VFRAC}}}
+ async votoVer(k,id){await this.ready;const v=(await this.ctx.storage.get('v:'+k))||{c:{},s:{}};const t=this.votoTally(k,v,id);t.aprovadas=((await this.ctx.storage.get('ap'))||{})[k]||[];return t}
  async votoAprovados(){await this.ready;return {ap:(await this.ctx.storage.get('ap'))||{}}}
+ async votoAcerto(id){await this.ready;const idx=(await this.ctx.storage.get('idx'))||[],ap=(await this.ctx.storage.get('ap'))||{};let dec=0,ok=0;
+  for(const k of idx){const v=await this.ctx.storage.get('v:'+k);const L=v&&v.c&&v.c[id];if(!L)continue;if(Object.keys(v.c).length<VMIN)continue;for(const p of L){dec++;if((ap[k]||[]).includes(p))ok++}}return {decididos:dec,taxa:dec?ok/dec:0}}
+ async votoAdmLista(){await this.ready;const idx=(await this.ctx.storage.get('idx'))||[],ap=(await this.ctx.storage.get('ap'))||{},apm=(await this.ctx.storage.get('apm'))||{},out=[];
+  for(const k of idx){const v=await this.ctx.storage.get('v:'+k);if(!v)continue;const t=this.votoTally(k,v,'');out.push({k,votantes:t.votantes,votos:t.votos,sugestoes:t.sugestoes,aprovadas:ap[k]||[],manual:apm[k]||null})}
+  return out.sort((a,b)=>(b.votantes+Object.values(b.sugestoes).reduce((x,y)=>x+y,0))-(a.votantes+Object.values(a.sugestoes).reduce((x,y)=>x+y,0))).slice(0,300)}
+ async votoAdmPos(k,pos,acao){await this.ready;if(!SLOTS.includes(pos)&&acao!=='limpar')throw new Error('posição inválida');const apm=(await this.ctx.storage.get('apm'))||{},m=apm[k]||{add:[],del:[]};
+  if(acao==='add'){m.add=[...new Set([...m.add,pos])];m.del=m.del.filter(x=>x!==pos)}else if(acao==='del'){m.del=[...new Set([...m.del,pos])];m.add=m.add.filter(x=>x!==pos)}else{delete apm[k]}
+  if(acao!=='limpar')apm[k]=m;await this.ctx.storage.put('apm',apm);return {ok:true,aprovadas:await this.votoRecalc(k)}}
+ /* partida online até o fim: conta para o nível de quem tem conta, se houve pelo menos duas conexões diferentes */
+ fimPartida(){try{const S=this.S,L=S.people.filter(p=>p.acc&&p.ip&&(S.jogo!=='placar'||p.res)).map(p=>({acc:p.acc,ip:p.ip})),ips=new Set(S.people.filter(p=>p.ip).map(p=>p.ip));
+  if(!L.length||ips.size<2)return;const all=S.people.filter(p=>p.ip).map(p=>({acc:p.acc||null,ip:p.ip}));this.env.SALAS.get(this.env.SALAS.idFromName('contas:global')).contaPartida(all.filter(x=>x.acc)).catch(()=>{})}catch(e){}}
  async rankPut(b){await this.ready;const R=(await this.ctx.storage.get('R'))||[];const pid=String(b.pid||'').slice(0,40);if(!/^[a-z0-9-]{8,40}$/i.test(pid))return {error:'pid inválido'};
   const n=x=>Math.max(0,Math.min(99,x|0)),nome=String(b.nome||'').replace(/[<>]/g,'').trim().slice(0,18)||'Técnico';
   if(R.some(x=>x.pid===pid))return {error:'você já mandou o resultado de hoje',...this.rankView(R,pid)};
@@ -76,6 +161,7 @@ export class Sala extends DurableObject{
   let me=S.people.find(p=>p.pid===pid);
   if(!me){if(S.phase!=='lobby')return new Response('a sala já começou',{status:409});if(S.people.length>=(S.jogo==='rastro'?2:S.jogo==='placar'?PMAX:MAXT))return new Response('sala cheia',{status:409});me={pid,nome,seat:null};S.people.push(me);if(!S.host)S.host=pid}
   else me.nome=nome;
+  try{me.ip=await ipHash(req);const tk=(u.searchParams.get('t')||'').slice(0,80);if(tk){const ss=await this.env.SALAS.get(this.env.SALAS.idFromName('contas:global')).sessao(tk);if(ss&&!ss.bloqueado)me.acc=ss.id}}catch(e){}
   const [c,s]=Object.values(new WebSocketPair());s.accept();this.socks.set(s,pid);me.on=true;me.away=false;
   s.addEventListener('message',e=>{try{if(typeof e.data!=='string'||e.data.length>300000)return;this.onMsg(pid,JSON.parse(e.data))}catch(err){this.send(s,{t:'erro',msg:String(err.message||err).slice(0,200)})}});
   const bye=()=>{this.socks.delete(s);if(![...this.socks.values()].includes(pid)){const p=S.people.find(x=>x.pid===pid);if(p)p.on=false;if(S.phase==='lobby'&&p){S.people=S.people.filter(x=>x!==p);if(S.host===pid)S.host=S.people[0]?.pid||null}this.push()}};
@@ -220,7 +306,7 @@ export class Sala extends DurableObject{
    R.res=R.games.map(([a,b],gi)=>{const g=L.games[gi];return [g.sc[0],g.sc[1],g.pk?g.pk.sc:null,g.ev.filter(e=>e[1]>=0).map(e=>[e[1],e[2]])]});
    R.games.forEach(([a,b],kk)=>{const [x,y,pz]=R.res[kk],A=S.parts[a],B=S.parts[b];if(!R.ko){A.gf+=x;A.ga+=y;B.gf+=y;B.ga+=x;if(x>y){A.p+=3;A.w++;B.l++}else if(y>x){B.p+=3;B.w++;A.l++}else{A.p++;B.p++;A.d++;B.d++}}else{const aw=x>y||(x===y&&pz[0]>pz[1]);S.alive=S.alive.filter(t=>t!==(aw?b:a))}});
    R.done=true;R.live.end=true;S.ri++;this.push();setTimeout(()=>this.round(),7000)}}
- finish(){const S=this.S;clearInterval(this.timer);this.timer=null;S.phase='done';const eff=S.parts.map((pt,i)=>({i,v:this.str(pt).ovr/Math.max(1,100-pt.budget)})).sort((a,b)=>b.v-a.v);S.best=eff[0].i;
+ finish(){const S=this.S;clearInterval(this.timer);this.timer=null;S.phase='done';this.fimPartida();const eff=S.parts.map((pt,i)=>({i,v:this.str(pt).ovr/Math.max(1,100-pt.budget)})).sort((a,b)=>b.v-a.v);S.best=eff[0].i;
   S.steal=S.parts.flatMap((pt,i)=>pt.xi.filter(Boolean).map(x=>({n:x.n,r:x.r,paid:x.paid,by:i}))).sort((a,b)=>(b.r/Math.max(1,b.paid))-(a.r/Math.max(1,a.paid)))[0]||null;this.push();this.save()}
  /* ---------- Rastro: quem é o jogador pelos clubes, 1x1, primeiro a 5 ---------- */
  async rDB(){if(RDB)return RDB;for(const b of ['portal','claude-140']){try{const r=await fetch('https://raw.githubusercontent.com/Paulohmf1/sacasfoot/'+b+'/hosting/salas/rastro.json',{cf:{cacheTtl:600}});if(r.ok){RDB=await r.json();return RDB}}catch(e){}}throw new Error('banco do Rastro indisponível')}
@@ -253,7 +339,7 @@ export class Sala extends DurableObject{
   else if(right.length===1){R.pts[right[0]]++;cur.res={kind:'ponto',who:right[0],txt:name(right[0])+' acertou e marca o ponto.'}}
   else if(cur.step+1<P[6].length){cur.step++;cur.g={};cur.stepDone=false;cur.end=Date.now()+20000;this.push();this.rt=setTimeout(()=>this.rResolve(),20000);return}
   else cur.res={kind:'ninguem',txt:'Ninguém acertou. Era '+P[0]+'.'};
-  cur.done=true;const win=Object.entries(R.pts).find(([,v])=>v>=5);if(win){R.winner=win[0];S.phase='over'}this.push();if(!win)this.rt=setTimeout(()=>this.rNext(),6500)}
+  cur.done=true;const win=Object.entries(R.pts).find(([,v])=>v>=5);if(win){R.winner=win[0];S.phase='over';this.fimPartida()}this.push();if(!win)this.rt=setTimeout(()=>this.rNext(),6500)}
  /* ---------- Placar Perfeito online: mesma semente para todos; cada um monta o XI no navegador e manda o resultado ---------- */
  pView(pid){const S=this.S;return {t:'st',jogo:'placar',now:Date.now(),me:pid,host:S.host,code:S.code,phase:S.phase,cfg:S.cfg,seed:S.phase==='lobby'?null:S.seed,round:S.pn||0,
   people:S.people.map(p=>({pid:p.pid,nome:p.nome,on:!!p.on,res:p.res||null})),v:++S.v}}
@@ -266,8 +352,8 @@ export class Sala extends DurableObject{
   case 'res':{if(S.phase!=='play'||!me||me.res)return;const r=m.res||{},n=x=>Math.max(0,Math.min(99,x|0));
    me.res={w:n(r.w),d:n(r.d),l:n(r.l),gf:Math.min(999,Math.max(0,r.gf|0)),ga:Math.min(999,Math.max(0,r.ga|0)),champ:!!r.champ,perfect:!!r.perfect,pos:r.pos==null?null:n(r.pos),ovr:n(r.ovr),
     xi:Array.isArray(r.xi)?r.xi.slice(0,11).map(x=>String(x||'').replace(/[<>]/g,'').slice(0,60)):[],card:String(r.card||'').replace(/[<>]/g,'').slice(0,60)};
-   if(S.people.every(p=>p.res||!p.on))S.phase='done';this.push();return}
-  case 'fim':if(!isHost||S.phase!=='play')return;S.phase='done';this.push();return;
+   if(S.people.every(p=>p.res||!p.on)){S.phase='done';this.fimPartida()}this.push();return}
+  case 'fim':if(!isHost||S.phase!=='play')return;S.phase='done';this.fimPartida();this.push();return;
   case 'ping':return;}}
 }
 let RDB=null;

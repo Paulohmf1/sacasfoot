@@ -7,6 +7,10 @@ from pathlib import Path
 D=Path(__file__).parent;M=D.parent.parent/'checkpoint-090'/'modules'
 W=json.load(open(M/'wc089.json'));WD=json.load(open(D/'wd_copas.json'));WK=json.load(open(D/'wiki_copas_pos.json'))
 WKI={(str(r[0]),str(r[2]).strip(),r[4]):WK['D'][r[5]] for r in WK['rows']}
+# 2.0.24: Copas sem número de camisa (1950) casam só por ano e nome
+WKN={(str(r[0]),r[4]):WK['D'][r[5]] for r in WK['rows']}
+# 2.0.24: introdução do artigo ("played as a striker"), título pela Wikidata
+IX=json.load(open(D/'wiki_intro_slots.json'));WT=json.load(open(D/'wc_titles.json'))
 from posmap220 import SEC,FJ,wd_slots,PROJ
 def nz(s):s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower();return re.sub(r'[^a-z ]',' ',s).split()
 # Fjelstul: (ano, time) -> lista de (camisa, sobrenome, nome, códigos)
@@ -38,9 +42,11 @@ for y,teams in W['cups'].items():
       spec={FJ[c] for c in codes if c in FJ}
       if spec:ok=sorted(spec,key=lambda s:['GOL','LD','ZAG','LE','VOL','MC','MEI','MD','ME','PD','CA','PE'].index(s));src='copa'
       else:
-        ws=wd_slots([WKI.get((y,str(no),name),'')]);src2='wk'
+        ws=wd_slots([WKI.get((y,str(no),name)) or WKN.get((y,name),'')]);src2='wk'
         if not ({x for x in ws if x in SEC[g]}|{PROJ[x] for x in ws if x in PROJ and PROJ[x] in SEC[g]}):
-          hit=wy.get(' '.join(toks)) or [];ws=wd_slots(hit[0][1]) if len(hit)==1 else set();src2='wd'
+          hit=list({h[0]:h for h in (wy.get(' '.join(toks)) or [])}.values());ws=wd_slots(hit[0][1]) if len(hit)==1 else set();src2='wd'
+          if not ({x for x in ws if x in SEC[g]}|{PROJ[x] for x in ws if x in PROJ and PROJ[x] in SEC[g]}) and len(hit)==1:
+            ws=set(filter(None,IX.get(WT.get(hit[0][0],''),'').split(',')));src2='ex'
         inside={s for s in ws if s in SEC[g]}|{PROJ[s] for s in ws if s in PROJ and PROJ[s] in SEC[g]}
         if g=='G':inside={'GOL'}
         if inside:ok=sorted(inside,key=lambda s:['GOL','LD','ZAG','LE','VOL','MC','MEI','MD','ME','PD','CA','PE'].index(s));src=src2 if g!='G' else 'g'
@@ -48,7 +54,7 @@ for y,teams in W['cups'].items():
       stats[(src)]+=1;stats[(y,src)]+=1
       if len(p)>5:p[5]=','.join(ok)
       else:p.append(','.join(ok))
-W['src']=W['src'].split(' · posições')[0]+' · posições: por Copa, Fjelstul World Cup Database (1970–2022); carreira, caixa de informações da Wikipédia (en) e Wikidata, 27/12/2026. "~" = só o setor na fonte.'
+W['src']=W['src'].split(' · posições')[0]+' · posições: por Copa, Fjelstul World Cup Database (1970–2022); carreira, caixa de informações e introdução dos artigos da Wikipédia (en) e Wikidata, 27/12/2026. "~" = só o setor na fonte.'
 json.dump(W,open(M/'wc089.json','w'),ensure_ascii=False,separators=(',',':'))
 print({k:v for k,v in stats.items() if isinstance(k,str)})
-for y in W['cups']:print(y,{s:stats[(y,s)] for s in ['copa','wk','wd','g','gen']})
+for y in W['cups']:print(y,{s:stats[(y,s)] for s in ['copa','wk','wd','ex','g','gen']})

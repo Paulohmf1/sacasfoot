@@ -338,7 +338,7 @@ const ON={tab:'solo',
  async create(){ON.err='';if(!ON.nome()){ON.err='Escreva seu nome primeiro.';draw();return}try{const r=await fetch(SRV+'/salas',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({jogo:'leilao'})});const j=await r.json();if(!j.code)throw new Error(j.error||'erro');ON.connect(j.code)}catch(e){ON.err='Não deu para criar a sala agora ('+e.message+').';draw()}},
  join(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');ON.err='';if(!ON.nome()){ON.err='Escreva seu nome primeiro.';draw();return}if(c.length!==6){ON.err='O código tem 6 letras.';draw();return}ON.connect(c)},
  connect(code,tries=0){const pid=ON.pid();clearInterval(TICK);const old=S?.on?.ws;if(old){old.onclose=null;try{old.close()}catch(e){}}
-  const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid+'&nome='+encodeURIComponent(ON.nome()||'Técnico'));
+  const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid+'&nome='+encodeURIComponent(ON.nome()||'Técnico')+(window.CT224&&CT224.tok()?'&t='+encodeURIComponent(CT224.tok()):''));
   S.on={ws,code,pid,st:null,off:0};if(S.phase==='setup'){S.phase='lobby';S.parts=[];draw()}
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.t==='st')ON.apply(m);else if(m.t==='lv')ON.lv(m);else if(m.t==='msg'||m.t==='erro'){if(S.tr)S.tr.msg=m.msg;typeof toast==='function'&&toast(m.msg);draw()}};
   ws.onopen=()=>{S.on.tries=0;try{history.replaceState(null,'',location.pathname+'?sala='+code)}catch(e){}};

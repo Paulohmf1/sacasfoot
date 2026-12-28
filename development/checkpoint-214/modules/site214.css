@@ -117,3 +117,48 @@ html[data-tema=claro] :is(.gp090,.th097) p,html[data-tema=claro] :is(.gp090,.th0
 .pvp223 button small{font-size:11px;color:var(--mut,#a1a1aa)}.pvp223 button em{font-style:normal;font-size:11px;color:var(--act,#ffc400)}
 .pvp223 button.on{border-color:#ffc400;background:rgba(255,196,0,.14)}.pvp223 button.dn{opacity:.75}
 .ap223{background:#16a34a!important;color:#fff!important}
+/* 2.0.24 — posições sem confirmação exata: todas as vagas do setor, em tom mais claro */
+.pt220.pq224{background:transparent;border:1px dashed var(--line,#3f3f46);color:var(--mut,#a1a1aa);font-weight:700}
+html[data-tema=claro] .pt220.pq224{background:transparent;border-color:#c9c5b8;color:#54545c}
+/* 2.0.24 — contas */
+.ct224{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--line,#3f3f46);background:transparent;color:var(--tx,#f4f4f5);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;max-width:220px;overflow:hidden;text-overflow:ellipsis}
+.ct224:hover{border-color:var(--act,#ffc400)}
+.nv224{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:#141416;background:var(--c,#888);vertical-align:middle;line-height:1.5}
+.ct224m .cb224{max-width:460px;width:100%;max-height:calc(100vh - 32px);overflow:auto}
+.cb224 .fbl100 input,.cb224 input{width:100%;box-sizing:border-box;margin-top:4px;min-height:40px;padding:8px 10px;border-radius:8px;border:1px solid var(--line,#3f3f46);background:var(--s1,#18181b);color:var(--tx,#f4f4f5);font:inherit}
+.cb224 .fbl100{display:block;margin:10px 0}
+.gg224{display:flex;justify-content:center;min-height:44px;align-items:center;margin:12px 0}
+.gg224 small{color:var(--mut,#a1a1aa)}
+.or224{display:flex;align-items:center;gap:10px;color:var(--mut,#a1a1aa);font-size:13px;margin:10px 0}
+.or224::before,.or224::after{content:'';flex:1;height:1px;background:var(--line,#3f3f46)}
+.lk224{text-align:center;margin:10px 0 0}
+.pr224{margin:14px 0 0;font-size:13px;color:var(--mut,#a1a1aa)}
+.pr224 summary{cursor:pointer;font-weight:700;color:var(--tx,#f4f4f5)}
+.pr224 p{line-height:1.55;margin:8px 0}
+.pr224 input{max-width:160px;margin-right:8px}
+.ms224{color:var(--act,#ffc400);font-weight:600}
+.rc224{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:24px;font-weight:800;letter-spacing:.12em;text-align:center;padding:14px;border-radius:10px;border:1px dashed var(--act,#ffc400);margin:12px 0;user-select:all}
+.cc224 b{font-size:18px}.cc224 small{display:block;color:var(--mut,#a1a1aa);margin-top:4px;word-break:break-all}
+.h224{font-size:15px;margin:16px 0 8px}
+.rq224{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:13px;margin:6px 0}
+.rq224 em{font-style:normal;color:var(--mut,#a1a1aa)}
+.rq224 i{grid-column:1/-1;height:6px;border-radius:3px;background:var(--s3,#2a2a2f);overflow:hidden}
+.rq224 i b{display:block;height:100%;background:var(--act,#ffc400)}
+.rq224.ok em{color:#4ade80}.rq224.ok i b{background:#4ade80}
+.wr224{flex-wrap:wrap;gap:8px}
+.dg224{border-color:#f87171!important;color:#f87171!important;background:transparent}
+.as224{padding:10px 0;border-bottom:1px solid var(--line,#3f3f46);font-size:13px}
+.as224 small{display:block;color:var(--mut,#a1a1aa)}
+.as224>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.as224 span{display:inline-flex;align-items:center;gap:4px;padding:3px 6px;border-radius:6px;background:var(--s3,#2a2a2f)}
+.as224 span.ok{outline:1px solid #4ade80}
+.as224 em{font-style:normal;color:var(--mut,#a1a1aa)}
+.as224 button{min-height:26px;padding:0 8px;font-size:12px}
+#ad224 input{margin-bottom:8px}
+.dc224 p{line-height:1.6;font-size:14px;color:var(--mut,#c4c4cc);margin:0 0 8px}
+html[data-tema=claro] .ct224{color:#141416;border-color:#dbd8cf}
+html[data-tema=claro] .cb224 input{background:#fff;color:#141416;border-color:#dbd8cf}
+html[data-tema=claro] :is(.pr224 summary,.cc224 b){color:#141416}
+html[data-tema=claro] .dc224 p{color:#3f3f46}
+html[data-tema=claro] :is(.rq224 i,.as224 span){background:#ebe8df}
+@media(max-width:560px){.ct224{max-width:120px;padding:0 8px;font-size:13px}}
