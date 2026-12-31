@@ -42,6 +42,56 @@ Testes: equipes de tier S, A e B por uma temporada, save da 0.68 no início e no
 - **Partida:** nada mais fica sobreposto no computador, mapa maior em tela grande, placar arrumado no celular, mapas escolhidos em cor no veto e round final certo (mostrava 171 no lugar de 17).
 - Textos de bastidor e avisos de "simulado" saíram.
 Testes: duas temporadas seguidas, três tamanhos de equipe, save antigo, série completa, computador e celular, Sacasfoot e Electron.
+## 2.0.44 — Revisão geral do site e dos minigames: segurança, acessibilidade, desempenho e conquistas
+
+**Bug grave corrigido (site)**
+- No site (https), o atualizador do aplicativo (`upd34`) procurava o `game.html` do canal `game` e oferecia "Atualizar agora".
+- Esse arquivo é a versão do aplicativo, sem minigames e sem contas. Quem aceitava ficava preso nela pelo IndexedDB.
+- Agora o atualizador fica desligado no site. Quem já tinha essa cópia guardada é devolvido ao site automaticamente.
+- Nada muda no aplicativo nem em `file://` ou `localhost`.
+
+**Segurança (servidor de salas, sha 6b10e1b7…, publicado)**
+- A sessão da conta não vai mais no endereço do WebSocket (`&t=`), que acaba nos registros.
+  - Ela segue na primeira mensagem (`{t:'auth'}`), nos 4 clientes: Leilão, Rastro, Placar online e mg228.
+  - O servidor ainda aceita `t=` para páginas antigas em cache.
+- Nomes digitados por pessoas (apelidos, nomes nas salas e nos rankings) passam por `SAN`.
+  - Saem marcação, crase, barra invertida e caracteres de controle.
+  - As aspas retas viram tipográficas, e `&` vira `e`.
+  - Isso impede quebrar atributos HTML em qualquer cliente.
+- Os nomes de jogadores enviados pelo anfitrião do Leilão também são limpos.
+- Respostas JSON do servidor agora vêm com `Cache-Control: no-store`, `X-Content-Type-Options: nosniff` e `Referrer-Policy: no-referrer`.
+- Testes novos em `hosting/salas/tests/contas.mjs`.
+
+**Acessibilidade (auditoria com a skill ux-ui-audit, WCAG 2.2)**
+- Rodapé: contraste de 3,91:1 para cerca de 5,6:1.
+- Fonte do Placar: de 3,5:1 para cerca de 5,6:1, e a letra passa de 11 px para 12 px.
+- Contagem nos botões de competição da Escalação: 1,45:1 corrigido.
+- `--mut` escuro passa a ser #8e8e96.
+- Campos sem nome acessível ganharam `aria-label`: nome e código nas salas do Rastro, do Placar online, do Leilão e do mg228, e as respostas do mg228.
+- Área de toque maior na marca do topo e em "Carreiras salvas".
+- Foco visível em todos os controles.
+- `prefers-reduced-motion` respeitado.
+
+**Novo: MG230, comum a todos os minigames** (`development/checkpoint-230/modules`)
+- Estatísticas por minigame: partidas, vitórias, aproveitamento e melhor sequência.
+- Sequência de dias jogando.
+- 16 conquistas, com aviso ao ganhar.
+- Tudo fica no aparelho, em `sacas.mg230`.
+- Painel "Seu desempenho" no topo da página Minigames:
+  - desafios de hoje (Placar Perfeito e grade da Velha), com contagem regressiva para os próximos;
+  - recordes por minigame e conquistas.
+- Compartilhar o resultado dos desafios do dia em texto, sem entregar as respostas.
+  - Placar: quadrados V/E/D. Velha: grade 3×3.
+  - O botão aparece no fim do desafio e no painel.
+- Sons sintetizados (WebAudio, sem arquivos) e vibração curta no celular:
+  - acerto, erro, gol, defesa, vitória, derrota e conquista;
+  - botão para desligar.
+- Ganchos de fim de partida no Placar Perfeito (fora do online), Leilão, Rastro, Placar online, Velha (bot, online e grade do dia), Pênaltis e Escalação.
+
+**Testes**
+- mg228, on228 (local, no servidor novo), audit, site214, rastro140, lei205, pon170, placar218, cola218, posicoes220, ranking220, velocidade220, votos223, salvar226 e contas/placar/sim do servidor.
+- `homon.cjs` exige outros argumentos; o erro já existia antes.
+
 ## 2.0.41 — Escalação Misteriosa: Brasileirão com súmulas de jornal
 
 - Mais 14 elencos no grupo "Brasileirão: campeões e elencos marcantes", que agora tem 49 jogos.

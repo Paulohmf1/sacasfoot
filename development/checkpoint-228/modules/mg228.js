@@ -128,7 +128,7 @@ function EscEngine(players,seed,rounds,lvl,comps){const r=mul(hash('esc'+seed+Da
  function cur(){return E.R[E.ri]}
  function startRound(){E.st=0;E.t0=Date.now();E.found={};E.ph='play';botPlan()}
  function endRound(){E.ph='rev';E.nextAt=Date.now()+6000}
- function hit(i,id){const m=cur();if(E.found[i])return;E.found[i]=id;E.ver=(E.ver||0)+1;const pts=[100,75,50,25][E.st]||25;E.pts[id]=(E.pts[id]||0)+pts;const p=players.find(x=>x.id===id);E.log.unshift((p?p.nome:'?')+' achou '+m.x[i][2]+' (+'+pts+')');E.log=E.log.slice(0,10);if(Object.keys(E.found).length===11)endRound()}
+ function hit(i,id){const m=cur();if(E.found[i])return;E.found[i]=id;E.ver=(E.ver||0)+1;const pts=[100,75,50,25][E.st]||25;E.pts[id]=(E.pts[id]||0)+pts;const p=players.find(x=>x.id===id);E.log.unshift((p?p.nome:'?')+' achou '+m.x[i][2]+' (+'+pts+')');E.log=E.log.slice(0,10);if(Object.keys(E.found).length===11){const hp=players.find(x=>x.id===id);if(hp&&!hp.bot&&Object.values(E.found).every(v=>v===id))E.full=1;endRound()}}
  let bts=[];function botPlan(){bts.forEach(clearTimeout);bts=[];players.forEach(p=>{if(!p.bot)return;const n=({facil:[1,2],medio:[2,4],dificil:[4,6]}[lvl]||[2,4]),nn=n[0]+Math.floor(Math.random()*(n[1]-n[0]+1));for(let j=0;j<nn;j++)bts.push(setTimeout(()=>{if(E.ph!=='play')return;const free=cur().x.map((x,i)=>E.found[i]?-1:i).filter(i=>i>=0);if(free.length)hit(free[Math.floor(Math.random()*free.length)],p.id)},6000+Math.random()*50000))})}
  E.act=(id,a)=>{if(E.ph!=='play'||!a||a.t!=='guess')return;const q=nz(a.txt);if(q.length<3)return;const m=cur();let ok=false;
   m.x.forEach((x,i)=>{if(ok||E.found[i])return;const full=nz(x[2]),T=eTok(x[2],x[4]);const uniq=w=>m.x.filter(y=>eTok(y[2],y[4]).includes(w)).length===1;
@@ -158,7 +158,7 @@ function act(a){if(!G)return;if(G.E){G.E.act(G.me,a);if(G.mode==='on')pub();draw
 /* ================= online ================= */
 function sendOn(o){const w=ON&&ON.ws;if(w&&w.readyState===1){w.send(JSON.stringify(o));return true}return false}
 function connect(jogo,code,t=0){const old=ON&&ON.ws;if(old){old.onclose=null;try{old.close()}catch(e){}}
- const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid()+'&nome='+encodeURIComponent(nome()||'Técnico')+(window.CT224&&CT224.tok()?'&t='+encodeURIComponent(CT224.tok()):''));
+ const ws=new WebSocket(SRV.replace('https','wss')+'/salas/'+code+'/ws?pid='+pid()+'&nome='+encodeURIComponent(nome()||'Técnico'));ws.addEventListener('open',()=>{const t=window.CT224&&CT224.tok();if(t)try{ws.send(JSON.stringify({t:'auth',tok:t}))}catch(e){}});
  ON={ws,code,jogo,st:ON&&ON.code===code?ON.st:null,tries:t,err:''};page=PAGES[jogo];draw();
  ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}if(m.t==='msg'){toastM(m.msg);return}if(m.t==='act'){if(G&&G.E&&G.mode==='on'){G.E.act(m.from,m.a);pub();draw()}return}if(m.t==='st')onSt(m)};
  ws.onopen=()=>{ON.tries=0;try{history.replaceState(null,'',location.pathname+'?sala='+code)}catch(e){}};
@@ -184,7 +184,20 @@ function draw(){if(typeof page==='undefined'||!Object.values(PAGES).includes(pag
  if(ON&&(!G||G.mode!=='on'))h+=lobby();
  else if(G)h+=(ON&&ON.st&&!G.E&&!(ON.st.people.find(p=>p.pid===ON.st.host)||{}).on?'<div class="pn228 er228">Quem criou a sala saiu ou perdeu a conexão. O jogo continua quando a pessoa voltar.</div>':'')+(j==='velha'?vDraw():j==='penaltis'?kDraw():eDraw());
  else h+=menu(j);
- view.innerHTML=h+'</div>';afterDraw()}
+ view.innerHTML=h+'</div>';afterDraw();try{fx228(j)}catch(e){}}
+/* 2.0.42 — sons, vibração e registro no MG230 (estatísticas e conquistas) */
+let FX={};
+function fx228(j){const M=window.MG230;if(!M||!G)return;const v=vw();if(!v)return;const meI=(v.players||[]).findIndex(p=>p.id===G.me);
+ if(j==='penaltis'&&v.last&&v.last.t!==FX.pk){if(FX.pk)M.sfx(v.last.res==='g'?'gol':'defesa');FX.pk=v.last.t}
+ if((j==='escalacao'||j==='velha')&&v.log){const l=v.log[0]||'';if(l!==FX.lg){if(FX.lg!=null&&l)M.sfx(/errou|perdeu a vez|não serve|já foi/i.test(l)?'erro':'ok');FX.lg=l}}
+ if(!v.fim||G.rec230)return;G.rec230=1;FX={};const on=G.mode==='on';
+ if(G.mode==='dia'){const n=v.n||0;const sq=(v.b||[]).map(x=>x?'🟩':'⬛'),rows=[0,3,6].map(i=>sq.slice(i,i+3).join('')).join('\n');
+  M.rec('v228',{r:n>=5?'w':'l',dia:true,n,score:n,daily:'velha',share:'Tá de Sacas · Jogo da Velha '+today().split('-').reverse().join('/')+'\n'+rows+'\n'+n+' de 9'});return}
+ const w=v.win,r=(w==null||w<0)?'d':w===meI?'w':'l';
+ if(j==='velha')return M.rec('v228',{r,on});
+ if(j==='penaltis'){const ga=(v.k||[]).filter(x=>x.s!==meI&&x.g).length;return M.rec('k228',{r,on,ga,lvl:G.E&&G.E.blvl?G.E.blvl:0})}
+ if(j==='escalacao'){const P=v.pts||{},mine=P[G.me]||0,best=Math.max(0,...Object.entries(P).filter(([k])=>k!==G.me).map(([,x])=>x));return M.rec('e228',{r:mine>best?'w':mine===best?'d':'l',on,score:mine,full:!!(G.E&&G.E.full)})}}
+
 function head(j,lead){return '<button class="bk" onclick="mg228.back()">← Minigames</button><h1>'+{velha:'Jogo da <em>Velha</em> do Futebol',penaltis:'<em>Pênaltis</em> 1x1',escalacao:'Escalação <em>Misteriosa</em>'}[j]+'</h1><p class="lead">'+lead+'</p>'}
 const LEAD={velha:'Cada casa cruza dois critérios (clube, seleção, Copa ou posição). Diga um jogador que cumpra os dois e marque a casa. Três em linha vence.',
  penaltis:'Cinco cobranças para cada lado. Quem bate escolhe o canto e a força; quem defende escolhe para onde pular. Os dois escolhem ao mesmo tempo.',
@@ -201,8 +214,8 @@ function menu(j){const D=ld(),d=today(),day=j==='velha'?(D.vd&&D.vd.d===d?D.vd:n
  if(j==='escalacao'){const C=D.escC||EDEF;h+='<div class="pn228"><h2>Que jogos entram</h2><p class="mu228" style="margin:0 0 10px">Escolha uma ou mais. Online, vale a escolha de quem cria a sala.</p><div class="row228">'+ECOMP.map(([k,n])=>'<button class="b228'+(C.includes(k)?' p':'')+'" onclick="mg228.ec(\''+k+'\')">'+(C.includes(k)?'✓ ':'')+n+' <small style="opacity:.7">('+ESC().filter(m=>inC(m,[k])).length+')</small></button>').join('')+'</div></div>';
   h+='<p class="mu228">Copas: Fjelstul World Cup Database (CC BY-SA 4.0). Finais: súmulas da Wikipédia (CC BY-SA 4.0).</p>'}
  return h}
-function onPanel(j){return '<div class="pn228"><h2>Online com amigos</h2><div class="row228"><input id="nm228" maxlength="18" placeholder="Seu nome" value="'+esc(nome())+'"><button class="b228 p" onclick="mg228.create()">Criar sala</button></div>'+
- '<div class="row228" style="margin-top:10px"><input id="cd228" maxlength="6" placeholder="Código da sala" style="text-transform:uppercase;width:170px"><button class="b228" onclick="mg228.join(document.getElementById(\'cd228\').value)">Entrar</button></div>'+(E0.err?'<p class="er228">'+esc(E0.err)+'</p>':'')+'</div>'}
+function onPanel(j){return '<div class="pn228"><h2>Online com amigos</h2><div class="row228"><input id="nm228" aria-label="Seu nome" maxlength="18" placeholder="Seu nome" value="'+esc(nome())+'"><button class="b228 p" onclick="mg228.create()">Criar sala</button></div>'+
+ '<div class="row228" style="margin-top:10px"><input id="cd228" aria-label="Código da sala" maxlength="6" placeholder="Código da sala" style="text-transform:uppercase;width:170px"><button class="b228" onclick="mg228.join(document.getElementById(\'cd228\').value)">Entrar</button></div>'+(E0.err?'<p class="er228">'+esc(E0.err)+'</p>':'')+'</div>'}
 function lobby(){const st=ON.st,j=ON.jogo;let h=head(j,'Sala online');if(!st)return h+'<div class="pn228">Conectando…</div>';const host=st.host===st.me,on=st.people.filter(p=>p.on);
  h+='<div class="pn228"><h2>Código da sala</h2><div class="code228">'+esc(st.code)+'</div><p class="mu228">Mande o código ou o link para quem vai jogar: <b>'+esc(location.origin+location.pathname+'?sala='+st.code)+'</b></p>'+
   '<div class="ppl228">'+st.people.map(p=>'<span class="'+(p.on?'':'off')+'">'+(p.pid===st.host?'★ ':'')+esc(p.nome)+(window.SEL228?SEL228(p.sel):'')+'</span>').join('')+'</div>'+
@@ -223,7 +236,7 @@ function vDraw(){const v=vw();if(!v)return '';const meI=v.players.findIndex(p=>p
    if(b)h+='<button class="c '+(day?'ok':b.w===0?'x':'o')+(win?' win':'')+'" disabled>'+(day?'<strong style="font-size:28px;color:#4ade80">✓</strong>':'<strong>'+(b.w===0?'X':'O')+'</strong>')+'<em>'+esc(b.n)+'</em></button>';
    else h+='<button class="c'+(UI.cell===k?' sel':'')+'" '+(myTurn?'':'disabled')+' onclick="mg228.cell('+k+')">'+esc(R.n)+'<br>+ '+esc(C.n)+'</button>'})});
  h+='</div>';
- if(myTurn&&UI.cell!=null){const R=v.rows[Math.floor(UI.cell/3)],C=v.cols[UI.cell%3];h+='<div class="row228" style="margin-top:12px;max-width:720px;flex-wrap:nowrap;align-items:flex-start"><div class="ans228" style="flex:1;margin:0"><input id="an228" autocomplete="off" placeholder="Jogador de '+esc(R.n)+' e '+esc(C.n)+'" oninput="mg228.sug(this.value)" onkeydown="mg228.key(event)"><div class="sug228" id="sg228" hidden></div></div><button class="b228 p" style="min-height:48px" onclick="mg228.send()">Responder</button>'+(day?'':'<button class="b228" style="min-height:48px" onclick="mg228.pass()">Passar</button>')+'</div>'}
+ if(myTurn&&UI.cell!=null){const R=v.rows[Math.floor(UI.cell/3)],C=v.cols[UI.cell%3];h+='<div class="row228" style="margin-top:12px;max-width:720px;flex-wrap:nowrap;align-items:flex-start"><div class="ans228" style="flex:1;margin:0"><input id="an228" aria-label="Nome do jogador" autocomplete="off" placeholder="Jogador de '+esc(R.n)+' e '+esc(C.n)+'" oninput="mg228.sug(this.value)" onkeydown="mg228.key(event)"><div class="sug228" id="sg228" hidden></div></div><button class="b228 p" style="min-height:48px" onclick="mg228.send()">Responder</button>'+(day?'':'<button class="b228" style="min-height:48px" onclick="mg228.pass()">Passar</button>')+'</div>'}
  else if(myTurn)h+='<p class="mu228" style="margin-top:12px">Toque numa casa vazia para responder.</p>';
  if(v.fim){h+='<div class="pn228" style="margin-top:14px;max-width:720px"><h2>'+(day?'Você fez '+v.n+' de 9':v.win<0?'Empate!':v.win===meI?'Você venceu!':esc(v.players[v.win].nome)+' venceu')+'</h2>'+(day?'<div id="vr228" class="rk228 mu228">Enviando para o ranking…</div>':'')+'</div>'+endBar(v)}
  h+='</div><div><div class="pn228"><h2>Lance a lance</h2><div class="lg228">'+(v.log.length?v.log.map(x=>'<div>'+esc(x)+'</div>').join(''):'Cada jogador só pode ser usado uma vez. Errou, perde a vez. 30 segundos por jogada.')+'</div></div>'+
@@ -284,7 +297,7 @@ function eDraw(){const v=vw();if(!v)return '';const m=v.m;
   pts+='<div class="p'+(x.ok?' ok':v.ph!=='play'?' rv':'')+'" style="left:'+left+'%;top:'+top+'%"><div class="s">'+(x.no??'')+'</div><div class="nm">'+(x.n?esc(x.n):'?')+'</div>'+(x.ok&&x.by?'<small>'+esc(x.by)+'</small>':'')+'</div>'})}
  h+='<div class="lay228"><div><div class="pt228">'+pts+'</div>';
  h+='<div class="cl228">'+(v.m.nn?['posições','iniciais','metade das letras','reta final']:['posições','número da camisa','iniciais','metade das letras']).map((n,i)=>'<div class="'+(v.ph!=='play'?'dn':i<v.st?'dn':i===v.st?'on':'')+'">Pista '+(i+1)+(i<=v.st?' ✓':'')+'<br>'+n+'</div>').join('')+'</div>';
- if(v.ph==='play')h+='<div class="ans228"><input id="es228" autocomplete="off" placeholder="Digite o nome ou o sobrenome de um titular" oninput="mg228.et(this.value)" onkeydown="if(event.key===\'Enter\')mg228.guess()"></div><div class="row228" style="margin-top:8px"><button class="b228 p" onclick="mg228.guess()">Chutar nome</button><span class="mu228">Acertos agora valem '+([100,75,50,25][v.st]||25)+' pontos</span></div>';
+ if(v.ph==='play')h+='<div class="ans228"><input id="es228" aria-label="Nome de um titular" autocomplete="off" placeholder="Digite o nome ou o sobrenome de um titular" oninput="mg228.et(this.value)" onkeydown="if(event.key===\'Enter\')mg228.guess()"></div><div class="row228" style="margin-top:8px"><button class="b228 p" onclick="mg228.guess()">Chutar nome</button><span class="mu228">Acertos agora valem '+([100,75,50,25][v.st]||25)+' pontos</span></div>';
  else if(!v.fim)h+='<p class="mu228">Fim da rodada. Próximo time em instantes…</p>';
  const R=v.players.slice().sort((a,b)=>(v.pts[b.id]||0)-(v.pts[a.id]||0));
  if(v.fim)h+='<div class="pn228" style="margin-top:14px"><h2>'+(R[0].id===G.me?'Você venceu!':esc(R[0].nome)+' venceu')+'</h2></div>'+endBar(v);

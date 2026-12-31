@@ -40,3 +40,8 @@ assert.equal((await api('conta/eu',{},toks[0].token)).nivel,'Prata','sem verific
 // apagar
 await assert.rejects(api('conta/apagar',{confirmar:'nao'},toks[5].token),/APAGAR/);assert.ok((await api('conta/apagar',{confirmar:'APAGAR'},toks[5].token)).ok);assert.equal(await CT.sessao(toks[5].token),null);
 console.log('OK contas e votos');
+// 2.0.42: sessão pela mensagem 'auth' do WebSocket (e não pelo endereço) e nomes sem aspas/marcação
+{const SA=env.SALAS.get('SALA42');await SA.ready;await SA.criar('velha','SALA42');SA.S.people.push({pid:'abcdefgh1',nome:'X',on:true});SA.push=()=>{};
+ await SA.auth('abcdefgh1',r3.token);assert.ok(SA.S.people[0].acc,'auth liga a conta');await SA.auth('abcdefgh1','curto');
+ SA.xMsg('abcdefgh1',{t:'nome',nome:'<b>D\'Ale"x</b>'});assert.equal(SA.S.people[0].nome,'bD’Ale”x/b');
+ console.log('OK auth por mensagem e nomes limpos')}

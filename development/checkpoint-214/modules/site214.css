@@ -163,3 +163,11 @@ html[data-tema=claro] .dc224 p{color:#3f3f46}
 html[data-tema=claro] :is(.rq224 i,.as224 span){background:#ebe8df}
 @media(max-width:560px){.ct224{max-width:120px;padding:0 8px;font-size:13px}}
 .sl230{margin-left:4px;font-size:10px}
+/* 2.0.42 — acessibilidade: texto secundário com contraste AA (≥4,5:1), áreas de toque maiores e foco visível */
+html:not([data-tema=claro]){--mut:#8e8e96}
+.f91{color:#8e8e96}.src089{color:#8e8e96;font-size:12px}
+.br92{padding:12px 4px;margin:-12px -4px}
+.b228.p small{color:inherit!important;opacity:.75!important}
+.lk91{padding:10px 0;margin:-10px 0}
+:where(button,a,input,[tabindex]):focus-visible{outline:2px solid var(--act,#ffc400);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

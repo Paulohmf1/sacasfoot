@@ -65,8 +65,10 @@ for rel in ['app/index.html']:
   M228=R/'checkpoint-228/modules'
   if '<script>window.ESC228=' in s:
     a0=s.index('<script>window.ESC228=');b0=s.index('</script>',a0)+9;s=s[:a0]+s[b0:]
-  block('mg228',(M228/'mg228.css').read_text(),(M228/'mg228.js').read_text())
-  s=s.replace('<style>'+(M228/'mg228.css').read_text()+'</style><script>/* mg228 */','<script>window.ESC228='+(M228/'esc228.json').read_text()+';</script><style>'+(M228/'mg228.css').read_text()+'</style><script>/* mg228 */',1)
+  M230=R/'checkpoint-230/modules'
+  C228=(M228/'mg228.css').read_text()+(M230/'mg230.css').read_text()
+  block('mg228',C228,(M228/'mg228.js').read_text()+'\n'+(M230/'mg230.js').read_text())
+  s=s.replace('<style>'+C228+'</style><script>/* mg228 */','<script>window.ESC228='+(M228/'esc228.json').read_text()+';</script><style>'+C228+'</style><script>/* mg228 */',1)
   # versão (só nos lugares que mostram a versão do site)
   for x,y in [('content="'+OLD+'"','content="'+ver+'"'),('Tá de Sacas · '+OLD,'Tá de Sacas · '+ver),('"version":"'+OLD+'"','"version":"'+ver+'"'),('Versão '+OLD+' ·','Versão '+ver+' ·')]:
     assert x in s,(rel,x);s=s.replace(x,y)
