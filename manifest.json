@@ -1,7 +1,7 @@
 {
-  "version": "2.0.42",
+  "version": "2.0.43",
   "file": "game.html",
-  "sha256": "bc10aca89b5b86bacf20b03f8a1b8a0eecb185e7dec3c2920a02e28df46eb908",
-  "size": 13790147,
-  "notes": "Economia como no CS2, partida mais justa, leitura do rival na tela e três níveis de dificuldade."
+  "sha256": "25ae50d81a6a9d7fd8da2014934206df6305dbf920d7cc188640d5daddee499b",
+  "size": 13836493,
+  "notes": "Patrocínios novos em Finanças, elenco em uma tela, cópias automáticas das carreiras e cena de título nova."
 }
