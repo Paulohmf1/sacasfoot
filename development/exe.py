@@ -15,5 +15,8 @@ for alvo,titulo,fora,out in[('fm','Sacasfoot',('window.CSIMG170=','window.CSIMG1
   c,n=re.subn(r'"(dado|carreira|trajetoria)":"data:image/[^"]*"',r'"\1":""',c);assert n==3,n  # capas dos jogos antigos do site
   for a,b in[('Seus saves continuam usando o armazenamento anterior. Exporte um backup antes de limpar os dados do navegador.','As carreiras ficam guardadas neste computador. Antes de formatar ou trocar de computador, baixe um backup logo abaixo.'),('neste navegador','neste computador'),('Antes de limpar os dados do navegador, baixe um backup logo abaixo.','Antes de formatar ou trocar de computador, baixe um backup logo abaixo.'),('Para o backup em nuvem, utilize a versão online.','')]:
     assert a in c,a;c=c.replace(a,b)
+  # trava de rede: o aplicativo só conversa com o site do jogo, o GitHub das atualizações e o servidor de votos; imagens podem vir de https
+  csp="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src data: app: https://fonts.gstatic.com; img-src data: blob: file: app: https:; media-src data: blob: file: app:; connect-src 'self' app: data: blob: https://raw.githubusercontent.com https://tadesacas.pages.dev https://tadesacas-salas.nossavi.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'"
+  h=c.index('<head>')+6;c=c[:h]+'<meta http-equiv="Content-Security-Policy" content="'+csp+'">'+c[h:]
   i=c.rindex('</body>');c=c[:i]+'<style>'+(d/'exe.css').read_text()+'</style><script>'+(d/'exe.js').read_text()+'</script>\n'+c[i:]
   Path(out).write_text(c);print(titulo,len(s),'→',len(c))

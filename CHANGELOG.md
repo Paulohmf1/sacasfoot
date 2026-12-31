@@ -1,3 +1,10 @@
+# 2.0.43 — Sacasfoot e CS Manager: patrocínios novos, telas curtas e saves protegidos (Claude, 31/12/2026)
+- **Patrocínios refeitos nos dois jogos:** quatro espaços por equipe, três propostas em cada um, meta com prêmio, negociação, relação com a marca, renovação, rescisão com multa e convites para ações. No Sacasfoot ficam em Clube › Patrocínios; no CS Manager, em Finanças. Quem não quiser cuidar disso, o clube assina sozinho.
+- **Corrigido, perda de progresso:** a cópia de segurança dobrava o tamanho dos saves e era gravada antes do principal. Com três carreiras longas de futebol, o espaço acabava e o jogo deixava de salvar.
+- **Cópias automáticas:** as cinco últimas versões de cada carreira, inclusive das apagadas, com botão para voltar. Se um save não abrir, o jogo oferece a última cópia boa.
+- **Aplicativos com trava de rede:** só conversam com o site do jogo, as atualizações no GitHub e o servidor de votos de posição.
+- **Telas mais curtas:** escalação, treino, classificação, copas, contratos, finanças, elenco e notícias do CS. Tabela e estatísticas lado a lado; aviso e cabeçalho repetidos saíram.
+- Cena de título com taça nova e papel picado. O prêmio aparecia como "$ 350" e agora mostra US$ 350 mil.
 # 2.0.42 — CS Manager: economia do CS2 e partida equilibrada (Claude, 31/12/2026)
 - **Economia:** o time decide a compra como no CS2. Perdeu o pistol, economiza; no terceiro round vem armado. Perdeu dois depois de vencer alguns, faz compra parcial ou força. Último round da metade e ponto do mapa do rival: gasta tudo. Quem tem sobra compra arma para quem não tem.
 - Corrigido: o botão marcado era "Eco", mas "Jogar round" fazia compra completa todo round.

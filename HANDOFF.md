@@ -1,3 +1,10 @@
+# 2.0.43 — patrocínios, cópias e telas curtas (checkpoint-243)
+- modules/spons243.js: F (futebol) e C (CS) são adaptadores do mesmo motor. Futebol: st25().spons continua sendo o master; os outros ficam em st25().sp243.c. CS: es.sp243.c; soma() resume tudo em sponsors[0] e es.sponsor vale 0 ou -1. No CS a semana é contada pelo lançamento 'Apoio semanal' (ou 'Receita da partida' sem contrato).
+- fmSeason pode ser chamada várias vezes com copa pendente: acerto de metas só depois que fm.season mudou.
+- modules/guard243.js: IndexedDB sacas-copias. Não existe mais .bak no localStorage (o antigo sai quando há cópia).
+- development/exe.py põe a Content-Security-Policy nos dois aplicativos. Endereço novo de rede precisa entrar em connect-src. O site não tem a trava.
+- modules/enx243.css: regras de tela curta. research/aud.cjs mede altura, contraste, toque e corte de cada tela.
+- tests/s243.cjs <Sacasfoot> <CS>.
 # 2.0.42 — economia e equilíbrio da partida ao vivo (checkpoint-241)
 - modules/cs241.js: decide(m,lado) escolhe a compra dos dois lados; monta() faz o equipamento; own dentro de cada loadout = o que já foi pago (csCost15 desconta).
 - Peso da força no duelo: .0065 por ponto (era .012). O motor é muito sensível: ±.04 na chance do duelo muda 15 pontos na taxa de rounds. Meça antes de mexer.

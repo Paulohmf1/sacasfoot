@@ -1,0 +1,93 @@
+/* enx243 — telas mais curtas: o que se compara fica lado a lado, o que se repete sai */
+@media(min-width:861px){
+body.top92.match main:has(.hd224){max-width:1480px!important;padding-bottom:24px!important}
+/* próxima partida em uma linha */
+#view>.hd224~.fmhead:not(.cup19){padding:7px 14px!important;margin:0 0 10px;gap:12px}
+#view>.hd224~.fmhead:not(.cup19)>div:first-child{display:flex;align-items:center;flex-wrap:wrap;gap:2px 14px}
+#view>.hd224~.fmhead:not(.cup19) h2{margin:0;order:-1;font-size:18px!important}
+#view>.hd224~.fmhead:not(.cup19) .mini170{width:24px;height:24px}
+#view>.hd224~.fmhead:not(.cup19) .actions{margin:0}#view>.hd224~.fmhead:not(.cup19) button{min-height:36px;padding:7px 14px}
+#view>.hd224~.nt32{display:none!important}
+#view:has(>.hd224)>.nav070~*:not(dialog){margin-top:10px!important}
+/* escalação: campo, banco e plano na mesma altura */
+.hd224~.board{padding:12px!important}
+.hd224~.board.pb30{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}.hd224~.board.pb30>*{grid-column:1/-1;margin:0!important}.hd224~.board.pb30>.pbt30{grid-column:1;grid-row:1}.hd224~.board.pb30>.strip082{grid-column:2;grid-row:1;padding:0;border:0;background:none;gap:8px}.hd224~.board .strip082>span{display:none}
+.hd224~.board .formcontrols063{display:flex;flex-wrap:wrap}.hd224~.board .formcontrols063 .chips072{gap:4px}
+.hd224~.board .pbg30{grid-template-columns:minmax(0,395px) minmax(0,1fr) minmax(250px,290px);gap:12px}
+.hd224~.board .fp30{max-width:395px}
+.hd224~.board .side30{display:contents}
+.hd224~.board .side30>.bb30{grid-column:2;grid-row:1/span 2}.hd224~.board .side30>.pl30{grid-column:3;grid-row:1;margin:0}.hd224~.board .side30>.msg30{grid-column:3;grid-row:2;margin:0}
+.hd224~.board .pl30 .seg24{gap:8px}.hd224~.board .pl30 .seg24>div{flex-wrap:wrap}.hd224~.board .pl30 button{min-height:32px;padding:5px 9px;font-size:13px}
+/* jogadores: uma linha por atleta */
+.sq40 .tb40 td{padding-top:4px!important;padding-bottom:4px!important}.sq40 .tb40 td .tr40,.sq40 .tb40 td:has(.tr40){white-space:nowrap}
+.viewtoggle058{min-height:0!important}.viewtoggle058 button{min-height:34px!important;padding:5px 14px!important}
+/* treino: preparação primeiro e atletas em duas colunas */
+.tc073{display:flex!important;flex-direction:column;gap:10px!important}.tc073>*{margin:0!important}.tc073>.top073{order:0;padding:0}.tc073>.coll073{order:1}.tc073>.ev190{order:2}.tc073>.dev073{order:3}.tc073>.hist073{order:4}
+.tc073 .top073>div{padding:9px 14px!important}.tc073 .coll073 .row073{display:inline-flex;width:auto;margin-right:26px;align-items:center;gap:10px}.tc073 .coll073 .row073 small{width:auto}
+.tc073 .wrap073:not(:has(>:nth-child(2))) .list073{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
+.tc073 .ev190 .g190{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+/* tabela e estatísticas lado a lado */
+#view:has(>.tab27):has(>.leaders068){display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,330px);column-gap:12px;align-items:start}
+#view:has(>.tab27):has(>.leaders068)>*{grid-column:1/-1}
+#view:has(>.tab27):has(>.leaders068)>.tab27{grid-column:1}#view:has(>.tab27):has(>.leaders068)>.leaders068{grid-column:2}
+#view>.tab27 table :is(td,th){padding-top:5px!important;padding-bottom:5px!important}#view>.tab27 table img{width:22px;height:22px}
+#view:has(>.tab27)>.leaders068>div{grid-template-columns:minmax(0,1fr)!important;gap:8px}#view:has(>.tab27)>.leaders068 article{padding:9px 12px!important}
+#view:has(>.tab27)>.leaders068:not(.todos243) .awardrow068:nth-of-type(n+6){display:none!important}
+.leaders068 .awardrow068{padding:4px 0}
+#view>.comp058{padding:10px 16px!important}
+/* copas: classificação ao lado das estatísticas */
+.leaders068:not(.todos243) .awardrow068:nth-of-type(n+6){display:none!important}
+.table16 :is(td,th){padding-top:6px!important;padding-bottom:6px!important}
+/* contratos em duas colunas */
+#view .ct078 .list078{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
+#view .ct078 .list078 .crow078{margin:0;padding:6px 12px;grid-template-columns:40px minmax(0,1.5fr) minmax(74px,.8fr) minmax(70px,.8fr) minmax(64px,.7fr) auto!important;gap:10px}
+#view .ct078 .top073>div{padding:9px 14px!important}
+/* mercado: mais atletas por tela */
+#view .grid078{grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:8px}
+/* clube: o cabeçalho já mostra escudo, caixa e técnico */
+#view>.clubHero068{display:none!important}
+#view .clubnav066>header{padding:7px 12px!important}
+#view .ho150>svg{max-height:290px}
+#view .clubnav066[data-tab066="Finanças"] .box25>svg{display:block;max-height:210px;width:auto;max-width:100%;margin:0 auto}
+}
+.ver243{display:block;margin:8px auto 0;min-height:34px;padding:5px 16px;border-radius:9px;background:#232428;border:1px solid #3c3d43;color:#f1f1f2;font-weight:700;font-size:14px}
+@media(max-width:860px){
+.leaders068:not(.todos243) .awardrow068:nth-of-type(n+6){display:none!important}
+#view .sec070 button,#view .sub27 button{min-height:44px}
+}
+/* CS */
+.cs35 .bd47{background:#c81e1e!important;color:#fff!important}
+#view .cs35 .seg35.sm button{min-height:36px}
+.nw236 .gr236>:nth-child(n+7){display:none}.nw236.tudo243 .gr236>*{display:flex}
+@media(min-width:861px){
+#view .cv2.fi2{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,340px);gap:12px;align-items:start}
+#view .cv2.fi2>*{grid-column:1/-1;margin:0!important}#view .cv2.fi2>.bx2.pt243{grid-column:1}#view .cv2.fi2>.bx2.ex243{grid-column:2}
+#view .cv2.fi2 .bx2{padding:14px}#view .cv2.fi2 .sp243{grid-template-columns:minmax(0,1fr)}#view .cv2.fi2 .lado243{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px;align-items:center;padding:8px 14px}#view .cv2.fi2 .sp243 dl{margin:0}
+.fi2 .ct243:not(.vz){grid-template-columns:40px minmax(110px,1fr) minmax(110px,1fr) minmax(130px,1.2fr) 92px;gap:6px 10px;padding:8px 12px}
+.fi2 .ld2 li{padding:5px 0}
+}
+.fi2 .ld2:not(.tudo243) li:nth-child(n+13){display:none}
+/* renovação só aparece quando o contrato está perto do fim ou a pessoa pede */
+.rn243>summary{cursor:pointer;color:#ffc400;font-weight:700;font-size:14px;padding:4px 0}
+.rn243{background:none!important;border:0!important;padding:0!important;margin:0!important;min-height:0!important}.rn243:not([open])>:not(summary){display:none!important}
+#view:has(.el2)>.s52-menu{display:none}
+.nw236 .di236:not([open]){padding:10px 18px;min-height:0}
+@media(min-width:861px){.sl35 li{padding:7px 0}
+/* a line-up inteira em uma fileira */
+@media(min-width:1180px){.el2 .at2:not(.two){grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}.el2 :has(>article .at2.two){grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px}.el2 article{padding:12px!important}.el2 .rn2 button small{font-size:12px}.el2 .rn2 button{padding:4px 1px}}
+}
+@media(max-width:860px){
+/* contratos no celular: dados em uma linha só, sem uma faixa para cada um */
+#view .ct078 .list078 .crow078{grid-template-columns:40px repeat(3,minmax(0,1fr)) auto!important;gap:3px 8px;padding:9px 10px}
+#view .ct078 .crow078>.n073{grid-area:1/2/auto/5!important}#view .ct078 .crow078>button{grid-area:1/5!important;min-height:40px}
+#view .ct078 .crow078>span:not(.n073):not(.ph150):not(.fm-photo){grid-column:auto!important;grid-row:2;display:block!important;border:0;padding:0;font-size:13px}
+#view .ct078 .crow078>span:not(.n073):not(.ph150):not(.fm-photo) small{display:none}
+#view .ct078 .list078 .crow078>.n073+span:not(.n073):not(.ph150):not(.fm-photo){grid-column:2!important}
+#view>.clubHero068{display:none!important}#view .clubnav066>header>div{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#view .lst243 .q243 b{font-size:15px}
+}
+@media(min-width:1180px){#view .pls2 .pch2{position:relative;grid-template-columns:62px minmax(0,1fr)!important;gap:10px}#view .pls2 .pch2 .lp2{width:62px;height:70px}#view .pls2 .pch2 h2{font-size:19px;padding-right:30px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#view .pls2 .pch2>strong{position:absolute;right:0;top:-2px;font-size:26px;line-height:1.1}}
+.s61-title .tc243{width:190px;height:256px}.tc243 svg{width:100%;height:100%;overflow:visible}.br243t{animation:br243 2.6s ease-in-out .8s 2}@keyframes br243{to{transform:translateX(330px)}}
+.tc243 u{position:absolute;left:calc(var(--x)*2.2 - 60%);top:-90px;width:7px;height:13px;border-radius:1px;background:var(--c);opacity:0;animation:cf243 3.4s linear var(--a) 2}@keyframes cf243{0%{opacity:0;transform:translateY(0) rotate(var(--r))}10%,80%{opacity:1}100%{opacity:0;transform:translateY(420px) rotate(calc(var(--r) + 540deg))}}
+@media(prefers-reduced-motion:reduce){.tc243 u{display:none}.br243t{animation:none}}
+@media(max-width:860px){#view .ct078 .list078 .crow078{grid-template-columns:40px auto auto minmax(0,1fr) auto!important;column-gap:12px}#view .ct078 .list078 .crow078>.n073+span+span:not(.n073):not(.ph150):not(.fm-photo){grid-column:3!important}#view .ct078 .list078 .crow078>.n073+span+span+span:not(.n073):not(.ph150):not(.fm-photo){grid-column:4!important}#view .ct078 .list078 .crow078>span b{white-space:nowrap}}
