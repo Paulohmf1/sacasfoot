@@ -1,7 +1,7 @@
 {
-  "version": "2.0.42",
+  "version": "2.0.43",
   "file": "game.html",
-  "sha256": "ccb072745baa1ba16386baabe1e19ee2f2a85634f4baadf13f2c5fca122d4f80",
-  "size": 13599874,
-  "notes": "Sem mudança no jogo; versão alinhada com o CS Manager."
+  "sha256": "f980f40d7e04963d42c9fc6424e4b94b5e52a75e26fb147c7d2ff60e3ed08c73",
+  "size": 13646220,
+  "notes": "Patrocínios novos em Clube, telas mais curtas, cópias automáticas das carreiras e correção de um erro que podia impedir de salvar."
 }
