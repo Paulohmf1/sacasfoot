@@ -97,6 +97,39 @@ for key, v in raw['tb'].items():
 for e in novos:  # o vice/marcante do Mundial usa o rótulo do elenco
     if e['c'] == 'bra' and not e.get('tb'):
         e['st'] = e['st']
+
+
+def from_lines(lines):
+    """Ficha no formato brasileiro (goleiro; defesa; meio; ataque), sem número de camisa.
+    Em cada linha com 3+ nomes, o primeiro é o lado direito e o último o esquerdo."""
+    xs = []
+    n = len(lines)
+    for i, L in enumerate(lines):
+        g = 'G' if i == 0 else 'D' if i == 1 else 'F' if i == n - 1 else 'M'
+        row_ = []
+        for j, p in enumerate(L):
+            name, alt = (p[0], p[1]) if isinstance(p, list) else (p, None)
+            sd = 1 if len(L) < 3 else 0 if j == 0 else 2 if j == len(L) - 1 else 1
+            r = [None, g, name, sd]
+            if alt: r.append(alt)
+            row_.append(r)
+        xs += row_[::-1]  # empates de lado ficam da esquerda para a direita na tela
+    assert len(xs) == 11 and sum(1 for r in xs if r[1] == 'G') == 1, lines
+    return xs
+
+
+for f in raw.get('news', []):
+    t = TAG[(ALIAS.get(f['club'], f['club']), f['y'])]
+    e = {'k': 'bra' + str(f['y']) + f['club'].replace(' ', '') + 'j', 'c': 'bra', 'y': f['y'],
+         'st': TXT[t] + (' · jogo do título' if f['title'] else ''), 't': f['club'], 'f': '', 'vs': f['vs'], 'vf': '',
+         'sc': f['sc'], 'b': 1, 'src': f['src'], 'x': from_lines(f['lines'])}
+    novos.append(e)
+for f in raw.get('tbn', []):
+    t = TAG[(ALIAS.get(f['club'], f['club']), f['y'])]
+    novos.append({'k': 'bra' + str(f['y']) + f['club'].replace(' ', '') + 'tb', 'c': 'bra', 'y': f['y'], 'st': TXT[t],
+                  't': f['club'], 'f': '', 'vs': '', 'vf': '', 'sc': '', 'tb': 1, 'b': 1, 'src': f['src'], 'x': from_lines(f['lines'])})
+ks = [e['k'] for e in novos]
+assert len(ks) == len(set(ks)), 'chave repetida'
 db['m'] = M + novos
 db['src'] = db['src'].split(' · Brasileirão')[0] + ' · Brasileirão: Wikipédia en/pt (súmulas das finais e tabelas de jogos/minutos da temporada), 12/2026'
 json.dump(db, open(ESC, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

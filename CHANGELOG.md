@@ -27,6 +27,28 @@ Testes: equipes de tier S, A e B por uma temporada, save da 0.68 no início e no
 - **Partida:** nada mais fica sobreposto no computador, mapa maior em tela grande, placar arrumado no celular, mapas escolhidos em cor no veto e round final certo (mostrava 171 no lugar de 17).
 - Textos de bastidor e avisos de "simulado" saíram.
 Testes: duas temporadas seguidas, três tamanhos de equipe, save antigo, série completa, computador e celular, Sacasfoot e Electron.
+## 2.0.41 — Escalação Misteriosa: Brasileirão com súmulas de jornal
+
+- Mais 14 elencos no grupo "Brasileirão: campeões e elencos marcantes", que agora tem 49 jogos.
+- São escalações reais publicadas em fichas técnicas de jornais e sites (a fonte fica no campo `src`).
+- Jogos do título:
+  - São Paulo 2006 (1–1 Athletico) e 2008 (1–0 Goiás);
+  - Flamengo 2009 (2–1 Grêmio);
+  - Fluminense 2010 (1–0 Guarani) e 2012 (3–2 Palmeiras);
+  - Palmeiras 2018 (1–0 Vasco) e 2023 (1–1 Cruzeiro);
+  - Atlético 2021 (3–2 Bahia);
+  - Botafogo 2024 (2–1 São Paulo).
+- Jogos marcantes da campanha, porque no jogo do título faltava um titular-símbolo ou não havia escalação publicada:
+  - Cruzeiro 2003 (5–2 Fluminense, com Alex);
+  - Corinthians 2005 (7–1 Santos);
+  - Corinthians 2011 (5–0 São Paulo);
+  - Cruzeiro 2013 (5–1 Vitória, com Everton Ribeiro).
+- São Paulo 2007 entra como time-base: a escalação base publicada pela Gazeta Esportiva. O jogo do título contra o América-RN não tinha escalação nas fontes.
+- Fichas de jornal não têm número de camisa. Nesses jogos as pistas são as mesmas do time-base: posições, iniciais, metade das letras e reta final. O código agora detecta jogos sem número, campo `nn` na visão.
+- Em cada linha da ficha, o primeiro nome fica à direita e o último à esquerda, como nas fichas brasileiras.
+- Continuam de fora os vices (Vasco 2011, Botafogo 2023, Inter 2009, Grêmio 2013), por falta de escalação conferida.
+- Testes: mg228.cjs, on228 local, audit e uma rodada forçada do Corinthians 2005 vista em captura de tela.
+
 ## 2.0.36 — Escalação Misteriosa: Brasileirão
 
 - Novo grupo **"Brasileirão: campeões e elencos marcantes"** (35 jogos), agora entre os escolhidos por padrão.

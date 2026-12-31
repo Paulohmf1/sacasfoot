@@ -137,7 +137,7 @@ function EscEngine(players,seed,rounds,lvl,comps){const r=mul(hash('esc'+seed+Da
  E.tick=()=>{const now=Date.now();if(E.ph==='play'){const st=Math.min(3,Math.floor((now-E.t0)/STEP));if(st!==E.st){E.st=st;return true}if(now-E.t0>STEP*4+5000){endRound();return true}}
   if(E.ph==='rev'&&now>E.nextAt){if(E.ri+1>=E.R.length){E.ph='fim';E.fim=true}else{E.ri++;startRound()}return true}return false};
  E.view=()=>{const m=cur(),st=E.ph==='play'?E.st:4;return {jogo:'escalacao',players:players.map(p=>({id:p.id,nome:p.nome,bot:!!p.bot,sel:p.sel||null})),ri:E.ri,nr:E.R.length,ph:E.ph,st:E.st,t0:E.t0,step:STEP,pts:E.pts,log:E.log,fim:E.fim,
-  m:{y:m.y,st:m.st,t:m.t,f:m.f,vs:m.vs,vf:m.vf,c:m.c||'wc',sc:m.sc||'',tb:m.tb?1:0},x:m.x.map((x,i)=>({no:st>=1?x[0]:null,g:x[1],sd:x[3],n:E.found[i]||st===4?x[2]:mask(x[2],m.tb&&st>=1?Math.min(3,st+1):st),ok:!!E.found[i],by:E.found[i]?((players.find(p=>p.id===E.found[i])||{}).nome||''):''})),hn:Date.now()}};
+  m:{y:m.y,st:m.st,t:m.t,f:m.f,vs:m.vs,vf:m.vf,c:m.c||'wc',sc:m.sc||'',tb:m.tb?1:0,nn:m.x.every(x=>x[0]==null)?1:0},x:m.x.map((x,i)=>({no:st>=1?x[0]:null,g:x[1],sd:x[3],n:E.found[i]||st===4?x[2]:mask(x[2],m.x.every(y=>y[0]==null)&&st>=1?Math.min(3,st+1):st),ok:!!E.found[i],by:E.found[i]?((players.find(p=>p.id===E.found[i])||{}).nome||''):''})),hn:Date.now()}};
  botPlan();return E}
 
 /* ================= estado da tela ================= */
@@ -283,7 +283,7 @@ function eDraw(){const v=vw();if(!v)return '';const m=v.m;
  let pts='';for(const g of 'GDMF'){const L=by[g].sort((a,b)=>b[0].sd-a[0].sd);L.forEach(([x,i],k)=>{const left=L.length===1?50:12+76*k/(L.length-1),top=PY[g]+(L.length>4&&k%2?6:0);
   pts+='<div class="p'+(x.ok?' ok':v.ph!=='play'?' rv':'')+'" style="left:'+left+'%;top:'+top+'%"><div class="s">'+(x.no??'')+'</div><div class="nm">'+(x.n?esc(x.n):'?')+'</div>'+(x.ok&&x.by?'<small>'+esc(x.by)+'</small>':'')+'</div>'})}
  h+='<div class="lay228"><div><div class="pt228">'+pts+'</div>';
- h+='<div class="cl228">'+(v.m.tb?['posições','iniciais','metade das letras','reta final']:['posições','número da camisa','iniciais','metade das letras']).map((n,i)=>'<div class="'+(v.ph!=='play'?'dn':i<v.st?'dn':i===v.st?'on':'')+'">Pista '+(i+1)+(i<=v.st?' ✓':'')+'<br>'+n+'</div>').join('')+'</div>';
+ h+='<div class="cl228">'+(v.m.nn?['posições','iniciais','metade das letras','reta final']:['posições','número da camisa','iniciais','metade das letras']).map((n,i)=>'<div class="'+(v.ph!=='play'?'dn':i<v.st?'dn':i===v.st?'on':'')+'">Pista '+(i+1)+(i<=v.st?' ✓':'')+'<br>'+n+'</div>').join('')+'</div>';
  if(v.ph==='play')h+='<div class="ans228"><input id="es228" autocomplete="off" placeholder="Digite o nome ou o sobrenome de um titular" oninput="mg228.et(this.value)" onkeydown="if(event.key===\'Enter\')mg228.guess()"></div><div class="row228" style="margin-top:8px"><button class="b228 p" onclick="mg228.guess()">Chutar nome</button><span class="mu228">Acertos agora valem '+([100,75,50,25][v.st]||25)+' pontos</span></div>';
  else if(!v.fim)h+='<p class="mu228">Fim da rodada. Próximo time em instantes…</p>';
  const R=v.players.slice().sort((a,b)=>(v.pts[b.id]||0)-(v.pts[a.id]||0));
