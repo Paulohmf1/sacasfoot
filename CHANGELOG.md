@@ -1,3 +1,11 @@
+# 2.0.42 — CS Manager: economia do CS2 e partida equilibrada (Claude, 31/12/2026)
+- **Economia:** o time decide a compra como no CS2. Perdeu o pistol, economiza; no terceiro round vem armado. Perdeu dois depois de vencer alguns, faz compra parcial ou força. Último round da metade e ponto do mapa do rival: gasta tudo. Quem tem sobra compra arma para quem não tem.
+- Corrigido: o botão marcado era "Eco", mas "Jogar round" fazia compra completa todo round.
+- Quem sobrevive guarda colete, kit e granadas, não só a arma. Colete com capacete custa $1.000 nos rounds armados.
+- **Dificuldade:** a diferença de força pesava demais em cada tiro e o posicionamento padrão do seu time era pior que o do rival. Com times iguais eram 42% a 44% dos rounds; agora cerca de metade.
+- **Leitura:** a tela diz qual a compra indicada e por quê, como está o dinheiro do rival, onde ele atacou e se ele já leu o seu plano. O capitão sugere um plano por round.
+- Fácil, Normal e Difícil, na própria partida.
+- A partida inteira cabe em telas de 768 px de altura.
 # 2.0.40 — CS Manager: logos das equipes dos circuitos nacionais (Claude, 28/12/2026)
 - 78 das 121 equipes acrescentadas agora têm o logo verdadeiro. No Brasil: Bounty Hunters, Turma do Pagode, Procyon, AXORFY, Isurus, RUSH, ALKA, Grêmio, BESTIA Academy, Martians e ShindeN.
 - As outras seguem com escudo colorido: ou não têm logo próprio, ou o nome é igual ao de outra organização e não deu para confirmar.

@@ -1,0 +1,6 @@
+.lr241{display:grid;grid-template-columns:1fr 1fr auto;gap:6px 22px;align-items:center;padding:9px 14px;border:1px solid #2a2b2f;border-radius:12px;background:#15161a;margin-bottom:8px}
+.lr241 p{margin:0;font-size:13px;line-height:1.4;color:#c0c3cb}.lr241 b{color:#fff}.lr241 em{font-style:normal;color:#ffc400}
+.lr241 label{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;color:#b9bcc4}.lr241 select{min-height:36px;padding:0 10px;margin:0;width:auto}
+@media(max-width:900px){.lr241{grid-template-columns:1fr}.lr241 select{min-height:44px}}
+/* tudo da partida cabe em 768 px de altura; na compra, a barra "Vivos/C4" não diz nada e sai */
+@media(min-width:901px){body.mt236 .cs35 .live16 canvas{max-height:max(356px,calc(100vh - 414px))!important}body.mt236 .cs35:has(.lr241) .broadcast-stats{display:none}body.mt236 .cs35>.t35{margin-top:-26px}.lr241{margin-bottom:0;padding:7px 14px}}

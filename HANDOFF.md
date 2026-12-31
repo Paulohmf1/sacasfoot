@@ -1,3 +1,8 @@
+# 2.0.42 — economia e equilíbrio da partida ao vivo (checkpoint-241)
+- modules/cs241.js: decide(m,lado) escolhe a compra dos dois lados; monta() faz o equipamento; own dentro de cada loadout = o que já foi pago (csCost15 desconta).
+- Peso da força no duelo: .0065 por ponto (era .012). O motor é muito sensível: ±.04 na chance do duelo muda 15 pontos na taxa de rounds. Meça antes de mexer.
+- research/viv.cjs joga mapas ao vivo sem relógio: `viv.cjs <CS> fundada 56 2 d1 padrao`. Alvos em Normal: fundada ~53% dos rounds, FURIA ~65%, 20º ~47%.
+- tests/cs241.cjs <CS>.
 # 2.0.40 — logos das cenas (checkpoint-240)
 - modules/logos240.json entra em CSIMG170.t logo depois do pacote do 1.7 (chave = nome da equipe).
 - Fonte: API da Liquipedia (research/a.py a d.py, com pausa entre consultas). Só entrou logo de página com 2 ou mais jogadores do elenco, ou de modelo de equipe com nome sem ambiguidade. Fora por dúvida: Villainous, Fortress, Glitch, Next Up, Beyond Limits, Nas, XDM. INFINITE faltou (limite do site).
